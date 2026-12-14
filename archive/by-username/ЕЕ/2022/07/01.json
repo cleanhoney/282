@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-01",
+      "time": "19:45",
+      "account": "ЕЕ",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], Так боинг же х***ы сбили, желаешь за это покаяться?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2294953/#30871920",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-01",
+      "time": "19:47",
+      "account": "ЕЕ",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Х***ы пишут письмо главе евросоюза,",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2294946/#30871926",
+      "archive": ""
+    }
+  ]
+}

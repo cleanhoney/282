@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-30",
+      "time": "01:18",
+      "account": "ohlol",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], будь у х****в такая ракета, они бы хуярили посты про нее раз в минуту на всех подсайтах! А у нас два поста всего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413104/#31823724",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-30",
+      "time": "01:25",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Заканчивался второй год конфликта. Немцы внезапно заметили, что у х****в нет поддержки с воздуха.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413088/#31823732",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-30",
+      "time": "14:28",
+      "account": "ohlol",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы! Срочно выковыривайте лампочки из холодильников и уничтожайте их! Можно вместе с холодильниками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413153/#31824473",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-20",
+      "time": "15:53",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Прямо пароксизм х******а — тайком поднасрать и мриять со слюнями из рота. Перемога.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2298712/#30905196",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-20",
+      "time": "21:28",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], надеюсь, для тебя не станет сюрпризом, что е***и распяли Христа?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2298763/#30905789",
+      "archive": ""
+    }
+  ]
+}

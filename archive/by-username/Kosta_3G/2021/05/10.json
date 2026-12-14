@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-10",
+      "time": "13:26",
+      "account": "Kosta_3G",
+      "community": "mos",
+      "kind": "comment",
+      "quote": "[user], у е****в теперь деньги. Они пахнут, но не сильно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2149584/#29185198",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-10",
+      "time": "18:22",
+      "account": "Kosta_3G",
+      "community": "mos",
+      "kind": "comment",
+      "quote": "[user], это вы к путлеру обратитесь, у него е****в в друзьях, как у кота блох. И все уважаемые люди, ибо решают за ваше скудное настоящее и туманное будущее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2149584/#29186486",
+      "archive": ""
+    }
+  ]
+}

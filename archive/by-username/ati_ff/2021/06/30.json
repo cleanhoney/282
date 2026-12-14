@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-30",
+      "time": "21:32",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], оу. Нужно отпиздить те три миллиона х****в, что приехали подработать в россию?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2168842/#29419705",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-30",
+      "time": "21:37",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ой. Х***ы отпиздили эуропейца?!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2168842/#29419729",
+      "archive": ""
+    }
+  ]
+}

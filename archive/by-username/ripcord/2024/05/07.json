@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-07",
+      "time": "11:28",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Отвратительней зигующих свинопасов только такие е***и. Их предков украинские нацисты вели к расстрельному рву в Бабьем Яру, а теперь они добровольно целуют нацистов в задницу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2436987/#32002179",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-07",
+      "time": "11:36",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Це м**********й фотошоп!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437025/#32002198",
+      "archive": ""
+    }
+  ]
+}

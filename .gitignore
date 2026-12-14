@@ -1,0 +1,10 @@
+# Local preview / tooling noise
+.DS_Store
+__pycache__/
+*.pyc
+
+# Never commit anything that could deanonymize the author or expose the toolchain.
+# Keep this repo limited to the public site: index.html, offenders.html, style.css, common.js, logo.png,
+# config.json and archive/.
+*.local
+notes/

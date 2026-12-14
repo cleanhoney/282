@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-18",
+      "time": "12:48",
+      "account": "pauls",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Почему при всем преимуществе, х***ы присутствуют уже полгода в Курской области?\nЕсть внятный ответ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474727/#32251234",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-18",
+      "time": "13:40",
+      "account": "pauls",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], сейчас только ленивый не пишет, что резервы х****в копятся где–то в тылу для большого наступления. а не сливаются в курской о.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474727/#32251315",
+      "archive": ""
+    }
+  ]
+}

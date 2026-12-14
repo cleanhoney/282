@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-24",
+      "time": "00:45",
+      "account": "s083r",
+      "community": "s083r",
+      "kind": "comment",
+      "quote": "странно, оно паслось тут два дня точно... а е***я этого, миролюбивого, еще не выпилили?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2405762/#31768842",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-24",
+      "time": "09:59",
+      "account": "s083r",
+      "community": "s083r",
+      "kind": "comment",
+      "quote": "[user], не даром поговорка есть: \"когда родился х***л, е***й заплакал\":)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2405762/#31769127",
+      "archive": ""
+    }
+  ]
+}

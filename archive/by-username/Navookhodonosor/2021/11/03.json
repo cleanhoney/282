@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-03",
+      "time": "20:28",
+      "account": "Navookhodonosor",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Тут уже один от имени российских патриотов высказался, что работать санитаром унизительно, тем более санитаром у е****в.\n\nВот так вот, русские патриоты презирают санитаров.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2215634/#29963969",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-03",
+      "time": "21:37",
+      "account": "Navookhodonosor",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "\"Наркодилер, палач, проститутка\" — продолжите ряд.\n — Санитар в больнице для е****в!\n\nВсё. Для краткого понимания морали ублюдков достаточно тестов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2215637/#29964294",
+      "archive": ""
+    }
+  ]
+}

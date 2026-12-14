@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-10",
+      "time": "11:04",
+      "account": "melee",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], до последнего русского х***а. Галичане ещё против пшеков пригодятся",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2447277/#32072390",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-10",
+      "time": "14:02",
+      "account": "melee",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], на х***а можешь в зеркале посмотреть\nОт хуесосов, вроде Медведева, никакого вреда им, к сожалению, не будет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2447313/#32072558",
+      "archive": ""
+    }
+  ]
+}

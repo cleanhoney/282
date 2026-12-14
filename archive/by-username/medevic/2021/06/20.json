@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-20",
+      "time": "01:35",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а х***ы стали подданными королевы Великобритании, раз на коленку становятся? Вопрос риторический, мы–то знаем кто в х*******и хозяин.\n\nКогда Гагарин был на приёме у королевы, что–то никто на коленках не ползал. И мысли такой ни у кого не было.\nПо запросу \"церемония передачи сабли\" нашёлся видосик с Лавровым, и он на коленях не ползает. Всё–таки это с х*****и что–то не то, если при любом удобном случае падают на колени.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2164829/#29367650",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-20",
+      "time": "02:04",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а вот ещё видосик. Какого–то пакистанца награждают мечом. И он тоже не ползает на коленках. Всё–таки с х*****и что–то не то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2164829/#29367697",
+      "archive": ""
+    }
+  ]
+}

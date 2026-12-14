@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-15",
+      "time": "09:33",
+      "account": "antongranik",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], интересный взгляд! Думаю, правда — где–то посередине. Натовцы тоже не так глупы, х***ы — да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310377/#31009149",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-15",
+      "time": "18:48",
+      "account": "antongranik",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], не так глупы, я имею в виду, что соображают на войне получше х****в. Они же наемники, с опытом работы, их наняли тренировать х****в. Я не думаю только, что их цель — устроить шоу. Они реально верят, что могут взять Харьков, Изюм, вернуть Донбасс. Они пришлить воевать и убивать. Их наняли. За большое бабло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310377/#31010208",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-19",
+      "time": "01:56",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Но с другой стороны, х***ы произошли именно от горилл. Достаточно проследить этимологию слова \"горилка\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175924/#29502886",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-19",
+      "time": "03:28",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Вирус не разбирает х***л–нехохол, поэтому таки нужны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175914/#29502969",
+      "archive": ""
+    }
+  ]
+}

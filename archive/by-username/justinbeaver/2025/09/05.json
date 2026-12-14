@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-09-05",
+      "time": "17:53",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Ярослав Мудрый поджигает х******и пердаки",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2526023/",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-05",
+      "time": "20:40",
+      "account": "justinbeaver",
+      "community": "almazami",
+      "kind": "comment",
+      "quote": "Блять, что с вами, либердой не так? Закон есть закон, соблюдайте законы, пидоры картавые. И хули вы вообще лезете сюда, валите все к ж***м и дрочите там вприсядочку, и у нас воздух чище будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2526027/#32515233",
+      "archive": ""
+    }
+  ]
+}

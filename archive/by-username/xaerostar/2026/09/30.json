@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-09-30",
+      "time": "12:41",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Это на Украине снято, там все довбоiёби\nВ продолжение этого поста — https://mp.d3.ru/nauki–tse–moskalski–vigadki–2594405/\nНаука это не украинские ценности, а вот Макдональдс это х**********я!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2594703/",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-30",
+      "time": "12:43",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Латынина крутит наждак\nНаша слониха изложила базу по свежему х*************у пропагандистскому кейсу — \"блокаде Алешек\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2594706/",
+      "archive": ""
+    }
+  ]
+}

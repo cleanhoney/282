@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-27",
+      "time": "16:52",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], после видоса с выстрелами по ногам пленных русских, я тебя уверяю, дрожащих х*********в станет гораздо больше. Няньки закончились. Ждите тактические ядренбатоны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272105/#30665488",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-27",
+      "time": "22:14",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "После видео с расстрелом пленных русских тыловиков, карма вообще потеряла смысл. Х********ь надо выгнать к хуям и забыть о ней.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272273/#30666343",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-08",
+      "time": "01:25",
+      "account": "Tolik_5_let",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Видит Бог, завтра х***ы напишут, что третью мировую они таки выиграли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553175/#32657882",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-08",
+      "time": "19:30",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы пользуются посольством?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553261/#32658592",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-08",
+      "time": "23:07",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "За х*****м если не следить, он всю трассу обосрет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553296/#32658869",
+      "archive": ""
+    }
+  ]
+}

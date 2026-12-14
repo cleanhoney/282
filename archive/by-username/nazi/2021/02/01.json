@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-01",
+      "time": "01:08",
+      "account": "nazi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], теперь во всем виноваты русские, а е***и скатились по информационной значимости куда–то к бурятам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2109317/#28716348",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-01",
+      "time": "12:10",
+      "account": "nazi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], зловещую репутацию надо постоянно поддерживать, как это делаем мы — русские. А е***и как–то халатно к этому отнеслись в новейшее время. Ну вот и отстали по коварству. Потом, русские — прилагательное и лучше звучит в коротких твитах. Хакеры е***и — не звучит, а русские хакеры звучит!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2109317/#28718113",
+      "archive": ""
+    }
+  ]
+}

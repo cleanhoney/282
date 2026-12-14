@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-07",
+      "time": "08:30",
+      "account": "justinbeaver",
+      "community": "vanga-way",
+      "kind": "post",
+      "quote": "Гадание по х****м\nЧто было? Что будет? Чем сердце успокоится?\n\nКиев. Публичная казнь немецких военных преступников, 1946.\nВидео казни: https://www.youtube.com/watch?v=VH0–UVxB0FA\nДата события: 29 января 1946 года, в 17 часов,",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2446776/",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-07",
+      "time": "18:36",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], а они все просрали, тому що х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2446872/#32069425",
+      "archive": ""
+    }
+  ]
+}

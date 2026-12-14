@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-03",
+      "time": "10:14",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Методичку по факсу получил наконец?\n\nРечь идет о том, что в мире розовых единорогов какают и блюют, так же, как в мире злых орков. В принципе.\nНо туповатые фанаты мужа жены Навального всё грезят и грезят.\nХ***ы, вон, нагрезили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2471819/#32233838",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-03",
+      "time": "19:06",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы так желали грузинам успешного переворота, что не рассчитали силу мысли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472083/#32234478",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-01",
+      "time": "18:41",
+      "account": "nazi",
+      "community": "imperium",
+      "kind": "comment",
+      "quote": "[user], понятно, что наши занижают потери, х***ы завышают. В Wiki уже написали что потери на 2 млрд долларов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2506816/#32432866",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-01",
+      "time": "19:01",
+      "account": "nazi",
+      "community": "imperium",
+      "kind": "comment",
+      "quote": "[user], ну это точно не так, иначе видео х****в было бы куда грандиознее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2506816/#32432891",
+      "archive": ""
+    }
+  ]
+}

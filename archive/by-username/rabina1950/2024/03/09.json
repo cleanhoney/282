@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-09",
+      "time": "16:59",
+      "account": "rabina1950",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], вы в самом деле писатель? Не нашел в вашем профайле ни одного худ. текста. Ваш комментарий отличается исключительной глупостью. Вы в самом деле е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426589/#31918703",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-09",
+      "time": "17:56",
+      "account": "rabina1950",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], ты уходишь в бан — писатель–е***й на 365.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426589/#31918804",
+      "archive": ""
+    }
+  ]
+}

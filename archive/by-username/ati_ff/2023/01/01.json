@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-01",
+      "time": "16:01",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], та нi, це сказки м*****я Гоголя. Якая корупцiя? Ерунда какая–то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2334503/#31223341",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-01",
+      "time": "16:30",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нормальный эффект был бы. Объекты инфраструктуры, места расположения личного состава, склады вооружений и ГСМ, заводы по ремонту техники и производству нефтепродуктов, логистические хабы на Западной Украине. За первые два месяца, пока Ната расчухивалась на допомогу, был бы очень серьезный результат. А не вот эти кавалерийские наскоки и мудовые переговоры с мединским. Но все политика, да. Думали х***ы принесут голову клоуна на блюде, а оно вона как. Разведка доложила неточно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2334438/#31223383",
+      "archive": ""
+    }
+  ]
+}

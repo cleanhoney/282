@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-08",
+      "time": "16:14",
+      "account": "nazi",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], х*********ы откатятся еще на несколько миллионов, так что подсчёты нереально минимизированы. Как не считай с \"с\", или с \"без\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343004/#31299195",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-08",
+      "time": "22:37",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Там главное всех forsworn переименовать в х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343134/#31300060",
+      "archive": ""
+    }
+  ]
+}

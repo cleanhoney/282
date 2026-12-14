@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-21",
+      "time": "12:59",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], \"что бы\" — ты из какой жмеринки нам пишешь, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469378/#32218569",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-21",
+      "time": "15:38",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну я сужу по твоей грамотности. Ты делаешь ошибки, характерные для х****в. Они весь Т9 на андроидах ими засрали, все эти \"что бы\", \"как–попало\" и прочая хуета, не имеющая ничего общего с русским языком.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469378/#32218846",
+      "archive": ""
+    }
+  ]
+}

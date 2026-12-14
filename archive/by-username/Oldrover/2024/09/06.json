@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-06",
+      "time": "21:34",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], скажи, х***ы победят? Выйдут на границы 1991 года?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455835/#32133261",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-06",
+      "time": "21:48",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы уникальны тем, что стесняются сами себя, своего флага, и своего самоназвания. Это ж в каком аду ты живёшь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455835/#32133275",
+      "archive": ""
+    }
+  ]
+}

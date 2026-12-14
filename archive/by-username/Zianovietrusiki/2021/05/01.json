@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-01",
+      "time": "07:29",
+      "account": "Zianovietrusiki",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Совок ни при чем, у х****в это гораздо более давние традиции. Совок их наоборот, слегка приподнял над этим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2146259/#29146254",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-01",
+      "time": "15:19",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], У х****в была отличная возможность сделать себе пеар и понизить рейтинг Москвы: дать Крыму воду, дескать, \"несмотря на российскую оккупацию, мы не считаем жителей Крыма чужими\" итд итп. Но к счастью, х***ы слишком тупы для этого))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2146432/#29147417",
+      "archive": ""
+    }
+  ]
+}

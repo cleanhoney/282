@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-26",
+      "time": "22:50",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да, х******И промыли мозги рагулям конкретно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2382125/#31600546",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-26",
+      "time": "23:09",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как раз относится, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2382125/#31600595",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-26",
+      "time": "23:26",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты что, решил, что я буду тебе что–то доказывать, х*****к? А ну марш в схрон! Твое пепео працюе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2382125/#31600624",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-26",
+      "time": "23:36",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х*****к, пиздуй в схрон.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2382125/#31600636",
+      "archive": ""
+    }
+  ]
+}

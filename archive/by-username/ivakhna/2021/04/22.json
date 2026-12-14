@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-22",
+      "time": "20:03",
+      "account": "ivakhna",
+      "community": "svoboda",
+      "kind": "comment",
+      "quote": "Там ещё у х****в в/с горит. Два столба дыма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2143158/#29107653",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-22",
+      "time": "23:12",
+      "account": "ivakhna",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Блядь. Опять либерастически–х********й пафос.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2143193/#29108498",
+      "archive": ""
+    }
+  ]
+}

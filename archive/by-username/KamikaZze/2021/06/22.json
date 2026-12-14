@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-22",
+      "time": "19:04",
+      "account": "KamikaZze",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], проход в х****в защитан, только вот мне насрать — я не оттуда родом и гражданин РФ. Последний раз был на Украине в 2008 году ещё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2164001/#29379778",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-22",
+      "time": "19:04",
+      "account": "KamikaZze",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], и вам проход в х****в защитан, только вот мне насрать — я не оттуда родом и гражданин РФ. Последний раз был на Украине в 2008 году ещё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2164001/#29379780",
+      "archive": ""
+    }
+  ]
+}

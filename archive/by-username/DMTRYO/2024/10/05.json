@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-05",
+      "time": "07:50",
+      "account": "DMTRYO",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну, Каспаров не типичный. По мнению чистокровных тех самых — он ч***а, у него мама армянка. Об это ему в лицо публмчно говорили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460999/#32164760",
+      "archive": ""
+    }
+  ]
+}

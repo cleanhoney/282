@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-16",
+      "time": "21:49",
+      "account": "headshaker",
+      "community": "dw",
+      "kind": "comment",
+      "quote": "[user], причем тут х***ы и Воронеж? Конечно же санкции повлияли на благосостояние каждого гражданина РФ — вроде это никто и не оспаривает. Отмена санкций, очевидно, повлияет на это самое благосостояние в лучшую сторону.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175244/#29494252",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-16",
+      "time": "21:59",
+      "account": "headshaker",
+      "community": "dw",
+      "kind": "comment",
+      "quote": "[user], ну, раз лично вы слышали по телевизору, что проклятые х***ы отжали воронеж и из–за них упало благосостояние россиян — мне нечего вас сказать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175244/#29494302",
+      "archive": ""
+    }
+  ]
+}

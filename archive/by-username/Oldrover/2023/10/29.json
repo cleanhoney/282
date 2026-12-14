@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-29",
+      "time": "08:34",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а это не опечатка.\nТебя кормят х***ы с лопаты, а ты наворачиваешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2400862/#31733349",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-29",
+      "time": "09:09",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], без х****в история существует и решается в рабочем порядке, без заламывания рук и истеричных воплей «ой что творится–то, бабоньки!»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2400862/#31733378",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-29",
+      "time": "09:34",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], такие х***ы, которые на бусах ездят. Ну, впрочем, с тебя взятки гладки, критическое мышление давно уже атрофировалось, даже и пытаться не буду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2400862/#31733390",
+      "archive": ""
+    }
+  ]
+}

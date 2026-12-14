@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Разносчик нацизма · Доказательства нарушений по статье 282 УК РФ на сайте d3.ru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
+<link rel="stylesheet" href="style.css?v=badf7a7d-49e2-4c3d-86b1-7f2392507147">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html" aria-label="Доказательства нарушений"><img src="logo.png" alt=""><span>282</span></a>
+  <div>
+    <h1>Доказательства нарушений по <a href="https://base.garant.ru/10108000/34cf1a95f263311c1d1e79d6d700631d/">статье 282 УК РФ</a> на сайте <a href="https://d3.ru/">d3.ru</a></h1>
+    <p class="why">На d3.ru вольготно чувствуют себя неонацисты: безнаказанно, методично и уверенно они продвигают свою повестку. Администрация делает вид, что ничего не замечает: на жалобы пользователей советует «игнорировать» таких авторов — по сути, по-страусиному спрятать голову в песок, — а самых настойчивых и неугодных «выпиливает» с сайта. Говорить о 282-й статье на d3.ru не принято, поэтому доказательства возбуждения ненависти по национальному признаку собираются здесь — до лучших времён.</p>
+  </div>
+</header>
+<nav class="nav">
+  <a href="index.html">Журнал</a>
+  <a href="offenders.html" class="active">Аллея «славы»</a>
+  <a href="communities.html">Сообщества</a>
+  <a href="stats.html">Бесполезная статистика</a>
+  <a href="about.html">Что вот это вот все такое?</a>
+</nav>
+
+<main class="page records">
+  <div class="head-row">
+    <div>
+      <h2 id="title">&nbsp;</h2>
+      <p class="summary" id="summary"></p>
+    </div>
+    <div class="user-filter">
+      <input id="userFilter" list="userOptions" type="search" placeholder="Поиск по username"
+             autocomplete="off" aria-label="Найти нарушителя" disabled>
+      <datalist id="userOptions"></datalist>
+    </div>
+  </div>
+  <div class="stats-controls">
+    <label>с <input type="date" id="from"></label>
+    <label>по <input type="date" id="to"></label>
+    <a href="#" class="reset" id="reset">сбросить</a>
+  </div>
+  <nav class="pager" id="pagerTop" aria-label="Страницы"></nav>
+  <div id="list"></div>
+  <div id="listLoader"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+  <nav class="pager" id="pagerBottom" aria-label="Страницы"></nav>
+  <div class="list-panel">
+    <img class="page-pic" src="proofs.jpg" alt="«Где пруфы, Билли? Нам нужны пруфы!»" width="600" height="452" loading="lazy">
+  </div>
+</main>
+
+<footer>
+  <p class="footer-note" id="footerNote">Записи собираются автоматически, а ошибки случаются.
+  Если <a href="offenders.html">Вы оказались в списке</a> по ошибке, приношу Вам свои извинения, напишите мне<span id="adminContact"></span> —
+  записи будут перепроверены, а ваш username удален с этого сайта.</p>
+  <p>Независимый архив, не связан с администрацией d3.ru.</p>
+</footer>
+
+<script src="common.js?v=badf7a7d-49e2-4c3d-86b1-7f2392507147"></script>
+<script>
+const DEFAULT_PER_PAGE = 20;
+let PER_PAGE = DEFAULT_PER_PAGE;
+let USERS = null;        // username -> {count, months}
+let MIN_OFFENCES = 1;    // min_number_of_offences_to_enlist from config.json: fewer records keep an author out of the suggestions
+let USER = null;         // the author whose records are shown, or null for everyone's
+let FROM = null;         // the first day shown "YYYY-MM-DD", or null for no limit
+let TO = null;           // the last day shown "YYYY-MM-DD", or null for no limit
+let VIEW = null;         // "user|from|to" of the records loaded, so only a page change keeps them
+let GEN = 0;             // bumped on every view switch, so late loads of the previous view are dropped
+let PAGE = 1;            // the page asked for in the URL
+let BOUNDS = null;       // {min, max}: the first and last day of the months with records, for the date fields
+let MONTHS = [];         // the months "YYYY-MM" with records between FROM and TO, newest first
+let INDEX = new Map();   // month -> its days [{date, count}], newest first, as the month indexes arrive
+let DAYS = new Map();    // date -> that day's records, newest first, as the day files arrive
+let DAY_LOADS = new Map();  // date -> Promise of the day's load, so every day file is fetched once
+
+const plural = n => pluralForm(n, ["нарушение","нарушения","нарушений"]);
+
+// The view in the URL: #user=<name>&from=YYYY-MM-DD&to=YYYY-MM-DD&page=N, all optional: everyone's records without
+// a user, no limit without a date, page 1 when missing or invalid; an invalid date is ignored, and so are both dates
+// when the first is after the last
+function stateFromHash(){
+  const params = new URLSearchParams(location.hash.replace(/^#/, ""));
+  const page = Number(params.get("page"));
+  let from = params.get("from"), to = params.get("to");
+  from = isDate(from) ? from : null;
+  to = isDate(to) ? to : null;
+  if(from && to && from > to) from = to = null;
+  return {user: params.get("user") || null, from, to, page: Number.isInteger(page) && page > 0 ? page : 1};
+}
+
+const pageLink = page => offencesPageLink({user: USER, from: FROM, to: TO, page});
+
+// Open another view of the page, through its hash
+function go(state){
+  const link = offencesPageLink(state);
+  location.hash = link.includes("#") ? link.slice(link.indexOf("#")) : "";
+}
+
+const base = () => USER === null ? ALL_BASE : userBase(USER);
+const inRange = date => (!FROM || date >= FROM) && (!TO || date <= TO);
+
+// "с 1 июля 2021 по 31 июля 2021", "с 1 июля 2021", "по 31 июля 2021"; nothing without dates
+const rangeText = () => [FROM ? `с ${longDate(FROM)}` : "", TO ? `по ${longDate(TO)}` : ""].filter(Boolean).join(" ");
+
+// Page numbers to show: the first, the last and two either side of the current, "…" for the gaps
+function pageItems(cur, last){
+  const keep = new Set([1, last]);
+  for(let p = cur-2; p <= cur+2; p++) if(p >= 1 && p <= last) keep.add(p);
+  const items = [];
+  [...keep].sort((a,b)=>a-b).forEach((p, i, all)=>{
+    if(i && p - all[i-1] > 1) items.push(null);
+    items.push(p);
+  });
+  return items;
+}
+
+function renderPager(cur, last){
+  const html = last <= 1 ? "" : [
+    cur > 1 ? `<a href="${esc(pageLink(cur-1))}">‹ назад</a>` : `<span class="off">‹ назад</span>`,
+    ...pageItems(cur, last).map(p=> p === null ? `<span class="gap">…</span>`
+      : p === cur ? `<span class="cur" aria-current="page">${p}</span>`
+      : `<a href="${esc(pageLink(p))}">${p}</a>`),
+    cur < last ? `<a href="${esc(pageLink(cur+1))}">вперёд ›</a>` : `<span class="off">вперёд ›</span>`,
+  ].join("");
+  for(const id of ["pagerTop", "pagerBottom"]) document.getElementById(id).innerHTML = html;
+}
+
+const allIndexesLoaded = () => MONTHS.every(ym=>INDEX.has(ym));
+
+// The days whose place in the newest-first order is already certain: those of the months, newest first,
+// up to the first month whose index has not arrived yet
+function knownDays(){
+  const days = [];
+  for(const ym of MONTHS){
+    if(!INDEX.has(ym)) break;
+    days.push(...INDEX.get(ym));
+  }
+  return days;
+}
+
+// The record count: summed from the month indexes once all are in; until then the one in usernames.json for an
+// author without dates, otherwise unknown (null)
+function totalCount(){
+  if(allIndexesLoaded()) return knownDays().reduce((sum, d)=>sum + d.count, 0);
+  if(USER !== null && !FROM && !TO) return Number(USERS[USER] && USERS[USER].count) || 0;
+  return null;
+}
+
+// The days that hold the records from position "from" (0-based) for "size" records, with the slice of each,
+// and whether they are all among the known days
+function daysFor(from, size){
+  const parts = [];
+  let pos = 0;
+  for(const d of knownDays()){
+    const end = pos + d.count;
+    if(end > from && pos < from + size)
+      parts.push({date: d.date, skip: Math.max(0, from - pos), take: Math.min(end, from + size) - Math.max(pos, from)});
+    pos = end;
+    if(pos >= from + size) return {parts, complete: true};
+  }
+  return {parts, complete: allIndexesLoaded()};
+}
+
+// Fetch a day file once and show the current page again when it arrives
+function requestDay(date){
+  if(DAY_LOADS.has(date)) return;
+  const gen = GEN;
+  DAY_LOADS.set(date, loadDay(base(), date)
+    .then(records=>{
+      if(gen !== GEN) return;
+      DAYS.set(date, records.slice().sort((a,b)=>(b.time||"").localeCompare(a.time||"")));
+      renderPage();
+    })
+    .catch(err=>{ if(gen === GEN){ DAY_LOADS.delete(date); showError(err); } }));
+}
+
+// Show the current page with whatever has arrived: the pager and summary at once, the records in order up to
+// the first day still loading, then the rest as their files come in; once complete, prefetch the next page
+function renderPage(){
+  const total = totalCount();
+  let cur = PAGE;
+  const last = total === null ? cur : Math.max(1, Math.ceil(total / PER_PAGE));
+  if(allIndexesLoaded() && cur > last){
+    cur = PAGE = last;
+    history.replaceState(null, "", pageLink(cur));
+  }
+  const from = (cur-1) * PER_PAGE;
+  const {parts, complete} = daysFor(from, PER_PAGE);
+  parts.forEach(part=>requestDay(part.date));
+  const shown = [];
+  let waiting = !complete;
+  for(const part of parts){
+    if(!DAYS.has(part.date)){ waiting = true; break; }
+    shown.push(...DAYS.get(part.date).slice(part.skip, part.skip + part.take));
+  }
+  document.getElementById("title").innerHTML = USER === null
+    ? "Все нарушения"
+    : `Разносчик нацизма ${offenderTag(USER, USERS)}${authorLink(USER)}`;
+  document.getElementById("summary").innerHTML =
+    (total === null ? "… нарушений" : `${total.toLocaleString("ru-RU")} ${plural(total)}`)
+    + (FROM || TO ? ` ${esc(rangeText())}` : "")
+    + (total !== null && last > 1 ? ` · записи ${from+1}–${Math.min(from+PER_PAGE, total)}` : "")
+    + (USER !== null ? ` · <a href="${esc(userLink(USER))}">журнал автора по дням →</a>` : "")
+    + ` · <a href="offenders.html">← Аллея «славы»</a>`;
+  document.getElementById("list").innerHTML =
+    shown.map(r=>recordHtml(r, USERS)).join("")
+    + (waiting || shown.length ? "" : `<div class="empty-msg">Записей нет.</div>`);
+  // The bird lives in its own element and is only shown or hidden, so new records don't restart its flight
+  document.getElementById("listLoader").hidden = !waiting;
+  renderPager(cur, last);
+  if(!waiting && total !== null && cur < last) daysFor(from + PER_PAGE, PER_PAGE).parts.forEach(part=>requestDay(part.date));
+}
+
+function showMessage(title, html){
+  document.getElementById("title").textContent = title;
+  document.getElementById("summary").innerHTML = `<a href="offenders.html">← Аллея «славы»</a>`;
+  document.getElementById("list").innerHTML = `<div class="empty-msg">${html}</div>`;
+  document.getElementById("listLoader").hidden = true;
+  renderPager(1, 1);
+}
+
+function showError(err){
+  showMessage("Не удалось загрузить записи", "");
+  document.getElementById("list").innerHTML = errorHtml(err);
+}
+
+// The search field: every author as a suggestion, showing the author on the page
+function renderUserFilter(){
+  const input = document.getElementById("userFilter");
+  const ranked = rankOffenders(USERS);
+  const listed = enlisted(ranked, MIN_OFFENCES);
+  document.getElementById("userOptions").innerHTML = offenderOptions(listed);
+  input.disabled = !listed.length;
+  input.value = stateFromHash().user ?? "";
+  input.classList.remove("invalid");
+}
+
+// A picked suggestion or Enter on a known name opens that author's offences, a cleared field everyone's, both
+// between the same dates; an unknown name is marked
+function applyUserFilter(){
+  const input = document.getElementById("userFilter");
+  const state = stateFromHash();
+  if(!input.value.trim()){
+    input.classList.remove("invalid");
+    if(state.user !== null) go({from: state.from, to: state.to});
+    return;
+  }
+  const user = offenderFromField(input.value, USERS);
+  if(user === null){ input.classList.add("invalid"); return; }
+  input.value = user;
+  input.classList.remove("invalid");
+  if(user !== state.user) go({user, from: state.from, to: state.to});
+}
+
+(()=>{
+  const input = document.getElementById("userFilter");
+  input.addEventListener("input", e=>{
+    input.classList.remove("invalid");
+    if(!input.value || !e.inputType || e.inputType === "insertReplacementText") applyUserFilter();
+  });
+  input.addEventListener("change", applyUserFilter);
+  input.addEventListener("keydown", e=>{
+    if(e.key === "Escape"){ input.value = stateFromHash().user ?? ""; input.classList.remove("invalid"); }
+  });
+})();
+
+// The date fields: the dates shown, within the months that have records
+function renderDates(){
+  const state = stateFromHash();
+  for(const [id, value] of [["from", state.from], ["to", state.to]]){
+    const input = document.getElementById(id);
+    input.value = value ?? "";
+    input.min = BOUNDS ? BOUNDS.min : "";
+    input.max = BOUNDS ? BOUNDS.max : "";
+    input.classList.remove("invalid");
+  }
+}
+
+// Dates picked or typed: an empty field means no limit; nothing happens while a date is wrong or the first is after
+// the last
+function applyDates(){
+  const from = document.getElementById("from"), to = document.getElementById("to");
+  const f = from.value || null, t = to.value || null;
+  const badFrom = f !== null && !isDate(f), badTo = t !== null && !isDate(t), order = f && t && f > t;
+  from.classList.toggle("invalid", badFrom || !!order);
+  to.classList.toggle("invalid", badTo || !!order);
+  if(badFrom || badTo || order) return;
+  go({user: stateFromHash().user, from: f, to: t});
+}
+document.getElementById("from").addEventListener("change", applyDates);
+document.getElementById("to").addEventListener("change", applyDates);
+document.getElementById("reset").addEventListener("click", e=>{
+  e.preventDefault();
+  go({user: stateFromHash().user});
+});
+
+// The months with records, oldest first: the author's, or for everyone every month from the first to the last
+function monthsOf(user){
+  if(user !== null) return [...new Set(Array.isArray(USERS[user].months) ? USERS[user].months : [])].sort();
+  const all = [...new Set(Object.values(USERS).flatMap(u=>u && Array.isArray(u.months) ? u.months : []))].sort();
+  return all.length ? monthsBetween(all[0], all[all.length-1]) : [];
+}
+
+// Fetch all the month indexes at once (small files), keeping the days between the dates, and show the page again
+// as each one arrives; a month without an index counts as empty
+function loadIndexes(){
+  const gen = GEN, b = base();
+  for(const ym of MONTHS){
+    loadMonthIndex(b, ym)
+      .then(days=>{
+        if(gen !== GEN) return;
+        INDEX.set(ym, days.filter(d=>d && d.date && Number(d.count) > 0 && inRange(d.date))
+          .map(d=>({date: d.date, count: Number(d.count)}))
+          .sort((a,b)=>b.date.localeCompare(a.date)));
+        renderPage();
+      })
+      .catch(err=>{ if(gen === GEN) showError(err); });
+  }
+}
+
+// Show the view in the URL, loading its records only when the author or the dates change
+function openView(){
+  const state = stateFromHash();
+  renderUserFilter();
+  const known = state.user === null || Object.prototype.hasOwnProperty.call(USERS, state.user);
+  const months = known ? monthsOf(state.user) : [];
+  BOUNDS = months.length ? {min: `${months[0]}-01`, max: monthEnd(months[months.length-1])} : null;
+  renderDates();
+  document.title = `${state.user === null ? "Все нарушения" : `${state.user} · Разносчик нацизма`}`
+    + ` · Доказательства нарушений по статье 282 УК РФ на сайте d3.ru`;
+  PAGE = state.page;
+  const view = `${state.user ?? ""}|${state.from ?? ""}|${state.to ?? ""}`;
+  if(view === VIEW){ renderPage(); window.scrollTo(0, 0); return; }
+  GEN++;
+  INDEX = new Map();
+  DAYS = new Map();
+  DAY_LOADS = new Map();
+  if(!known){
+    showMessage("Автор не найден", `В архиве нет записей автора ${esc(state.user)}.`);
+    USER = null;
+    VIEW = null;
+    return;
+  }
+  USER = state.user;
+  FROM = state.from;
+  TO = state.to;
+  VIEW = view;
+  MONTHS = months.filter(ym=>(!FROM || monthEnd(ym) >= FROM) && (!TO || `${ym}-01` <= TO)).reverse();
+  renderPage();
+  loadIndexes();
+}
+
+window.addEventListener("hashchange", openView);
+
+Promise.all([
+  fetchJson("config.json").catch(()=>({})),
+  fetchJson(USERNAMES_URL),
+]).then(([config, users])=>{
+  const n = Number(config && config.records_per_page);
+  PER_PAGE = Number.isInteger(n) && n > 0 ? n : DEFAULT_PER_PAGE;
+  MIN_OFFENCES = minOffences(config);
+  USERS = users && users.usernames && typeof users.usernames === "object" ? users.usernames : {};
+  openView();
+}).catch(showError);
+</script>
+</body>
+</html>

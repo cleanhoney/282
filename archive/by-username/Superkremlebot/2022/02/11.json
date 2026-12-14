@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-11",
+      "time": "06:50",
+      "account": "Superkremlebot",
+      "community": "math",
+      "kind": "comment",
+      "quote": "[user], ленин кыш, ленин мыш, ленин тохтамыш, ч***а нерусская.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2253913/#30454345",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-11",
+      "time": "06:56",
+      "account": "Superkremlebot",
+      "community": "math",
+      "kind": "comment",
+      "quote": "[user],\nВ армии\n Украинец — Хлопцы дайтэ сiль!\nАзебайджанец — Не силь, а сол, ч***а нерусская!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2253913/#30454352",
+      "archive": ""
+    }
+  ]
+}

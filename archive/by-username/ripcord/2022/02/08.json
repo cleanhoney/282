@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-08",
+      "time": "07:47",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Продолжаем изучать \"украинство\"\nПрихожане греко–католической Церкви Рождества Пресвятой Богородицы в Львовской области играют в е****в. Действо происходит на фоне икон с е*****и.\n\n\"Прочь, пейсатые, с дороги! Иметь с вами дело — себя не уважать!\", — заявляет положительный герой в вышиванке и шароварах.\n\nотсюда",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252861/",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-08",
+      "time": "11:51",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Так с них и е***и наши стебутся.\n\nА вот Эдуард Долинский (глава Украинского е********о комитета), из чьего фэйсбука это видео, почему–то не смеется. И комментаторы тоже не смеются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252861/#30440077",
+      "archive": ""
+    }
+  ]
+}

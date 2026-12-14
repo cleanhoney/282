@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-04",
+      "time": "03:34",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], винты х********е, а тушка чья?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2251359/#30418126",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-04",
+      "time": "08:41",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], странно, х***ы переделку чего нибудь из 70 пиарят как не в себя, а тут целый бпла и тишина, может у них правильный товарищ майор в секретной части завелся?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2251359/#30418503",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-04",
+      "time": "23:55",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это х******а, обычно проходит при появлении сотрудников полиции у дверей блогера или повестки к следователю",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2251643/#30423813",
+      "archive": ""
+    }
+  ]
+}

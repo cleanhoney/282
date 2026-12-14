@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-07-18",
+      "time": "13:40",
+      "account": "kurtprosvet",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], я не с украины и не работаю на х***а, в отличии от тебя, х*******р.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2581175/#32822455",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-18",
+      "time": "14:19",
+      "account": "kurtprosvet",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а если они не заглушат?\nБуданов, например, прямо угрожает взорвать все АЭС в случае поражения.\nИм же плевать, они не собираются на украине жить, а на рядовых х****в им плевать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2581175/#32822493",
+      "archive": ""
+    }
+  ]
+}

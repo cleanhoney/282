@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-19",
+      "time": "07:56",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Мне кажется крайне забавным\nчто беженцы на этом сайте чаще х****в рассказывают нам \"как обустроить Россию\".\n\n Или они стараются разрушить здесь все, чтоб оправдать свой никчемный трусливый побег?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2198009/",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-19",
+      "time": "17:07",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "volk–kuraga, ой, видел я х******P в Крыму...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2198150/#29766362",
+      "archive": ""
+    }
+  ]
+}

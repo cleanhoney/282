@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-22",
+      "time": "22:51",
+      "account": "forcaalcanut",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ч***и — это вариант произношения этнонима тюрки. Чурекский — самое комильфо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453893/#32116328",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-22",
+      "time": "23:37",
+      "account": "forcaalcanut",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Хахаха! Её фамилия значит \"х***л\"!\n\nhttps://en.wiktionary.org/wiki/Hochul\n>Ultimately from Proto–Slavic *xoxolъ < *koxolъ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453941/#32116363",
+      "archive": ""
+    }
+  ]
+}

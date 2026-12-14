@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-01",
+      "time": "12:58",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], лёва обычный среднестатистический израилитянин, которые мне сами говорили \"больших нацистов, чем е***и, на Земле не существует\", так что для них это естественно, есть они, израилитяне, остальные все недочеловеки и рабы — гои.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250263/#30399704",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-01",
+      "time": "13:08",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а, потому, что могут, ну так тогда и мы можем, например отпиздить взбесившихся х****в, но то другое, я знаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250263/#30399756",
+      "archive": ""
+    }
+  ]
+}

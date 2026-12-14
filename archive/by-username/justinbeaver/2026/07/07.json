@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-07-07",
+      "time": "14:23",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как говорил один е***й — по плодам их узнаете их.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2579358/#32811341",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-07",
+      "time": "20:11",
+      "account": "justinbeaver",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user], а вот хуй вам, черти картавые. Сейчас Йовану цинкану, и он меня главным сделает. И тогда вам всем, х****м и либерде, всем пизда настанет. Будете у меня, сука, Устав гарнизонной и караульной служб 1950 года по памяти конспектировать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2579068/#32811758",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-07",
+      "time": "21:07",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Вот же х***ы молодцы: тетка только замахнулась и ее сразу того.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2579410/#32811830",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-07",
+      "time": "23:16",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Х****м трэба позитива!\n\"Ядерный удар по Украине это позитивный сценарий для Украины, так как это приведет к распаду России\" — \"эксперт\" телемарафона Длигач. Дадада, а ядерный удар по Японии привел к распаду США.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2579471/",
+      "archive": ""
+    }
+  ]
+}

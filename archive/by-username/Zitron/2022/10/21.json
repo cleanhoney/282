@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-21",
+      "time": "10:40",
+      "account": "Zitron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nРадио тысячи х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2318590/#31085497",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-21",
+      "time": "11:22",
+      "account": "Zitron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nТак соль в том, что все за свободу (каждый в меру своего понимания).\nНо в массе своей люди борятся из тёплых квартир, с работающим транспортом, а не вот это всё.\nКак х***ы загнали себя в такую бытовую и психологическую ситуацию, и зачем в ней продолжают сидеть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2318590/#31085559",
+      "archive": ""
+    }
+  ]
+}

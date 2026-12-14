@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-05",
+      "time": "04:30",
+      "account": "papa_bender",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Это ты наверное про Ельцинские времена!? И про клан БНЦ? Про этого деда?\nПро какие долги ты говориш? про Ленд–лиз? Или за гум помощь в 90е? Тогда нас действительно серьезно прогнули и сделали бедными.\nИди учись! но только не по х**********и а по книжкам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413991/#31831556",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-05",
+      "time": "04:45",
+      "account": "papa_bender",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Тоесть вы безоговорочно верите в украинскую версию? а не окажется ли потом как с Поляками? Что все эти обвинения и конспирологические теории были лишь политической игрой.\nГде ваши доказательства, что это не х********й пиздежь? Они же пиздят безостановочно, а в этот раз правду сказали! так что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413991/#31831565",
+      "archive": ""
+    }
+  ]
+}

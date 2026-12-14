@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-12",
+      "time": "16:03",
+      "account": "Tolik_5_let",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "\"Весь мир с нами\" в этом году, у х****в замечено не было. Видимо, даже до них дошло, что они стоят",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427160/#31922335",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-12",
+      "time": "23:00",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], он и так сливал все что нужно.\nНельзя быть дружбаном Рудофльфыча и лихо топить против.\nШарий — циник. С х********м уклоном",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427206/#31922893",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-12",
+      "time": "23:21",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], за нацизм х****м пояснили: бибисня, уашингтон пост, синанэ, ДВ... Это из того, что я наблюдал\nНо, то было до 2022 года. Сейчас эта ебанина борется за \"демократию\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427092/#31922929",
+      "archive": ""
+    }
+  ]
+}

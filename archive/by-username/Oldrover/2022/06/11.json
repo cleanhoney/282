@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-06-11",
+      "time": "10:31",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А потом пришли х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2290914/#30831499",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-11",
+      "time": "10:35",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ах, да, цекака, ещё важное. Донецк снова станет мирным и процветающим русским городом. Русские созидают и восстанавливают разрушенное х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2290914/#30831505",
+      "archive": ""
+    }
+  ]
+}

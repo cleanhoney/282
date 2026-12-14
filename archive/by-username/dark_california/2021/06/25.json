@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-25",
+      "time": "06:15",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], > три х***а это уже партизанский отряд с предателем\n\nбольшая украина, крым и домбас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2166739/#29392467",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-25",
+      "time": "18:17",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], привет украинский е***й. А ты тоже о моче мечтаешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2166739/#29395421",
+      "archive": ""
+    }
+  ]
+}

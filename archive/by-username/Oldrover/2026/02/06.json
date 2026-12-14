@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-06",
+      "time": "00:41",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], ага, отдадут. Европа для США нынче чемодан без ручки, корми её, защищай её без какой–либо выгоды, а она всё равно беспомощна без русских энергоресурсов. Да и Х*******я — европейский проект, Америке не нужный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552752/#32655484",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-06",
+      "time": "22:45",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Help me, I'm winning!\nЭвона как! Переговорный фон в Абу–Даби улучшился настолько, что у х****в нехорошо заныло и закололо Черноморское побережье.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553024/",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-06",
+      "time": "23:40",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], каждое новое предложение Темнейшего х****м хуже предыдущего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553024/#32656530",
+      "archive": ""
+    }
+  ]
+}

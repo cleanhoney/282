@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-15",
+      "time": "19:59",
+      "account": "vityok_m4_15",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х*****к, иди–ка ты возвращай свой крым, хули тебе тот афган",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243670/#30310382",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-15",
+      "time": "20:01",
+      "account": "vityok_m4_15",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в оон пишут \"на украине\", х*****к\nзнаешь почему? потому что там приняты правила языка стран участниц",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243670/#30310392",
+      "archive": ""
+    }
+  ]
+}

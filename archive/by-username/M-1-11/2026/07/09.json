@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-07-09",
+      "time": "14:58",
+      "account": "M-1-11",
+      "community": "usa",
+      "kind": "comment",
+      "quote": "[user], Ну, во первых это не российское кино а армянское и ж**о–армянское, по какому то недоразумению, вместе с ж**о–х********и высерами, заполонившее наши экраны. А во вторых, что ж**ы, что армянцы поэты и глашатаи пидорастии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2579684/#32814006",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-09",
+      "time": "19:42",
+      "account": "M-1-11",
+      "community": "usa",
+      "kind": "comment",
+      "quote": "[user], Вольт Дисней, за это их и недолюбливал, ж***в одесских.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2579684/#32814301",
+      "archive": ""
+    }
+  ]
+}

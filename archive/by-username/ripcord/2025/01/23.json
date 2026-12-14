@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-23",
+      "time": "07:18",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х***ы и есть полутурки, тюркский помет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2481501/#32292410",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-23",
+      "time": "19:26",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Как пиндосы отменили пидарасов, так же быстро они отменят и х****в, в один день. И желто–синие тряпки с вилкой так же быстро поснимают, как поснимали радужные. Поменяются тренды в какой–то момент. Глубинный х***л опять забудет мойву, приползет под дверь и начнет скрестись в нее, напоминая, что мы братья и будет просить гроши и транзит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2481590/#32292994",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-20",
+      "time": "20:04",
+      "account": "ACYceRsE",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], да, еще и подагру х****м подлечит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2444362/#32053047",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-20",
+      "time": "23:58",
+      "account": "ACYceRsE",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], жить как х****ь чи шо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2444311/#32053302",
+      "archive": ""
+    }
+  ]
+}

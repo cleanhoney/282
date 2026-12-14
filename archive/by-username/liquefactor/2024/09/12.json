@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-12",
+      "time": "10:53",
+      "account": "liquefactor",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "да ничего страшного не произошло. Этот блогер никуда не денется.\nСвои же х***ы ему не дадут сбежать с Украины, так что он еще раз обязательно попадется русским. В следующий раз наши уже не отпустят его просто так.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2457225/#32139103",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-12",
+      "time": "12:02",
+      "account": "liquefactor",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***ы друг друга ненавидят. Они его на передовую даже вытолкнут... Засидеться в тылу под прикрытием своих блогерских заслуг — не дадут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2457225/#32139196",
+      "archive": ""
+    }
+  ]
+}

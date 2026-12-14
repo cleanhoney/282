@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-08",
+      "time": "14:36",
+      "account": "Nic",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Нуачо, щирый украинец. Даже можно сказать, х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2137453/#29039648",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-08",
+      "time": "20:06",
+      "account": "Nic",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], Х***л без российских новостей начинает чахнуть и дохнуть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2137665/#29041046",
+      "archive": ""
+    }
+  ]
+}

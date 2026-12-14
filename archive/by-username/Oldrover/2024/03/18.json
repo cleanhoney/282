@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-18",
+      "time": "09:41",
+      "account": "Oldrover",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], и это тоже, но есть нюанс. Летсгоу мобилизация на Украине, х****м теперь нужно набирать ещё больше мяса.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2428176/#31930749",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-18",
+      "time": "15:35",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], тем, что это не аналоги.\nх***л — это не нация, это особый, больной склад ума. Не каждый украинец — х***л. Ну, кто такие подсвинки ты сам разберёшься.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427988/#31931354",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-12",
+      "time": "20:47",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Иллюзия и реальность\nВ украинских сми, х****в за  рубежом встречают как богов\n\nПо факту: потрашат на органы одну часть, другую ебут, как не в себя (извините за лексику)\n\nВ среднем — поддерживают, но, есть нюанс",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379323/",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-12",
+      "time": "21:14",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не без этого\nНа х****в похуй\nУкраинцев жалко",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379323/#31579217",
+      "archive": ""
+    }
+  ]
+}

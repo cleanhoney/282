@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-31",
+      "time": "09:55",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2600591/",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-31",
+      "time": "10:37",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], а к е*******й крови добавь турецкой, вот и получится справжний х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2600591/#32925074",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-31",
+      "time": "15:21",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Таки ой вей!\nПегевод:\nБольшинству е****в не нравится признавать это, но наш бог — Люцифер и мы — его избранный народ.\nГарольд Уоллес Розенталь*.\n_____________________________________________________________________________________–\n*Гарольд Уоллес Розенталь (Harold Wallace Rosenthal, 1947–1976) — американский политический консультант и старший помощник сенатора США от штата Нью–Йорк Джейкоба Джавица (Jacob K. Javits).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2600670/",
+      "archive": ""
+    }
+  ]
+}

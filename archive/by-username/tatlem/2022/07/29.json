@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-29",
+      "time": "13:09",
+      "account": "tatlem",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а вы где видели боевые действия в которых не гибнут люди? Россия максимально старается снизить жертвы среди мирняка. Удары наносятся ВЫСОКОТОЧНЫМ ракетным оружием в тылу только по ВОЕННЫМ объектам. Ни каких тебе ковровых бомбардировок (как у демократических стран) и кассетных/осколочных снарядов (как у х****в) по жилым районам",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2300253/#30920710",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-29",
+      "time": "21:01",
+      "account": "tatlem",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Кляты м*****и крадут культурное наследие вiльних украинцев\n\"Вставай страна огромная\" — мелодия этой песни на самом деле изначально была придумана криворожскими повстанцами УПА (потомками известных морекопателей)  аж в 1919!\nДуже душевний текст пробиває сльозу і стукає в серце всіх захисників рідної України",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2300654/",
+      "archive": ""
+    }
+  ]
+}

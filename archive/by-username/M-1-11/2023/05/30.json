@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-30",
+      "time": "11:20",
+      "account": "M-1-11",
+      "community": "mondayhard",
+      "kind": "comment",
+      "quote": "Сдавайся х****ь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2368635/#31505578",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-30",
+      "time": "13:06",
+      "account": "M-1-11",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Георгиния, как бы даже, могла в авиапромышленость, микроэлектроника была на высоком уровне, станко и судостроение, производство электровозов. Но это осталось в другой вселенной, в другом тысячелетии. Теперь, даже х******и нормальный испечь не могут. В мингрельский х*****р, кладут брынзу вместо х**и. Бляди....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2368916/#31505797",
+      "archive": ""
+    }
+  ]
+}

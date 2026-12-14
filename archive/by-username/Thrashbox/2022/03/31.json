@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-31",
+      "time": "19:32",
+      "account": "Thrashbox",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], почему нельзя–то? Неприкосновенность частной собственности нарушена.\nТеперь всё можно.\nХ***ы после переворота тоже думали, что только им можно подтираться законами.\nА оказалось, что нет, бгг",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2273038/#30680335",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-31",
+      "time": "19:56",
+      "account": "Thrashbox",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "А интересно, может ФАБ–5000 его лучше развеселит? Ну, хтой не скаче — тот м*****ь и вот это всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2273322/#30680425",
+      "archive": ""
+    }
+  ]
+}

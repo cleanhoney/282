@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-09",
+      "time": "16:23",
+      "account": "futurmultur",
+      "community": "it",
+      "kind": "comment",
+      "quote": "[user],\nспроси у х****в что они тут трутся. они тебе все и расскажут про Trident Chambers, P.O. Box 146, Road Town, Tortola, British Virgin Islands",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229894/#30138426",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-09",
+      "time": "16:41",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nу вас их ( Аргументов) вообще и нет. Откуда вы, х***ы, это слово–то знаете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229751/#30138535",
+      "archive": ""
+    }
+  ]
+}

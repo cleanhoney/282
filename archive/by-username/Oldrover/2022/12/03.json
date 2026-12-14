@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-03",
+      "time": "07:38",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], и вот опять х***л толкует про говно, ну кто бы сомневался.\nТвои родители знают, как ты общаешься в интернете? Это они тебя приучили к такому лексикону?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2327145/#31165227",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-03",
+      "time": "12:57",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да это сами х***ы. Почерк не скроешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328030/#31165579",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-03",
+      "time": "14:05",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user],\nЯ таки доведу тебя до состояния, когда весь твой комментарий будет состоять из многократно повторенного слова «говно». Выжму, так сказать, квинтэссенцию мыслей х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2327145/#31165711",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-03",
+      "time": "14:16",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], этот х*****к порвался, тащите следующего!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2327145/#31165738",
+      "archive": ""
+    }
+  ]
+}

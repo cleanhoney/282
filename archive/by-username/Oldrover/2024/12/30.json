@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-30",
+      "time": "17:43",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "У них ещё столько отличных идей!\nВот только х***ы могут преждевременно закончиться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2477145/",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-30",
+      "time": "20:07",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], снова котёл. Обычный финал х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2477071/#32266447",
+      "archive": ""
+    }
+  ]
+}

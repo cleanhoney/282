@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-21",
+      "time": "08:20",
+      "account": "Varashilo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Все начиналось как попытка задеанономить [user] и так сказать если не получается ему достойно ответить на дирточке, то хоть нагадить в оффлайне.\nА закончилось тем что [user] снес оригинальный пост, [user] признался что он пишет на дирточку бухим и у него проблемы с психикой после АТО.\nТе победоносное наступлениние на [user]'а закончилось очередным котлом для х****в даже в интернете.\nБлядь, х***ы, вы же хуже Олегов в самом деле, это же пиздец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187699/#29646471",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-21",
+      "time": "09:50",
+      "account": "Varashilo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну так и РФ на войну с Украиной так и не явилась, но х***ы в котлы попали, парадокс мать его.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187699/#29646660",
+      "archive": ""
+    }
+  ]
+}

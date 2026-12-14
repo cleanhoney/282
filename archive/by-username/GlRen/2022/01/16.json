@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-16",
+      "time": "14:36",
+      "account": "GlRen",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Такой оккупации следует бояться россиянам — дороги им ремонтируй, тепло давай.\nСерьёзно, случись такое — я тут же уволюсь с оф. работы и стану получать зп в конверте.\nХватит кормить х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2244125/#30313454",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-16",
+      "time": "15:07",
+      "account": "GlRen",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], скажем так, россияне — не золотые червонцы, чтобы всем нравиться. Тем не менее, некоторые умеют себя сдерживать, а некоторые — х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2244125/#30313563",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-16",
+      "time": "15:13",
+      "account": "GlRen",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в том–то и дело. Х***ы — это украинцы с засранным мозгом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2244125/#30313600",
+      "archive": ""
+    }
+  ]
+}

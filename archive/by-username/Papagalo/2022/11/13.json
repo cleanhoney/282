@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-13",
+      "time": "07:02",
+      "account": "Papagalo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], И что же такого у х****в есть, что за вундервафля, которой нет у нас?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323060/#31127459",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-13",
+      "time": "11:02",
+      "account": "Papagalo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], то есть НЕТ. Ничего особенного у х****в нет, никаких танков против дубин, о которых ты так громко заявил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323060/#31127729",
+      "archive": ""
+    }
+  ]
+}

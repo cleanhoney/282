@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-26",
+      "time": "13:23",
+      "account": "justinbeaver",
+      "community": "folkdance",
+      "kind": "comment",
+      "quote": "[user], шаровары, епта. А на голове — кастрюля. Вылитый х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2333106/#31212188",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-26",
+      "time": "14:37",
+      "account": "justinbeaver",
+      "community": "folkdance",
+      "kind": "comment",
+      "quote": "[user], постой. Х***ы снимали шаровары с мертвых турок? Гидно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2333106/#31212343",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-26",
+      "time": "20:20",
+      "account": "justinbeaver",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], да пиздец, у х****в головушки под самую рисочку засраны что мама не горюй и потуги их выдумать себе историю на основани детского набора \"Юный х***л\" жалки и нелепы. Наклеить портрет Шевченко на боевое оружие при этом, подозреваю, ни строчки из Шевченко не прочтя, это надо быть наглухо пробитым юки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2333202/#31213100",
+      "archive": ""
+    }
+  ]
+}

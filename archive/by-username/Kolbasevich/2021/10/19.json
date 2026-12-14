@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-19",
+      "time": "02:27",
+      "account": "Kolbasevich",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], смотря какой именно х***л. Три х***а — 4 мовы. См. мой скриншот ниже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2209561/#29892150",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-19",
+      "time": "16:20",
+      "account": "Kolbasevich",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], клубничные гроши. И яблочные. И Дюже добри пан для х****в–холопов.\n\n[image: https://cdn.jpg.wtf/futurico/6a/85/1634649791-6a85c7fe7a71a1165b13417df0ef7d2c.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2209732/#29894571",
+      "archive": ""
+    }
+  ]
+}

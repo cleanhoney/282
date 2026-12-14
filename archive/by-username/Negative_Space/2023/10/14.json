@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-14",
+      "time": "14:19",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Дивчина жалуется, что наши донецкие волонтерки собирают добра войнам больше, чем целые х********е фонды. Максимум, что может сделать — налепить эмодзи какашки, свиньи и собаки на видео девчонок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398302/#31712398",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-14",
+      "time": "14:21",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Благодарность х****в би лайк. А потом обижаются, что их отовсюду гонят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398278/#31712402",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-14",
+      "time": "14:25",
+      "account": "Negative_Space",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Х********й глава района не весел.\nhttps://t.me/XU_kraine/44709",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398206/#31712408",
+      "archive": ""
+    }
+  ]
+}

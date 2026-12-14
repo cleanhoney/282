@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-30",
+      "time": "13:42",
+      "account": "SuperOzma",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Midnight–i, никогда не сомневался, что у вас шлюх и х********х подстилок коллектив, ты это ещё и подтвердил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108365/#28706533",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-30",
+      "time": "14:11",
+      "account": "SuperOzma",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Midnight–i, иди–иди отседова укробот сраный, отсоси у х***а и успокойся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108365/#28706674",
+      "archive": ""
+    }
+  ]
+}

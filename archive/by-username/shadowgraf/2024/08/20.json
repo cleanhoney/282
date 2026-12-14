@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-20",
+      "time": "10:00",
+      "account": "shadowgraf",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], х*******а, ты кастрюльку снял или в ней ходишь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453458/#32113577",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-20",
+      "time": "11:34",
+      "account": "shadowgraf",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], х*******а, почему когда вам указывают на вашу неполноценность и ущербную логику вы начинаете нести бред, пытаться оскорбить собеседника и проявлять прочие качества вашего недоразвитого общества?\n\nТы, вислоухое, обосралось и теперь можешь обтекать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453458/#32113668",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-20",
+      "time": "12:34",
+      "account": "shadowgraf",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], х*******а, ты обосрался ответить на простой вопрос, сняла ли ты кастрюлю или так в кастрюле и ходишь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453458/#32113752",
+      "archive": ""
+    }
+  ]
+}

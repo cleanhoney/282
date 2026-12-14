@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-15",
+      "time": "14:31",
+      "account": "Falin",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "Вот буквы х****в Ґ Є І Ї — пусть их изучает и на них же и говорит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2603567/#32937577",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-15",
+      "time": "19:04",
+      "account": "Falin",
+      "community": "boobleek",
+      "kind": "comment",
+      "quote": "[user], е***й что–ли? за сородичей переживаешь сильно? Может в Палестину освободим?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2576479/#32937776",
+      "archive": ""
+    }
+  ]
+}

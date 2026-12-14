@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-07",
+      "time": "10:02",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], получается х***ы вчера опять по харькову ебнули напрасно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2396875/#31701889",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-07",
+      "time": "11:08",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], поглядим конечно, но х***ы точно расстроятся",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2396884/#31701994",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-07",
+      "time": "11:38",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дудь тут брал интервью у верзилова, который воюет за х****в, люпка в твитере ругает Путина кожный день, не знаю как ее убрать из ленты, Шульман не попадалась, Шендерович был замечен в СФ на прошлой неделе, Волков, самый умный, спиздил денашек и тихонько сидит в тайнике, Сотник в х*******и потерялся, может уже у проебалтов",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2396884/#31702054",
+      "archive": ""
+    }
+  ]
+}

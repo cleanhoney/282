@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-11",
+      "time": "21:08",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я сильно сомневаюсь, что это он.\nЕсть подозрение, что это она.\nОднозначно х***л.\nА где х***л, там всегда ципсо",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2467726/#32206482",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-11",
+      "time": "21:27",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Логика — м*********я наука\nХ***ы и западные СМИ (не все, но и не мало) называют нас \"фашистами\".\nОдна из основных целей фашизма, в \"доктрине фашизма\", от разработчика (Бени): фашизм борется с коммунизмом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2467786/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-30",
+      "time": "10:08",
+      "account": "psy_iCe",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Кто про что, а х***л про украсть..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482789/#32300822",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-30",
+      "time": "15:27",
+      "account": "psy_iCe",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Видишь ли.. писать фамилию мэра Москвы с маленькой буквы, приписывать ему лютую хуету, творящуюся в другом государстве, и при этом пытаться приписывать другим свой х*******й долбоебизм–ну в этом весь ты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482789/#32301231",
+      "archive": ""
+    }
+  ]
+}

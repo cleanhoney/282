@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-17",
+      "time": "13:54",
+      "account": "justinbeaver",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Помню, помню как тебя здесь х***ы хуесосили за недостаточную русофобию... и где теперь те х***ы? Поэтому надо спокойно сидеть на берегу реки и просто ждать, когда ее русло до верху заполнится несбывшимися х********и мриями.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2597903/#32912510",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-17",
+      "time": "18:03",
+      "account": "justinbeaver",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], х****м слова не давали. Хватит пердеть в диван, чюбатый, иди воюй за пейсатого презика.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2597903/#32912665",
+      "archive": ""
+    }
+  ]
+}

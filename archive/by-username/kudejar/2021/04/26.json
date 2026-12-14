@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-26",
+      "time": "18:15",
+      "account": "kudejar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "В детстве думал Илья вот Муромец воть из Мурома, а село Карачаево к чему тогда, всё просто Карачаево село ч***и разграбили, Чёрное село стало.\nИлюша стал выкрестом муромским, то бишь по этносу он и был мурома, иначе звали его не Муромец а Муромский знать городской\n\nУчите историю, и вопросы по языкам исчезнут, даже слегка подвымершим",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2144597/#29124887",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-26",
+      "time": "18:52",
+      "account": "kudejar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Чуваши ч***и, только другие они с гуннами пришли и раньше славян поселились",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2144597/#29125136",
+      "archive": ""
+    }
+  ]
+}

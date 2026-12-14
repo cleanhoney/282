@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-09",
+      "time": "00:07",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], не прилетит, х***ы массово будут носить футболки с буквой Z и портрет путина татуировать на самом видном месте. Х***ы станут самыми верноподданными России из всех, даже те, кто не получит гражданства. Особенно последние.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478484/#32276435",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-09",
+      "time": "21:37",
+      "account": "ohlol",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], да ты не стесняйся, все давно знают, что ты х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2475672/#32277505",
+      "archive": ""
+    }
+  ]
+}

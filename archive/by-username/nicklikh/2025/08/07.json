@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-08-07",
+      "time": "15:00",
+      "account": "nicklikh",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "\"Тут драки начинались безо всякой причины, просто потому, что «х***л», а раз «х***л» — надо бить.\" М. Шолохов Тихий Дон",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2520165/#32490643",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-10",
+      "time": "08:59",
+      "account": "Tolik_5_let",
+      "community": "subject",
+      "kind": "comment",
+      "quote": "[user], я старый?!!!\nТы девятый претендент на кукан.\nМеньше эмоций, барышня, бои идут на х***о территории",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309290/#30997812",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-10",
+      "time": "14:37",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Нв скрипке, очевидно, е***й наяривает, чтоб нацизма в х******е не было",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309377/#30998408",
+      "archive": ""
+    }
+  ]
+}

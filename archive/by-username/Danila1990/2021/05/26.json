@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-26",
+      "time": "22:30",
+      "account": "Danila1990",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "Х****м, как видно, непонятно, как можно осквернить что–то.\nА то, что они оскверняют все вокруг себя, им неведомо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2155605/#29260858",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-26",
+      "time": "22:32",
+      "account": "Danila1990",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], зачем вы это сделали? Вы идиот?\nМне трудно представить, зачем я буду добровольно ссать на комбайн.\nНу, если только я не х******т — эти ссут веером на все, что видят вокруг себя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2155605/#29260867",
+      "archive": ""
+    }
+  ]
+}

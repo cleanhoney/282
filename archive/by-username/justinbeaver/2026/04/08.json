@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-04-08",
+      "time": "07:26",
+      "account": "justinbeaver",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user], а х***ы не дерутся!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2563938/#32720839",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-08",
+      "time": "11:11",
+      "account": "justinbeaver",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user] [user] ну что, х*****и, горит жопка?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2563938/#32720991",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-08",
+      "time": "11:29",
+      "account": "justinbeaver",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user], завидуешь х*********у счастью?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2563938/#32721008",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-08",
+      "time": "12:04",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], а хз, одно точно — либерда и х*******ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2563982/#32721060",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-08",
+      "time": "12:08",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], а сколько х****в (граждан) родилось или жило в Москве?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2563982/#32721069",
+      "archive": ""
+    }
+  ]
+}

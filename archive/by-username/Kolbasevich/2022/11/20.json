@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-20",
+      "time": "10:27",
+      "account": "Kolbasevich",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Братушки, которые скакали ещё до Крыма — м*******у на гиляку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325080/#31140017",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-20",
+      "time": "17:50",
+      "account": "Kolbasevich",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Батько Бандера\nЗнов до нас прийде,\nІ за Україну\nВсіх нас поведе!\nБуде Україна вільна,\nБуде ненька самостійна!\nМ******в на ножі!\nНа ножі!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325235/#31140635",
+      "archive": ""
+    }
+  ]
+}

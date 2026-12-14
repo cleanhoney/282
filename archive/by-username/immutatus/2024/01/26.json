@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-26",
+      "time": "21:05",
+      "account": "immutatus",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], при чём тут, вообще, это? Международная, блять, кооперация. Слышал такое выражение? В ГДР пистолеты Макарова производили. Теперь в Иране — калибры. В чём проблемы? Х*******м от твоих комментариев разит. Пойди проверься.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2418207/#31862366",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-26",
+      "time": "21:10",
+      "account": "immutatus",
+      "community": "z",
+      "kind": "comment",
+      "quote": "С такими татушками во всём мире не очень комфортно, не только на войне с м*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2418300/#31862369",
+      "archive": ""
+    }
+  ]
+}

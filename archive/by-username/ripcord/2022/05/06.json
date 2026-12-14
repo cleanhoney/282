@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-06",
+      "time": "20:12",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], На 39–й минуте украинка из Верховной Рады врет, что Путин ударил по вокзалу Краматорска \"Искандером\", хотя это х***ы ударили своей \"Точкой–У\". Ох и твари чубатые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2282946/#30764733",
+      "archive": ""
+    }
+  ]
+}

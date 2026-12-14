@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-12",
+      "time": "22:38",
+      "account": "Oldrover",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], х***л, Как обычно, спиздил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2350381/#31363398",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-12",
+      "time": "22:48",
+      "account": "Oldrover",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], где, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2350381/#31363408",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-12",
+      "time": "23:32",
+      "account": "Oldrover",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], и вот такие все ваши перемоги, х*****к, исключительно в видосиках. Украина будет денацифицирована.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2350381/#31363451",
+      "archive": ""
+    }
+  ]
+}

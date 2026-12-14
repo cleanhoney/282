@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-03",
+      "time": "16:31",
+      "account": "K_barabas14-22",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], сейчас послушаем все ещё живого м*****я;) как понимаешь немного на мове? Или это не точный перевод этого высера?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2263688/#30577075",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-03",
+      "time": "16:45",
+      "account": "K_barabas14-22",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Более точно эта заготовка человека говорит следующее “м*****и должны умереть и неважно их мнение и отношение к происходящему на Украине”, да и вообще все должны умереть и останется сверх–нация укров или укропов поди их разбери кто они вообще?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2263688/#30577148",
+      "archive": ""
+    }
+  ]
+}

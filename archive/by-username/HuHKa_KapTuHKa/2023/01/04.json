@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-04",
+      "time": "15:22",
+      "account": "HuHKa_KapTuHKa",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], да там уже насрато столько, что кучкой меньше, кучкой больше — красота ландшафта не изменится. переебутся арабы с турками, теперь и с х*****и. природа баланс найдёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335060/#31227943",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-04",
+      "time": "16:00",
+      "account": "HuHKa_KapTuHKa",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "х***л всегда х***л. хоть и фрак надел, и шляхтичем назвался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335086/#31227981",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-04",
+      "time": "16:12",
+      "account": "HuHKa_KapTuHKa",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], путину и суровикину терпения давайте пожелаем. хочется кирпичом уебать, конечно, но всё ж люди какие–никакие, ебанутые, больные, юродивые, но живые из мяса. это я про х****в, естественно. тяжёлая ноша, большая ответственность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335069/#31228000",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-30",
+      "time": "21:11",
+      "account": "322223",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Да, разумеется, есть они там. Но не огромными контингентами и не воюют вместо наших. А, как выше сказано, набираются опыта и обкатывают своё вооружение.\n\nТак что не говорят \"ихтамнет\", а смеются над топорными х***********и на эту тему.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476950/#32266536",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-30",
+      "time": "21:56",
+      "account": "322223",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Изначально х***ы верещали про 10 или 11 тысяч.\nНо ты прав — и трёх тысяч хватит за глаза чтобы и убитые были, и пленные, и фото, и видео. Но их нет. Наверное, это о чём–то, да говорит?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476950/#32266615",
+      "archive": ""
+    }
+  ]
+}

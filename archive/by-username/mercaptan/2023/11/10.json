@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-10",
+      "time": "11:51",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А как оно произошло? Как у х****в — \"насралося\"?\nОн про юридическое обоснование спросил. Вопрос наивный, но логичный. Ну, ему ответили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403146/#31750884",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-10",
+      "time": "13:42",
+      "account": "mercaptan",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], не под х*****и, в том–то и печаль. Х***ы исторически — это юг, центр... но никак не эта сволота. потомки австро–венгерских холуёв.\nТалергофский альманах почитай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403142/#31751077",
+      "archive": ""
+    }
+  ]
+}

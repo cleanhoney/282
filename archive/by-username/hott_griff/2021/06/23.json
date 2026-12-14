@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-23",
+      "time": "08:57",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты спрашиваешь у необрезаного х***а? Он в на израиловке, как и жопамойца, работает охранником на складе металлопроката и чувствую свою ничтожность, обсирает всё, что связано с русскими.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2165897/#29382026",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-23",
+      "time": "20:18",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нахуй надо. Там уже 70% поражено в мозг х*******м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2166187/#29385546",
+      "archive": ""
+    }
+  ]
+}

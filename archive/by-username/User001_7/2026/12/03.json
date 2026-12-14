@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-12-03",
+      "time": "08:55",
+      "account": "User001_7",
+      "community": "boobleek",
+      "kind": "comment",
+      "quote": "[user], вот и до х****в дошли...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2606881/#32953609",
+      "archive": "https://web.archive.org/web/20261214020608/https://boobleek.d3.ru/gde-to-v-daliokoi-daliokoi-galaktike-2606881/#32953609"
+    }
+  ]
+}

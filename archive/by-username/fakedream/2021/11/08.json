@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-08",
+      "time": "11:57",
+      "account": "fakedream",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], > д) Кубинский боевой самолет атакует и сбивает гражданский авиалайнер (!) следовавший через воздушное пространство Кубы в другую страну (!) (метод отлично сработает с х*****и позже)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2217418/#29983707",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-08",
+      "time": "16:26",
+      "account": "fakedream",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], пусть человек не приписывает в конце\n> (метод отлично сработает с х*****и позже).\n\nс х*****и был сбит реальный самолет, с реальными людьми. в документе же описывается возможная инсценировка.\n\nв противном случае то, что написано выглядит, как план атаки на реальный самолет с целью провокации.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2217418/#29984956",
+      "archive": ""
+    }
+  ]
+}

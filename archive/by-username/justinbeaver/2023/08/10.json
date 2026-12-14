@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-08-10",
+      "time": "11:44",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], блин, попутал значит. Как там у х****в? Перемога близко?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2385194/#31620297",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-10",
+      "time": "11:50",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Martin17–17, та пихуй, пусть теперь с ними сами ебуться. Х***ы еще дадут Эуропке просраться на вси гроши.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2385476/#31620309",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-10",
+      "time": "14:09",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], все проще, она — х*****а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2385476/#31620483",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-10",
+      "time": "15:28",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], раньше х****в туда не пускали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2385476/#31620597",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-10",
+      "time": "19:09",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Martin17–17, хуюкраинцы. Вы тупой или искуссно прикидываетесь? Нет никаких \"украинцев\", тем более, с большой буквы. Есть х***ы. Но и это уже под вопросом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2385476/#31620924",
+      "archive": ""
+    }
+  ]
+}

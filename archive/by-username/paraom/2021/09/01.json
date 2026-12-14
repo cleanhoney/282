@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-01",
+      "time": "01:14",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Ночная дискотека\nКлип хоть и древний, но дюже показательный. Две шаболды и куколд начали с дидусей якы воевали, потом это все декоммунизировали и в финале обмазались ж****й сине–жёлтой субстнацией.\n СУГС, я щетаю.\n\nПС римейк этот более нажористым вышел, панове.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191720/",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-01",
+      "time": "10:07",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],смерть м******м, панове!\n. [user] тут по вашу душу экстремист из схрона вылез.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191720/#29690359",
+      "archive": ""
+    }
+  ]
+}

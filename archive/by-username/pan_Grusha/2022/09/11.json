@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-11",
+      "time": "16:11",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Дык у ципсо там своя бюрократия — заполнять формуляр на пост, обенгрупфюрер должен его утвердить. Х***ы из СССР взяли лучшие традиции",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309620/#31000565",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-11",
+      "time": "22:34",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы они такие",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309685/#31001420",
+      "archive": ""
+    }
+  ]
+}

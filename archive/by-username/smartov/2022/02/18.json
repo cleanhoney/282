@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-18",
+      "time": "18:15",
+      "account": "smartov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Хах! Клевая фотка Толик. Нормально потролили м******й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256814/#30495998",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-18",
+      "time": "18:26",
+      "account": "smartov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну блин, ну мы работаем же над этим, и избавимся от м**********о фашизма рано или поздно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256838/#30496056",
+      "archive": ""
+    }
+  ]
+}

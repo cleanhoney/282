@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-15",
+      "time": "06:59",
+      "account": "wilddolphin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], он сначала чорт, уж потом е***й или что то еще. Людоед а наци его слуги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268172/#30621258",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-15",
+      "time": "07:01",
+      "account": "wilddolphin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], да знают они. Восемь лет пробивают новые днища. В борьбе с м*******и, учил их Бандера, все можно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268156/#30621263",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-19",
+      "time": "00:41",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], у меня да припекает? Да ты в кои то веки высказал дельную мысль, глупышка! Ну сам подумай: это же лучший способ обозначить свою идентичность, чтобы каждый с первого твоего комментария мог сказать: «узрите, добрые граждане, се — х***л!»\nПоди–ка плохо, м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2102417/#28632629",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-19",
+      "time": "00:57",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], эх, вот раньше х***л был боевитый, на крючке бился неистово, а сейчас пошёл квёлый какой–то, унылый.\n[image: https://cdn.jpg.wtf/futurico/67/fd/1611007067-67fd33d6753719f11de5c4386f5f8a65.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2102417/#28632735",
+      "archive": ""
+    }
+  ]
+}

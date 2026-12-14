@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-30",
+      "time": "12:36",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], горит х*******й пердак!\nговорят, старикан Зелю опять провернул на оси, говорит, у него обёртывания и клизмы, совсем нет времени на украинушку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2190707/#29681185",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-30",
+      "time": "16:45",
+      "account": "Oldrover",
+      "community": "razbor",
+      "kind": "comment",
+      "quote": "[user], почему мне это должно быть важно?\nЯ открою тебе тайну: у политоты и х****в и дальше будет пригорать от моих постов, не меньше, а даже больше чем прежде.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2190505/#29682248",
+      "archive": ""
+    }
+  ]
+}

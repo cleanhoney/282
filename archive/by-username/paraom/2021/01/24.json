@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-24",
+      "time": "01:10",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ого. Наконец то адекватный х***л в чатике. Лови плюс от записного ватана и бандерофоба.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2105180/#28665859",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-24",
+      "time": "13:13",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], какие познания у ебанутого Саши. Тебе лет то сколько, придурок? Ты на самом деле такой тупой, или только вид делаешь, что взрослого собеседника может задеть рандомная картинка дерьма?\n\nПриди в себя, еблан, уже. Ты уныл, убог и малообразован.\n\nДо таких монстров сетевых х*********й как самбука и псой, тебе, малой, расти не дорасти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104830/#28667843",
+      "archive": ""
+    }
+  ]
+}

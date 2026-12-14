@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-10",
+      "time": "20:10",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ха! Х******а напиздела? Никогда такого не было!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316100/#31064691",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-10",
+      "time": "21:44",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "В моем противоречивом детстве был анекдот про Чебурашку, Гену и ядрену бонбу. Х***ы таки его или не знали, или позабыли(",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316234/#31064910",
+      "archive": ""
+    }
+  ]
+}

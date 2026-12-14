@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-05",
+      "time": "20:42",
+      "account": "benbow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Ага, я следил за этой эпопеей. Он там приземлился на заброшенном подсайте и по привычке начал клепать посты с политическими лозунгами в товарных количествах да так трудолюбиво что сработал спам фильтр и грохнул его вместе с постами. Х***ы, конечно сразу начали обвинять владельца подсайта в ватности, и требовать передать им управление. Сейчас, смотрю, уже завел новый аккаунт и каким то чудом пролез в модераторы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264760/#30586824",
+      "archive": ""
+    }
+  ]
+}

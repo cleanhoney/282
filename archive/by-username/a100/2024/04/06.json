@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-06",
+      "time": "04:32",
+      "account": "a100",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], некорректно сравнивать творчество и политический высер. У Расторгуева что не песня, то гимн. А это х********е недоразумение перестанут форсить и мгновенно забудут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2431530/#31960163",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-06",
+      "time": "04:46",
+      "account": "a100",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], это они у х****в научились, те вроде как первые глобус украины придумали форсить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2431486/#31960168",
+      "archive": ""
+    }
+  ]
+}

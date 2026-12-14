@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-08-23",
+      "time": "11:20",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Клин? Тебя устраивает азербайджанские ОПГ на территории России, азеры беспредельщики, неблагодарное большинство, антироссийская позиция страны, помощь х****м и т.д.? А ты не куколд часом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2523501/#32503847",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-23",
+      "time": "19:23",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], да, они за продолжение войны, но чтобы воевали другие. Это ж х***ы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2523557/#32504094",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-23",
+      "time": "19:27",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Украинские перемоги\nХ***ы атаковали \"Пятерочку\" в Волгоградской области...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2523681/",
+      "archive": ""
+    }
+  ]
+}

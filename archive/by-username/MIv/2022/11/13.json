@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-13",
+      "time": "06:42",
+      "account": "MIv",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], сеет панику? Тюю.. По мне, так с щенячим восторгом демонстрирует полную ублюдочность селючего х********а. Клинический шопиздец",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323558/#31127452",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-13",
+      "time": "13:01",
+      "account": "MIv",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Макаревича — мудрый и хитрый е***й. И не пришёл, и оставил в сообщении лазейку, чтоб каждый на снимке мог назвать себя \"хорошим\" человеком, которого окружило всякое...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323458/#31127946",
+      "archive": ""
+    }
+  ]
+}

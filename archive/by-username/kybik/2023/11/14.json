@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-14",
+      "time": "00:35",
+      "account": "kybik",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], бабуины в адидасовских трениках все же не смогут им помешать, если е****м похуй на потери, но пару рот Вагнеровцев размотала бы этих недоумков довольно быстро, проблема палестинцев, что своих нет, а весь остальной арабский мир занят осуждением и пиаром.\nПо сему из Газы сделают один очень большой пляж, если ничего не поменятся",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403930/#31755669",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-14",
+      "time": "04:19",
+      "account": "kybik",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "[user], чет с туннелями как то не очень, или просто у е****в нема туннельных танков, да и вот еше, дома населения танками и бульдозерами, госпиталя бомбами равняют, а тут парламент весь целехонький",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403368/#31755771",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-14",
+      "time": "22:01",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], для эффекта надо было добавить кляти м*****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403818/#31756828",
+      "archive": ""
+    }
+  ]
+}

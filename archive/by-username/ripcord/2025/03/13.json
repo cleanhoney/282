@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-13",
+      "time": "07:45",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Если на какой–то участок фронта приезжает Путин – значит там х****м пиздец. Если на какой–то участок фронта приезжает Зеленский – значит там х****м пиздец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2491710/#32351542",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-13",
+      "time": "11:37",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Личинки х****в фасуют шрапнель\nА потом будут скулить, что русская ракета прилетела по мирному объекту и убила невиноватых диточек.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2491773/",
+      "archive": ""
+    }
+  ]
+}

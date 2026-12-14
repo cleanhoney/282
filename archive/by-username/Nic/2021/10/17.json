@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-17",
+      "time": "14:28",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы запустят в небо самый большой в мире тризуб из сала, а прибалты закроют очередной отрезок железной дороги. Всё как обычно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2208977/#29883992",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-17",
+      "time": "18:22",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А х****м — шмурдяк из третьих стран.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2208977/#29884773",
+      "archive": ""
+    }
+  ]
+}

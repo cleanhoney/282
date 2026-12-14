@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-22",
+      "time": "15:36",
+      "account": "Butch_ara",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], я бы перефразировал: пусть поднимут руки, кто подумал, что это х***ы.\n\nЯ — первый. Но то что я подумал — не стоит и выеденного яйца.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2305168/#30962671",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-22",
+      "time": "18:56",
+      "account": "Butch_ara",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], а ты вот прям считаешь, что к непосредственному исполнителю придёт СБУ собственной персоной?\nВ Москве мало х****в? В Москве мало украинских шпиёнов? В Москве мало тех, кто осуждает СВО? В Москве больше нет бандитов, ОПГ и т.д.?\nНу перестань!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2305168/#30963148",
+      "archive": ""
+    }
+  ]
+}

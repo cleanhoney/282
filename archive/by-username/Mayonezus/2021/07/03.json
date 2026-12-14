@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-03",
+      "time": "03:29",
+      "account": "Mayonezus",
+      "community": "anekdot",
+      "kind": "post",
+      "quote": "о как\n— Почему Свердловск переименовали в Екатеринбург?\n — Потому что Свердлов был е***й и его настоящая фамилия — Екатеринбург.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2169941/",
+      "archive": ""
+    }
+  ]
+}

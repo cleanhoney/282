@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-04",
+      "time": "19:47",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], эта фотка из польских источников. А так то да, с 2014 года обещанную х*****и гуманитарку ждем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2136020/#29021511",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-04",
+      "time": "23:48",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], кстати да, удар с юга организует огромный котел, в которых так любят х***ы вариться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135999/#29022578",
+      "archive": ""
+    }
+  ]
+}

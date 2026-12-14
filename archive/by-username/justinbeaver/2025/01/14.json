@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-14",
+      "time": "00:13",
+      "account": "justinbeaver",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user], обля, и сталинист тут как тут. Ж**ы и пидарасы, ну кто бы сомневался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2475125/#32282810",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-14",
+      "time": "13:45",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Быть х****м 4",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2479782/",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-14",
+      "time": "13:58",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "post",
+      "quote": "От кутюр* от х****в\n*фр. Haute couture, итал. alta moda, от–кутюр, дословно «высокое шитьё».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2479784/",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-14",
+      "time": "19:18",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Быть х****м 5",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2479846/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-09",
+      "time": "03:45",
+      "account": "hellkite",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], не понимаю, почему ВСУки прячутся в бабкосёлах за мирняком, а не как русские, стоят в чистом поле. Тогда бы мы разъебали х****в в пыль за пять минут и всё бы закончилось хэппи–эндом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451894/#32101774",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-09",
+      "time": "04:40",
+      "account": "hellkite",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], прямо сейчас общаюсь с другом с Курска. Его мать занимается эвакуированными. Прямо сейчас в её пункте за час 1700 человек прибыли и ещё прибывают. Много раненых, больницы переполнены. Х***ы ебашат мирняк прям с танков, не дают эвакуировать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451856/#32101780",
+      "archive": ""
+    }
+  ]
+}

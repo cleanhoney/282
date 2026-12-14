@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-18",
+      "time": "00:46",
+      "account": "xaerostar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Россия Донецк обстреливала? Россия скакала \"м*******у на гиляку\"? ПТН ПНХ? Дразнили Путина, теперь расхлебывайте. Были бы умнее, ничего бы этого не произошло. Но украинство это форма умственной отсталости.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269097/#30631746",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-18",
+      "time": "23:19",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Я видел этот ролик — в нем х***ы из миномета стреляют по двум российским танкам и дюжине солдат. Как итог — разбомбили несколько домов и огородов, ни в кого из россиян так и не попали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269462/#30634931",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-18",
+      "time": "23:29",
+      "account": "xaerostar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], все свидетели говорят о том, что людям не давали эвакуироваться из города.\nКто её устроил, тот и понесет наказание, всё, доскакались, додразнились м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269097/#30634959",
+      "archive": ""
+    }
+  ]
+}

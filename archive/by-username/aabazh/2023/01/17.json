@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-17",
+      "time": "13:41",
+      "account": "aabazh",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Есть и такое мнение, среди прочих. Но оно распространено исключительно среди русскоязычных русских, кои не имеют к х******й мове никакого отношения и поэтому их мнение можно не брать в расчет. Существует также гипотеза, что эта версия вызвана общенациональным слабоумием русских вызванным холодом и алкоголизмом и их неспособностью понять простую мысли — язык, который они не в состоянии понимать, не может являться русским. Потому что, тогда выходит, что они собственного языка не понимают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2337796/#31252117",
+      "archive": ""
+    }
+  ]
+}

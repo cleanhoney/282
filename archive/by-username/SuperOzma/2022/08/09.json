@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-09",
+      "time": "18:53",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], около Берлина пару дней назад взорвался склад с боеприпасами, это тоже х***ы–пидорасы ебанули?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302504/#30939218",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-09",
+      "time": "18:55",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да не пизди, ты 100 % жалкое х******о из Жмеринки, канадец, бля.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302504/#30939222",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-09",
+      "time": "19:06",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], самое интересное, что когда х****в отпиздят окончательно, ты отсюда сам тихо сольешься как и многие х*********ы до тебя, так что иди на хуй сразу, не позорься.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302504/#30939243",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-09",
+      "time": "19:08",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], как там Бабченко? Жив? А то х***ы писали, что убили его.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302460/#30939249",
+      "archive": ""
+    }
+  ]
+}

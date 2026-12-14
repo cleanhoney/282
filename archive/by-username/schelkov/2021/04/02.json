@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-02",
+      "time": "11:21",
+      "account": "schelkov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user], ещеиз космофольклора:\n\nСпутник в космосе летает,\nИз апогея в перигей,\nА на нём кронштейн прикручен,\nПервый в космосе е***й...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135251/#29011253",
+      "archive": ""
+    }
+  ]
+}

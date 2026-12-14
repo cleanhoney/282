@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-26",
+      "time": "09:50",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "\"Расстреляли меня, внучек\"\nНезламный х***л–смертник подорвал себя в российском плену, но не сдался.\nСлава герою.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2394847/",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-26",
+      "time": "23:17",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], ты не в состоянии понимать смысл прочитанного, но обвиняешь в этом уже целый подсайт, а не себя. Клиническая картина налицо. Внешний локус контроля, один в один как у х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2394765/#31686994",
+      "archive": ""
+    }
+  ]
+}

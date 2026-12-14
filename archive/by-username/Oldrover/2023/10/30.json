@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-30",
+      "time": "10:05",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а несогласных, которые поддерживают е****в, повинтила бы и расстреляла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401147/#31734962",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-30",
+      "time": "11:31",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], есть пробитие!\nОтличное зеркалирование, х*****к. 30 лет вы ломали, разрушали и уничтожали страну, но ничего, мы всё поправим. Города отстраиваются, дороги тоже, да такими темпами, что тебе это должно казаться волшебством, мой добрый дикарь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2400841/#31735117",
+      "archive": ""
+    }
+  ]
+}

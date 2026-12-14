@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-06-21",
+      "time": "14:40",
+      "account": "kuzimoto",
+      "community": "revision",
+      "kind": "comment",
+      "quote": "[user], слушай, злак, ты е***й или гой? Если е***й, то не предавай своих, если гой, то не пости про чужих и иди в хуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2293047/#30850780",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-21",
+      "time": "15:07",
+      "account": "kuzimoto",
+      "community": "revision",
+      "kind": "comment",
+      "quote": "[user], хорошо, постараюсь ответить : если е***й выходит на улицу с поднятым флагом палестины/хамаса/исламского джихада, его нужно подвесить за ресницы и не снимать пока не высохнет. Если к ним на встречу выходят е*****и, которых это действие подталкивает на противостояние, то этих е****к нужно представить к национальной награде.\nТакой ответ удовлетворяет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2293047/#30850834",
+      "archive": ""
+    }
+  ]
+}

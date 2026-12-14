@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-19",
+      "time": "14:58",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], в старые добрые времена все такие вопросы решал критерий вероисповедования — православие. Т.е. были православные, басурмане и ж**ы. Ну и немцы всякие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2480754/#32288233",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-19",
+      "time": "20:47",
+      "account": "nazi",
+      "community": "imperium",
+      "kind": "comment",
+      "quote": "[user], так я и написал: \"нужна полная победа на поле боя на Украине\". Чтобы все СМИ от Ужгорода до Харькова были российские. И 24/7 промывать мозг. Чтобы х***л даже когда срет слушал нашу пропаганду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2480812/#32288558",
+      "archive": ""
+    }
+  ]
+}

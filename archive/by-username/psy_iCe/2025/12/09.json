@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-09",
+      "time": "11:28",
+      "account": "psy_iCe",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], \" только уродов–нацистов всяких типа вас искренне не люблю.\"\nэто ты роняя кал беги рассказывать х****м, сынок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2542621/#32603594",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-09",
+      "time": "16:04",
+      "account": "psy_iCe",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Очень печально что вы не умеете в сарказм и экстраполяцию. К тому–же нихера не читаете что написано в посте (ПРО Х****В), но зато гордитесь казахским президентом.\nКакой вывод на основе этого должен сделать русский человек, которому предъявляет казах за нацизм, против которого мы, русские (с вашей помощью) воевали против Гитлеровской Германии?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2542621/#32603892",
+      "archive": ""
+    }
+  ]
+}

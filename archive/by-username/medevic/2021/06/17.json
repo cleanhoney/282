@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-17",
+      "time": "10:24",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х****м надо мультики рисовать, как они свои гражданские здания взрывают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2163732/#29355324",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-17",
+      "time": "15:20",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "xoxa–x1, а когда х***ы моют жопы престарелым полякам — это обслуга?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2163788/#29356516",
+      "archive": ""
+    }
+  ]
+}

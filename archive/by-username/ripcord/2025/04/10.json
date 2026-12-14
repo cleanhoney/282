@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-10",
+      "time": "11:39",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Если бы эта личинка х***а заняла первое место, она с удовольствием забралась бы на пьедестал. Тут причина истерики в том, что х***л ниже м*****я стоит, а это ганебна зрада, которую нельзя фотографировать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2497239/#32382677",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-10",
+      "time": "16:46",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Ради этого сдохло 70 000 х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2497403/",
+      "archive": ""
+    }
+  ]
+}

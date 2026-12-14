@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-19",
+      "time": "05:46",
+      "account": "temp1",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Он сказал что нет изменения в политике\nТак что ИМХО ракеты полетят но пиндосы будут кивать \"это все х***ы а мы им разрешения не давали\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469074/#32215775",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-19",
+      "time": "12:52",
+      "account": "temp1",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дык и северные потоки х***ы тоже не могли взорвать, но есть нюанс\nТкк что они взломают ракеты прогрузить туда полетное задание, гегемону очень надо безнаказано отстреляться по объектам ядерной травы РФ",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469074/#32216084",
+      "archive": ""
+    }
+  ]
+}

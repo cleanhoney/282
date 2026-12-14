@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-17",
+      "time": "14:48",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Увага! Пророчества сбылист! М*******и разморожен самый злобный клон Путена — Путен–7!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2603936/",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-17",
+      "time": "23:44",
+      "account": "justinbeaver",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user], а ты пиздуй к х****м или в Изгаиль и вот там и про рабов и про льстецов кукарекай, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2604009/#32940259",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-31",
+      "time": "07:26",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Будущий Х********п каргокультит\nОн вчера выкатил свою предвыборную программу. В двух слова: за всё хорошее против всего плохого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2483117/",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-31",
+      "time": "17:11",
+      "account": "Tolik_5_let",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Самая нелепая, выдуманная перемога.\nЭтак, х***ы весь мир от марсиан спасут",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2483202/#32302616",
+      "archive": ""
+    }
+  ]
+}

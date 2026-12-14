@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-04",
+      "time": "16:15",
+      "account": "Zitron",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Каков был сермяжный смысл публично шквариться об х****в?\nПидоры думали усидеть на всех стульях разом. Не удивительно, что на одном вместо тёплых милых хуёв оказались неприятные острые пики.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507263/#32436154",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-04",
+      "time": "16:19",
+      "account": "Zitron",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Я бы ввёл отдельный пункт в стоп–листе для х****в — \"за моральное охуевание\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507300/#32436158",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-04",
+      "time": "19:24",
+      "account": "Zitron",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "Это была иллюстрация, как х***ы планируют извиняться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507343/#32436365",
+      "archive": ""
+    }
+  ]
+}

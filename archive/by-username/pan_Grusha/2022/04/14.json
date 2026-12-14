@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-14",
+      "time": "12:56",
+      "account": "pan_Grusha",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Да да, х*****ь. Ты в Магнитке в этом нет никаких сомнений",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2277274/#30718908",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-14",
+      "time": "15:43",
+      "account": "pan_Grusha",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], ага не все так однозначно. Х*****к у тебя испачкался",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2277274/#30719331",
+      "archive": ""
+    }
+  ]
+}

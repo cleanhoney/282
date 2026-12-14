@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-07",
+      "time": "06:35",
+      "account": "NikVic",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], а вот тут я перестал понимать. Ты считаешь, что поток истерических фантазий в мой адрес от тупого х***а в интернете меня чем–то унижает? А почему?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135967/#29032643",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-07",
+      "time": "15:44",
+      "account": "NikVic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я давно и безуспешно спрашивал местных х****в — почему Россия нападает только через Донецкую и Луганскую области, а Сумскую, Черниговскую и Харьковскую не трогает. Пока что лучший ответ выглядит примерно так — в этих областях проживают настоящие всамоделишние х***ы, которые одной только силой своего боевого духа не пускают коварную армию агрессора, а вот \"лугандон\" подкачал — мало там было истиных козаков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2137232/#29035279",
+      "archive": ""
+    }
+  ]
+}

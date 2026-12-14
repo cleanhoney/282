@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-14",
+      "time": "23:30",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], геймификация боевых действий — богатая тема. Ачивки «Добудь первый «Леопард», «уничтожь пять х****в в одном штурме опорника», «принеси шевроны двух азовцев», «один поляк и два француза в одном боестолкновении», «приведи эстонский наземный дрон».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2421904/#31887219",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-14",
+      "time": "23:46",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Arty–Uoff, делами своими занимался.\nТут вот ещё что. Х***ы ещё ни разу не добились вот прям устойчивого превосходства, все их изъёбы достаточно быстро купируются. То же самое будет и с массированными атаками БЭКов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2421772/#31887242",
+      "archive": ""
+    }
+  ]
+}

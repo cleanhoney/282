@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-29",
+      "time": "02:26",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а смысл? Х***ы (на оставшихся территориях) его выбрали, это их власть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2465235/#32189681",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-29",
+      "time": "19:21",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а, так ты про Крым, что ли? Так туда войска и не нужно было вводить, они там стояли всегда, еще с до х****в. Войска выполнили чисто гуманитарную функцию — обеспечили безопасность референдума. При чем тут пан Порошенко?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2465235/#32190333",
+      "archive": ""
+    }
+  ]
+}

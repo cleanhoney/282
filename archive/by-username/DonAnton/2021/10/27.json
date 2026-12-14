@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-27",
+      "time": "15:05",
+      "account": "DonAnton",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], все бы ничего, но не по цене Питера. В Севасе толком работы нет в не сезон. Да и зарплаты, даже у вояк, не соизмеримы с стоимостью недвиги. Добавим сюда кучу неопределенностей региона. И для меня еще парадокс — новые дома по цене выше вечных домов из инкерманского камня. Кляти м*****и скупают, аж свистит ради 2–3 недель в году.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212754/#29931686",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-27",
+      "time": "18:36",
+      "account": "DonAnton",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ой ли — пришла РФ и все стали россиянами. Как был ты х****м, так и остался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212754/#29932732",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-27",
+      "time": "18:39",
+      "account": "DonAnton",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в паспорт предыдущий загляни, такой синий. У Крыма и Севастополя главная проблема из Украины вывели, а х****в в Крыму забыли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212754/#29932748",
+      "archive": ""
+    }
+  ]
+}

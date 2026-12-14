@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-13",
+      "time": "12:26",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А х****м быть плохо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254699/#30465191",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-13",
+      "time": "13:47",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы очень мрияли про антироссийские санкции, но в итоге иностранные инвесторы, дипломаты, военные советники/инструкторы и авиакомпании побежали из самой Украины. Это ставший уже привычным укробумеранг. Таков путь х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254764/#30465571",
+      "archive": ""
+    }
+  ]
+}

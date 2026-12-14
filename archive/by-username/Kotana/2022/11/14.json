@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-14",
+      "time": "12:57",
+      "account": "Kotana",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А что она может сказать? Она не Карбышев.\nЗа что то другое её СБУ сразу порешит.\nХ***ы как тараканы, стараются приспособиться к любой ситуации и выжить.\nХотя... надеюсь, что кувалда для неё найдётся и среди своих.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323869/#31129902",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-14",
+      "time": "22:15",
+      "account": "Kotana",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Они мечтали стать второй Польшей, чтобы их кормили. А их как свиней на убой.\nАбыдно, да!\nНо второй анекдот про х****в это конечно силь–матумба–гроши.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323927/#31130879",
+      "archive": ""
+    }
+  ]
+}

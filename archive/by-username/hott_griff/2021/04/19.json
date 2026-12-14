@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-19",
+      "time": "09:58",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], правильно. Поэтому нет в вариантах ответа правильного : во всех наших бедах виноват Я, лично, х***л безмозглый, который повёлся как осёл на морковку и ради неё уничтожил страну.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2141765/#29090079",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-19",
+      "time": "17:03",
+      "account": "hott_griff",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], 🤣 пиздец, ты тупой х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2141972/#29091991",
+      "archive": ""
+    }
+  ]
+}

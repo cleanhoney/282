@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-09",
+      "time": "08:10",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Проход в х***ы в первом комментарии!!! Золотая медаль чубатой паралимпиады!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2183311/#29593903",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-09",
+      "time": "22:29",
+      "account": "McArrow",
+      "community": "komhata_cmexa",
+      "kind": "comment",
+      "quote": "[user], тут проход х*****и в х****в с первого комментария.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2183335/#29596840",
+      "archive": ""
+    }
+  ]
+}

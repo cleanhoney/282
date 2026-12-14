@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-07",
+      "time": "11:14",
+      "account": "futurmultur",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user],\nв германии вон принц (явно не замерзал и не голодал) и то вооруженное восстание готовил, а эти — просто х***ы никчемные. пусть координаты свои скажут — их бессмысленные мучения прекратят",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328860/#31173242",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-07",
+      "time": "16:59",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "а он красавчик логики:\nНельзя навязывать свою (боль,волю) другими и поэтому — е***и, а ну быстро сделали, как я сказал, и простили гитлера!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328952/#31173983",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-07",
+      "time": "17:12",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nпомню х***ы репараций хотели с монголов за золотую орду. интересно,чем закончилось?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328901/#31174008",
+      "archive": ""
+    }
+  ]
+}

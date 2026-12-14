@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-22",
+      "time": "17:41",
+      "account": "melee",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user], при чем тут ж**ы, непонятно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2434433/#31982755",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-22",
+      "time": "18:26",
+      "account": "melee",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user], анекдот про ж***в, а дискредитировать можно ненароком и российскую армию",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2434433/#31982818",
+      "archive": ""
+    }
+  ]
+}

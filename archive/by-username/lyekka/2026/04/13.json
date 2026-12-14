@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-04-13",
+      "time": "23:53",
+      "account": "lyekka",
+      "community": "svoboda",
+      "kind": "comment",
+      "quote": "[user], это чатбот. Бань его.\nЗЫ: надо ли таких тупых ботов записывать в минус Путину, или это х***ы балуются?\n[user], ответь: х***ы или Путин?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2564910/#32726426",
+      "archive": ""
+    }
+  ]
+}

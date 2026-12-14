@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-10",
+      "time": "09:07",
+      "account": "Amigoss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это вряд ли, так как первым погибнет от Брэдли какой–нибудь х***л. Слишком сложная техника для рогулей: или задавят своих же, или не той стороной снаряд засунут, да мало ли…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336198/#31238181",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-10",
+      "time": "11:33",
+      "account": "Amigoss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], именно это я и написал, да. Х***л = нацист.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336198/#31238360",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-10",
+      "time": "12:41",
+      "account": "Amigoss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Так может написать им про их х*******х батюшек, из УПЦ?\nАнонимно же — пусть их подчистят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336236/#31238448",
+      "archive": ""
+    }
+  ]
+}

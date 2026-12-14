@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-20",
+      "time": "09:00",
+      "account": "Goodwin",
+      "community": "it",
+      "kind": "comment",
+      "quote": "[user], в чем ценность диалога с Кагановым для самого ChatGPT? — ИИ может узнать новое о разжигании межнациональной розни:\n Это такое классическое трамвайное, глубоко алкогольное «хоть ты ученый академик, а всё ж ты ж***к, и никогда тебе не понять нашу великую народную душу...» (Каганов)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2345818/#31323609",
+      "archive": ""
+    }
+  ]
+}

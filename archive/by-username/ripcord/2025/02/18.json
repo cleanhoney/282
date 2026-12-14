@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-18",
+      "time": "12:33",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Бербок думает, х***ы не смогут разворовать €700 ярдов\nА я в них верю! Еще потом скажут, что им недодали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2486810/",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-18",
+      "time": "12:53",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], У них много производственных площадей сейчас освобождается от всяких ненужных и дотационных VW, ArcelorMittal, BASF и проч. Поставят вместо них печатные станки, будут гроши печатать х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2486810/#32323562",
+      "archive": ""
+    }
+  ]
+}

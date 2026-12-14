@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-30",
+      "time": "14:10",
+      "account": "hellkite",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], а–ха–ха, пиздобол ж***о слился.\n\nКак впрочем и ожидалось. Всего всем хорошего и доброго дня!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2481327/#32301135",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-30",
+      "time": "15:12",
+      "account": "hellkite",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "Типа как написать Россия с маленькой буквы. Х***ы реально всех покусали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482879/#32301205",
+      "archive": ""
+    }
+  ]
+}

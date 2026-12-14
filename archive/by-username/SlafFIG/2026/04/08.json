@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-04-08",
+      "time": "08:25",
+      "account": "SlafFIG",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Чем они там её раскачивают? Ну вот почитал этого \"Котенка\" и ещё больше убедился, что х***ы пидорасы и всех их в стекловату надобно закатать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2563945/#32720873",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-08",
+      "time": "10:11",
+      "account": "SlafFIG",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], А вот к примеру я не очень уверен, что это \"офицер на передовой\", а не очередная \"дочь офицера\" или вообще х******к. Опять же, войны без проебов не бывает и поскрипев зубами только злей становишься на 404–ю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2563945/#32720947",
+      "archive": ""
+    }
+  ]
+}

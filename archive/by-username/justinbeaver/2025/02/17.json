@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-17",
+      "time": "10:53",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2486581/",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-17",
+      "time": "11:02",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], мне часто кажется, что действия х****в это как быстро бегать вокруг круглого стола со стоящим хуем в попытке трахнуть самих себя в жопу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2486581/#32322209",
+      "archive": ""
+    }
+  ]
+}

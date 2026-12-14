@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-21",
+      "time": "12:34",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], потому что ты х***л. Справжный, махровый",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463818/#32181462",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-21",
+      "time": "13:07",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тебя, х***л, это ожидает всю жизнь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463818/#32181497",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-21",
+      "time": "13:59",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л, Перемога!!!\nВзять–взять!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463818/#32181532",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-21",
+      "time": "17:34",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так, я и не х***л\nПроснись",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463818/#32181710",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-06-27",
+      "time": "20:04",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Ну, то есть, х***ы привычно антикризят. Ну надо же, какая неожиданность!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2577671/#32800567",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-27",
+      "time": "21:14",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], на пятый год индеец Острый глаз вздохнул, и решил, что надо что–то делать с использованием х*****и гражданской инфраструктуры в военных целях, в нарушение всех конвенций, правил и обычаев ведения войны.\nСобственно, поэтому загорелись не только АЗС, но и почтовые терминалы, и стоянки фур.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2577671/#32800626",
+      "archive": ""
+    }
+  ]
+}

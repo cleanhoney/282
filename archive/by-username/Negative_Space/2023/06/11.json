@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-11",
+      "time": "13:52",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Конечно.\nСоветский солдат в Берлине кормил немецких детей, а завсегдатай зала УПА — резал горло польским.\nВот. И. Вся. Разница. Между. Людьми. И. Х*****и. И ныне, и присно, и во веки веков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2372055/#31527304",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-11",
+      "time": "13:55",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "И тут все х***ы вспомнили, что они — пожарные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2372036/#31527310",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-11",
+      "time": "14:04",
+      "account": "Negative_Space",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Выглядит неприятно, но, по мне, это как х****м подарить авианосец. Кто–то же должен \"Руслана\" содержать, ремонтировать. Аэродром Антонова в Гостомеле разрушен, а парковка за границей — вещь не дешевая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2372090/#31527318",
+      "archive": ""
+    }
+  ]
+}

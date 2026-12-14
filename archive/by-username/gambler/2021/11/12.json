@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-12",
+      "time": "14:23",
+      "account": "gambler",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А как х***ы тут до всяких \"крымов\" исследовали Россию? Или это другое?))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219033/#30004422",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-12",
+      "time": "21:34",
+      "account": "gambler",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], И? Страны после распада союза. Но есть одно но, у России есть свое мнение а у них нет, так же как и х****в(не Украинцев)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219247/#30006668",
+      "archive": ""
+    }
+  ]
+}

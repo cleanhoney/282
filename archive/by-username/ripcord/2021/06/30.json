@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-30",
+      "time": "15:53",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ключевые вопросы жизнедеятельности Украины решаются не в Киеве, а в Вашингтоне, отчасти — в Берлине и в Париже.\n\nЭто для нас было бы дико и унизительно, окажись Россия опять в такой ситуации. А для х****в — наоборот, повод для гордости. Можно сказать, Путин сделал селянам комплимент.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2168862/#29418224",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-30",
+      "time": "22:59",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Хто не скаче — той м*****ь!\n... но вдруг какой–то зрадник нажал на педаль.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2169062/",
+      "archive": ""
+    }
+  ]
+}

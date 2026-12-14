@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-02",
+      "time": "06:22",
+      "account": "VadimoV",
+      "community": "moscow",
+      "kind": "comment",
+      "quote": "[user], ееебааать, в Москве есть таксисты не ч***и! Да ещё и каноничные москвичи!!! Где вы все прячетесь, почему ко мне приезжают только Тычтынбеки с Алтынбаями?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413685/#31827536",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-02",
+      "time": "11:51",
+      "account": "VadimoV",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "За \"р***ю\" пусть в этого ублюдка две ракеты прямой наводкой прилетят, ибо там конечное уже, только в топку",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413726/#31827733",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-10",
+      "time": "11:30",
+      "account": "bruzz",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], на плаху укаинцы будут отправлены х*****и, впрочем уже отправляются, с подачи новых хозяев территорий.\nМнение индейцев шерифа теперь вообще не ебет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2502872/#32411858",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-10",
+      "time": "11:32",
+      "account": "bruzz",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я сижу не толстой жопой на получемоданах в другой стране, да.\nА на х********е я все 90е и начало нулевых пробыл, да и полродни там. Объяснять сейчас уже некому, да и незачем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2502872/#32411861",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-10",
+      "time": "11:33",
+      "account": "bruzz",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Кстати, страна в которой я сижу, прямо очень настроена повторять ошибки х****в, поэтому вот так вот.\n\nЛох не мамонт — не вымрет. Так что \"нормальные люди\" — то такое. Нормального там с гулькин нос, ибо высшая нервная система не включается, что бы ты не делал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2502872/#32411863",
+      "archive": ""
+    }
+  ]
+}

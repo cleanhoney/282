@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-19",
+      "time": "21:44",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты сильно отстал от жизни. Но это нормально, ты же х***л.\nhttps://mp.d3.ru/novosti–germanii–stadiia–torga–2233875/",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2233801/#30184499",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-19",
+      "time": "23:52",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], опять х*******и...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2233694/#30185033",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-19",
+      "time": "23:56",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ахахахаха! Божечки, ты такой грозный, это так умилительно! Давай я тебе ещё похамлю — ты уёбошный долбоёб, тупорылый ущербный чмошник.\n\nВот скажи, почему как х***л, так обязательно какой нибудь закомплексованный шкет? Вас специально отбирают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2233807/#30185046",
+      "archive": ""
+    }
+  ]
+}

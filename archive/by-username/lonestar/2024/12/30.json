@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-30",
+      "time": "12:24",
+      "account": "lonestar",
+      "community": "gov",
+      "kind": "comment",
+      "quote": "Х***у как обычно больше всех интересно что там у россиян",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2477058/#32265950",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-30",
+      "time": "16:20",
+      "account": "lonestar",
+      "community": "gov",
+      "kind": "comment",
+      "quote": "[user], окстись, болезный. у меня давным давно этому персонажу стоит заметка — х********р. да и ты, Максимка, тоже трансхохол. чай не первый год на одном сайте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2477058/#32266208",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-18",
+      "time": "09:05",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х****м уже радоваться. Через пару лет пиндосы предоставят чубатым чудесную возможность совершить полет на стойках шасси транспортника.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2186577/#29632723",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-18",
+      "time": "19:57",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], что характерно, люди хотят советское, но не литовское, ни х********е, ни грузинское. Чому так?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2186786/#29635686",
+      "archive": ""
+    }
+  ]
+}

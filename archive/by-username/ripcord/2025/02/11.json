@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-11",
+      "time": "10:24",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Украина может опять стать Россией\n... поэтому нам нужно быстренько забрать у нее полезные ископаемые в оплату долга, — порадовал украинцев Дональд Дак. Говорит, Украина согласилась с его оценкой о размере долга перед США в $0,5 трлн.\n\nПиндосы обманом заставили х***а идти воевать с русским, а сейчас выдергивают золотые коронки и снимают ботинки с лежащего в крови и моче едва живого чубатого дурака.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485292/",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-11",
+      "time": "13:11",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы в телеге уже придумали антикриз к этой новости: пусть лучше редкие ресурсы достанутся пиндосам, чем м******м, перемога.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485292/#32315897",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-11",
+      "time": "14:10",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Не так х***ы представляли себе репарации после войны, совсем не так.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485292/#32315988",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-21",
+      "time": "10:53",
+      "account": "M-1-11",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], Слаб, каюсь! нравятся х*****и. А то, что они подешевели, это факт. Предложение, обвалило рынок мохнаток в мережьних трусиках.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269878/#30641344",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-21",
+      "time": "16:31",
+      "account": "M-1-11",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Есть старая русская поговорка, как сказала нам Псаки — Если у х*****и в правой руке сигарета, то она тебе врёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270276/#30642430",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-25",
+      "time": "14:17",
+      "account": "psidorov",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "А чоту тоди они усих х****в себе не заберут? Во–первых — белые, во–вторых, с промытыми мозгами... да мало ли у х****в качеств, полезных для вильной Пиндосии?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2440098/#32024950",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-25",
+      "time": "14:44",
+      "account": "psidorov",
+      "community": "avia",
+      "kind": "post",
+      "quote": "\"Литачки малэньки\" или \"з F–16 не все так просто\"\nОчередная пистня от найпотужного х***********а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2440122/",
+      "archive": ""
+    }
+  ]
+}

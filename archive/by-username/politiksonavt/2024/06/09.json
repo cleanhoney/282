@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-09",
+      "time": "10:00",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в голове у х****в сразу несколько дырок на улице. Сортир прямого падения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2442555/#32041527",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-09",
+      "time": "10:20",
+      "account": "politiksonavt",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], а это не пособие, а удельные затраты якобы на содержание 1 человека в сутки в таком кэмпе. Но это какой–то нелепый пиздёж и фантазии тупой х*******ы.\nНи один кэмп с уровнем сервиса далёким даже от отеля не может обходиться так дорого.\n26 евро в сутки — в это я поверю. За 260 евро можно жить в фешенебельном отеле на условиях всё включено и горничных ебать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2442538/#32041556",
+      "archive": ""
+    }
+  ]
+}

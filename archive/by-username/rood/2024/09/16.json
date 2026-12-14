@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-16",
+      "time": "10:47",
+      "account": "rood",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Да он недавно на Нибиру летал, чтобы не разгневать репитилойдов. Все знают, что небольшая часть репитилойдов топят за х****в. Но это те, которые были обделены интеллектом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2457867/#32142749",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-16",
+      "time": "10:51",
+      "account": "rood",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Что они там скандируют: \"Мы все х***ы! А вы кто?\" Не могу разобрать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2457864/#32142752",
+      "archive": ""
+    }
+  ]
+}

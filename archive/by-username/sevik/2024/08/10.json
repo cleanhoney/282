@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-10",
+      "time": "19:50",
+      "account": "sevik",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Понаехавшие х***ы бомбят пригорая",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452123/#32103286",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-10",
+      "time": "21:00",
+      "account": "sevik",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "понаехавшие х***ы бомбят пригорая",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452136/#32103318",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-10",
+      "time": "21:10",
+      "account": "sevik",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "понаехавшие х***ы бомбят пригорая",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452138/#32103323",
+      "archive": ""
+    }
+  ]
+}

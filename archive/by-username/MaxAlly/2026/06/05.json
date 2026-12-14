@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-06-05",
+      "time": "10:10",
+      "account": "MaxAlly",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], не всех, а либерах и их парней, х****в. Этих персонажей от Сталина корёжит как чертей от ладана :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2573806/#32777987",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-05",
+      "time": "11:41",
+      "account": "MaxAlly",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], а что, почти все русские, белорусы и украинцы призывного возраста пошли служить Гитлеру, как крымские хуесосы? Не, ну западенские х***ы конечно тоже отличились, но даже они не настолько.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2573806/#32778104",
+      "archive": ""
+    }
+  ]
+}

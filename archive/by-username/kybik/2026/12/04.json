@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-12-04",
+      "time": "10:45",
+      "account": "kybik",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], мы будем тебя называть Себастьян Перейро, торговец х*******м AI",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2607138/#32954412",
+      "archive": "https://web.archive.org/web/20261214015507/https://mimezis.d3.ru/evroraikh-ne-storona-konflikta-2607138/#32954412"
+    }
+  ]
+}

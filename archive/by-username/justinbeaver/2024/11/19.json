@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-19",
+      "time": "11:44",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "post",
+      "quote": "Диджитализация х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469120/",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-19",
+      "time": "14:53",
+      "account": "justinbeaver",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Путин боится, а Байден искупает вину перед х*****и\nТам в каментах х***ы уже начинают что–то подозревать. Не все, але трохи вже е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469162/",
+      "archive": ""
+    }
+  ]
+}

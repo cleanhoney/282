@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-09-18",
+      "time": "01:50",
+      "account": "Silent_Runnner",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Х***ы стабильно идут в Европу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2592372/#32883761",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-18",
+      "time": "18:20",
+      "account": "soltu",
+      "community": "2ch",
+      "kind": "comment",
+      "quote": "Как–то в отдел милиции московского метрополитена привели двух кавказцев и одного чернокожего, которые подрались на одной из станций. На вопрос дежурного, из–за чего вышел конфликт, чернокожий парень на русском сказал, что эти две ч***и обозвали его черножопым, а он русский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2592389/#32884457",
+      "archive": ""
+    }
+  ]
+}

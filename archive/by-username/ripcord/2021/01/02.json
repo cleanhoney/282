@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-02",
+      "time": "06:39",
+      "account": "ripcord",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Марш бандеровцев\nпрошел вчера в городе–герое Киеве.\n\nМноготысячная толпа с факелами прошагала по улицам столицы Украины, выкрикивая лозунги \"М******й на ножи\", \"Коммуняку на гиляку\" и \"Памятай, чужинец, тут господарь — украинец\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096062/",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-02",
+      "time": "21:26",
+      "account": "ripcord",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], опять кляти м*****и навалили невиноватым свинопасам в шаровары! Ганьба!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096062/#28539006",
+      "archive": ""
+    }
+  ]
+}

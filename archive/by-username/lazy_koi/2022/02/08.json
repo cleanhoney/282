@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-08",
+      "time": "00:59",
+      "account": "lazy_koi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], о, х***********ы набежали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252802/#30438818",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-08",
+      "time": "11:03",
+      "account": "lazy_koi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], не знаю, в отличие от тебя с \"путинскими нациками\" не ебусь,ты, х********т хуев",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252802/#30439890",
+      "archive": ""
+    }
+  ]
+}

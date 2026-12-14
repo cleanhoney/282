@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-09",
+      "time": "21:52",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], зайди, мой хороший. Ох как тебе будет не сладко, мой хороший. Тебе пизда бы я сказал. Заходи. Женщины на Урале — это те же мужики с заводов/те же мужики доктора наук только женщины. Ты заходи на огонек, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2145427/#29183070",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-09",
+      "time": "22:10",
+      "account": "kperevalov",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ну ты прочитать–то осилил х*****к? Читать умеешь, буквы–слова. Ту ю спик рашн мазафака?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2149253/#29183133",
+      "archive": ""
+    }
+  ]
+}

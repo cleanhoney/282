@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-21",
+      "time": "00:47",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], между тем твой пост на шапите снесли. Ось чому так, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187699/#29645957",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-21",
+      "time": "13:50",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], да не печёт у х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187676/#29647191",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-21",
+      "time": "22:37",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы даны нам на потеху и в назидание. Поэтому, когда я хочу от души посмеяться или, например, показать собеседнику что такое «пиздец», я сразу же задаю вопрос «а чо там у х****в?»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187514/#29648653",
+      "archive": ""
+    }
+  ]
+}

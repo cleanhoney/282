@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-20",
+      "time": "11:28",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Х***ы — молодцы!\nНа фото изображён украинский предприниматель из Днепра Владислав Соколов (коммерческий директор компании «Сталь Плюс»).\n\n\"Квартиру, которую показывают, я приобрел еще в 2009 году, офис — в 2011–м. Ремонт сделал на свой вкус — кому–то нравится, кому–то нет, но меня устраивает. Крокодил был приобретен мной официально в одесском зоопарке всего за 2 500 долларов. С тех пор он ни разу не болел, дай бог ему здоровья. Передвигаюсь я на автомобиле марки Toyota, никакого Rolls–Royce у меня не было и нет, к сожалению, — заявил бизнесмен.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2604463/",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-20",
+      "time": "21:08",
+      "account": "justinbeaver",
+      "community": "almazami",
+      "kind": "comment",
+      "quote": "Блять, уезжай к х****м, нахуй ты собой пространство засоряешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2604524/#32942566",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-20",
+      "time": "22:34",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Главное — бить х****в!\nИ мир станет чище!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2604565/",
+      "archive": ""
+    }
+  ]
+}

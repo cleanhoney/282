@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-04",
+      "time": "21:01",
+      "account": "zloybot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], определение из википедии: Хохо́л (жен. х***у́шка, мн. ч. х***ы́) — этнофолизм[1], унизительное или оскорбительное[2][3] прозвище украинцев[4].\n\nкого ты пытаешься наебать? кацап козломордый",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2147553/#29159628",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-04",
+      "time": "22:12",
+      "account": "zloybot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я свой собственный.\n\nа чем тебя х***ы так допекли что ты постоянно их вспоминаешь? наверняка у тебя детская психотравма на сексуальной почве и это связано с х*****и. не держи в себе, поделись с нами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2147553/#29160050",
+      "archive": ""
+    }
+  ]
+}

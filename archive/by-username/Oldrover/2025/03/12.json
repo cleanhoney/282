@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-12",
+      "time": "05:49",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], х***а спросить забыли. Брысь под лавку, маленький хрюк.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2491101/#32350090",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-12",
+      "time": "18:39",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Цвет настроения: dogovornyak\nСпрашивают военблогера:  Как вы прокомментируете операцию ВС РФ под Суджей?\n— Напоминает договорняк\n— Но ведь это операция долго готовилась\n— Договорняк\n— Одну трубу только готовили три месяца\n— Договорняк\n— 800 бойцов прошли 15 км по трубе\n— Договорняк\n— Рубили логистику и переправы\n— Это договорняк\n— Все ударили организовано\n— Договорняк\n— Х***у пришлось отступать пешком, побросав технику\n— Ну такой вот хуевый договорняк",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2491591/",
+      "archive": ""
+    }
+  ]
+}

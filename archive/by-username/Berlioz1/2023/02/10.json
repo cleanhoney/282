@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-10",
+      "time": "18:25",
+      "account": "Berlioz1",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а если х***ы выложили — чистая правда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343497/#31304242",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-10",
+      "time": "19:38",
+      "account": "Berlioz1",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну а у свободных х****в есть закон \"о медиа\" — те же яйца только в профиль. Может это не кровавый мордор репрессирует свободу слова, а норма во время войны, раз уж даже колыбель демократии душит право х***а на свободное выражения мыслей?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343497/#31304504",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-10",
+      "time": "19:45",
+      "account": "Berlioz1",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], По российским, разумеется. У х****в нет ресурса, где возможен подобный диалог.\nВ этом плане свободы слова у нас намного больше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343497/#31304524",
+      "archive": ""
+    }
+  ]
+}

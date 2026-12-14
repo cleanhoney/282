@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-01",
+      "time": "14:11",
+      "account": "north_spb",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], хлопче, я, конечно, большой альтруист, но заниматься довольно хлопотным делом конвертации видео из телеграма в Ютуб, а потом получить сообщение, что х***ы модераторы это заблокировали — удовольствие небольшое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272948/#30682635",
+      "archive": ""
+    }
+  ]
+}

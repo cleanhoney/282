@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-01",
+      "time": "14:25",
+      "account": "GreatRash",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], нацик — это тот, кто против чужого мира. В случае х***о–нациков — против русского.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262570/#30563819",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-01",
+      "time": "15:06",
+      "account": "GreatRash",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], конечно нет, я же не х***л, поддержка убийств гражданских — это по их части.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262570/#30564037",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-01",
+      "time": "15:14",
+      "account": "GreatRash",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], допустим, что это правда (хотя из доказательств этому лично я видел всего один сомнительный ролик на ютубе). Но, даже в этом случае, российская армия, в отличие от х****в, не обстреливает школы, больницы и т.п.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262843/#30564086",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-01",
+      "time": "15:16",
+      "account": "GreatRash",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], конечно да, я же не х***л, поддержка убийств гражданских — это по их части.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262570/#30564095",
+      "archive": ""
+    }
+  ]
+}

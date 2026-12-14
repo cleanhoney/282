@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-20",
+      "time": "00:21",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А ты хотя бы 11 классов в школе закончил, дорогой? Ну это же пиздец. Хотя не ебу как там у вас в х*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2164515/#29367475",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-20",
+      "time": "00:23",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], То есть в качестве пруфа ты кидаешь ссылку на свой же пост? Охуеть. Х***ы вы ебанулись?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2164515/#29367478",
+      "archive": ""
+    }
+  ]
+}

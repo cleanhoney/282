@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-22",
+      "time": "13:04",
+      "account": "322223",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Единственная нация в мире, которая никогда и ни в чем не виновата\nПомните, как году в 2015–2016 ржали, что очень скоро х***ы начнут отрекаться от мандана и на святых щах уверять, что всё это устроил Путин?\n\nНу вот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2188138/",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-22",
+      "time": "13:10",
+      "account": "322223",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Шикарный подарочный набор для наших х******х друзей",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2188141/",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-22",
+      "time": "16:10",
+      "account": "322223",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Эвона как юзеров с х********и флажками подорвало от, казалось бы, шутки их соотечественника :)\n\nВидать, на какую–то очень больную мозоль он наступил..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2188141/#29650605",
+      "archive": ""
+    }
+  ]
+}

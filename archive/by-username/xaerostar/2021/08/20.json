@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-20",
+      "time": "20:59",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Есть рекорд!\nНевероятно, но они опять сделали это!\n\nХ***ы, вот честно: вам самим–то не смешно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187641/",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-20",
+      "time": "23:09",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Монсанта как узнает, что ты х****в троллишь, так сразу и скандал международный поднимет и премии тебя лишит!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187699/#29645484",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-20",
+      "time": "23:17",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], поэтому Бог и создал х****в, чтобы мы над ними смеялись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187699/#29645518",
+      "archive": ""
+    }
+  ]
+}

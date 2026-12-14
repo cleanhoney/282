@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-18",
+      "time": "08:30",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Это х***ы, детка! Они так играют!\nЗа время войны единственное, что х***ы переняли у пиндосив — это ибо нутые похоронные ритуалы, анжуманя у гроба и бигмаки в гроб или на могилу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2498898/",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-18",
+      "time": "08:51",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], изначально х***ы это подсмотрели у вояк из Пиндостана, полагаю, это, типа последние почести, демонстрация собственной физподготовки усопшему, типа, спи спокойно, дорогой товарищ, мы в форме!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2498898/#32389942",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-18",
+      "time": "10:26",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], х***ы–с!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2498898/#32390031",
+      "archive": ""
+    }
+  ]
+}

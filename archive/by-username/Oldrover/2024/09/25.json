@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-25",
+      "time": "00:23",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], дома отстроят, а х***ы сдохнут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2459152/#32153130",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-25",
+      "time": "00:28",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], ах, да, забыл! Х***л идёт нахуй, в персональный котiл.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2459152/#32153136",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-25",
+      "time": "00:31",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], моё место проживания на судьбе х****в не отражается никак. Как дохли так и дохнут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2459152/#32153142",
+      "archive": ""
+    }
+  ]
+}

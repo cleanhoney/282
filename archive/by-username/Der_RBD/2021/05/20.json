@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-20",
+      "time": "00:05",
+      "account": "Der_RBD",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кстати, вы, х***ы то же самое... А монолингвальными ты кого назвал? Тех, кто в космос летает? Или тех, кто только читает об этом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2153080/#29228567",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-20",
+      "time": "18:20",
+      "account": "Der_RBD",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "Х*******я и честное слово? Я вас умоляю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2153262/#29231944",
+      "archive": ""
+    }
+  ]
+}

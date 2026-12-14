@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-01",
+      "time": "17:10",
+      "account": "2bot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], скпжу больше, емлиб не х***ы россия все свои ресурсы бржучм продала бы и у китайцев хлама накупила бы.\n\nА теперь самим придется эти ресурсы перерабатывать и промышленность поднимать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2495570/#32374085",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-01",
+      "time": "21:48",
+      "account": "2bot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "я вот даже не знаю, кто кого наебет в итоге.\nх***ы европу или европа х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2495570/#32374333",
+      "archive": ""
+    }
+  ]
+}

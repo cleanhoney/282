@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-04",
+      "time": "09:14",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Кстати, про твой проход в х***ы. Знаешь, что общего между х*****и в Шереметьево, военхорами–срочносборщиками и «Лестой»? Они все решили, что им удастся пропетлять, причём с одним и тем же девизом «ачотаковато?» Именно х***ы, срочносборщики и «Леста» пытаются жить по понятиям, где одни — настоящие патриотические южно–рруские, другие учат лампасов воевать, а третьи — национальное достояние.\nИ на этом основании они считают, что им не только можно, но и что им должны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507263/#32435646",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-04",
+      "time": "09:15",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], «не трогайте нас, а то хуже будет!» классика х******а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507263/#32435649",
+      "archive": ""
+    }
+  ]
+}

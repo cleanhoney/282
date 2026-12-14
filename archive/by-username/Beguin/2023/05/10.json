@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-10",
+      "time": "21:22",
+      "account": "Beguin",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Ну так про х********ю давно всё понятно. Во–первых х****м по–русски всё–таки сподручнее, во–вторых их боротьба, само собой. Странно, что х***ы ещё не додумались научные статьи править. Типа закон сообщающихся сосудов — это когда перемога перетекает в зраду.\n\nЗЫ: самое хреновое, что это теперь хрен вычистишь всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2364177/#31472132",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-10",
+      "time": "22:03",
+      "account": "Beguin",
+      "community": "btw",
+      "kind": "comment",
+      "quote": "[user], прыгать — это ваше, х******е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2364124/#31472210",
+      "archive": ""
+    }
+  ]
+}

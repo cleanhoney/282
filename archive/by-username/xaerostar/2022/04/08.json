@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-08",
+      "time": "11:48",
+      "account": "xaerostar",
+      "community": "mos",
+      "kind": "comment",
+      "quote": "[user], а какой уровень, когда х***л давясь от зависти рассуждает о Москве?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274443/#30702924",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-08",
+      "time": "14:21",
+      "account": "xaerostar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ты к вам лезем или вы там скачите м*******у на гиляку? Ну поличите теперь пиздов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275231/#30703562",
+      "archive": ""
+    }
+  ]
+}

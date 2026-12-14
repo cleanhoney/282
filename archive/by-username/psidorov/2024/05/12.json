@@ -1,0 +1,71 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-12",
+      "time": "07:41",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Низабудимнипрастим\nНе ссыте, х***ы, будет вам  белка, будет и свисток!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437874/",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-12",
+      "time": "09:58",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], это эффект для нормальных людей, а тут х***ы, на них это не распространяется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437874/#32009511",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-12",
+      "time": "16:51",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "А у х****в все стабильно, потужный выбух в Броварах\nМенты до.пались до чоловика, а тот вместо кирпича отложил гранату.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437944/",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-12",
+      "time": "18:29",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], как х******т",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437944/#32010020",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-12",
+      "time": "22:18",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], х****м место у параши. Иди к своим кастрюля, иди воюй, сдохни за свою всратую краину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437874/#32010297",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-12",
+      "time": "22:25",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну ты посмотри, что не х***л, так долбоеб. Одно радует, вас всех скоро не будет. Даже вони шароварной от вас не останется. Так что ты тут вроде единорога.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437986/#32010309",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-04",
+      "time": "13:00",
+      "account": "stagod",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user]: ну х***ы же подставили, а они как известно борются с русским миром 😝",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2356019/#31407551",
+      "archive": ""
+    }
+  ]
+}

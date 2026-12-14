@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-08-28",
+      "time": "19:41",
+      "account": "322223",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Сейчас читаю одну приятную литрпгшную серию, так там круче всех – некое чорное жылезо.\n\nВангую, что у х****в этих чёрных обгорелых железяк по полям да по лесам – хоть в три рядя каждую ТЭЦ заворачивай :)))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2588439/#32862450",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-28",
+      "time": "20:48",
+      "account": "322223",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], Судя по сводкам МО, речь идёт примерно о полутора тысячах тушек в день в среднем. Х***ы, как обычно, приукрашивают действительность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2588632/#32862503",
+      "archive": ""
+    }
+  ]
+}

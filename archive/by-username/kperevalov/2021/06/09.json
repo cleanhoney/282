@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-09",
+      "time": "01:27",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х*****к, как спросить? Х*****к, еще раз трижды Герой СССР (правопреемница — РФ), почему в Московии–то, че в кацапики пошел? Он почему–то не решил, что он свидомый и в х*******и. Я его не могу спросить — он умер. Я тебя спрашиваю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160510/#29318474",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-09",
+      "time": "03:02",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Причем тут трижды Герой Советского Союза, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160510/#29318614",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-09",
+      "time": "03:15",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так ты блять спутал с фотошопом или как? Там написано на двух языках национальность. То, что канадцы под этим подразумевают гражданство, как–то похуй. Они конкретно пишут — национальность. А тебе попахивает фотошопом, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160510/#29318635",
+      "archive": ""
+    }
+  ]
+}

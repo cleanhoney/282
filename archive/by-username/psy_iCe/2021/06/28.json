@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-28",
+      "time": "12:51",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], угу, х***а в том числе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2167878/#29407651",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-28",
+      "time": "17:40",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], На какие личности, консерва ты х******я? Как других обзывать, так тут ты первый, а как тебе указали кто ты есть, так сразу \"а нас за що?\" Никчемный уровень тут только твой, на 100% консерва ты тупорылая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2167878/#29409107",
+      "archive": ""
+    }
+  ]
+}

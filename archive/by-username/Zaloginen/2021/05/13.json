@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-13",
+      "time": "00:17",
+      "account": "Zaloginen",
+      "community": "informburo",
+      "kind": "comment",
+      "quote": "[user], большая часть е****в прекрасно понимают, что е*******х генов у них от нуля до 50%. Е*******о — это агрессивная секта, сродни украинству. (Не путать е*******о с иудаизмом)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150502/#29196591",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-13",
+      "time": "17:14",
+      "account": "Zaloginen",
+      "community": "thebest",
+      "kind": "comment",
+      "quote": "[user], А вот про е****в–террористов я пока ещё не видел и даже не слышал\n\nА если кто что слышал — так то была самозащита или праведная месть или аонинегровлинчуют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150742/#29199745",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-13",
+      "time": "19:01",
+      "account": "Zaloginen",
+      "community": "thebest",
+      "kind": "comment",
+      "quote": "[user], очевидно, этого недостаточно. Ты должен написать, как ненавидишь арабов, что Палестины не существует и как е***и превратили пустыню в сад, тогда тебя может быть, простят.\n\nСарказм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150742/#29200174",
+      "archive": ""
+    }
+  ]
+}

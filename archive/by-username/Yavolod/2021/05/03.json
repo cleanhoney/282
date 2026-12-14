@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-03",
+      "time": "09:13",
+      "account": "Yavolod",
+      "community": "rarebooks",
+      "kind": "comment",
+      "quote": "Мне прислали такое сообщение:\n\nМне рассказывали люди, которые это все видели, что котят и щенят кидают в огонь марокканские, алжирские и прочие магребские иудеи, а е***и европейского и русского происхождения с этим борются. В русских и прочих ашкеназийских поселениях такого жестокого обычая не было и нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2146083/#29152388",
+      "archive": ""
+    }
+  ]
+}

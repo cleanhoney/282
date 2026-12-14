@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-19",
+      "time": "06:54",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], отлично шахтеров терроризировали буряктары. Теперь точно закончились, или были проданы тем, кому нужнее, чем х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2317999/#31081172",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-19",
+      "time": "12:22",
+      "account": "McArrow",
+      "community": "ukraine",
+      "kind": "comment",
+      "quote": "[user], лживая нацистская мразь, всем известно, что боинг сбили криворукие х***ы. Как и в прошлый раз над черным морем.\n\nОзначает ли твой вопрос, что смерть донбасских детей для тебя ничтожна, в сравнении с летевшими в самолёте?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2317841/#31081668",
+      "archive": ""
+    }
+  ]
+}

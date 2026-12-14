@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-16",
+      "time": "22:05",
+      "account": "kolobod",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], облегчу задачу — и ракету украинцы построили, и войну выиграли тоже строго они, а р***я вообще ничего не умеет и не может, кроме как самогон бухать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2277004/#30725867",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-16",
+      "time": "22:27",
+      "account": "kolobod",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да что там — и напали на Берлин тоже наверняка мы. Фашисты гитлеровские такие сидели себе чинно, благородно, баварское пили с сосисками — и тут пьяная р***я ввалилась неожиданно и давай всех насиловать. Хорошо хоть украинцы вовремя подоспели, отбили своих...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2277004/#30725907",
+      "archive": ""
+    }
+  ]
+}

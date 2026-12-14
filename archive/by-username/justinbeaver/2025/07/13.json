@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-13",
+      "time": "14:31",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Это х***ы, они так играют!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2515339/",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-13",
+      "time": "16:04",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], и чо, х***ы опять в пролете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2515346/#32469411",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-13",
+      "time": "18:44",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Перемоха близко...\nОдна беда, х****в не хватает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2515385/",
+      "archive": ""
+    }
+  ]
+}

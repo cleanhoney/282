@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-05",
+      "time": "00:00",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], всё–то ты понимаешь, х*****к!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135532/#29022618",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-05",
+      "time": "00:29",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л — это особое состояние ума и души, кастрюлька, х***ы даны нам на потеху и в назидание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135532/#29022721",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-05",
+      "time": "00:36",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дада, х*****к, это всем сразу понятно. Хорунжему скажи, чтобы выпорол тебя за тупость и нерадивость.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135532/#29022743",
+      "archive": ""
+    }
+  ]
+}

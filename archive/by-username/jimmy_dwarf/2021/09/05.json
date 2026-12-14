@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-05",
+      "time": "13:32",
+      "account": "jimmy_dwarf",
+      "community": "pirozhki",
+      "kind": "comment",
+      "quote": "[user], типично свидомитская ужимка — как Русь делить, так она обязательно киевская, а русские и не славяне вовсе, а мокши и эзри \"презренные\", как про ханское иго вспоминать, так на м******й стрелки переводите. Очередное тьфу на вас, малохольных.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2193261/#29707418",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-05",
+      "time": "14:24",
+      "account": "jimmy_dwarf",
+      "community": "pirozhki",
+      "kind": "comment",
+      "quote": "[user], думаю, мы сейчас узнаем, что платили, конечно, только м*****и сиволапые, причём украинцам и платили, ведь это украинцы и были ханами, они хановали над м*****я и (древнеукр. phan, phanuvati, позднее преобразовалось в пан, панувати, кстати, фавн тоже родственное)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2193261/#29707567",
+      "archive": ""
+    }
+  ]
+}

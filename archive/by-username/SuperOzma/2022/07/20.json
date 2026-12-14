@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-20",
+      "time": "21:36",
+      "account": "SuperOzma",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], тут ещё недавно много х****в писало, их уже почти всех прикопали, тебе долбоёбу тоже недолго осталось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2298706/#30905810",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-20",
+      "time": "21:57",
+      "account": "SuperOzma",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ты вообще можешь изъясняться понятно? Сначала ты не смог объяснить кто такой Пыня, потом сослался на Хуйло, а потом написал, что я про кого–то подумал (да ещё большими буквами). У вас там в х*******и мозгомор прошёл что ли? Откуда вы такие сказочные берётесь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2298706/#30905847",
+      "archive": ""
+    }
+  ]
+}

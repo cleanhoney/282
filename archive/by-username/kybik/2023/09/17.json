@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-17",
+      "time": "07:51",
+      "account": "kybik",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], про х****в не слыхивал, скорей всего с мексики и гватемалы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2393110/#31672431",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-17",
+      "time": "08:08",
+      "account": "kybik",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], хихлобешенцы сидят в закрытых местных фейсбуках и учат м******й как жить и на каком языке правильно разговаривать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2393110/#31672438",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-27",
+      "time": "10:00",
+      "account": "futurmultur",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\n будапештский меморандум (не договор даже) изначально был туалетной бумагой. его даже х***ы не ратифицировали, и другие стороны тоже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2280868/#30747747",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-27",
+      "time": "12:09",
+      "account": "futurmultur",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user],\nа с виду это бежавший х***л из германии",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2280888/#30747998",
+      "archive": ""
+    }
+  ]
+}

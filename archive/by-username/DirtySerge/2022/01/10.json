@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-10",
+      "time": "23:13",
+      "account": "DirtySerge",
+      "community": "inception",
+      "kind": "comment",
+      "quote": "Было же время! Все хорошее делали советы в УССР, а все плохое — х***ы на Украине! Причем одновременно.\n[image: https://cdn.jpg.wtf/futurico/2a/96/1558343327-2a96ba848e0733bed5e4c07c757f64df.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241947/#30284280",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-10",
+      "time": "23:47",
+      "account": "DirtySerge",
+      "community": "inception",
+      "kind": "comment",
+      "quote": "[user], в СССР украинцев завозили спецрейсом из сибири наверное? А потом х***ы развелись, которые не правильно эксплуатируют?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241947/#30284417",
+      "archive": ""
+    }
+  ]
+}

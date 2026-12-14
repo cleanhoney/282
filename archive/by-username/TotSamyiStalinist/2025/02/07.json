@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-07",
+      "time": "14:03",
+      "account": "TotSamyiStalinist",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], зачем ты, мудак, пачкаешь ее вашим х*******м дерьмом?\nОбмазывайся в бандеровщине сам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2483067/#32310803",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-07",
+      "time": "14:35",
+      "account": "TotSamyiStalinist",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Путин от щедрот дал х****м $200 миллиардов, куда еще больше?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484513/#32310859",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-02",
+      "time": "18:25",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Главное — это верить, да х*****к? Взорвано у него к хуям. Мозги твои взорваны, а то ли еще будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2226497/#30105594",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-02",
+      "time": "18:28",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Чего х*****к? Ты без мозгов можешь общаться с людьми с трехзначным айкю? Это как вообще? \"Мама я описялся\" чтоли? Или о чем ты собрался говорить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2226497/#30105609",
+      "archive": ""
+    }
+  ]
+}

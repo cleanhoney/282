@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-01",
+      "time": "09:55",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Чем может закончиться украинское контрнаступление?\nХ************я пэрэмохи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2376607/",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-01",
+      "time": "22:40",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], согласен, е***й е***ю рознь, но почему–то приехав на святое для них место срут в колодец без угрызений совести и ведут себя по хамски на этом видео именно е***и. Этого факта отрицать невозможно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2376743/#31560732",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-01",
+      "time": "22:55",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], я думаю властям Умани стоило бы размещать е****в в специально отведенномдля этого месте. Желательно с охраной для избежания инцидентов. Лично я бы поступил именно так.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2376743/#31560769",
+      "archive": ""
+    }
+  ]
+}

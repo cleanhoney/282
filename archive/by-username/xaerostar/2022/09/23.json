@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-23",
+      "time": "00:02",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], х***ы, дрожащие при звуках вертолетов, с тобой не согласятся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2312184/#31026704",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-23",
+      "time": "09:51",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Оно боится\nа когда х***ы боятся, то сразу переходят на русский язык.\n\nЗеленский обратился к россиянам на русском языке, рассказывал про перемоги, про тысячи убитых, про поддержку запада, призывал сдаваться в плен, но... ничего не возымело действий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2312274/",
+      "archive": ""
+    }
+  ]
+}

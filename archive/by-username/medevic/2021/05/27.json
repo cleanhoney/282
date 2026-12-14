@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-27",
+      "time": "10:08",
+      "account": "medevic",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], х***л с окраины, где уже блокируются сайты и СМИ, чтобы нерабы получали только одобренную партией инфу, мечтает о чебурнете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2155555/#29262476",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-27",
+      "time": "13:34",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а х***ы–то что–нибудь получат? Или, как всегда, хуем по губам?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2155908/#29263420",
+      "archive": ""
+    }
+  ]
+}

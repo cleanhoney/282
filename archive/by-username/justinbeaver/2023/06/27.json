@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-27",
+      "time": "06:58",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], раз к х****м убежал, значит — звезда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2375479/#31552521",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-27",
+      "time": "09:00",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***л это диагноз\nОдесса.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2375707/",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-27",
+      "time": "16:20",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Kira–sempai, х***ы везде х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2375735/#31553260",
+      "archive": ""
+    }
+  ]
+}

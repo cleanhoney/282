@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-11",
+      "time": "13:11",
+      "account": "kurtprosvet",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], давайте не будем повторять опыт идиотов (х****в) и стягивать войска в низину на убой, у нас просто нет столько х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452211/#32103819",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-11",
+      "time": "14:40",
+      "account": "kurtprosvet",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ещё очень бы помогло заранее знать точное время нападения, направление и наряд сил противника.\nЖаль что противник нас своевременно не известил, какое подлое племя, эти х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452238/#32103912",
+      "archive": ""
+    }
+  ]
+}

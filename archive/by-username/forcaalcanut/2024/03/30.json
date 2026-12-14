@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-30",
+      "time": "12:30",
+      "account": "forcaalcanut",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****м тоже не хватает — значит еще куда–то дальше утекает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2430189/#31950474",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-30",
+      "time": "20:44",
+      "account": "forcaalcanut",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user], чизкейк лучше, да и сорт \"сыра\" другой. В чизкейке — творог или маскарпоне, в х******и — сыр из–под залупы грузина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2430324/#31951057",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-30",
+      "time": "22:09",
+      "account": "forcaalcanut",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user], вам — х******и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2430324/#31951166",
+      "archive": ""
+    }
+  ]
+}

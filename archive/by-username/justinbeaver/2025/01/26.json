@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-26",
+      "time": "11:08",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "А помните, как все начиналось?\nХ***ы, а вы помните? Обратите внимание на лапу первого леопарда. Сколько и чьего  бабла на этой рекламной кампании спилили?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482126/",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-26",
+      "time": "11:35",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], это х***ы, Толя. Они и по–русски не понимают, а поговорки тем более.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482126/#32295731",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-26",
+      "time": "11:44",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Абажжите, х***ы, а как же батька ваш Бандера...\n...Україна — мати? Вы же за Україну будете воювати?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482130/",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-26",
+      "time": "17:30",
+      "account": "justinbeaver",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], похуй, главное, чтобы х****в меньше осталось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482188/#32296064",
+      "archive": ""
+    }
+  ]
+}

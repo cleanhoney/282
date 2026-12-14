@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-08-19",
+      "time": "12:36",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], ну дык их сносят к хуям постоянно, у х****в и картавой либерды от них дупу дуже пече.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2586862/#32852804",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-19",
+      "time": "13:41",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Декоммунизация х****в через трансформацию зданий из архитектурных форм в инсталляцию",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2586971/",
+      "archive": ""
+    }
+  ]
+}

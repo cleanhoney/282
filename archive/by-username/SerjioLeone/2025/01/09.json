@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-09",
+      "time": "11:03",
+      "account": "SerjioLeone",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы побогаче тебя будут, не завидуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478497/#32276794",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-09",
+      "time": "14:28",
+      "account": "SerjioLeone",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а ты нищий, у тебя есть 20 штук баксов на откуп от ТЦК? а у х****в есть...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478497/#32277066",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-09",
+      "time": "16:55",
+      "account": "SerjioLeone",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], зачем если, я и так с 2000 года гражданин РФ. Россиюшка загибается, даже отпетые ура патриоты начали поскуливать. Х****в тоже развели, но когда у соседа корова сдохла, не так обидно за сгоревший сарай, правда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478497/#32277233",
+      "archive": ""
+    }
+  ]
+}

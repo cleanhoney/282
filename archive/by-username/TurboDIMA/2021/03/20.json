@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-20",
+      "time": "20:00",
+      "account": "TurboDIMA",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не–не–не. Американец это тот кто теслу сделал. А брызжущий ядом в комментариях это или х***л или ебнутый русский, что в принципе одно и тоже.\nТак ты кто?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2130349/#28949549",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-20",
+      "time": "20:10",
+      "account": "TurboDIMA",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не в тоже. Маск сделал Теслу.\nТо что ты куда–то там переехал и примазался к Маску и Биллу не делает тебя американцем.\nТы слышал кода нибудь от Маска \"руские как всегда не смогли, и обосрались с ётамобилем\"? Нет, не слышал. Потому что человек который что–то в жизни сделал не будет так говорить о попытках что–то сделать другими. Потому что он Американец, а ты нет.\nХ***л? Да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2130349/#28949570",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-20",
+      "time": "20:14",
+      "account": "TurboDIMA",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], точно х***л. Хорошо что не русский, даже ебнутый, все равно было бы обидно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2130349/#28949580",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-31",
+      "time": "08:43",
+      "account": "vl55",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Сам Чичь в интервью какому–то х***у буквально на днях кричал–арестовывайте нахуй! Да, Женя, арестовывайте нахуй! И твои миллионы и миллионы твоей крыши на мобилках, все нахуй!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2273038/#30677626",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-31",
+      "time": "17:04",
+      "account": "vl55",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Эй х***ы, где вы столько тупого быдла настрогали? Я реально раньше был о вас более высокого мнения. Я представить не мог реальные маштабы вашего селюкизмо–рогулизма. Это жесть, это тупое быдло можно направить куда угодно, главное лозунги попроще и о много–много вкусном.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2273322/#30679626",
+      "archive": ""
+    }
+  ]
+}

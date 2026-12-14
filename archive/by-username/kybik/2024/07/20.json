@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-20",
+      "time": "06:20",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "по слухам, закусилась с русскоязычным Азовцем и поставила ему на вид м********у мову, результат в голове",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2448813/#32082240",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-20",
+      "time": "07:44",
+      "account": "kybik",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Своими яркими выступлениями Ирина Дмитриевна Фарион спасла тысячи русских людей от опасных заблуждений относительно рагулья, свидомья и прочих сортов х****в. Спасибо ей за это от всего русского народа!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2448825/#32082273",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-20",
+      "time": "23:25",
+      "account": "kybik",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], а ЧАЭС на заднем плане никак нельзя было заретушировать, а то м*****и опять будут смеятся",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2448922/#32082960",
+      "archive": ""
+    }
+  ]
+}

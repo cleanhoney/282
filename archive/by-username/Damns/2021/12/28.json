@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-28",
+      "time": "07:40",
+      "account": "Damns",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вата не любит новости про США ибо с х*****и встающий СКАЛЕН лаптестан конкурировать ещё может а с США — нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2237111/#30225365",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-28",
+      "time": "07:41",
+      "account": "Damns",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну как же нет если ватная петушня кукарекает о х****х",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2237111/#30225369",
+      "archive": ""
+    }
+  ]
+}

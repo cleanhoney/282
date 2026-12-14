@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-11",
+      "time": "09:56",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ловлю себя на мысли, что х***ы и е***и стали самыми преданными учениками тех, кто их уничтожал 80 лет назад. Синдром раба.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397501/#31707614",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-11",
+      "time": "20:39",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Тупую пизду Денисову, которая транслировала истории ебанутых х****в про изнасилованных бабушек в Буче свои же выперли из Рады.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397813/#31708546",
+      "archive": ""
+    }
+  ]
+}

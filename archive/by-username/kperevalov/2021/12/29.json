@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-29",
+      "time": "23:43",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Конечно у меня есть план, мой хороший. Показать, какие вы х******и (или не х******и, но мне похуй) в этом вашем ципсо. Если про ссанину, говно и рот — украинский патриот. Чтд. Малой, еще что–нибудь ебани, только это очевидно в минус тебе идет, верно? Пока все хорошо, я даже не стараюсь, ты сам все делаешь. Пока молодец. Веди себя так дальше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2236069/#30234201",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-29",
+      "time": "23:55",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Декарбон, вы там со своей шайкой–лейкой постоянно забываете аккаунты менять. У вас там что, х******и, корпоратив?\nА про экономику расскажи, мне интересно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2237903/#30234265",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-20",
+      "time": "20:42",
+      "account": "ohlol",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], тебе показать видео с зигующими х*****и, драпающими из Авдеевки?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423085/#31895225",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-20",
+      "time": "20:48",
+      "account": "ohlol",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], ну, как же, это же твои любимые х***ы, которые ни разу не фашисты, по твоему. Неужели не хочется посмотреть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423085/#31895233",
+      "archive": ""
+    }
+  ]
+}

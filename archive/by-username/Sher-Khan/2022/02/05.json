@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-05",
+      "time": "17:08",
+      "account": "Sher-Khan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как?\n\nНе в каждом комментарии напоминать, что ты дюжину лет как топишь свою страну, обрусевший х***л, в крови и говне?\n\nНу, напоминаю — по тебе уже кипят чаны со смолой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2251896/#30426870",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-05",
+      "time": "20:50",
+      "account": "Sher-Khan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], напомню, придурок, «м*****ь» — «слуга московского царя».\n\nДля слуг московского царя у нас есть решение. К сожалению, 86% русских поддерживают царя. Их решение. Они знают, надеюсь, про риск, насколько опасно доверять собственную судьбу в одни царские руки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2251966/#30427906",
+      "archive": ""
+    }
+  ]
+}

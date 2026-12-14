@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-09",
+      "time": "11:33",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нет, еблан. У тебя не должно быть претензий к х****м. Это довольно просто понять. Казалось бы.\nВынь вялое ронгино из пасти.\nА впрочем, нет. Не вынимай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2489874/#32346673",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-09",
+      "time": "19:52",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "\"Мы защищали нашего раввина, он бойко нам патроны продавал\"\nОчень жалею, что ж*д. Хочу быть русским.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2490939/#32347345",
+      "archive": ""
+    }
+  ]
+}

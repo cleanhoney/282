@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-20",
+      "time": "13:54",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Гоям на заметку\nАмериканским детям промывают мозги, внушая мысль, что е***и во всем лучше их. При этом детей обирают,  выманивая мелочь из карманов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2545023/",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-20",
+      "time": "14:58",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], именно через тн \"православие\" распространяется ж*******е обморачивание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2545023/#32613770",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-20",
+      "time": "20:42",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2545091/",
+      "archive": ""
+    }
+  ]
+}

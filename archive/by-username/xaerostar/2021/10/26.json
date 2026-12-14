@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-26",
+      "time": "00:39",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Sher–Khan, у тебя дырка в голове, а я идиот?? Вот всё у вас, х****в, шиворот–навыворот!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2211922/#29924086",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-26",
+      "time": "00:40",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не с подтсанцовкой, а со скачками! Весь х*******й мир уже скачет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2211922/#29924090",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-26",
+      "time": "21:29",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы они такие, они могут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212599/#29928108",
+      "archive": ""
+    }
+  ]
+}

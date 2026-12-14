@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-01",
+      "time": "20:12",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Ну тык. Десятками лет им промывали мозги, что они свободолюбивые, та працювиты, та дитятки их сообразительнее среднего м**********о, та айти держава, та увись звит с ними. А ч–то не ловится крокодил. Естественно, це усе кляти м*****и. А так как воны не люди, то их можно крошить в капусту пачками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250449/#30402265",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-01",
+      "time": "20:22",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да, все х***ы да пшеки были.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250411/#30402316",
+      "archive": ""
+    }
+  ]
+}

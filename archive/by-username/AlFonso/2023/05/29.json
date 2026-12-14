@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-29",
+      "time": "17:44",
+      "account": "AlFonso",
+      "community": "tc",
+      "kind": "comment",
+      "quote": "[user], сдается мне, что ты х***л из ЦИПСО.\nЕсли ты считаешь позволительным давать мне советы что делать, то я имею право указать тебе куда идти.\nПравда всегда одна, хоть сейчас, хоть через 50 лет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2367802/#31504425",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-29",
+      "time": "19:43",
+      "account": "AlFonso",
+      "community": "tc",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/48/e2/1685376736-48e204cfb732eca0cc6c32d0cbfee4e9.png][user], это твоя \"правда\"?\nДа ты хуже х***а из ЦИПСО, ты враг народа.\nhttps://youtu.be/itb5kdncfrM",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2367802/#31504529",
+      "archive": ""
+    }
+  ]
+}

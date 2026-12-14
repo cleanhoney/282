@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-03",
+      "time": "17:41",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это только КА–52! Всякую мелочь, типа Ми–8 и Ми–24, х***ы валят по 10–20 штук в день.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2396099/#31696480",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-03",
+      "time": "17:42",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], По моим ТГК эта картинка, например, не бродила. Наверное, потому что я не подписан на х********е помойки?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2396099/#31696482",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-03",
+      "time": "21:42",
+      "account": "Negative_Space",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "У х****в было 8 лет, чтобы вернуть Крым. Развивай экономику, культуру, социалку, делай всё, чтобы крымчане хотели вернуться. Но х***ы начали так, как принято на их хуторах — с перекрытия канала и подрыва опор ЛЭП.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2395978/#31696738",
+      "archive": ""
+    }
+  ]
+}

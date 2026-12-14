@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-27",
+      "time": "10:17",
+      "account": "doublefree",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Сидят х***ы в немецком танке\nи ждут что русские сбегут\nа в это время уж ракеты\nвот вот по танку и вьебут\n\nх***ы сменили их на абрамс\nКак будто в домике сидят\nВ эфире слышат вдруг к хуямбрамс\nКого там орки матерят?:)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2406361/#31772754",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-27",
+      "time": "23:27",
+      "account": "doublefree",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "Х***а поймали в магазине\nхотел он спиздить макарон\nНо крикнув слава Украине\nХ***л сказал что он шпиен:)))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2406410/#31774039",
+      "archive": ""
+    }
+  ]
+}

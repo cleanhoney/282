@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-27",
+      "time": "12:00",
+      "account": "GreatRash",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а вот тут приложена фотография с подписью \"электродвигатель беспилотника\". Х***ы врут или что?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2319917/#31096885",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-27",
+      "time": "12:06",
+      "account": "GreatRash",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], короче я понял откуда ноги растут. Х***ы путают Герань–2 и Куб, который чем–то похож на неё. У Куба как раз электрический двигатель:\n\n[image: https://cdn.jpg.wtf/futurico/f3/0f/1666861567-f30f3c6be360cf4101e15e8971d16d0e.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2319917/#31096893",
+      "archive": ""
+    }
+  ]
+}

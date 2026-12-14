@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-26",
+      "time": "14:09",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Вот точно так же 1930–х х******я власть и уморила людей с голоду. А виноват был Сталин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2200830/#29796037",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-26",
+      "time": "17:39",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Физика — м*******а лженаука же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2200776/#29796580",
+      "archive": ""
+    }
+  ]
+}

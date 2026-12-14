@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-17",
+      "time": "07:27",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Что это за ридна ненька такая, батькивщина, которую захищать гонят штыками?\nПоможить! — вопит будущее удобрение, — поможить!\nДа хто ж теперь тебе поможет, хлопец, раньше надо было вопить, раньше.\nНо раньше вы другое вопили, про гиляку что–то там, про хуйло, про лалала, про м******й на ножи.\nВот иди теперь и посади на ножи, да повесь м*****я, что же ты в штаны ж***о серешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2393090/#31672415",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-17",
+      "time": "22:22",
+      "account": "politiksonavt",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Min–Net, там переписывать ещё и переписывать. А переписали потому, что я их заебал, и там одна знакомая моя вмешалась, которая имела отношение к написанию русской википедии, это было начало двухтысячных. Сейчас вся вики утонула в бесфактчекинговом говне и х************е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2391843/#31673141",
+      "archive": ""
+    }
+  ]
+}

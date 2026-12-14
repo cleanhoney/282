@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-20",
+      "time": "00:06",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это х***л вульгарис. У него очередная перемога в виде ролика на Ютубе. Она помогает ему ненадолго забыть о жопе вокруг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2458405/#32146672",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-20",
+      "time": "15:53",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****в не спасёт ничего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2458401/#32147547",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-20",
+      "time": "23:56",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], х***ы этим летом пышались новой вергельтунгваффе, реактивным дроном из говна и палок, который изменит ход войны и спасёт Салорейх.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2458565/#32147950",
+      "archive": ""
+    }
+  ]
+}

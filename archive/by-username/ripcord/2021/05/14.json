@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-14",
+      "time": "12:30",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***л мiж клятiх м******в\nс украинской символикой на все пузо гуляет по Москве. Вот такая украинофобия в Мордоре. Интересно, а что бы стало с м******м, надень он на киевской улице футболку с триколором и двуглавым орлом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2151081/",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-14",
+      "time": "13:39",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Причем тут ваша гражданская война на Донбассе к России? Это вы убиваете своих соотечественников, они стреляют в ответ. А если это, как вам транслирует украинский зомбоящик, война между Россией и Украиной, почему москвичам пофиг на х***а с трезубцем в центре столицы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2151081/#29203440",
+      "archive": ""
+    }
+  ]
+}

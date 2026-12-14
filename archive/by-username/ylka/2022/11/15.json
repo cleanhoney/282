@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-15",
+      "time": "06:28",
+      "account": "ylka",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], О детство! О юность!\n\nЯ в 2014 году поймала себя на мысли о том, что хорошо, что мои дед с бабулей не дожили до событий майдана и его последствий. Они всю жизнь были уверены, что советские люди против войн, слишком многому их научила ВОВ. Но нет, нашлись х*******е паршивые овцы, желающие поиграть в войнушку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324016/#31131219",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-15",
+      "time": "09:25",
+      "account": "ylka",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в реальности (не моей, а в объективной) все началось не в ночь с 11 на 12 апреля, как ниже ты пишешь, а на пол года раньше, в центре Киева, где собрались вооруженные кастрюлями ненавистники м******к.\n\nИменно там киевские политики начали войну против собственного народа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324016/#31131346",
+      "archive": ""
+    }
+  ]
+}

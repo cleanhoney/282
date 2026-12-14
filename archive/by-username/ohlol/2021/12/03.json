@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-03",
+      "time": "01:34",
+      "account": "ohlol",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кстати, насчет локаций. Я понимаю, как Украина могла проебать производство. С трудом, но можно понять, как она проебала сельское хозяйство. Но как можно было проебать транзит?! Географическое положение, по сути. Это нужно быть х*****и))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2227231/#30107485",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-03",
+      "time": "14:22",
+      "account": "ohlol",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вообще–то х***ы сами недавно признались, что газ пиздили",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2227231/#30109670",
+      "archive": ""
+    }
+  ]
+}

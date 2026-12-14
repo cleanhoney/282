@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-23",
+      "time": "08:39",
+      "account": "ACYceRsE",
+      "community": "vata",
+      "kind": "comment",
+      "quote": "[user], а вообще, конечно, детский максимализм и ограниченность в тебе сочетаются невероятным образом. «Очернять Украину» 😁 похоже для тебя любая картинка делится на черное и белое, а вместе с тем, политика — это 50 миллионов оттенков серого. Это как давать оружие и финансы х****м и одновременно требовать от 404 извинений за Волынскую резню.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2366666/#31494374",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-23",
+      "time": "18:34",
+      "account": "ACYceRsE",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Зато теперь можно сказать, что это Путин виноват, вот если б не он, то х***ы Швейцарию построили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2367121/#31495633",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-21",
+      "time": "11:45",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Поклонение х****в\nКричать труповозке \"хэрои не вмырають\" — особый кастрюльный пиздец.\nЭтот зомби заповедник не вылечить и не исправить.\nДа и смысла нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2352485/",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-21",
+      "time": "12:04",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], не, это т.н. лесные х***ы. Как африканские пигмеи, але тильки х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2352485/#31380162",
+      "archive": ""
+    }
+  ]
+}

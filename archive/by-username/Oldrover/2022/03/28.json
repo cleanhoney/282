@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-28",
+      "time": "00:55",
+      "account": "Oldrover",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], Изюм взят. Всё. Всё–о! Ты хоть усрись, но у х****в нет горючки, нет боеприпасов, нет помощи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272286/#30666712",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-28",
+      "time": "11:34",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], это х*******й, под Краматорском, дурачок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272333/#30667561",
+      "archive": ""
+    }
+  ]
+}

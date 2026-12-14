@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-12-12",
+      "time": "10:46",
+      "account": "Nic",
+      "community": "ukropetit",
+      "kind": "post",
+      "quote": "И снова здравствуйте!\nКуда х***а не целуй, всюду жопа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2608870/",
+      "archive": "https://web.archive.org/web/20261213234847/https://ukropetit.d3.ru/i-snova-zdravstvuite-2608870/"
+    }
+  ]
+}

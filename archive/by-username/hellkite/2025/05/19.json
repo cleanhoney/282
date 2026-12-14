@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-19",
+      "time": "05:10",
+      "account": "hellkite",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], марципан, ну что ты как этот самый. Проще назвать тех, кто этого не знает. Намёк со шмайсером был прозрачнее некуда.\n\nНо зачем эта немотивированная агрессия, Мойша, не наводи поклёп, у меня даже есть друзья е***и\n\nС русским у тебя печально. Вечная беда рептилоидов. Ну так, что, угадал правильный вариант?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2503400/#32420229",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-19",
+      "time": "05:28",
+      "account": "hellkite",
+      "community": "churchkhela",
+      "kind": "comment",
+      "quote": "Насколько вижу по карте, всего лишь подворовывают ленинградский пласт. То есть, как обычно, живут на всём м*********м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2504541/#32420234",
+      "archive": ""
+    }
+  ]
+}

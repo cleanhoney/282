@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-19",
+      "time": "00:11",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Мужик сказал\nМужик сделал\n\nХ***ы! Шо с памятью?\nПакуйте боксера на передовую",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2444161/",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-19",
+      "time": "00:16",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Мужик сказал\nМужик сделал\n\nХ***ы! Шо с памятью?\nГордоны на передовой нужны как никогда",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2444163/",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-19",
+      "time": "00:27",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], пока есть х***ы, камеди клуб отдыхает",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2444160/#32051547",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-19",
+      "time": "01:06",
+      "account": "Tolik_5_let",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Х****м субсидии отменили?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2444152/#32051569",
+      "archive": ""
+    }
+  ]
+}

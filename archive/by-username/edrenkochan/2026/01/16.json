@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-16",
+      "time": "14:55",
+      "account": "edrenkochan",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "А чем поляки лучше палестинцев?! Перед е*******и все равны :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549342/#32635684",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-16",
+      "time": "18:02",
+      "account": "edrenkochan",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Х***л какой пошел нажористый!\nизвинити я не могу остановиться",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549333/#32636017",
+      "archive": ""
+    }
+  ]
+}

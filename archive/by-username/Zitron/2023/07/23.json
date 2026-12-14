@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-23",
+      "time": "13:06",
+      "account": "Zitron",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "> Меер Блинкин\n\nНу, значит точно до последнего х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2381628/#31595543",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-23",
+      "time": "22:28",
+      "account": "Zitron",
+      "community": "razbor",
+      "kind": "comment",
+      "quote": "[user],\nПросто американцы заебали ездить. Очевидно же. Посмотри список за последние пару месяцев.\n\nПеред СВО, кто ещё помнит, тоже была такая нездоровая дипломатическая активность, звонки Макрона, визиты Шольца, х***ы даже успели проболтаться, мол перегружаем российские коммуникационные каналы. Типа там семь человек в МИДе, и всех нагрузили по самую осень (а февраль на дворе).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2381689/#31596313",
+      "archive": ""
+    }
+  ]
+}

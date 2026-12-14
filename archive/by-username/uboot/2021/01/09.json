@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-09",
+      "time": "01:50",
+      "account": "uboot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], как там в сугробе? х***ы не снятся?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096061/#28571970",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-09",
+      "time": "22:30",
+      "account": "uboot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], единственный мертвый х***л на даче — це тї",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096061/#28576760",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-09",
+      "time": "23:27",
+      "account": "uboot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], отвечаешь на пиздабола что я х***л?\n(не то, что бы мне нужны были пруфы, что ты пиздабол, но надо поставить формальную точку)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096061/#28577080",
+      "archive": ""
+    }
+  ]
+}

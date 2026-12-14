@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-18",
+      "time": "13:55",
+      "account": "Pavol",
+      "community": "moscow",
+      "kind": "comment",
+      "quote": "[user], В Москве дети суицидничают, потому что отторгают х******у? А ты хорош",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2129477/#28938084",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-18",
+      "time": "15:28",
+      "account": "Pavol",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "Тартаковского называли у нас \"полтора ж**а\" или \"девять налетов\". \"Полтора ж**а\" называли его потому, что ни один е***й не мог вместить в себе столько дерзости и денег, сколько было у Тартаковского. Ростом он был выше самого высокого городового в Одессе, а весу имел больше, чем самая толстая е*****а... (с)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2129541/#28938704",
+      "archive": ""
+    }
+  ]
+}

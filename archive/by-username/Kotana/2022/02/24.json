@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-24",
+      "time": "15:07",
+      "account": "Kotana",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это объездная Харькова. Х***ы там залупились.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2259809/#30529827",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-24",
+      "time": "16:06",
+      "account": "Kotana",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], По видимому они там стояли. А х***ы вылезли из Харькова и пошли на прорыв.\nЕсть видео где идёт бой. в этом месте и гражданские ходят как ни в чём ни бывало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2259809/#30530136",
+      "archive": ""
+    }
+  ]
+}

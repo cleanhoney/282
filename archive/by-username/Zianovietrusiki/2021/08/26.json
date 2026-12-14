@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-26",
+      "time": "08:47",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Любовь к Путину, это только у либерды, ну и у х****в конечно же) Правда извращенная, садомазо любовь. У обычных россиян к Путину отношение примерно такое же, как к погоде.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2189531/#29665073",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-26",
+      "time": "10:10",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], В этом ваша, х****в, проблема, вся ваша перемога — на картинках. А в реальности — ушедший Крым, котлы в Донбассе и хирургические отходы)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2189463/#29665294",
+      "archive": ""
+    }
+  ]
+}

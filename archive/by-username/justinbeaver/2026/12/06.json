@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-12-06",
+      "time": "12:31",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], блин, забыл как того юриста погонялого было. Его потом самого того. А этот 282 хороший, с ним весело. Два старых поста раскопал, я и забыл уже, там я х****в траливалю, еще до их исхода было.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2607611/#32956353",
+      "archive": "https://web.archive.org/web/20261214013112/https://serious.d3.ru/na-d3-trevozhno-2607611/#32956353"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "14:45",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Личинка х***а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2607616/",
+      "archive": "https://web.archive.org/web/20261214012438/https://serious.d3.ru/lichinka-khokhla-2607616/"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "16:38",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], не, ну это же очевидно... Хорошо, ты лично как считаешь, х***л он или нет? И если не х***л, то кто он?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2607616/#32956682",
+      "archive": "https://web.archive.org/web/20261214012438/https://serious.d3.ru/lichinka-khokhla-2607616/#32956682"
+    }
+  ]
+}

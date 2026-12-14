@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-23",
+      "time": "09:08",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464171/#32183572",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-23",
+      "time": "11:54",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***а спросить забыли",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464204/",
+      "archive": ""
+    }
+  ]
+}

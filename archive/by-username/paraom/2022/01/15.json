@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-15",
+      "time": "10:39",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], на росию, но Канада.\n\nЭто все, что нам следует знать о том, как суровый перданка унижает м******й в интернетах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243679/#30308156",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-15",
+      "time": "10:44",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х****и, а вы в курсе, як кляты м*****и мосты фарбуют?\n[image: https://cdn.jpg.wtf/futurico/fb/57/1642232685-fb5763c5eedc45eb2833869b2a0dca70.jpeg]\n[image: https://cdn.jpg.wtf/futurico/c2/64/1642232752-c264049dd15e869c5c929bcd43b18868.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243354/#30308176",
+      "archive": ""
+    }
+  ]
+}

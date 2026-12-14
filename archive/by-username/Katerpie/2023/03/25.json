@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-25",
+      "time": "22:28",
+      "account": "Katerpie",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Каждый раз, когда в России кто–то напишет «сощества от МО», в Киеве с довольной лыбой удовлетворённо потирает руки х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2353627/#31390025",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-25",
+      "time": "22:34",
+      "account": "Katerpie",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Продолжаешь радовать х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2353627/#31390040",
+      "archive": ""
+    }
+  ]
+}

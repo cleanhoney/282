@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-19",
+      "time": "17:29",
+      "account": "hott_griff",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user], нет. Х***ы должны сделать всё через жопу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2129539/#28944496",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-19",
+      "time": "17:31",
+      "account": "hott_griff",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], вот тут ты прав. Вас, х******х, спрашивать незачем. Вы все сглотнёте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2129561/#28944510",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-19",
+      "time": "18:40",
+      "account": "hott_griff",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], а ты считаешь, что ты не х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2129561/#28944845",
+      "archive": ""
+    }
+  ]
+}

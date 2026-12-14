@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-30",
+      "time": "18:28",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кстати — украинский пидар–е***й ненавидящий украину, это тоже из этой же темы..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108125/#28708297",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-30",
+      "time": "22:58",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], этo ты здесь украинский е***й ненавидящий украину(сам сознался), и пидар согласно изложенной теории.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108125/#28709848",
+      "archive": ""
+    }
+  ]
+}

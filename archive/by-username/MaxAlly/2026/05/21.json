@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-21",
+      "time": "04:42",
+      "account": "MaxAlly",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "Стоит только чему–то прикоснуться к х****м, как оно начинает скатываться в сраное говно. Вот Reuters скатился на дно укропомойки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2571291/#32762559",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-21",
+      "time": "06:53",
+      "account": "MaxAlly",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], как и иудаизм, с его неприкрытым е*******м нацизмом, а тем более сионизм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2571215/#32762594",
+      "archive": ""
+    }
+  ]
+}

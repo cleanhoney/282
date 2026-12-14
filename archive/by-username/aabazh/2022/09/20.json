@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-20",
+      "time": "12:15",
+      "account": "aabazh",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы превзошли всех\nНу так они и считают, что они лучше всех",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311555/#31019438",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-20",
+      "time": "12:30",
+      "account": "aabazh",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Та это легко. Сугс по десять повторов три раза в день, перед едой и после и через месяц вся р***я зарозмовляе на мове.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311555/#31019477",
+      "archive": ""
+    }
+  ]
+}

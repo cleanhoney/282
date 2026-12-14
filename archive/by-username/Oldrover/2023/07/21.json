@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-21",
+      "time": "00:33",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "post",
+      "quote": "Эльфы и орочьи технологии\nРеклама питерской фирме \"Техинком\"от х****в.\nТе устроили показательный отстрел затрофеенной пластины бронежилета, но что–то пошло не так.\nДрузья, я честно хз что там по характеристикам, технологиям и вот этому всему вот. Просто послушайте. Пусть вас не смущает соловьиное наречие, главное там — интонации, эмоции. Этот хуторской басок пренебрежения, сменяющийся нервным тенорком удивления, и плавно поднимающийся к крещендо охуевания, с классическим переходом на русский язык в стрессовых ситуациях. Это прекрасно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2381175/",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-21",
+      "time": "12:03",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], ну, например, он лучше поджигает пердаки х****м в интернете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2381096/#31592752",
+      "archive": ""
+    }
+  ]
+}

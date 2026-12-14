@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-22",
+      "time": "12:13",
+      "account": "shadowgraf",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну так самая бедная страна европы и то живет лучше чем великая прекрасная россия. Хуже только х*******н и нигерия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2286411/#30793930",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-22",
+      "time": "12:15",
+      "account": "shadowgraf",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и что? Выводы то какие? Вон у х****в есть газопровод в европу, и что, это им помогло хорошо жить? Нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2286411/#30793934",
+      "archive": ""
+    }
+  ]
+}

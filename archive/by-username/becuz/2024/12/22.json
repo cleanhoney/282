@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-22",
+      "time": "00:01",
+      "account": "becuz",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "С х*****и думали быстро пройдёт, поэтому не делали. А это готовят уже для войны с НАТО.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2475526/#32256486",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-22",
+      "time": "23:58",
+      "account": "becuz",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х******а головного мозга",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2475720/",
+      "archive": ""
+    }
+  ]
+}

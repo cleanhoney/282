@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-23",
+      "time": "11:00",
+      "account": "lyekka",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "G–Host, ИГИЛ не устраивал теракты когда с ними активно воевали в Сирии. Сейчас то с чего они проснулись, когда о них все забыли? Эту повесточку разносят только х*******ы. Чтд.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429116/#31938846",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-23",
+      "time": "11:12",
+      "account": "lyekka",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты тоже х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429116/#31938862",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-23",
+      "time": "11:38",
+      "account": "lyekka",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы после начала СВО начали назвать русских — нациками. Но мы знаем кто настоящие нацики.\nТы меня стал называть чубатым. Но мы уже всё про тебя знаем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429116/#31938935",
+      "archive": ""
+    }
+  ]
+}

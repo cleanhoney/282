@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-21",
+      "time": "00:10",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], да может просто поделился без злого умысла, а видео разлетелось и попало к х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2279266/#30735229",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-21",
+      "time": "21:55",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], как в 2022 х***ы в Мариуполе, да? С духовностью, лобная кость 5см, мозгов нет, глаза в кучу — Слава Украини!!111 Героин Слава!!111\n\n[image: https://cdn.jpg.wtf/futurico/84/d2/1650441031-84d22866eb11a4e3482486fa22b4138b.jpeg]\n[image: https://cdn.jpg.wtf/futurico/74/3b/1650441040-743b5c5e0a87a16a72238fe089c6472f.jpeg]\n\nклоуны убогие",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2279395/#30737076",
+      "archive": ""
+    }
+  ]
+}

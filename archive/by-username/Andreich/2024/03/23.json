@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-23",
+      "time": "13:37",
+      "account": "Andreich",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], А какой смысл тогда, если не задумывались показать х*******й след?\nПросто народ побаламутить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429145/#31939235",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-23",
+      "time": "13:40",
+      "account": "Andreich",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Это как раз объяснимо. Украина подпишется под любым событием, приносящим вред России и даст денег и прикроет любого, кто России насолил. А уж, убийцам м******й укронацисты просто красный ковер постелят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429145/#31939243",
+      "archive": ""
+    }
+  ]
+}

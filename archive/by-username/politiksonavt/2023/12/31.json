@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-31",
+      "time": "21:11",
+      "account": "politiksonavt",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user], Арестович зрадник, как есть. Клован. А для х****в, окромя грошей, иньших ценностей не существовало никогда. Проститутки и кидалы, предатели и выжиги, вот они, цвет нации, блядь.\nПоэтому хуй им во всё ебало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2412532/#31826277",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-31",
+      "time": "22:30",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], уже поздно. Господь однажды надсмеялся над животными, создал черепаху и ленивца. Потом дважды уже поглумился — из черепахи и ленивца создал х***а. Теперь из мусорного бака выползет собака, покорная, лысая, хвостом виляющая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413465/#31826391",
+      "archive": ""
+    }
+  ]
+}

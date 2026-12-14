@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-04",
+      "time": "02:15",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тебгн убгн, по–тюрски — это значит пока все неплохо, но ты до зели не тянешь, старайся х*****к, старайся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2227231/#30112629",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-04",
+      "time": "02:21",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ясно скриптик у х*********а? Блять какие же вы смешные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2227231/#30112645",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-04",
+      "time": "03:16",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну ты на капитализацию–то глянь, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2227876/#30112745",
+      "archive": ""
+    }
+  ]
+}

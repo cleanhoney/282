@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-12-07",
+      "time": "13:11",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Это просто пестня! Коломойский траливалит и жжот\nСсыль не могу приложить, поэтому ищите в Ютубе по заголовку\n\"КОЛОМОЙСЬКИЙ: “В МОСКВЕ ПУСТЬ ОНИ ГОЛОВОЙ ОБ СТЕНКУ БЬЮТСЯ, ТАНКИ ВВЕЛИ!”\n\nНе обращайте внимания на заголовок, там он совсем немного о ГКЧП и \"золоте партии\", дальше х****в уе сосит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2607820/",
+      "archive": "https://web.archive.org/web/20261214011807/https://serious.d3.ru/eto-prosto-pestnia-kolomoiskii-tralivalit-i-zhzhot-2607820/"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "15:56",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], так то х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2607820/#32957637",
+      "archive": "https://web.archive.org/web/20261214011807/https://serious.d3.ru/eto-prosto-pestnia-kolomoiskii-tralivalit-i-zhzhot-2607820/#32957637"
+    }
+  ]
+}

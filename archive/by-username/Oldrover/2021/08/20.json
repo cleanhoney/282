@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-20",
+      "time": "16:44",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Ни дня без рекорда\nНевероятно, но они опять сделали это!\n\nХ***ы, вот честно: вам самим–то не смешно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187514/",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-20",
+      "time": "19:17",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], … что является лишним доказательством того, что всё, в чём х***ы, да и Запад в целом обвиняют Россию есть их собственные грехи. Слышишь, [user]?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187514/#29644509",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-20",
+      "time": "19:26",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], всё ближе день незалежности, но не радует он х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187514/#29644544",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-20",
+      "time": "23:18",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы созданы нам не только на потеху, но и в назидание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187699/#29645523",
+      "archive": ""
+    }
+  ]
+}

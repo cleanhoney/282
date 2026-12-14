@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-07-22",
+      "time": "13:22",
+      "account": "NikVic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я не понимаю твоей х*******ы, попробуй по–русски.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2582055/#32826093",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-22",
+      "time": "13:22",
+      "account": "NikVic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], он же фашист, х***л, и детей ненавидит. Вот выше прямым текстом пишет — пусть ноги ломают!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2582055/#32826094",
+      "archive": ""
+    }
+  ]
+}

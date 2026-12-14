@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-05",
+      "time": "06:39",
+      "account": "soltu",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты слепой дурак, я когда–то тоже таким был пока не увидел истинное лицо х***а Шария.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2595492/#32901274",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-05",
+      "time": "06:47",
+      "account": "soltu",
+      "community": "ura",
+      "kind": "comment",
+      "quote": "[user], он не говорил про исчезновение украинцев, он говорил про х****в. Ну если это для тебя одно и тоже, то ладно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2595471/#32901282",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-01",
+      "time": "10:54",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], [user], х******и, ваша страна распадается, почему не на передовой? Почему от могилизации бегаете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2313917/#31045013",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-01",
+      "time": "11:38",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], у тебя зацикленность на фекальной теме, ты в курсе?\n\nесли пишут нам про жопы\nпро говно хуи и рот\nперед нами без сомнения\nукраинский патриот.\n\nвот ей–богу, СВО надо было начинать хотя бы для того, чтобы вымыть х****м рот с мылом. Задолбали: без мата разговаривать вообще разучились, в каждом предложении — то какашки, то пиписьки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2313917/#31045072",
+      "archive": ""
+    }
+  ]
+}

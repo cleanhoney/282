@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-22",
+      "time": "18:00",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Хороший прием! Киев нужно переименовать в Москву, а Зеленского в Путена — нехай м*****ы бимбят Хуйло! А, тогда Зеленского можно не переименовывать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2366865/#31493488",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-22",
+      "time": "19:06",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], красивый, такое европейское певучее звучание — ракета, не то, что грубые м*********е хрипы — ракета!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2366825/#31493556",
+      "archive": ""
+    }
+  ]
+}

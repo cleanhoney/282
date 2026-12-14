@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-18",
+      "time": "13:50",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "M–1–11,\n\nу меня есть\n interface точно англицкое, но если записать его произношение русскими буквам, оно русским,конечно, не станет. но х***ы могли б придумать свое,чего нашу транскрипцию копировать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256737/#30494398",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-18",
+      "time": "22:45",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну соврамши вас в очередной раз. какой свидомый х***л на д3 и не пиздабол?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256227/#30497301",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-02",
+      "time": "13:32",
+      "account": "_rar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], адекватные х***ы? Оксюморон...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2466186/#32195047",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-02",
+      "time": "14:18",
+      "account": "_rar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ватники не кричали \"х*****у на гиляку\", а потом \"а нас–то за що?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2466186/#32195116",
+      "archive": ""
+    }
+  ]
+}

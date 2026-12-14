@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-13",
+      "time": "23:18",
+      "account": "McArrow",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Кого спросить? Мариуполь жарили х***ы, это понятно всем, кроме чубатых долбоебов и навальнистских лемингов.\nЧо там про слово? Чьего офицера?\nЖри эти помои из пальмы, чубатый долбоеб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2196150/#29742762",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-13",
+      "time": "23:28",
+      "account": "McArrow",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Пыщ пыщ. Как ни одного х***ы не поймали за 7 лет, может они на полигоне специально медленно ездят?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2196123/#29742798",
+      "archive": ""
+    }
+  ]
+}

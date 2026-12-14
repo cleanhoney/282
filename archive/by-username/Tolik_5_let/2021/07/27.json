@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-27",
+      "time": "10:10",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты не е***й, ты тупой мудак. Ещё и трусливый",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2178926/#29539313",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-27",
+      "time": "18:18",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у этого шнурка не возникнет сомнений, что он неправ. Его родители и общество воспитывали с м*******и бороться.\nНе выбраться им из Карпатских лесов никогда. Так и будут жить в вечной борьбе, хуй знает с кем.\nИ жалко пиздюка, с одной стороны, и уже ничего не поделаешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2179109/#29541474",
+      "archive": ""
+    }
+  ]
+}

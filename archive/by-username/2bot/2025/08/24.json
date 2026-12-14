@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-08-24",
+      "time": "02:43",
+      "account": "2bot",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], тупее, х***ы то бабки имеют со всех",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2523654/#32504502",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-24",
+      "time": "12:51",
+      "account": "2bot",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], последний раз его видели на аляске...\n\nа вообще, золотая истина, то что досталось нахаляву — не ценят..\n\nвот х***ы долгов набрали чтоб в ес вступить — и аона как ценят ес..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2523654/#32504711",
+      "archive": ""
+    }
+  ]
+}

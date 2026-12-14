@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-02",
+      "time": "05:46",
+      "account": "Ivan008",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "volk–kuraga, где я назвал е****в ж****и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2213013/#29957019",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-02",
+      "time": "06:37",
+      "account": "Ivan008",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "volk–kuraga, ой, извини, не все. Навальный не фошизд, и два ж**а в три ряда))) но остальные все!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2213013/#29957097",
+      "archive": ""
+    }
+  ]
+}

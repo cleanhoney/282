@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-19",
+      "time": "15:48",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Какая точность х************в! Какая проницательность х******х экспертов и аналитиков!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311372/#31017747",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-19",
+      "time": "15:58",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Согласен. С момента основания Кыива х***ы говорили \"В Украини\"! Шах и мат, вата!!1",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311372/#31017773",
+      "archive": ""
+    }
+  ]
+}

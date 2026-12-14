@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-29",
+      "time": "00:46",
+      "account": "Tolik_5_let",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Петя в турцию, нацкорпус хуй на все положил.\nС довольствия сняли?\nИли ради \"м******м насрать\", и с \"этими\" в дружбе с нациками — як рпг?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2237499/#30229532",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-29",
+      "time": "14:46",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а ж************ы тоже за все хорошее, против всего плохого?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2237674/#30231816",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-29",
+      "time": "18:03",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Основано на реальных событиях\nПосле подписания Зеленским закона о постановки на военский учет женщин, Ленинградское шоссе в Москве стало линией Маннергейма для дивчин с Украины.\nНе покладая рук, храбрые девчонки, высасывают деньги из клытых м******й, для сбройных сил Украины",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2237783/",
+      "archive": ""
+    }
+  ]
+}

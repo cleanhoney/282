@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-17",
+      "time": "07:32",
+      "account": "ACYceRsE",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], признавайся, ты х***л? У вас с ними похожие подходы. Они тоже помнят только февраль 22–го, а предисторию вообще не помнят. Или помнят только выгодные для себя моменты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462733/#32177074",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-17",
+      "time": "13:14",
+      "account": "ACYceRsE",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "По сути как и с ситуацией с х*****и, верно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462974/#32177419",
+      "archive": ""
+    }
+  ]
+}

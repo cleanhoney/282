@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-07",
+      "time": "17:21",
+      "account": "SillyMonsta",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "ace–ventura, ой, опять Путин. Без упоминания своего божества уже никак? Сочувствую.\nДай угадаю, это он заставил х****в выбрать себе в национальные герои убийц и предателей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275231/#30700708",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-07",
+      "time": "20:15",
+      "account": "SillyMonsta",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user],\nСгеноцидить кучу народу, а потом удивляться: за что?\nСейчас х****м это бесполезно объяснять, но после СО, со временем, дойдет до многих.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275428/#30701272",
+      "archive": ""
+    }
+  ]
+}

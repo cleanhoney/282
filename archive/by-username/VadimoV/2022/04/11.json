@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-11",
+      "time": "12:01",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не только пообещали, им сказали слить х****м старую С–300, взамен уже ставят пэтриот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2276477/#30710754",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-11",
+      "time": "20:56",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], так дай мне ту газету, я прочитаю, что там Байден заявил. Непотерпит он, ты посмотри на него, и что Байден сделает, шестой флот пришлёт? Ядерной бомбой зафигачит по Москве? Ты совсем идиот? Из–за х****в он весь мир в труху по твоему отправит? Ну вы и дебилы, либерасты. Давай мне ту газету, пиздобол.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2276528/#30712097",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-11",
+      "time": "08:29",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Вот я убей, не представляю, чтобы русский министр от экономики, дипломат и образованнейший человек постил в пейсбук НЕсмИшные троллеговнинки уровня хуторского школоло из Конотопа с намёками — \"х***ы вам пизда\".\n\nУ чубатых уебков в независимости от образования, социального статуса и положения — это в порядке вещей.\n\nДеграданты, блять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2138610/#29051261",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-11",
+      "time": "09:23",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тому що цэ другэ, м*******у!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2138630/#29051351",
+      "archive": ""
+    }
+  ]
+}

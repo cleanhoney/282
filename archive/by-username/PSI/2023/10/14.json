@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-14",
+      "time": "12:41",
+      "account": "PSI",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Очередной е*******й блядовник. Е***и — новые фашики\n\nНе говорю про всех, потому что не знаю по всех. Но то что в медиаполе — это пиздец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398337/#31712312",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-14",
+      "time": "17:18",
+      "account": "PSI",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], начинаю понемногу понимать, почему е****в пиздили все всю историю человечества.\nИ сейчас пока им выхватить",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398337/#31712716",
+      "archive": ""
+    }
+  ]
+}

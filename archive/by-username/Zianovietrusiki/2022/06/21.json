@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-06-21",
+      "time": "05:13",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Все жду, когда уже эти придурки назло м******м станут и говно есть))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2292969/#30850074",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-21",
+      "time": "05:20",
+      "account": "Zianovietrusiki",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Это выходит х****м еще крупно повезло, представляете, что бы было, если бы России было чем воевать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2292950/#30850078",
+      "archive": ""
+    }
+  ]
+}

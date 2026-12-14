@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-16",
+      "time": "00:39",
+      "account": "immutatus",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Чому ни диржавною? А, забыл! У х****в русский мат — державная мова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2492330/#32354565",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-16",
+      "time": "13:45",
+      "account": "immutatus",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Журналисты и все остальные все не определятся как х****в называть — националисты, укронацисты, всушники...\nЯ думаю, их всех надо просто называть бандеровцами. Термин устоявшийся, всем ясно, что речь о нациствующих холопах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2492398/#32355014",
+      "archive": ""
+    }
+  ]
+}

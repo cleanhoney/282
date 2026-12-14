@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-05",
+      "time": "15:20",
+      "account": "Tolik_5_let",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Опять: коммунисты — русские! Все беды от м******й!\nМ*******у на гиляку!\n\nХня какая–то",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2568678/#32747685",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-05",
+      "time": "21:26",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], надежды юношей питают\n3% дрочит всех остальных на деньги Ахметова. Главного украинца и, не побоюсь этого слова: \"арийца\" всея Х******а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2568745/#32747961",
+      "archive": ""
+    }
+  ]
+}

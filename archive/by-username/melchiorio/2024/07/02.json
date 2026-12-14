@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-02",
+      "time": "18:18",
+      "account": "melchiorio",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "напялить на себя матерную футболку — типичный х*****м",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2446110/#32064726",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-02",
+      "time": "20:39",
+      "account": "melchiorio",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "австралийцы думают что в глазах Америки чем–то отличаются от х****в...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2446145/#32064829",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-19",
+      "time": "16:40",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Перемоги, перемоги повсюду!\nВы не замечали, друзья, как в последнее время изменились х***********и?\nНу, то есть, раньше–то рушились мосты и экономика, перекрывались проливы, вода и электричество переставали течь, Сименсы хлопают дверью, Абрамсы маршируют по Красной площади, а Шестой флот бороздит просторы Большого театра.\nА нынче что?\nА вот, на КДПВ, блистательная победа, аж отдельный пост, съешь–ка, вата!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2198150/",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-19",
+      "time": "17:00",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Исторiя — м********а лженаука!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2198165/#29766331",
+      "archive": ""
+    }
+  ]
+}

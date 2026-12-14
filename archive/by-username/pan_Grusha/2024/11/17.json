@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-17",
+      "time": "07:21",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Гомоsevik, х******а, по–русски правильно \"никто\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2468661/#32213002",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-17",
+      "time": "08:52",
+      "account": "pan_Grusha",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], \"своего президента\" — ты сильно палишься, ёбанная х*****а, бгг",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2468517/#32213081",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-17",
+      "time": "22:48",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user] смотри как могу — Крым российский, Путин, Зеленский нелегитимный. Ты так никогда не сможешь — потому что ты сраный сыкливый х***л. Хехе",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2468869/#32214159",
+      "archive": ""
+    }
+  ]
+}

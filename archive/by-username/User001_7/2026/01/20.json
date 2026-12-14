@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-20",
+      "time": "22:38",
+      "account": "User001_7",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], скажите ее твитеру что у м******й теперь макс",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2550142/#32639673",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-20",
+      "time": "22:40",
+      "account": "User001_7",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "ну вон испанцы раз в день моются, вот и х****м надо быть как все",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2550065/#32639679",
+      "archive": ""
+    }
+  ]
+}

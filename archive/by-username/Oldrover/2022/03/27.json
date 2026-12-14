@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-27",
+      "time": "01:25",
+      "account": "Oldrover",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], о, пошла тёпленькая от х******а:\n[image: https://cdn.jpg.wtf/futurico/dc/85/1646164033-dc85969052bf89acf79440d5bf557974.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272025/#30663731",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-27",
+      "time": "08:47",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], ему х***а на передержку выдали, вот он и бесится. Или Израиль х****в не принимает нынче?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272008/#30664189",
+      "archive": ""
+    }
+  ]
+}

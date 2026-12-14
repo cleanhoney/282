@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-09",
+      "time": "06:18",
+      "account": "Zianovietrusiki",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Я раньше всегда не понимал, как же так х***ы резали детей и женщин в Волыни, как зверствовали на оккупированных нацистами территориях? Вроде не индейцы, не дикари. А потом, после 2014 пришло понимание, что украинство просто оскотинивает людей. Не национальность, боже упаси, а именно украинство как идеология. Очень это токсичная и заразная хуйня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2137867/#29042606",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-09",
+      "time": "16:01",
+      "account": "Zianovietrusiki",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Х***ы пиздят у русских все, что не приколочено. И газ и гроши и даже богатырей с князьями)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2138047/#29045001",
+      "archive": ""
+    }
+  ]
+}

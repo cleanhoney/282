@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-10",
+      "time": "13:42",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Не увидел там распотрошенных х********х микроволновок. Видео — фейк.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426740/#31919778",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-10",
+      "time": "23:46",
+      "account": "Negative_Space",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Заебали со \"второй армией\". Какой–то левый сайт составляет рейтинги по ему только понятной методике. Х***ы разнесли эту хуйню так же, как \"Киев за три дня\", но хуторянам простительно. Какого хера в российском сегменте про неё вспоминают — загадка. Заебали!\n\nПростите, был взволнован.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426899/#31920450",
+      "archive": ""
+    }
+  ]
+}

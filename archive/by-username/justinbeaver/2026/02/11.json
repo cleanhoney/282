@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-11",
+      "time": "09:45",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], то, блять. Сам убивай в себе ж**а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553592/#32661133",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-11",
+      "time": "12:41",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], чета не видал я красивых х******к, все они какие–то тумбообразные с примесью турецкой крови. А те, что красивые — этнические русские.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553624/#32661331",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-11",
+      "time": "18:31",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Это х***ы, дети, они так играют",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553760/",
+      "archive": ""
+    }
+  ]
+}

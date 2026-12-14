@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-19",
+      "time": "10:21",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Е*******я мама говорит своему сыну:\n — Изя, вот ты подрастёшь и женишься на украинке Гале.\n — Мама, зачем мне та Галя?\n — Ну как же, Изя. У неё родители в селе, свиньи, сало. Станешь такой упитаный, красивый, щёчки кругленькие, розовенькие. А потом разведёшься и женишься на е*****е Саре.\n — Мама, зачем мне Сара, она же страшная как атомная война?!\n — Как зачем. У Сары хорошие родители, связи. Будешь такой красивый, со связями. А потом на старости разведёшься и женишься на цыганке Азе.\n — Мама, ну а цыгане то зачем?\n — Изя, КАК они хоронят! КАК они хоронят!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338210/#31255614",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-19",
+      "time": "10:25",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Та усе норм. Неважно, как назвать вертолёт. Абы не як у м******в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338227/#31255623",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-19",
+      "time": "16:30",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну, такая версия анекдота нашлась, я не стал исправлять. На моей памяти первая была х******а, потому что х******и ебливые и хозяйственные, потом е*****а, а последней была молдаванка. Но цыганка тоже норм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338210/#31256350",
+      "archive": ""
+    }
+  ]
+}

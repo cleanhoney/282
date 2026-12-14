@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-08",
+      "time": "22:31",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы хотели из танка сделать брандер? Что в нем такое было вообще?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2378375/#31571952",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-08",
+      "time": "23:55",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы:\n — Наконец–то! Пожрем на халяву кебаб, на солнышке позагораем!\nЭрдоган:\n — Хлопцы, извините, что отвлекаю...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2378433/#31572115",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-16",
+      "time": "15:02",
+      "account": "xaerostar",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Да, очередной яркий пример х***а, построившего карьеру благодаря российскому ТВ и россиянам, а теперь срущих им на голову. Как деньги зарабатывать, так на русском разговаривает.\nИ да, хотелось бы его спросить, а сам–то он читал Пушкина или Толстого? А Шевченко? Если бы хоть книжечку прочитал, то этого видео не появилось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2285077/#30782123",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-16",
+      "time": "17:17",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А как же смерть р***е, м******й на ножи? Передумали что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2285093/#30782460",
+      "archive": ""
+    }
+  ]
+}

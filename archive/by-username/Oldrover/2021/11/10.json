@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-10",
+      "time": "08:46",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], ну дела, х*****к! Получается, ты напиздел?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216164/#29992653",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-10",
+      "time": "09:44",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], а тебе какая в том печаль, х*****к?\nТы же с нами воюешь, уж не хочешь ли ты выведать Военную Тайну?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216164/#29992851",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-10",
+      "time": "12:03",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], так и задумано, х*****к. Ты должен пребывать в святой уверенности, что у нас такая–же разруха и пиздец как и у вас, такие же девяностые. Тем сильнее тебя разорвёт от столкновения с реальностью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216164/#29993471",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-10",
+      "time": "23:52",
+      "account": "Oldrover",
+      "community": "oil",
+      "kind": "comment",
+      "quote": "[user], ах ты сраный пиздунишка!\nКогда х***л врёт? Когда он расслабляет сфинктер ротового отверстия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2218513/#29997042",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-14",
+      "time": "11:37",
+      "account": "hellkite",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], а–ха–ха, как только кто–то из х***********в переобувается, так космосрату становится противно, аж кушать не может.\n\nА мне уж было показалось у поциента начались проблески сознания",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2468081/#32209211",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-14",
+      "time": "15:20",
+      "account": "hellkite",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], только в Библии описка, там не галаадитяне, а галичане, не ефремляне, а ухилянты, не Иордан, а Ирпень. И не шибболет, а паляница. Просто торадиция устная, и выговорить никто не мог, а азбуку х***ы ещё не изобрели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2467971/#32209640",
+      "archive": ""
+    }
+  ]
+}

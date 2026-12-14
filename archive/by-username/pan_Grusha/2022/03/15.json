@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-15",
+      "time": "11:03",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в смысле? у вас группировка 200 тыс, вас ебёт армия в 10 тыс. Вы поделать ничего не можете, только мычите — э бе нас воздух утюжит. За два дня невозможно похоронить 200 тыс, сам понимаешь. Забавная ты х******а, педагамкус",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268105/#30621917",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-15",
+      "time": "11:19",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты забавная х******а будет тебя не хватать. Не теряй время, надевай сарафанчик и беги на польскую границу, авось пропустят хе хе",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268105/#30621966",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-15",
+      "time": "11:48",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****ш, дупу заклей — капает хехе",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268105/#30622072",
+      "archive": ""
+    }
+  ]
+}

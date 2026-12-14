@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-22",
+      "time": "11:12",
+      "account": "valerykx",
+      "community": "artantiquesdesign",
+      "kind": "comment",
+      "quote": "Я имел ввиду вашу редакцию к ж*********й цитате.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258503/#30517239",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-22",
+      "time": "12:17",
+      "account": "valerykx",
+      "community": "artantiquesdesign",
+      "kind": "comment",
+      "quote": "[user],...\"А так же погромы и отстрел е****в местным населением, в том числе и русским\". [user] – их очевидный наследник, такой, \"диетический\" пока. До случая. \"Он \"судит по ручным путинским е****м о всем е*******м народе\", у меня сложилась впечатление, что он судит е****в не по \"ручным путинским\", а что он прямо убежденный и последовательный антисемит. Такой нередкий тип просвещенного патриота–ж******а. Это мое основание назвать вашу редакцию отвратительной. И, извините, наверно неправильно употребил слово коллаборационизм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258503/#30517590",
+      "archive": ""
+    }
+  ]
+}

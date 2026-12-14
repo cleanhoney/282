@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-24",
+      "time": "09:36",
+      "account": "hott_griff",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], выпердышь х******й. Это в твоей любимой пиндоссии людей загоняли по национальному признаку в концлагеря. В Китае уйгуры живут своим укладом лучше, чем индейцы в резервацияхъ",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2105326/#28666933",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-24",
+      "time": "09:55",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***л обосновать? Смеётесь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2105262/#28666983",
+      "archive": ""
+    }
+  ]
+}

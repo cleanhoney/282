@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-22",
+      "time": "12:26",
+      "account": "3ABHO3",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\n>> Но если я тут что–то и напишу адресованное х****м, которые их обстреливают, то они этого не увидят.\nНе боись, напиши, кто надо то увидит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2332111/#31203711",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-22",
+      "time": "14:30",
+      "account": "3ABHO3",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Большинство укров понимают, что их использует США в борьбе с Россией, но всем похуй, потому что жизненное кредо майдаунов — что угодно, лишь бы поднасрать м******м. Это болезнь, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2332278/#31203990",
+      "archive": ""
+    }
+  ]
+}

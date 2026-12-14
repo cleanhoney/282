@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-10",
+      "time": "21:27",
+      "account": "politiksonavt",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "А где карта, какие именно регионы остались без электричество? Какие объекты поражены? Есть ли видео с мест?\nКакие–то официальные заявления, пруфы, вот это всё?\n\nА то судить по внезапно ослабевшему напору х***************в в сети как–то неуютно, нездоровая тишина словно наступила, как свет вырубили по всему Киеву и Львову. Вдруг они просто так троллят, чтобы все подумали, будто лишили их доступа в интернет, а потом как выскочат?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316233/#31064847",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-10",
+      "time": "22:57",
+      "account": "politiksonavt",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], рыдает х******я люся, а я веселюся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316250/#31065123",
+      "archive": ""
+    }
+  ]
+}

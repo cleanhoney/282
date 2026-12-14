@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-08",
+      "time": "09:32",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л отличается этими педя, допа,гэпа, зеля…\nТупость и кугутство.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160223/#29314514",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-08",
+      "time": "11:03",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], думаю что случай типичен для жителя территории бывшей Украины: х******а головного мозга, отягощенная алкоголизмом и бендерлогией.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160223/#29314889",
+      "archive": ""
+    }
+  ]
+}

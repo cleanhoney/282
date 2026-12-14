@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-28",
+      "time": "12:56",
+      "account": "Danila1990",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user], х***ы малограмотные, это прям их первый признак.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482541/#32298437",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-28",
+      "time": "13:38",
+      "account": "Danila1990",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user], тогда загадка. Может, он тайный х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482541/#32298476",
+      "archive": ""
+    }
+  ]
+}

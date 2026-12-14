@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-30",
+      "time": "04:38",
+      "account": "hellkite",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], всегда восхищали х***ы. Учат язык, который тут же сами и придумывают. Прям как в фильме Уроки фарси.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476981/#32265725",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-30",
+      "time": "15:33",
+      "account": "hellkite",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], если он воюет так же резво, как сообщения и посты строчит, боюсь скоро х****в не останется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476984/#32266162",
+      "archive": ""
+    }
+  ]
+}

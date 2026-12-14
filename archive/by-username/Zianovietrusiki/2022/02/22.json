@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-22",
+      "time": "00:23",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну вот, хоть канадские х***ы в себя пришли и имеют что сказать)) Остальные пока еще в ступоре мозговины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258522/#30515457",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-22",
+      "time": "17:49",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "На месте столицы нынешнего хозяина х****в тогда вообще бизоны паслись)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258858/#30519466",
+      "archive": ""
+    }
+  ]
+}

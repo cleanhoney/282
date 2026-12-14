@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-06",
+      "time": "18:30",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Sher–Khan, Ну зато Шерхан ой какое украинское имя–то верно? Пост доебаться до тупой х*******ы. Тебя как звать–то х*****к? Скорей всего ты грек — самые распространенные имена на постсовенском пространстве.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2240350/#30264213",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-06",
+      "time": "23:10",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Sher–Khan, так тебе же и говорят, что украинское, блять. Неужто так сложно, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2240350/#30265736",
+      "archive": ""
+    }
+  ]
+}

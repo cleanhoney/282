@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-05",
+      "time": "10:54",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nДык выше я это назвал \" а там в ссылке текст не текст. \"\n\nи как назвать еще \"изложение собственных мыслей, переживаний, суждений, намерений\" (с) как не сочинение?\n\nОн хоть и типа украинец, но не современный же х***л, который лжет, когда вообще рот открывает.\nЧитай, изучай, приобщайся к великой русской культуре (Данилевский считался \"русским Дюма\").",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472204/#32236172",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-05",
+      "time": "12:47",
+      "account": "futurmultur",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "в холодец? там рифмой зашифровано, что всем х****м пиздец",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472395/#32236331",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-05",
+      "time": "15:58",
+      "account": "futurmultur",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "на телефонах, как мы знаем, у х****в батарейки сели еще в 2014. И вот пришло время и дронов, ну и уже иных охуительных историй.\nпусть войну кореи объявит, пока они президента сажают",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472416/#32236610",
+      "archive": ""
+    }
+  ]
+}

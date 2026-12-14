@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-05",
+      "time": "08:27",
+      "account": "Nic",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Поскакушки — неотъемлемая часть самоидентификации х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370507/#31515655",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-05",
+      "time": "13:54",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Чота такого не припомню. Шарий — это такая же х*****а. Только недовольная х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370582/#31516161",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-05",
+      "time": "19:11",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы поздравляют Алексея с днюхой",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370657/",
+      "archive": ""
+    }
+  ]
+}

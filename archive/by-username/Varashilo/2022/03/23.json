@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-23",
+      "time": "08:11",
+      "account": "Varashilo",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], написал нам из Бурунди, Бужумбура.\n\nХ***ы почему вы стесняетесь своей родины?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270690/#30648162",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-23",
+      "time": "08:11",
+      "account": "Varashilo",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], еще один х***л стесняющийся своей страны, да что с вами не так.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270690/#30648166",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-23",
+      "time": "08:56",
+      "account": "Varashilo",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], проблема не в том какой у тебя флажок или паспорт, проблема что ты внутри х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270690/#30648255",
+      "archive": ""
+    }
+  ]
+}

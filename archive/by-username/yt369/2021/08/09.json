@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-09",
+      "time": "15:37",
+      "account": "yt369",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], русские и украинцы — да, но не пытайся к украинцам подпихнуть х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2183146/#29595585",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-09",
+      "time": "18:05",
+      "account": "yt369",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты ошибся — мы всегда адекватны. И пока именно Ярослава показала себя как нормальная украинка, в отличие от х******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2183391/#29596072",
+      "archive": ""
+    }
+  ]
+}

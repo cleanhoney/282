@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-18",
+      "time": "18:51",
+      "account": "Sementson",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], чего ты так разнервничалось?\nТы же сам х***л, помнишь? Да еще и нацист!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463314/#32179127",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-18",
+      "time": "18:59",
+      "account": "Sementson",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], проходили уже и, как выяснилось, не зря, это самый эффективный метод потыкать тебя а твоë же дерьмо.\nПочему ты х***л помнишь, не запамятовал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463314/#32179137",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-18",
+      "time": "19:18",
+      "account": "Sementson",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], да при чем тут я?\nТы же сам дал определение термину \"х***л\". Я лишь подметил что ты полностью ему соответствуешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463314/#32179168",
+      "archive": ""
+    }
+  ]
+}

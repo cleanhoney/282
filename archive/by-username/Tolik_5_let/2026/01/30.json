@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-30",
+      "time": "01:49",
+      "account": "Tolik_5_let",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], у Рубикона я этих слов не нашел, а х***ы в показаниях путаются. Одни пишут тренировочный, другие что макет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551676/#32648450",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-30",
+      "time": "15:04",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Продам х****в. Не дорого. К лотку приучены",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551772/",
+      "archive": ""
+    }
+  ]
+}

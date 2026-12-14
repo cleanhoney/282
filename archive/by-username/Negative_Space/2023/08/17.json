@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-08-17",
+      "time": "00:15",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Вот. Это. Поворот...\n\nНеужели х***ы так предсказуемы, что Россия легко замутила майдан и Крым вернула?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2386904/#31629507",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-17",
+      "time": "22:28",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Не самый лучший совет х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2387100/#31630683",
+      "archive": ""
+    }
+  ]
+}

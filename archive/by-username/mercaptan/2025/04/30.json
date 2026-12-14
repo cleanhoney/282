@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-30",
+      "time": "01:21",
+      "account": "mercaptan",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], какая–нибудь плюгавая нейросеть наверняка справилась бы лучше. Как минимум в выборе и изображении орнамента уделала бы эту кучку как щенков.\nА термин \"Х********р\" неплох, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2500631/#32401992",
+      "archive": ""
+    }
+  ]
+}

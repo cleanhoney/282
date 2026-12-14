@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-24",
+      "time": "20:10",
+      "account": "korro",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], с логикой у Вас никак. Вам же пишут — кругом русские, но дедушку не любят — даже своих президентов выбирают и без дедушки не пропали. И Ваши 2% тут всех своими \"х*****и\" всех уже задолбали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2178098/#29529214",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-24",
+      "time": "21:41",
+      "account": "korro",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот такая у Вас кривая логика — спрашивают одно, а вместо ответа бла–бла. Так Вы определились — Россия х*******я или не х*******я? ещё раз пожалстаэ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2178098/#29529533",
+      "archive": ""
+    }
+  ]
+}

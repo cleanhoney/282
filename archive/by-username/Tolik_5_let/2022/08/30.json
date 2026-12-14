@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-30",
+      "time": "09:09",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я подумал: какой смысл пиздеть х****м про своих же?\nи не стал проверять )))\nвторой раз попадаю",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2306784/#30977871",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-30",
+      "time": "09:17",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Плакат с момента установки был как символ умений в стратегию х****в, а сейчас вообще как Ералаш выглядит\nПарам парарам, йух!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2306883/#30977886",
+      "archive": ""
+    }
+  ]
+}

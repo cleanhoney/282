@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-26",
+      "time": "13:48",
+      "account": "liquefactor",
+      "community": "almazami",
+      "kind": "comment",
+      "quote": "[user], строгий цензор с украины подъехал, будет нам тут указывать о чем писать, о чем не писать. у себя на украине разберитесь сначала, наглые х***ы... хитрожопость какая, сами с голой жопой сидят, а всё привычка к поучению других осталась.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482128/#32295850",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-26",
+      "time": "18:12",
+      "account": "liquefactor",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "х***ы — враги Кубани!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482177/#32296119",
+      "archive": ""
+    }
+  ]
+}

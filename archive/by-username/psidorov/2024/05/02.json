@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-02",
+      "time": "08:47",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Ну шо, х***ы сраные [user], [user], [user], горит жопа?\nЗапомните, х***ы, вам пизда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2435933/#31996067",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-02",
+      "time": "17:20",
+      "account": "psidorov",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user] иди к своим, кастрюля, х****м тут не место",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2436122/#31996691",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-02",
+      "time": "19:34",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], да она вроде даже признала неправоту. И главное. Ты обвиняешь х***а в том, что он (она в данном сл.) — х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2436172/#31996843",
+      "archive": ""
+    }
+  ]
+}

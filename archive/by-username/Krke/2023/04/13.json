@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-13",
+      "time": "14:21",
+      "account": "Krke",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], увидел интересное слово — Франция — ответил. А хули ты тут сидишь в этой ветке? Иди про х****в читай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2358043/#31424217",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-13",
+      "time": "14:37",
+      "account": "Krke",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], где ты дома? У х****в? \"Алиса, ты меня не путай!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2358043/#31424271",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-23",
+      "time": "13:16",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], пиздец х***а рвет.\nЭто что, от осознания что в России долбоебов в разы меньше и они не способны угробить собственную страну?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104972/#28661437",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-23",
+      "time": "19:05",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****м все и всем должен Путин, воистину он ваше божество.\nА налоги я плачу что бы не только Крымом приростали земли русские.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104854/#28663440",
+      "archive": ""
+    }
+  ]
+}

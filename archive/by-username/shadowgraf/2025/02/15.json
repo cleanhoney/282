@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-15",
+      "time": "09:36",
+      "account": "shadowgraf",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], а зачем?\nКурская инициатива Зели это просто подарок Путину.\nВойна идет не за избушки лесника, война идет на истощение\nДля удержания квадрата меньше чем 30 на 30 километров в Судже, где не было никакой фортификации, х***ы нагнали и положили народу и техники кратно больше, чем потеряли бы четко усиляя оборону в подготовленных местах",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485179/#32320050",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-15",
+      "time": "21:11",
+      "account": "shadowgraf",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Люди кто в теме, говорят что реальное соотношение потерь 1 наш на 5 х****в\nПричем чуть не две трети наших это зеки штрафники, а у них цвет нации, наловленный в городах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2486100/#32320673",
+      "archive": ""
+    }
+  ]
+}

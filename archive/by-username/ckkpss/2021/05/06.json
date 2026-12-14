@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-06",
+      "time": "10:47",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и всё? чо так ж***о то",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2147335/#29166810",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-06",
+      "time": "14:15",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "у чехов е****в зовут ж****и, и ничего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2148190/#29167952",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-05",
+      "time": "00:41",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], О чем жалеть? О том, что всё так сложилось и два когда–то братских народа воюют друг против друга? Я, кстати, что–то со стороны х****в этой жалости не вижу, они не жалеют и с ненавистью идут убивать.\nНет, честно, тут мне жалость непонятна, это вообще странное и деструктивное чувство.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478022/#32271826",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-05",
+      "time": "14:52",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "comment",
+      "quote": "А в чем именно экипировка у х***а получше? Чем его американский автомат лучше АК–74?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478077/#32272235",
+      "archive": ""
+    }
+  ]
+}

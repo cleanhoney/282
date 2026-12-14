@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-08",
+      "time": "00:40",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], Варламов снимал Читу в Израиле, полагаю? Вот ловкач!\nТы же сам понимаешь, что уже доебался до каких–то совсем уже мышей, не так ли?\nНу перечислил ты пару ЧП и фейк, так это ЧП, не норма. Чуешь разницу? Недобросовестного предпринимателя посадят по грехам его, трубу залатают, х*******к обсмеют, а страна продолжит идти вперёд, всё более отрываясь не только от одичалых соседей, но и от дурачков, которые считают, что живут в европейском саду.\nКстати, бывал я в этих садах — запах навоза невыносимый.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2371229/#31522240",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-08",
+      "time": "19:14",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], там могут быть даже мультики или рисунки цветными карандашами, х*****к, факт остаётся фактом: х********и горят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370760/#31523537",
+      "archive": ""
+    }
+  ]
+}

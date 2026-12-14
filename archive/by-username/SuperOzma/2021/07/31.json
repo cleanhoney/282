@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-31",
+      "time": "17:01",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], ты просто охуенно тупой х***л, как только твои чубатые соплеменники построят космодром так и поговорим, а пока иди на хуй опущенец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2179960/#29558652",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-31",
+      "time": "19:53",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], я знал, что х***ы тупорылые селюки, но чтоб настолько))) Королев украинец, лолище)))) и море Чёрное тоже вы своими чубами вырыли, а землю из котлована запустили в небо и получилась Луна, какие же вы все таки жалкие кастрюли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2179960/#29559311",
+      "archive": ""
+    }
+  ]
+}

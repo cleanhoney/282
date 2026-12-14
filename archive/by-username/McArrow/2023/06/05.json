@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-05",
+      "time": "09:44",
+      "account": "McArrow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], есть те, кому не похуй на х******и? Считаю, что за своевременное освещение проблемы ему надо орден дать, не?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370485/#31515761",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-05",
+      "time": "10:08",
+      "account": "McArrow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], тебе виднее, дружище, конечно. Но отсылка к х******и — зашквар.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370485/#31515802",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-05",
+      "time": "10:12",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "1. Подвинуть корзину, чтоб остальных притормозить — это так по–украински!\n2. Почему музяка не из беннихила? Где коубмастера?!\n3. Где ж военкомы, когда они так нужны?!\n4. Европа катится в пизду! За 9 лет не смогли удовлетворить спрос х****в на подержанные кружевные трусы! Позор!!! 1! 1! 1! 1",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370529/#31515808",
+      "archive": ""
+    }
+  ]
+}

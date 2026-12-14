@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-09",
+      "time": "22:43",
+      "account": "Min-Net",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я ж тебе в который раз говорю, учи русский язык.\nДа, и не злоупотребляй трезвостью.\n\nКста, так что про использование \"ж**ы\" в общении с родственниками, дождусь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451581/#32102626",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-09",
+      "time": "23:09",
+      "account": "Min-Net",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], хе хе хе, как сказал бы цекака.\nХерой ты, чувак, херой...\n\nТак что насчёт \"ж**ы\", должничёк?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451581/#32102660",
+      "archive": ""
+    }
+  ]
+}

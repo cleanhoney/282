@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-28",
+      "time": "14:06",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], х***ы как тараканы, свою краину убогую засрали, теперь по миру разбегаются другие страны засирать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2361383/#31451524",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-28",
+      "time": "14:08",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], жопошникам и х****м заборонено",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2361383/#31451529",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-11-24",
+      "time": "08:56",
+      "account": "Beguin",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": ">> во*нной службы\nКак интересно. Верующие пишут так имя своего божества. Исключение — е***и, которые money так не пишут, а пишут \"Б–г\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2540172/#32587048",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-24",
+      "time": "08:57",
+      "account": "Beguin",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Е*****а угорает над гоями и другими животными.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2540210/#32587049",
+      "archive": ""
+    }
+  ]
+}

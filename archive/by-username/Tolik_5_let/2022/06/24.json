@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-06-24",
+      "time": "12:20",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ага)))\nАвтозамена блядская\nИли влияние е*******й жены, если понимаете о чем я)))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2293711/#30857514",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-24",
+      "time": "13:56",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], где побывал х***л, е***ю делать нечего... как говорит моя жена–е*****а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2293712/#30857809",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-24",
+      "time": "14:52",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я не х***л, я мордвин",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2293712/#30857958",
+      "archive": ""
+    }
+  ]
+}

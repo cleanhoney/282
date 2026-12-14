@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-08-30",
+      "time": "21:09",
+      "account": "stoner",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "на х***а нашего похоже",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2589011/#32864300",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-30",
+      "time": "23:21",
+      "account": "stoner",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "ЕС и есть коррупция. Е********м кидают лишь шкурку от дыни, чтобы мясокомбинат не останавливал поставки выращенной внутрянки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2588983/#32864416",
+      "archive": ""
+    }
+  ]
+}

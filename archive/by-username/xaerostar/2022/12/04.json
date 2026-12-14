@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-04",
+      "time": "19:03",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], ой, а расскажи ещё каких нибудь баек, люблю х*************е байки на ночь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328206/#31167922",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-04",
+      "time": "23:05",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ну, хоть по украденным м*******и унитазам грустить перестанут. Теперь унитазы им долго не понадобятся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328330/#31168383",
+      "archive": ""
+    }
+  ]
+}

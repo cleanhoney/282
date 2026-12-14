@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-22",
+      "time": "10:25",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], дык это их обычная мутка, с х*****и всегда так. Они же, типо настоящие русские, не то, что мокши какие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423322/#31897600",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-22",
+      "time": "10:53",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], одно слово — х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423322/#31897646",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-22",
+      "time": "15:41",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], не идеализируйте его, не забывайте, что он всего лишь жадный, хитрый, тупой х***л, выучивший умных слов. Просто он хитрее и жаднее других х****в. Они все всего–навсего тупые х***ы и, главное, их всех скоро не будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423322/#31898072",
+      "archive": ""
+    }
+  ]
+}

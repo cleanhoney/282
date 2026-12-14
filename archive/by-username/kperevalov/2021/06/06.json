@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-06",
+      "time": "22:04",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], На какое — конкретно что? Я бы на месте х****в говорил, что ваще–та — Киев столица России. ) Правда, тогда другой вопрос, а че с краями делать бум...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159393/#29308531",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-06",
+      "time": "22:08",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х*****к, ты чего так взорвался? Ты против славы героям?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159749/#29308550",
+      "archive": ""
+    }
+  ]
+}

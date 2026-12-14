@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-30",
+      "time": "17:10",
+      "account": "nomad62",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "сегодня 0,01% видосов на Ютубе заблокировали для нас\nя так понял, из–за х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551770/#32649067",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-30",
+      "time": "20:03",
+      "account": "nomad62",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\nНу, тогда что ж мы не херачим ЯО по их городам и весям? Жалеть–то там некого — х***ы.\nИ всё быстро закончится",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551578/#32649197",
+      "archive": ""
+    }
+  ]
+}

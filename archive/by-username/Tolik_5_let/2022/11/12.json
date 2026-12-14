@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-12",
+      "time": "01:40",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nХ***ы, Дума, слякоть, тьма, морошка...\nМой близкий! Вас не тянет ебунуть вискарь немножко\nПока шевелим шалой головой\nВедь тянет? Правда?\nПерефразируя А. Черного",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323414/#31125205",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-12",
+      "time": "14:11",
+      "account": "Tolik_5_let",
+      "community": "informburo",
+      "kind": "comment",
+      "quote": "[user], ну, хули, других экспертов, видимо, у нас нет\nИ тот из х******а, герой оранжевой революции",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323417/#31125802",
+      "archive": ""
+    }
+  ]
+}

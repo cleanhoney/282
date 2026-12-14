@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-30",
+      "time": "12:20",
+      "account": "Stas_II",
+      "community": "mimezis",
+      "kind": "post",
+      "quote": "Волшебство! Чудо!\nА у вас такое есть м*******и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2606410/",
+      "archive": "https://web.archive.org/web/20261214023223/https://mimezis.d3.ru/volshebstvo-chudo-2606410/"
+    }
+  ]
+}

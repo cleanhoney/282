@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-15",
+      "time": "01:38",
+      "account": "noyou",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "Тупые х***ы)))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462592/#32174465",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-15",
+      "time": "04:44",
+      "account": "noyou",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], и чо, мне теперь его не покупать по итогу? Чтобы е****в не спонсировать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462593/#32174596",
+      "archive": ""
+    }
+  ]
+}

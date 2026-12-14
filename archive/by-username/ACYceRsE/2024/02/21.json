@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-21",
+      "time": "08:16",
+      "account": "ACYceRsE",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], охранять от терроризма х****в что ли? Говори яснее, какие–то экивоки сплошные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423085/#31895827",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-21",
+      "time": "21:28",
+      "account": "ACYceRsE",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], за дрейф в сторону НАТО, очевидно же. Одновременно с откровенно недружественными шагами по отношению к РФ. Финляндия пока не огребает, потому что не несет серьезной угрозы, а х***ы несут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423190/#31897035",
+      "archive": ""
+    }
+  ]
+}

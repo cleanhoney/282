@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-20",
+      "time": "07:18",
+      "account": "Tolik_5_let",
+      "community": "gov",
+      "kind": "comment",
+      "quote": "[user], или, не приведи Господи, х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469216/#32217184",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-20",
+      "time": "21:30",
+      "account": "Tolik_5_let",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Х***ы жили на чужие деньги, воюют на чужие деньги и хоронить Х*****д будут на чужие деньги.\nГидные, хоть святых выноси, но нищие как церковная мышь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469364/#32217952",
+      "archive": ""
+    }
+  ]
+}

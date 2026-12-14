@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-10",
+      "time": "17:52",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], В каждом х***е всегда борются две основные национальные черты: трусость и чванство. В данном случае победило второе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484822/#32314956",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-10",
+      "time": "22:21",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Кiзяцька бiль та скорбота\nУкраинский патриот ходит по м**********у супермаркету.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485243/",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-10",
+      "time": "22:35",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Учитывая аутентичную свиномову с обилием ругательств, маршрут только вокруг полок с бухлом и видео низкого качества с дешевой мобилы, предполагаю, что х***л и его скорбота реальны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485243/#32315323",
+      "archive": ""
+    }
+  ]
+}

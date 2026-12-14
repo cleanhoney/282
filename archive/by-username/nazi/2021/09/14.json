@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-14",
+      "time": "23:21",
+      "account": "nazi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Х*******м, жрать самогонку, нихуя не делать и все тебя уважают. Национальная идея не иначе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2196563/#29747202",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-14",
+      "time": "23:45",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Что значит потерял. М*****и тиснули 277 миллиардов долларов практически. Разве кто–то сомневался, что эти почти 300 миллиардов дадут Украине.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2196593/#29747298",
+      "archive": ""
+    }
+  ]
+}

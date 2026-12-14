@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-20",
+      "time": "18:34",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], надо просто немного подождать.\n\nГлавный девиз х***а, бгг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311635/#31020468",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-20",
+      "time": "18:48",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], собственным опытом делишься, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311635/#31020489",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-20",
+      "time": "22:17",
+      "account": "Oldrover",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], надо просто немного подождать, аххах. Гимн х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311680/#31021016",
+      "archive": ""
+    }
+  ]
+}

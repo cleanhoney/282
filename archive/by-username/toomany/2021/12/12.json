@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-12",
+      "time": "05:20",
+      "account": "toomany",
+      "community": "mos",
+      "kind": "comment",
+      "quote": "[user], традиционно. Х***ы, ещё х***ы, пара либерастишек и примкнувший к ним воропавлик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2230867/#30149408",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-12",
+      "time": "06:00",
+      "account": "toomany",
+      "community": "mos",
+      "kind": "comment",
+      "quote": "Странно, но почему–то от этого комментария белорусу пригорело – аж до проникания в карму – у очередного х***а. Впрочем, нет, не странно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2230867/#30149425",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-12",
+      "time": "07:37",
+      "account": "toomany",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Посыл по–прежнему ясен: «Русские, ну придите уже на войну с х*****и, седьмой год ведь просим, всем миром!»\nДелать этого, разумеется, не следует, пусть – хоть тезис сей и навяз уже на зубах – живут на свои.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2230857/#30149500",
+      "archive": ""
+    }
+  ]
+}

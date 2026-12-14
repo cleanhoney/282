@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-24",
+      "time": "09:38",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Таки шабат шалом! Это прекрасно, дгузья!\nХ***л Муждабай тридварасит непрогибаемого Макара Андреича!\nВ каментах будет ссыль на Ютуб. Если ссыль не працюэ, то ищите сами, на Ютубе все есть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2599237/",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-24",
+      "time": "21:46",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], х****м пизда, Толя!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2599328/#32919787",
+      "archive": ""
+    }
+  ]
+}

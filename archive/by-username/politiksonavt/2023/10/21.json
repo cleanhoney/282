@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-21",
+      "time": "15:39",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], жопомоев старческих забыли. Ниша для х****в и поляков. Проститутками, опять же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399636/#31723118",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-21",
+      "time": "20:43",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я жил в девяностые, это раз. Более того, я жил и в Европе несколько лет, уже в двутысячных.\nХ***ы настолько жадные и тупые?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399636/#31723440",
+      "archive": ""
+    }
+  ]
+}

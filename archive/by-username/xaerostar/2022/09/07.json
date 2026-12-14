@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-07",
+      "time": "01:01",
+      "account": "xaerostar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ты посмотри укроТВ — это делает Россия, это РФ обстреливает Херсон, Донецк, ЗАЭС. А теперь хочешь прикол? УкроТВ спокойно ловится в Херсоне.\nВопрос — почему у х****в до сих пор есть телевиденье?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2308648/#30992520",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-07",
+      "time": "19:38",
+      "account": "xaerostar",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], да, да, укроаккаунт постит переможные фейки и тем самым перемогает р***ю в инторнетах. Ебать ты долбоёб!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2308586/#30993692",
+      "archive": ""
+    }
+  ]
+}

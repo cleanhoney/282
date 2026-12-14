@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-26",
+      "time": "23:28",
+      "account": "nigromante",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user],\nне стесняюсь. Русский я, да тебе не брат.\n\nА ты чего сразу в х****в–то прошел? думаешь, обязательно надо быть х****м чтобы назвать террор террором, верно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2418324/#31862571",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-26",
+      "time": "23:46",
+      "account": "nigromante",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], для меня «х***л» это оскорбительное название украинца, типа как «р***я» или «чухонь» или что там ещн.\n\nВ моем лексиконе все это не используется — меня хорошо воспитали, но с твоего маргинального я перевожу х***л как национальность, ага",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2418324/#31862593",
+      "archive": ""
+    }
+  ]
+}

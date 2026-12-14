@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-01",
+      "time": "21:03",
+      "account": "allofauthor",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ути пути, какой злой х*****к)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180912/#29563399",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-01",
+      "time": "21:05",
+      "account": "allofauthor",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я не гей, просто трахаю х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180912/#29563411",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-01",
+      "time": "21:08",
+      "account": "allofauthor",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну да, о х****х",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180912/#29563426",
+      "archive": ""
+    }
+  ]
+}

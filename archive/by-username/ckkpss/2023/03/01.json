@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-01",
+      "time": "09:23",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], думаю, всё зависит от цен. То есть одни и те же ношеные штаны у х****в будут стоить 50₽, а у нас 450₽.\n\nотсюда и ажиотаж. Втарить годного шмота за копейки — кто бы отказался?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2347849/#31340543",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-01",
+      "time": "09:43",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], смотри, что ты тољко что вывалил с рота:\n\n«я, лолровер, хотел чтобы х***ы стали террористами — но они не стали. Получается, что я ошибся»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2347772/#31340572",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-01",
+      "time": "12:43",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], конечно же мы сами — ведь тупые х***ы на такое не способны, коко–корококо, они же глупые никчемные селюки, коко–корококо",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2347957/#31340918",
+      "archive": ""
+    }
+  ]
+}

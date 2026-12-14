@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-07",
+      "time": "19:27",
+      "account": "McArrow",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], не хватило транспорта на весь объем х******х ошметков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507949/#32439470",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-07",
+      "time": "20:55",
+      "account": "McArrow",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], именно! Х***ы наконец перемогли Россию: труповозок в РФ на мороженных х****в не хватает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507949/#32439529",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-15",
+      "time": "13:42",
+      "account": "nazi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "РЭБ \"Сания\": И х********й пропагандистский фильмец про дроны чтобы не расслабляться:",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2416130/#31846235",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-15",
+      "time": "21:04",
+      "account": "nazi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], так пропаганда же. И на саксонском. И то даже на пропаганду не хватает материала, а потому часть фильма как подрывают неизвестно чью брошенную технику. Но как не крути, дронов у х****в в достатке. А от их количества и от количества средств борьбы с дронами зависит расклад сил. Практически от решения вопроса с дронами и будет зависеть победа. В такой войне как сейчас, дроны по важности догнали артилерию и уже обгоняют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2416130/#31846825",
+      "archive": ""
+    }
+  ]
+}

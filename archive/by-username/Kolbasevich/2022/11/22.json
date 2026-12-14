@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-22",
+      "time": "14:10",
+      "account": "Kolbasevich",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "обезьянство с нацизмом — это и дегуманизация людей, абажюры из человеческой кожи. Кои из шкур х****в и делали их нынешние божества. Такая идеология мартышек — подражателей опасна не только для соседей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325235/#31144712",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-22",
+      "time": "19:38",
+      "account": "Kolbasevich",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], первая база Черноморского флота России, между прочим.\nКто ж знал, что бабуины станут кричать про гиляку и м*******у.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325737/#31145546",
+      "archive": ""
+    }
+  ]
+}

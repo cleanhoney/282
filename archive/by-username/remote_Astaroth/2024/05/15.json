@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-15",
+      "time": "11:10",
+      "account": "remote_Astaroth",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Е***и выебали и высушили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2438435/#32013653",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-15",
+      "time": "22:08",
+      "account": "remote_Astaroth",
+      "community": "btw",
+      "kind": "comment",
+      "quote": "Позвольте, догадаюсь, капитан баржи — х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2438530/#32014493",
+      "archive": ""
+    }
+  ]
+}

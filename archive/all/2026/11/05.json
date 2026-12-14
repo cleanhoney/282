@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-05",
+      "time": "08:56",
+      "account": "justinbeaver",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user], ну а как ты хотел, х***ы и картавая либерда должны знать свое место у параши, не так ли, дгужок?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2601635/#32929028",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-05",
+      "time": "18:05",
+      "account": "hellkite",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user], Машина с е*****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2600495/#32929367",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-05",
+      "time": "22:27",
+      "account": "Tolik_5_let",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Подтверждаю, Панцирь — мощь!\nНаблюдал как с одного пуска х***о дрон валит",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2601773/#32929512",
+      "archive": ""
+    }
+  ]
+}

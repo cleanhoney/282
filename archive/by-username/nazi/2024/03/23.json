@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-23",
+      "time": "12:01",
+      "account": "nazi",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Еще вчера закрались смутные подозрения про белый Рено. Потому как нищебродское авто. Т.е. х***ы бы на западные деньги не экономили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429145/#31938984",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-23",
+      "time": "13:02",
+      "account": "nazi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Украина это самая ближайшая территория, где можно скрыться. Т.е. Игил это, или х***ы неясно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429147/#31939151",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-23",
+      "time": "14:12",
+      "account": "nazi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], важно кто и на что способен. А то с х*****и воюем, а про бармалеев забыли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429147/#31939315",
+      "archive": ""
+    }
+  ]
+}

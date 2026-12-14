@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-11",
+      "time": "11:50",
+      "account": "lonestar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Да щас х***ы начнут выть — да что же это делается, люди добрые! Россия опять голодоморит ростки молодой демократии!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2218646/#29998458",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-11",
+      "time": "14:13",
+      "account": "lonestar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы видимо опять забыли что они не в интернете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2218703/#29999082",
+      "archive": ""
+    }
+  ]
+}

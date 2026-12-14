@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-22",
+      "time": "19:32",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну, шас сядет в поезд и поедет в Вену, в оперу, наверное. Х***у же нынче все пути открыты, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2434166/#31982910",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-22",
+      "time": "22:14",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Цена западной помощи — украинское мясо\nНачиная с 24 апреля консульские представительства Украины за рубежом прекращают оказание консульских услуг гражданам Украины мужского пола от 18 до 60 лет, кроме услуг, связанных с возвращением граждан на Украину.\n\nДо последнего х***а на планете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2434536/",
+      "archive": ""
+    }
+  ]
+}

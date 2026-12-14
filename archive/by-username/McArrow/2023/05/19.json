@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-19",
+      "time": "08:38",
+      "account": "McArrow",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], чем больше х****в, тем меньше х****в. Загадка!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365991/#31487688",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-19",
+      "time": "10:31",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***ы и поляки?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2366003/#31487898",
+      "archive": ""
+    }
+  ]
+}

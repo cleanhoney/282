@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-14",
+      "time": "15:57",
+      "account": "justinbeaver",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], скажите, это вас в школе на уроках х******а научили? Загубила сыну жысь, но сама выглядит потрясающе! Потужно, хуле!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2515485/#32470314",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-14",
+      "time": "16:56",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х*****м рафинированный   хуцпы  ароматом тонким с\nЗдесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2515555/",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-14",
+      "time": "19:30",
+      "account": "justinbeaver",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], \"урод\" и \"ублюдок\"? Неплохо. Ну и где теперь твой бох, х*****а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2515485/#32470467",
+      "archive": ""
+    }
+  ]
+}

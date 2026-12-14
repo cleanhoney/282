@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-06",
+      "time": "11:27",
+      "account": "justinbeaver",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Удивительно, но факт! Муждабаев тралит х****в\nДрузья, давненько я так не смеялся! Рекомендую!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484381/",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-06",
+      "time": "22:51",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Мельчает х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484503/",
+      "archive": ""
+    }
+  ]
+}

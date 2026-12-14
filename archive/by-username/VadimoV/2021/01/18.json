@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-18",
+      "time": "09:56",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а можешь послать х***а нахуй, что бы он тему не переводил? Не корми сектанта, у него пунктик на этой теме.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2102424/#28627313",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-18",
+      "time": "12:52",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], опачки! Так вы же всем х*********м усираясь доказывали, что не был он в Чечне, сейчас что поменялось?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2102424/#28628162",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-08-03",
+      "time": "07:24",
+      "account": "McArrow",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], ты сейчас е****м про отсрочку будешь говорить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2383962/#31610226",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-03",
+      "time": "13:17",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты чего х*****к–то находил? Тебя полосатые игнорируют?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2384078/#31610702",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-03",
+      "time": "13:48",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это фото как у тебя интервью берут? Хорошо выглядишь. Так чего ты х*****к на полосатых находил? Они тебя не хотят?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2384078/#31610756",
+      "archive": ""
+    }
+  ]
+}

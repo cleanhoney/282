@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-23",
+      "time": "12:51",
+      "account": "C-Real",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Будь ласка, мовкни зараз, чому зрада? Не як у м******в, добре ж.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2199625/#29784062",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-23",
+      "time": "18:29",
+      "account": "C-Real",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Определенно, х****м что–то подсыпают в еду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2199724/#29785316",
+      "archive": ""
+    }
+  ]
+}

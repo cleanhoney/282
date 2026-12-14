@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-08",
+      "time": "11:55",
+      "account": "Berlioz1",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я тоже думаю, что х****м не стоило начинать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315643/#31059383",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-08",
+      "time": "14:22",
+      "account": "Berlioz1",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], больше напоминает Майнд Геймс.\nс одной стороны — тяо остановит втягивание нашей страны в Афганистан 2.0, предотвратит потери наших военных и позволит спокойно перестроить экономику, с другой — х***ы нас активно провоцируют его применить, намекая, что американцы имеют план и на этот случай и их все устраивает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315656/#31059779",
+      "archive": ""
+    }
+  ]
+}

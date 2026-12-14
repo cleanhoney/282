@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-04-14",
+      "time": "00:25",
+      "account": "justinbeaver",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], х******и найкращи!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2564792/#32726463",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-14",
+      "time": "10:51",
+      "account": "justinbeaver",
+      "community": "archeology",
+      "kind": "comment",
+      "quote": "[user], нет. Как говаривал рейхсминистр авиации Гёринг — в Люфтваффе я решаю, кто е***й, а кто нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2564357/#32726777",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-14",
+      "time": "16:33",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], осталось понять откуда у х****в бабло?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2564812/#32727153",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-14",
+      "time": "21:59",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], и ты серьезно полагаешь, что ее папаша — пламенный коммуняка? Я где–то слышал, что это е*******я семья, соотв. им похуй и на историю и на Эстонию и на все остальное. Их интересуют только власть и бабки... они скажут с трибуны все, что им прикажут, именно поэтому она так и старается. Скорее всего ее туда для этого и поставили и, возможно, папаша ее туда и протолкнул.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2565014/#32727436",
+      "archive": ""
+    }
+  ]
+}

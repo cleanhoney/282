@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-15",
+      "time": "13:26",
+      "account": "Strontium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ну раз мы такие щедрые, может палестинцев на дальневосточных гектарах расселим? Их во–первых меньше, что упрощает задачу, и во–вторых они не е***и, что должно меньше нашенских антисемитов раздражать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398513/#31713762",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-15",
+      "time": "16:05",
+      "account": "Strontium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], \"дотационный\" — уже интересно.\nА что упадок, так то как раз из–за отсутствия е****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398513/#31714021",
+      "archive": ""
+    }
+  ]
+}

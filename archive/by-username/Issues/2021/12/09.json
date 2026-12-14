@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-09",
+      "time": "05:33",
+      "account": "Issues",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "За ослоебов повоевали, теперь за х****в повоюют, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229770/#30136056",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-09",
+      "time": "05:51",
+      "account": "Issues",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], проебали даже это достижение, что ли?\nХ***л, твоих побратимок давно с Тверской на Ленинградку вышвырнули.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229749/#30136070",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-09",
+      "time": "13:28",
+      "account": "Issues",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], что сказать то хотел. Х***ы ебаные совсем кукухой поехали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229849/#30137498",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-09",
+      "time": "13:31",
+      "account": "Issues",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], да то, что х***ы — недоговороспособные уебки не секрет, может и до остальных наконец то стало доходить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229849/#30137514",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-09",
+      "time": "22:23",
+      "account": "Issues",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], ты х***л, что ль?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229849/#30139936",
+      "archive": ""
+    }
+  ]
+}

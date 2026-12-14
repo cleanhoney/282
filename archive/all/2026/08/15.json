@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-08-15",
+      "time": "14:38",
+      "account": "Zitron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nВидимо, командовать х*****и — отдельный позор.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2586218/#32848752",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-15",
+      "time": "14:38",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Оппа, а я думал х***ы Крымский мост отфотошопили!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2586259/#32848750",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-15",
+      "time": "19:11",
+      "account": "yt369",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], о том, что 77 убитых х*****и считается, что х***ы перестали убивать. Что ж ты такой беспамятный?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2585949/#32848982",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-15",
+      "time": "19:16",
+      "account": "CaHTeXHuK",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], \"Можно. А зачем?\"\nОтсюда нужно плясать, обозревая перспективы. Пока из этнических русских не выдавится посконно–х*******е \"моя хата с краю\", ничего кардинально в обозримые сроки не изменится — не сталинские годы, чай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2586281/#32848990",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-12",
+      "time": "15:22",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Видимо, Пушкин сказку про золотую рыбку писал под впечатлением от х******к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2447657/#32074704",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-12",
+      "time": "16:36",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Какая психология высокомерия и надменности, бро? Комплекс неполноценности в кубе!\nВсе юмористические е***и Советского Союза знали, хочешь порвать зал — говори с фрикативной \"г\".\n\nКомплекс неполноценности, злоба, жадность — суть зубья их \"тризуба\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2447657/#32074782",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-31",
+      "time": "10:25",
+      "account": "Tolik_5_let",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ))))\nС девяностых не смотрю телик. Мало того, смотрю только западные и х******и.\nМимо, малыш",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413125/#31825481",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-31",
+      "time": "13:28",
+      "account": "Tolik_5_let",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], наши из соседнего окопа наблюдали\nЗачем х****м мешать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413363/#31825750",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-31",
+      "time": "15:17",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], мясо в салате — м*********й рецепт",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413393/#31825859",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-31",
+      "time": "17:41",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это результат х**********а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413426/#31826054",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-22",
+      "time": "02:46",
+      "account": "alexfisherman",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/6a/30/1677023075-6a306a4183e0d5bf51f4cfb98e9fe8c8.jpeg][user],\n\nвсе таки путин \"полужид\" е***и вроде таких называют \"гои\" — оттуда изгои...оттуда и украина.\nА так да, это все америка виновата.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346230/#31327828",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-22",
+      "time": "21:26",
+      "account": "alexfisherman",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "а че там ч***и грузины что палювали с окон? кто знает?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346350/#31329409",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-01",
+      "time": "14:11",
+      "account": "lexlutter",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Мне всегда нравилось как люди любому, кто им не нравятся, навешивают ярлыки. Ватка, кремлебот, х***л, бот...\nПри этом, как у других нету познаний в автомобилестроении, так и у тебя нету познанкий в разработке ботов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250256/#30400167",
+      "archive": ""
+    }
+  ]
+}

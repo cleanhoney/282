@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-11",
+      "time": "04:59",
+      "account": "SlafFIG",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], В вашем комментарии ошибка в слове — дали. Приставку \"по\" забыли.\nА плохо потому как сейчас х***ы возомнят себя морской супердержавой и попрут это делом доказывать. А нам потом оправдывайся, что мол это не флот был, а просто надувнухи и мы не стреляли по ним, просто проткнули гвоздиком.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2114627/#28774711",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-11",
+      "time": "10:03",
+      "account": "SlafFIG",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], а х***ы по морю на лодках гребуть, они гребуть, а их в гриву ибуть...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2114627/#28775431",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-11",
+      "time": "13:45",
+      "account": "SlafFIG",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], и что характерно, всё х********е аки!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2114892/#28776734",
+      "archive": ""
+    }
+  ]
+}

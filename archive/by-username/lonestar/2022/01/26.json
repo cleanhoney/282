@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-26",
+      "time": "19:25",
+      "account": "lonestar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы вообще потрясающие! Они как миньоны — не могут не лизать чью то властную жопу. Сначала секретарю парткома, теперь американскому послу. Независимость не для этой страны. Не получилось у них со своим государством.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2248009/#30369884",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-26",
+      "time": "21:36",
+      "account": "lonestar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ага, х***ы вконеts ohuelli",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2248063/#30370689",
+      "archive": ""
+    }
+  ]
+}

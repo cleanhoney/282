@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-26",
+      "time": "15:13",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Карабах территория какого государства, х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2200335/#29796193",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-26",
+      "time": "15:18",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты, х***л, даже себе признаться не можешь, что продали страну даже не за харч, а за обещание оного. Как там кава с круассанами в Вене?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2200335/#29796203",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-18",
+      "time": "12:39",
+      "account": "Beguin",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Какое милое передёргивание от колбаски. Если Россия хочет, поверим, возродить Российскую Империю, то это значит Россия собралась захватывать территории. Не проводить независимую политику, не иметь возможность вести переговоры с Западом на равных, не что–то ещё...\n\nЗЫ: на всякий случай, для особо ущербной политоты: до февраля речи о каком–то присоединении Донбасса не шло и даже по Крыму были варианты, но Запад не захотел говорить, а х***ы уже 30 лет готовились к Священной Войне до последнего х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2373701/#31537923",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-18",
+      "time": "20:18",
+      "account": "Beguin",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], о, а вот и х***ы со своим \"малоебёте\" подтянулись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2373698/#31538493",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-18",
+      "time": "21:33",
+      "account": "Beguin",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], я конечно понимаю, что ты х***л, а значит тупее пробки, но сейчас ты просишь рассказать тебе то, что ты сам придумал. Может сам с собой поговоришь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2373698/#31538622",
+      "archive": ""
+    }
+  ]
+}

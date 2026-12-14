@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-17",
+      "time": "23:00",
+      "account": "Bloodsucker",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], блядь, не включай х*********у.. Ты забавный и не более. Отвечай на вопросы тебе. Или методичку не подвезли? Хотя куда везти то, тыж безмоглый. Лучше на тебя в сбу накатать, что шаришся без разрешения на рашистких сайтах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324664/#31135887",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-17",
+      "time": "23:21",
+      "account": "Bloodsucker",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user] Граждане, мы сейчас видим х*****м во всей красе. Этот диагноз, лет так через несколько, признают тяжелым отклонением.\nВопросы типо: А нас то за що? или посылание оппонента в разные точки, это вот оно. Адекватно мыслить не умеет, мыслить тем что вбили в мозг, тем и оперирует. Дискуссию поддерживать не умеет. И еще гордится тем что гейропейских кровей, только вот рылом не вышел и не берут.\nПройдут года, может даже десятилетия, и подобные персонажи будут занесены в красную книгу. Аминь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324664/#31135944",
+      "archive": ""
+    }
+  ]
+}

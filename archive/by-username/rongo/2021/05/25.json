@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-25",
+      "time": "15:16",
+      "account": "rongo",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], Что для Белавии \"закрылось\" кроме х****в, проебалтов (да и то не всех) и Британии? И как диспечерский рынок \"схлопнулся\", когда через них все остальные летают. У тебя что в голове?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2155015/#29253534",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-25",
+      "time": "19:29",
+      "account": "rongo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], [user], шутки за 300 пошли. Это в твоём городе происходит, шутник. Судя по твоему эпплу, ты потомок тех самых \"ж***в города Киева\", которых предки вот этого фашистского уебана терминировали не покладая рук. А ты продолжай смеяться и шутить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2149915/#29254854",
+      "archive": ""
+    }
+  ]
+}

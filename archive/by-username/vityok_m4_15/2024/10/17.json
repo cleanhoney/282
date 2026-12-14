@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-17",
+      "time": "19:05",
+      "account": "vityok_m4_15",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], похуй. я увидел ж*******й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463100/#32177860",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-17",
+      "time": "19:36",
+      "account": "vityok_m4_15",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как потомок е*******й могу тебе в лицо заявить: ж**ы охуели в корень и подлежат суду мировому, мой дед, Абрам Моисеевич, громивший нацистов в берлине, меня бы поддержал",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463100/#32177900",
+      "archive": ""
+    }
+  ]
+}

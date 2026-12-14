@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-14",
+      "time": "20:16",
+      "account": "ohlol",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это еще не скоро произойдет. Даже с х****в за почти год СВО розовые очки еще не спали, хотя казалось бы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2337225/#31246764",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-14",
+      "time": "20:41",
+      "account": "ohlol",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], а потом был обмен азивцев, обставленный с максимальной помпой и распиаренный х*****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2337253/#31246824",
+      "archive": ""
+    }
+  ]
+}

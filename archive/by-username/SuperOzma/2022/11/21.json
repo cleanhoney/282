@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-21",
+      "time": "21:31",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], мы х****в довели до такого состояния??? Точно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325500/#31143346",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-21",
+      "time": "23:15",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну если ты себя причисляешь к лику х****в, значит вы и довели, русские это не причина, русские лишь следствие того, что творится на Украине.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325500/#31143636",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-10",
+      "time": "11:05",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Игил это ополчение... Ты ебанутый, х****я? Это раз.\n\nКогда войну обьявите, дебилы? Это два.\n\nИди нахуй отсюда, тупым чубатым пропагандошам не подают сегодня. Это три.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241701/#30280770",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-10",
+      "time": "16:35",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не мешай х*****е завидовать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241811/#30282138",
+      "archive": ""
+    }
+  ]
+}

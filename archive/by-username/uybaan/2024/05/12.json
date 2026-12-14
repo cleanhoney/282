@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-12",
+      "time": "11:41",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х*************ы ударили по жилому дому в Белгороде чем–то тяжелым\n❗️ВСУ снова обстреляли Белгород. Зафиксировано прямое попадание в многоквартирный жилой дом. Произошло обрушение пролётов на 10 этажах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437908/",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-12",
+      "time": "17:39",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nОна переобулась и стала не х*******й, которую запустили х*************ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437908/#32009970",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-08",
+      "time": "09:07",
+      "account": "justinbeaver",
+      "community": "archeology",
+      "kind": "comment",
+      "quote": "[user], неужели ч***а Моргенштерн — сотона?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2461404/#32167492",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-08",
+      "time": "09:40",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], чем больше х****в, тем меньше х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2461419/#32167521",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-08",
+      "time": "09:43",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], надо еще больше лучше поклоняться е********у боженьке!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2461419/#32167525",
+      "archive": ""
+    }
+  ]
+}

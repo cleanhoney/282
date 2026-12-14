@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-16",
+      "time": "00:31",
+      "account": "Tolik_5_let",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Вон, х***ы на дойче велли говорят: нормально всё\nhttps://m.youtube.com/shorts/33utCjtZcl8",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549337/#32635231",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-16",
+      "time": "18:57",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Канализация и отопление победили Бандеру\nНеожиданно х****м стало всё равно, на каком языке говорит слесарь–сантехник.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549472/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-18",
+      "time": "07:19",
+      "account": "Durer",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а зачем Ярсом бить по рейхстагу? Что за х******я логика?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2468887/#32214518",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-18",
+      "time": "11:07",
+      "account": "Durer",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], иди в дупу) Расплескал тут х******а в комментах. Носи это в себе и не показывай приличным людям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2468887/#32214718",
+      "archive": ""
+    }
+  ]
+}

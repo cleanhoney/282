@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-28",
+      "time": "15:20",
+      "account": "Bumbre",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], в чем проблема? Например, прямо сейчас в России действует Институт США и Канады имени Г. А. Арбатова. А в магазинах свободно продается хлеб \"Паляница\". На украинском языке преподают в ряде школ Крыма. А когда читаешь ваши комментарии, становится понятно, что в современных реалиях \"х***л\" — это не национальность, а половая ориентация.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2395255/#31689280",
+      "archive": ""
+    }
+  ]
+}

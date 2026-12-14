@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-06-11",
+      "time": "12:40",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], по факту опять х****в кормят сладким лайном, бгг. Перемога близка, надо просто немного подождать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2574751/#32784222",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-11",
+      "time": "12:51",
+      "account": "Oldrover",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "О, свежая х*******а! Давно такие не забегали!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2574839/#32784234",
+      "archive": ""
+    }
+  ]
+}

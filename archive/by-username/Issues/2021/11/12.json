@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-12",
+      "time": "13:02",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Для селюков, если из березы и ягеля, то это сок и отвар.\nТот же деготь имеет свойства признанные в разных сферах от медицины до строительства.\nХ***л не мог не навалить себе в шаровары.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219118/#30003951",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-12",
+      "time": "13:45",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], про террористов бы х***л, армия страны которого убивает мирных жителей, берет заложников не заикался бы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219118/#30004193",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-12",
+      "time": "15:51",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и слушают х***ы своим чубом, а не органами слуха.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219118/#30004931",
+      "archive": ""
+    }
+  ]
+}

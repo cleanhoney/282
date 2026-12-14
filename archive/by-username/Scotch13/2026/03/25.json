@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-25",
+      "time": "08:55",
+      "account": "Scotch13",
+      "community": "shapito",
+      "kind": "comment",
+      "quote": "[user], этим системам всегда всё мерещится. У знакомого орнитолога, ведущего научно–популярный канал на Ютубе, несколько лет назад забанили видео про х******ю синицу. Догадаетесь, почему? — х*******й бот обнаружил в этом оскорбление самой древней на Земле нации и автоматически подал на это жалобу. А Ютуб так же автоматически, даже не разбираясь, забанил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2561293/#32705809",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-25",
+      "time": "09:50",
+      "account": "Scotch13",
+      "community": "shapito",
+      "kind": "comment",
+      "quote": "[user], стало быть, х***ы с титьками? Ну это вообще возмутительно, ящитаю!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2561293/#32705874",
+      "archive": ""
+    }
+  ]
+}

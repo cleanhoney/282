@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-26",
+      "time": "08:24",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы нынче главные по фактчекигу российского МО, щас еще антон–гандон подтянется и они начнут м******м рассказывать как правильно воевать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2454455/#32119703",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-26",
+      "time": "09:12",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], арихметика м*******а наука, логика тоже",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2454455/#32119746",
+      "archive": ""
+    }
+  ]
+}

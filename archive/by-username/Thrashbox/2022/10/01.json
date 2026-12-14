@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-01",
+      "time": "10:29",
+      "account": "Thrashbox",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "G–Host, ну, мне чот Шойгу не доложил, скока там у х****в резервов и БТТ. Видимо, больше, чем я думал.\nНо х****м от этого легче не станет, не переживай так.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309159/#31044975",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-01",
+      "time": "21:06",
+      "account": "Thrashbox",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], х***л — это не национальность, это болезнь — анацефалия.\nНе путать с украинцами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2314088/#31046162",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-03",
+      "time": "00:02",
+      "account": "Akzium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], какая р***я? Он же пиндос.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135532/#29014774",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-03",
+      "time": "10:22",
+      "account": "Akzium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], золотая медаль за козырный проход в х***ы)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135619/#29015944",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-03",
+      "time": "12:26",
+      "account": "Akzium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Е***и — друзья Путина по кооперативу озеро — миллиардеры, которые жируют на русских национальных богатствах, а русофоб — это я.\n\nватная клиника...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135598/#29016331",
+      "archive": ""
+    }
+  ]
+}

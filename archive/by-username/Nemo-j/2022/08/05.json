@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-05",
+      "time": "02:21",
+      "account": "Nemo-j",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], \"А стрелковы из Донецка уйдут после нашего покоя.\" Из Славянска в свое время ушли, из Бучи и Гостомеля недавно ушли, с острова Змеиного ушли, кто–нибудь верил в уход из–под Киева до того, как это случилось? Я не верил.\nРазвал СССР и принадлежность Крыма были признаны руководством России. А потом на почве установившегося в России авторитаризма взыграл ресентимент и реваншизм.\nВы Хрущева называете х*******м? Почему?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2301240/#30931828",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-05",
+      "time": "12:05",
+      "account": "Nemo-j",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], Потому что он родился в русской семье в России. Какое–то время жил и работал на Украине, да, но разве так становятся х*****и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2301240/#30932318",
+      "archive": ""
+    }
+  ]
+}

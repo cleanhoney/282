@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-12",
+      "time": "23:34",
+      "account": "nomad62",
+      "community": "anekdot",
+      "kind": "post",
+      "quote": "*\n— Как поживаете, Абрам Моисеевич?\n— Моя жена спит с лордом Стэнли.\n— Это таки плохо.\n— Но зато я сплю с его женой.\n— Это хорошо!\n— Но у меня уже двое детей от него!\n— Это таки плохо.\n— И у него  тоже двое детей — от меня.\n— О, таки вы квиты!\n— Хорошенькое \"квиты\"! Я ему делаю лордов, а он мне делает е****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2330125/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-12-02",
+      "time": "09:42",
+      "account": "Durer",
+      "community": "inosmi",
+      "kind": "comment",
+      "quote": "[user], а чё эти \"х***ы\" ебанулись на всю голову и атаковали иранское судно? Я не оставляю надежду, что ты можешь посоображать, а не есть только хрючево из СМИ и от блохеров. Да и то невнимательно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2606617/#32952806",
+      "archive": "https://web.archive.org/web/20261214021108/https://inosmi.d3.ru/zapadnye-strany-zametno-okhladeli-k-idee-zaderzhivat-tankery-s-rossiiskoi-neftiu-posle-poiavleniia-na-baltike-korablei-vmf-rossii-2606617/#32952806"
+    }
+  ]
+}

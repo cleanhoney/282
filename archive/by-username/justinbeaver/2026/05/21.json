@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-21",
+      "time": "10:40",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], в свете–хуете, пиздуй к х****м, пидор",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2571303/#32762718",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-21",
+      "time": "10:49",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Это на Украине снято, там все такие\nОсобо  хочу заметить, наличие беспонтовых партаков указывает на психическую нестабильность, и с этим у х****в тоже все норм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2571336/",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-21",
+      "time": "10:57",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], ты себя сейчас убедить пытаешься? Да перееби хоть всех страшных х****ц, мне похуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2571336/#32762744",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-21",
+      "time": "11:25",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], прожаркой удовлетворён, ты прибежал за добавкой, х******я дупа бомбуэ",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2571303/#32762775",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-26",
+      "time": "01:12",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/c9/19/1637874878-c919c1d8fb23f59e701bc859d04e4e92.png][user], А че с глазами тогда химик? Накуренный? Ты блять куда воевать накуренным–то пошел? Ты там даже до схрона своего не допляшешь и не доскачешь, похаваешь и обратно до мамки. Как не посмотрю на переможных, так все, блять как один. Ну блять ебаные терминаторы. Ты в этому часу кому войну объявлять будешь? Скушай что–нибудь, не торопись, а то мамка волноваться будет. Может быть Англии? Или Казахстану?\n\nИ почему ты блять удалил эту фотку? Ты же не боишься, что тебе ебало покрасивше сделают, ты же не собираешься на заработки к м******м? Или как?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2224489/#30073829",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-26",
+      "time": "01:39",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], товарищ капрал, не ваш ли там \"фрегат\" захуярили и не ваши ли машинки вы так слезно просили обратно? В гробах блять поехала почти вся конно–бронетанковая бурятская дивизия? Шо потом весь Донбасс у х****в отжала верно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2224489/#30073891",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-26",
+      "time": "01:52",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну? Это хорошо что мы уже умеем хотя бы в википедию. Ну и надо тебе х*****к это?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2224489/#30073925",
+      "archive": ""
+    }
+  ]
+}

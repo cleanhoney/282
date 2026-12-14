@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-13",
+      "time": "21:38",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "post",
+      "quote": "А. Кох: немцы не разделяют беженцев из Украины и арабских или африканских стран. Они действительно примерно одинаковы...\nТак тонко обозвать х****в дикарями и чурбанами это надо уметь!\nСмотреть с 13:31.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415864/",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-13",
+      "time": "21:44",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ебать х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415862/#31843976",
+      "archive": ""
+    }
+  ]
+}

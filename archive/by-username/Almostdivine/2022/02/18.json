@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-18",
+      "time": "11:03",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Очередной х***********г\nХ********я бобслеистка Гунько, автор фразы «Мы не друзья с российскими спортсменами» сдала положительный тест на допинг и получила отстранение, временное, т.к. может запросить вскрытие второй допинг–пробы.\n\nЦэ \"остаточнэ прощевай\" олимпiадэ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256706/",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-18",
+      "time": "18:34",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "В следующий раз надо говорить китайцу чтобы помыл своё мясо прежде чем совать его в рот х******е",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256867/#30496098",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-18",
+      "time": "22:07",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Да вот тут хз. Сейчас все ржут над американцами, а по итогу, если х***ы будут сидеть на жопе ровно, про американцев все забудут и идиотами будем уже мы, только американцы гоняли мизер, а этих 700к перетаскивают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256953/#30497125",
+      "archive": ""
+    }
+  ]
+}

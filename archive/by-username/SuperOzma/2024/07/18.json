@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-18",
+      "time": "12:15",
+      "account": "SuperOzma",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], я не спец по х****м, но х***ы в 2012 жили явно лучше чем в 2024, могли, например, сгонять в Вену попить кавы в опере.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2448373/#32080628",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-18",
+      "time": "12:54",
+      "account": "SuperOzma",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], не обязательно, но в принципе х***ы выбрали именно это словосочетание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2448373/#32080689",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-02",
+      "time": "07:33",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], чешские диверсанты под руководством англичан.\nпро ж**о–большевиков это фантазюля, примерно как боеспособные батальоны СС набранные не из немцев, да собственно почему именно надо быть батальоном СС, у них с десяток простых батальонов служили у фашистов",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250411/#30404772",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-02",
+      "time": "08:04",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], с переездом жыдьи в оболонь, все х*****а переехала к нему на подсайт?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250563/#30404830",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-06",
+      "time": "14:12",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Почему не интересно, вот был пост https://mp.d3.ru/poteri–vsu–2426022/\nЭту инфу надо чаще озвучивать, чтобы до х****в дошло, в какую мясорубку их бросают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426173/#31914647",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-06",
+      "time": "14:56",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***ы идут путем фашистов и записывают большинство в пропавшие без вести. А пропавший это типа и не потеря, мы просто не знаем где он, может он на Тае с трансами чилится. Поэтому они считают, что потери небольшие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426173/#31914719",
+      "archive": ""
+    }
+  ]
+}

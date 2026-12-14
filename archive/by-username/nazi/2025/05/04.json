@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-04",
+      "time": "13:05",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], не знаю на сколько это реально заминировать с воздуха все изгибы 200 км побережья, потому как 1 тонна и габариты 5,5 на 1,5 — это авто типа Газели. Т.е. надо минировать все подъезды к воде. Но эффективность стремится к нулю, потому как х***ы разминируют нужный им участок за час.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2501880/#32406231",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-04",
+      "time": "14:06",
+      "account": "nazi",
+      "community": "posters",
+      "kind": "post",
+      "quote": "«Снова е*******е лапы? Нет, никогда!»\nПольская антибольшевистская и антисемитская пропаганда 1920 годы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2501975/",
+      "archive": ""
+    }
+  ]
+}

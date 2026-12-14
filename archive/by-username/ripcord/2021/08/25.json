@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-25",
+      "time": "09:45",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Вчера на телеканале Лождь выступал один х***л. Объяснял, что военный парад в Куиви — это хорошо, это демонстрирует новую технику и поднимает дух нации. А военные парады в России — плохо, это проявление милитаризма и победобесие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2189178/#29660940",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-30",
+      "time": "13:36",
+      "account": "McArrow",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], казахи, говорят, готовятся занять место х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2445678/#32062449",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-30",
+      "time": "13:40",
+      "account": "McArrow",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], х****в было 40 млн, четверть. За два года прорядили на столько, что за желающими воевать с РФ теперь охотятся. Не больше года и у х***а закончатся х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2445678/#32062456",
+      "archive": ""
+    }
+  ]
+}

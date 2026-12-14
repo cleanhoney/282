@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-20",
+      "time": "21:28",
+      "account": "Der_RBD",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "Когда уже появятся х*********ы? Способные красить все и вся в цвета Уркаины и собирать из говна и палок самый большой герб этой недостраны?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187574/#29645071",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-20",
+      "time": "21:30",
+      "account": "Der_RBD",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я знаю, что в х*******и делают все через жопу. Вот и ты также получился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187641/#29645082",
+      "archive": ""
+    }
+  ]
+}

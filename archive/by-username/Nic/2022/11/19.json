@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-19",
+      "time": "13:55",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Хто с комфортом, тот м*****ь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324968/#31138552",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-19",
+      "time": "15:24",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Поскреби х***а и там найдешь мокшу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324982/",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-19",
+      "time": "18:42",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Козлов, ты сам все это выкладывал в открытый доступ. А теперь орешь как потерпевший. Прямо как х***л, честное слово.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324929/#31139065",
+      "archive": ""
+    }
+  ]
+}

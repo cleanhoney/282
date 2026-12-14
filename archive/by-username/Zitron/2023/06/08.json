@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-08",
+      "time": "10:47",
+      "account": "Zitron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nРеально есть исторический бэкграунд.\nБыл такой фильм в нацистской Германии \"Вечный ж*д\", он запрещён, но все более–менее в курсе, о чём там.\nВот и сравнение с крысами тоже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2371245/#31522794",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-08",
+      "time": "13:51",
+      "account": "Zitron",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user],\nЭто Х*******я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2371374/#31523083",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-08",
+      "time": "23:57",
+      "account": "Zitron",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Я не сам нашёл, но люди подсказывают, что в твиттере такой Меланьи Подоляк — какой–то фестиваль кринжа.\nНедавно вспоминали, как х***ы ликовали по погибшим в Доме профсоюзов. Вот, опять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2371435/#31524015",
+      "archive": ""
+    }
+  ]
+}

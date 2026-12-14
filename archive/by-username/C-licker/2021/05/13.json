@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-13",
+      "time": "12:07",
+      "account": "C-licker",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], я просил тебя ответить, только это хотел узнать, а ты вместо ответа начинаешь на меня наезжать. Ну не знаешь — так и напиши. Живу мол в стране, но обычаев местного населения не знаю, знаю только что за стеной происходит. Все понятно, больше вопросов нет, раз ты про е****в не в курсе, то не буду тебя мучать вопросами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150571/#29198075",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-13",
+      "time": "12:26",
+      "account": "C-licker",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], ну я же не знал что ты не в курсе, что ты только про арабов можешь рассказывать. Про арабов я и сам в курсе, мне рассказывать не надо. А вот про е****в хотел узнать. Но не получилось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150571/#29198196",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-05",
+      "time": "09:34",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Это было понятно еще в 14–м году. Но х***ы верят в сказки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264641/#30584595",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-05",
+      "time": "18:41",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы спизднут — не дорого возьмут. Старшим ребятам это еще предстоит узнать. А пока...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264845/#30586417",
+      "archive": ""
+    }
+  ]
+}

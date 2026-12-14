@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-08-10",
+      "time": "18:36",
+      "account": "yt369",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Кисилев в \"Вестях\" ничего не скажет, потому что х***а туда не позовут (кисиль — это кисель по–х******и!).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2520733/#32493371",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-10",
+      "time": "18:41",
+      "account": "yt369",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Что–то вспомнились х***ы всех стран к западу от нас: у них тоже самым веским аргументом в сторону Путина был \"Да он же ёбнутый!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2520733/#32493379",
+      "archive": ""
+    }
+  ]
+}

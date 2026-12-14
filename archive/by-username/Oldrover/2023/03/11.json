@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-11",
+      "time": "12:29",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "post",
+      "quote": "Wunderschön!\nВерховный киевский нацист поручил проработать вопрос о переименовании России в Московию.\n\nНу что тут сказать…\nНаш ответ? Нет, конечно, не Х*******я. И уж тем более не Малороссия. Только Schweinisch Bandera–Reich. Exakt!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2350247/",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-11",
+      "time": "19:21",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], оккупированные х************и территории будут освобождены.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2350189/#31361251",
+      "archive": ""
+    }
+  ]
+}

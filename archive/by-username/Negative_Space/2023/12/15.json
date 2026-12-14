@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-15",
+      "time": "21:39",
+      "account": "Negative_Space",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Примерно по той же причине х********е военкомы пиздят своих же сейчас.\nГенетические рабы, наделенный властью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2410010/#31800564",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-15",
+      "time": "22:26",
+      "account": "Negative_Space",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Написал же парень, \"х***у приспичило поссать\". Они просто гранаты в блиндаж покидать собирались, видимо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2409992/#31800632",
+      "archive": ""
+    }
+  ]
+}

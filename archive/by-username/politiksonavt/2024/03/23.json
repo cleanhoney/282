@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-23",
+      "time": "11:05",
+      "account": "politiksonavt",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], я почитал телеграм–каналы наших либеральных противпутинцев. Особенно тот, где \"Полдень против Лупы\", \"За Пупу\" и тому подобные.\nКонечно же, в теракте у них виновать один человек. И это не х***ы, нет.\nНе сказать, что они прямо радуются смертям мирных сограждан, но и сочувствия никакого не наблюдается.\nЭто людоеды, сука. Смакуют подробности, постят фоточки, выдвигают версии, где снова ебанёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429095/#31938854",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-23",
+      "time": "13:25",
+      "account": "politiksonavt",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], да при чём тут х***ы вообще? Х***ы — это разменная монета, как и эти террористы херовы. Никому их не жалко. Заказчики не на Украине сидят, нет. И цели у них конкретные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429145/#31939202",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-23",
+      "time": "19:12",
+      "account": "politiksonavt",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Йован в филантропа играет, дескать, как можно грохать аккаунты. Пусть тут будут и х***ы и ж*******ы, и фашисты всякие. Для дайвёрсити.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429145/#31939882",
+      "archive": ""
+    }
+  ]
+}

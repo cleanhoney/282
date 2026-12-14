@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-14",
+      "time": "14:43",
+      "account": "uybaan",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "[user],\nправда глаза колет?\nРазве это не факты? Почему е***и убили колонну жителей Сектора Газа, когда сами и требовали выехать из севера Сектора на юг?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398350/#31712441",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-14",
+      "time": "14:58",
+      "account": "uybaan",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "[user],\nНе все знают и когда правда выходит наружу про е****в — их корежит и называют пропагандой.\nА как радуются е***и гибели палестинских детей от бомб? Тоже пропаганда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398350/#31712481",
+      "archive": ""
+    }
+  ]
+}

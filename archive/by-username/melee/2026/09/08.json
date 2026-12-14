@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-09-08",
+      "time": "20:08",
+      "account": "melee",
+      "community": "razbor",
+      "kind": "comment",
+      "quote": "[user], рамиры — у Снегова, а не у Ефремова, а так–то да.\nЕ*******е детишки писали фантастику для е*******х детишек, так и сами не повзрослели",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2590233/#32873371",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-08",
+      "time": "20:20",
+      "account": "melee",
+      "community": "razbor",
+      "kind": "comment",
+      "quote": "[user], и у Гитлера эта тема — была в ответ е****м. Все, что реализовал Гитлер — было придумано е*****и до него.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2590233/#32873387",
+      "archive": ""
+    }
+  ]
+}

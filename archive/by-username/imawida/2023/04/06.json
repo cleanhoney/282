@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-06",
+      "time": "09:10",
+      "account": "imawida",
+      "community": "subject",
+      "kind": "comment",
+      "quote": "Откуда вообще охота обсуждать, что перднул этот ебаквак? Это так же странно, как если бы каждый день мы начинали обсуждать утренний стул топикстартера и пр. Эта х*****ь — хуйня из под ногтя, какая разница, что они говорят?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2356435/#31411115",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-06",
+      "time": "09:12",
+      "account": "imawida",
+      "community": "subject",
+      "kind": "comment",
+      "quote": "[user], мы предлагаем тебе идти на хуй, кусать за хуй и сдохнуть сразу, откусив. Так понятно, х******я падаль?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2356435/#31411117",
+      "archive": ""
+    }
+  ]
+}

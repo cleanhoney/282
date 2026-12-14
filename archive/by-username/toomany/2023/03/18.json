@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-18",
+      "time": "12:08",
+      "account": "toomany",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], если и х***л, то в душе разве что. А помирать–то ему с чего, в его–то годы? :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2351795/#31374511",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-18",
+      "time": "12:11",
+      "account": "toomany",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], всё проще. Ржавый м*********й самолёт начал разваливаться в воздухе — отсюда и запечатлённая на видео утечка топлива; пилот же привычно начал чинить его прямо в воздухе молотком и по пьяни уронил инструмент, по случайности угодивший прямо по винту дрона. Change my mind!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2351311/#31374518",
+      "archive": ""
+    }
+  ]
+}

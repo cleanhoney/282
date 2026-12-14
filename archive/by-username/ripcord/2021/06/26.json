@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-26",
+      "time": "19:51",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Тягаться с российской армией вообще не вариант, мы реалисты, мы это понимаем\n— говорит на 2:10 представитель украинской делегации в ТКГ Денис Казанский.\n\nНо, позвольте, х***ы, как вы тогда 8–й год защищаете Европу от России? Вы же так заявляете на всех уровнях? Получается, вы врали Европе все эти годы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2167488/",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-26",
+      "time": "22:18",
+      "account": "ripcord",
+      "community": "tank",
+      "kind": "comment",
+      "quote": "[user], Або не як у м******в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2167529/#29400820",
+      "archive": ""
+    }
+  ]
+}

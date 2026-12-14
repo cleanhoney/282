@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-04",
+      "time": "11:08",
+      "account": "Searcher_Sam",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "Представляю, как х***ы теперь сами хереют от того, как приходится себе мозг ломать...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2595398/#32900483",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-04",
+      "time": "17:12",
+      "account": "Searcher_Sam",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Лучше бы х***ы просто поперестреляли друг друга в этом котле — и им долго не мучаться, и нам патроны не тратить. Ну, примерно как древние е***и в крепости Моссада.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2595460/#32900752",
+      "archive": ""
+    }
+  ]
+}

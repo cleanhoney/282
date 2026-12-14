@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-28",
+      "time": "05:01",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], кляти м*****и!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2287741/#30805353",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-28",
+      "time": "14:01",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ну можно трусы краской мазать. Или на это патент у х******к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2287842/#30805769",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-28",
+      "time": "15:47",
+      "account": "tillazo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Всегда умиляет вот это «увела мужа»\nпрям как барана на веревке. Или табуретку спиздила.\nа мужик не при чем, первая попавшаяся х******а его и увела, а то жил бы с женой, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2287863/#30805938",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-28",
+      "time": "18:29",
+      "account": "investfund",
+      "community": "network",
+      "kind": "comment",
+      "quote": "[user], не скажи, меня деактивировали за ролик про то как х***ы в армии пытаются в математику.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2287734/#30806124",
+      "archive": ""
+    }
+  ]
+}

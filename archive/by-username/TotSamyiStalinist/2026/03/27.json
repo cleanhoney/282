@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-27",
+      "time": "13:01",
+      "account": "TotSamyiStalinist",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], звиздеж хомячков из телеги и х*************а, как обычно.\nЯ очень надеюсь, что в этом аду никто из пожарных не пострадал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2561462/#32708437",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-27",
+      "time": "21:04",
+      "account": "TotSamyiStalinist",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Х*******я пропаганда!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2561813/#32708954",
+      "archive": ""
+    }
+  ]
+}

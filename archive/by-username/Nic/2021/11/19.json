@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-19",
+      "time": "01:28",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Всё меньше стран поддерживает Украину по крымскому вопросу\nДинамика — це м********а лженаука!!1",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2221805/",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-19",
+      "time": "01:29",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "В 2021 году за резолюцию голосовали 64 страны, в 2018 — 80 стран, а в 2014 году – 100 стран.\nЯ так вижу, что х***ы всех заебали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2221805/#30036656",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-19",
+      "time": "12:00",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х******а головного мозга. Эталон",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2221925/",
+      "archive": ""
+    }
+  ]
+}

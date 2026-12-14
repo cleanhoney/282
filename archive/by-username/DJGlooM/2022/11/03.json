@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-03",
+      "time": "00:37",
+      "account": "DJGlooM",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "И по логике х****в мы воюем против Штатов и Евросоюза.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2321385/#31108931",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-03",
+      "time": "23:32",
+      "account": "DJGlooM",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Ох рано ты про Израиль. Я поначалу тоже порадовался, что немцам хватило мозгов не посылать оружие, которое будет убивать русских. Рано порадовался.\nВангую, что е***и под давлением или даже по собственной воле зашлют оружие нацикам точно так же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2321582/#31110644",
+      "archive": ""
+    }
+  ]
+}

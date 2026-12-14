@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-19",
+      "time": "14:52",
+      "account": "Durer",
+      "community": "inosmi",
+      "kind": "comment",
+      "quote": "[user], все со своих мест поработают. Хочешь знать где моё? Ну на то ты и х******т такое выяснять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2597019/#32914329",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-19",
+      "time": "15:37",
+      "account": "Durer",
+      "community": "inosmi",
+      "kind": "comment",
+      "quote": "[user], пиздец. Х******т пришёл судить по себе своими куцыми мозгами. Если чё, вы уже всё всем доказали. Можешь больше не стараться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2597019/#32914373",
+      "archive": ""
+    }
+  ]
+}

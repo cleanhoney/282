@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-24",
+      "time": "00:45",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****м вечно что–то мешает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325805/#31148704",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-24",
+      "time": "13:06",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не суетись, х*****к, я тебе уже всё объяснил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325971/#31149476",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-24",
+      "time": "13:27",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], скажи своему хорунжему, что этот аккаунт ты спалил, х*****к, пусть выдаст новый.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325971/#31149539",
+      "archive": ""
+    }
+  ]
+}

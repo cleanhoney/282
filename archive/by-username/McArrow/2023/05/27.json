@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-27",
+      "time": "10:59",
+      "account": "McArrow",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Быть х****м и не пиздеть? Немыслимо!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2368235/#31500955",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-27",
+      "time": "13:11",
+      "account": "McArrow",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Х***л и не спиздел? Нонсенс!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2368257/#31501163",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-27",
+      "time": "18:19",
+      "account": "McArrow",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], да, быть х****м и не пиздеть — немыслимо, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2368257/#31501672",
+      "archive": ""
+    }
+  ]
+}

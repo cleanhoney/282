@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-11",
+      "time": "15:02",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Это котенок ищет сиську. Х***л ищет письку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309596/#31000424",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-11",
+      "time": "16:08",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], С другой стороны, есть в этой ситуации и плюсы — 4000 х****й убито и 8000 ранено и произошло это в поле, а не в городе под прикрытием гражданского населения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309619/#31000556",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-11",
+      "time": "16:23",
+      "account": "Zianovietrusiki",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Х***ы герои, поэтому для них — никакой сдачи, только геройская смерть)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309606/#31000599",
+      "archive": ""
+    }
+  ]
+}

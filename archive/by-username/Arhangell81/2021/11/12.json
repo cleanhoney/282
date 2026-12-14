@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-12",
+      "time": "11:29",
+      "account": "Arhangell81",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Бедные х***ы, как же они выживут 😉",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219066/#30003483",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-12",
+      "time": "12:17",
+      "account": "Arhangell81",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], согласен, глупые х***ы думали что им армия не нужна. Кому мы нужны. Оказалось что всё иначе. Не переживайте, жизнь нас научила. Кто друг, а кто и нет😏",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219051/#30003714",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-12",
+      "time": "12:24",
+      "account": "Arhangell81",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], надеюсь, х***ы–людоеды должны понести наказание...\nP.S. Не сильно толстой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219056/#30003762",
+      "archive": ""
+    }
+  ]
+}

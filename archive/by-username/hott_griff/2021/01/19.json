@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-19",
+      "time": "15:18",
+      "account": "hott_griff",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "Видишь ли, х*******е быдло,  под ником [user], пока тебе отслюнявливают, ты будешь гнать паливу на все, что относится к русскому. Но как только тебе в твоём Заднеприводищеве перестанут насыпать за это, ты станешь ниибическим сторонником всего русского.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2102858/#28635831",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-19",
+      "time": "16:23",
+      "account": "hott_griff",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], ж**********к, ты ещё простыню, как обычно ещё выкати.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103030/#28636332",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-19",
+      "time": "19:34",
+      "account": "hott_griff",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], так ты ещё и долбоёб, недалёкий поц?\nЯ е***й. А [user] своё е*******о получил в израиловке, когда брит Мила мозга ему грузин в Ашкелоне сделал. А на самом деле он х***л пацаватый.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103030/#28637528",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-03",
+      "time": "10:13",
+      "account": "Negative_Space",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Оно и работает туда. У х****в такого разнообразия национальностей нет. Титры с перечислением не зря вставили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2450840/#32095766",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-03",
+      "time": "13:31",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Похоже, Темнейший зачиповал их и транслирует свои мысли ртами оппозиционеров. Реально, вот так, с вертушки, только выйдя из самолета начать рвать сфинктеры х*****ы — неспроста.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2450970/#32095935",
+      "archive": ""
+    }
+  ]
+}

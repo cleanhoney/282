@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-12",
+      "time": "13:50",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Казалось бы, м*******и и р***я к Азовстали сами пришли — режь, вешай на гиляках, всё, как хотели.\nНо нет. Какие–то неправильные герои.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2284170/#30774597",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-12",
+      "time": "16:18",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Вам смешно, а х***ы еще кино про них снимут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2284221/#30774958",
+      "archive": ""
+    }
+  ]
+}

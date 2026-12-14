@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-11",
+      "time": "13:57",
+      "account": "ktm",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "е*******й колин пауэлл, сука!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437703/#32008549",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-11",
+      "time": "18:20",
+      "account": "ktm",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], каждое утро хихла начинается с самоубеждения в том, что весь мир с 404, и что вечером подвезут химарсы и пэтриоты, которыми они уебут клятых м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437793/#32008831",
+      "archive": ""
+    }
+  ]
+}

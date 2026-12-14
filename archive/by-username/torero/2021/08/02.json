@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-02",
+      "time": "16:15",
+      "account": "torero",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], Просто чтобы другие ч***и даже не пытались. Но лучше конечно полный запрет на въезд всяким караматулло ввести.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2181119/#29566590",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-02",
+      "time": "17:16",
+      "account": "torero",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], Этот ч***а создал опасную ситуацию в месте массового скопления людей. И это хорошо, что обошлось без паники и жертв. А учитывая, что он тут вообще нахер не нужен, как и тысячи его соплеменников, то им всем надо давать понять, что кирпичи таскать еще можно, а вот без дела шляться и оригинальничать — нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2181119/#29566881",
+      "archive": ""
+    }
+  ]
+}

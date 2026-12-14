@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-19",
+      "time": "13:24",
+      "account": "remote_Astaroth",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это к Виктор Олегычу вопросы, вернее, к его литературному герою.\nА по теме поста: соглашусь, что на фоне СВО у многих, в т.ч. \"власть придержащих\", всё чаще проявляются симптомы х******а головного мозга, и это печально. Мы сами потихоньку становимся похожими на тех, с кем воююем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2366084/#31488155",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-19",
+      "time": "21:43",
+      "account": "remote_Astaroth",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Предлагаю \"инфоцыган\" заменить на \"инфохохлы\".\nУкраинской диаспоре не беспокоиться — они же не х***ы?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2366183/#31488913",
+      "archive": ""
+    }
+  ]
+}

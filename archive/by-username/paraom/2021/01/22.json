@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-22",
+      "time": "17:37",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], тебя, бля, чо бомбит то все?\n\nТри чужих бюджетных жоповозки порвали либераста и страдальца за счастье народное?\n\nПосмотри на охуенное счастье народное у грузин и х****в. Чего они достигли и чего достигли мы.\n\nИ ты меня не слышишь нихера. За двадцать лет я из нищего врача с высшим образованием времен мухожука стал нормальным среднестатистическим бюргером. И это, блять, именно работа проклятого террана и бога всея х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104123/#28656824",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-22",
+      "time": "18:06",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Если х***ы посмотрят ещё по два раза, то будет 108 млн.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104418/#28657026",
+      "archive": ""
+    }
+  ]
+}

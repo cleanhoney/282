@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-30",
+      "time": "18:07",
+      "account": "sevik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а зачем ты сразу в х***ы спешишь пройти, аж из шароваров выпрыгиваешь? К своим тянет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2471400/#32231112",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-30",
+      "time": "20:03",
+      "account": "sevik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну а чего ж ты сразу в х***ы проход сделал? В теме о них ни слова. А ты с разбега — и к своим х****м.\nСтало быть, в шароварах может и не ходишь по улице, но в душе с ними не расстаёшься.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2471400/#32231205",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-30",
+      "time": "20:46",
+      "account": "sevik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], расскажи лучше, зачем ты своих х****в в эту тему притащил, как ты душ принимаешь, в шароварах или без, не очень интересно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2471400/#32231260",
+      "archive": ""
+    }
+  ]
+}

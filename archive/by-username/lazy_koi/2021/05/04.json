@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-04",
+      "time": "19:16",
+      "account": "lazy_koi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "заебала эта клоунада х********х кукловодов. в смысле, никто ведь всерьёз не обсуждает зеленского как субъектного лидера?\nзаколотить к хуям это окно лет на 10, вытащив сначала всех, кто хочет спастись. пусть ебутся как хотят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2147482/#29159106",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-04",
+      "time": "20:15",
+      "account": "lazy_koi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], тарас ебаный, они — все ваши. жри, ёбань тупая. х********о, ругльё, вот это вот всё — самая мерзкая мерзость на Земле. как говно, размазанное по подошве, в попытке его стереть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2147482/#29159380",
+      "archive": ""
+    }
+  ]
+}

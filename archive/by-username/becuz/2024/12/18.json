@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-18",
+      "time": "23:25",
+      "account": "becuz",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Назвался х****м — полезай в гроб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474889/#32252292",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-18",
+      "time": "23:31",
+      "account": "becuz",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], может быть он наш слоняра, чтобы х****м в глаза мочиться?[image: https://cdn.jpg.wtf/futurico/cb/17/1734553868-cb175e6b0df047635f0bf144dff6f17c.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474873/#32252302",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-19",
+      "time": "12:34",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], )))))))\nЯ с 2022го на закрытых х**********х. Они друг другу глодки в комментах грызут ))))\n\"Здравствуй\"))))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2510089/#32450535",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-19",
+      "time": "18:14",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Спецоперация х****в в Курской области\nОдин из...\nСтранно, что живой",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2510725/",
+      "archive": ""
+    }
+  ]
+}

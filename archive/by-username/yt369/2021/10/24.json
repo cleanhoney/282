@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-24",
+      "time": "17:59",
+      "account": "yt369",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а спой про батьку–Бандеру, уж больно там слова хорошие!\n\nОй, у лісі, лісі, під дубом зеленим,\nТам лежить повстанець тяженько ранений. | (2)\nОй, лежить він, лежить, терпить тяжкі муки,\nБез лівої ноги, без правої руки. | (2)\n\nИ дальше:\nОй, як мати сина свого поховала\nНа його могилі слова написала. | (2)\n\nДа–да–да, я почитал. Это такой троллинг х****в, что впору награждать автора какой–нибудь премией.\nХоп–хэй, ла–ла–лэй! У Бандеры нет друзей!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2211788/#29918155",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-24",
+      "time": "22:36",
+      "account": "yt369",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], тю, это когда было! А сейчас все х***ы — бандеровцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2211788/#29919154",
+      "archive": ""
+    }
+  ]
+}

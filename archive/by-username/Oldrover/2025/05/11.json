@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-11",
+      "time": "01:40",
+      "account": "Oldrover",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], они и используются на СВО.\nх***ы в качестве доказательства участия КНДР в боевых действиях смогли найти одного бурята и одного южного корейца, пишущего с ошибками. И это СБУ, а ты о каких–то каналах. Они вообще мышей не ловят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2502935/#32412473",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-11",
+      "time": "11:08",
+      "account": "Oldrover",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], конечно, это влажные мрии х*****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2502935/#32412646",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-30",
+      "time": "16:35",
+      "account": "SuperOzma",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], кто все эти люди? Ты пропаганды пережрал долбоёб х******й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413165/#31824676",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-30",
+      "time": "16:37",
+      "account": "SuperOzma",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], о! Не нравится тебе козырный валет? А хуле ты тут ноешь уёбище? Подумаешь х****в бомбят, ну и что? Это твоя козырная шестерка?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413165/#31824680",
+      "archive": ""
+    }
+  ]
+}

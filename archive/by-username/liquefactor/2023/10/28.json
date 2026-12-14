@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-28",
+      "time": "11:06",
+      "account": "liquefactor",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "Ха–ха! Это они так исторически и иронически рифмуют с известными стихами про уничтожение е****в в Варшавском гетто:\n\"Когда горело гетто,\nКогда горело гетто,\nВаршава изумлялась\nЧетыре дня подряд.\nИ было столько треска,\nИ было столько света,\nИ люди говорили:\n— Клопы горят.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2400833/#31732251",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-28",
+      "time": "17:38",
+      "account": "liquefactor",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "Лия Суцкевер! оголодавшая е*****а!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2400894/#31732706",
+      "archive": ""
+    }
+  ]
+}

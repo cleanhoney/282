@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-10-07",
+      "time": "09:35",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Вскрылась путенска консирва!\nFormer President Richard Nixon said this: \"The Jews are all over the government. Most Jews are disloyal. You can’t trust the bastards. They turn on you.\"*\n\nБывший президент Ричард Никсон: \"Е***и занимают все посты в правительстве. Большинство е****в нелояльны. Этим ублюдкам нельзя доверять. Они отвернутся от вас\".\n____________________________________________________________________________\n*The National Archives released on October 5, 1999, 445 hours of tapes recorded by President Richard Nixon in which he repeatedly lashes out against Jews and makes anti–Semitic remarks. Appearing to view \"the Jews\" as the root of all his problems, Nixon complained that Washington \"is full of Jews\" and that \"most Jews are disloyal.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2531454/",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-07",
+      "time": "10:22",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], это для х****в, им только такое надо, они как Ватсон из анекдота, без трубки уже не могут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2531443/#32539308",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-07",
+      "time": "12:27",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], так х***ы по определению сразу на ручке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2531443/#32539411",
+      "archive": ""
+    }
+  ]
+}

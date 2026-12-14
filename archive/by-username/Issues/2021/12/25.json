@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-25",
+      "time": "14:46",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], бедненький, за сотни, а то и тысячи километров тебя швабры настигли.\nПочему вы, х***ы, такие падкие на всякие извращения, никто эту хуйню кроме вас сюда не несет. А вам видать близка эта тема, в каждом почти посте упоминаете. Хворые вы. Сильно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2236069/#30212742",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-25",
+      "time": "15:04",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], всех победил в схватке за секондхендовскую футболку, х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2236069/#30212877",
+      "archive": ""
+    }
+  ]
+}

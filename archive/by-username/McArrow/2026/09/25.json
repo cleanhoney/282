@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-09-25",
+      "time": "21:41",
+      "account": "McArrow",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "Зачем бог создал несосущих х****ц?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2593872/#32892688",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-25",
+      "time": "21:59",
+      "account": "McArrow",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "Абы не як у м******в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2593923/#32892700",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-25",
+      "time": "22:53",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Ебаный скот. Сраные х*****ы своих самцов защищали по–настоящему только на последнем видео, на остальных — хата с краю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2593894/#32892754",
+      "archive": ""
+    }
+  ]
+}

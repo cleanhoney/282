@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-23",
+      "time": "07:01",
+      "account": "SoCalm",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], а ты его читал хотя бы? Ничего ярого он там не написал — обычные для своего времени взгляды, многие и похлеще выражались, и что самое главное — делали. Пытаться очень задним числом вешать всех нацистских собак на Вагнера — такое себе неумное занятие и бессмысленное — это даже вменяемые е***и признают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2366905/#31494287",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-23",
+      "time": "18:17",
+      "account": "SoCalm",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], а это как раз и подтверждает слова Вагнера: ну не умеют е***и в музыку en masse, раз им политическая составляющая ценнее настоящего искусства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2366905/#31495613",
+      "archive": ""
+    }
+  ]
+}

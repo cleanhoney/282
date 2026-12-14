@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-24",
+      "time": "09:15",
+      "account": "torero",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Люблю подсчитывать, сколько у х****в осталось советской техники. Так вот, если этот 76–й не вернут, то 4 штуки останется. Правда сколько там из них живых, мало кто может сказать. Недолго осталось проедать советские артефакты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2188801/#29656884",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-24",
+      "time": "13:31",
+      "account": "torero",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Типичные х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2188801/#29657732",
+      "archive": ""
+    }
+  ]
+}

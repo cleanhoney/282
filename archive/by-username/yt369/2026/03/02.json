@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-02",
+      "time": "12:37",
+      "account": "yt369",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], а ты уже всех х****в уничтожил?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556639/#32681062",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-02",
+      "time": "17:17",
+      "account": "yt369",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user],  — Я е***й!\n — Очень хорошо. Бери лопату, иди копать!\n — А лопата с мотором?\n — Где ты видел лопату с мотором?\n — А где вы видели е***я с лопатой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2557126/#32681355",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-02",
+      "time": "20:43",
+      "account": "yt369",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], от сотрясения воздуха х***ы срут в пакеты.\nА ты уже принял ислам?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556639/#32681548",
+      "archive": ""
+    }
+  ]
+}

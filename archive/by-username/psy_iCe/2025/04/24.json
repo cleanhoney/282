@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-24",
+      "time": "10:15",
+      "account": "psy_iCe",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Х*******й бингобомбит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2500046/#32395656",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-24",
+      "time": "14:56",
+      "account": "psy_iCe",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "О, 3.14здец: видишь что у тёлки татуха на горле — 100% наркоманка [user] А тут ещё и х*****а. Кккккомбобля.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2500106/#32395907",
+      "archive": ""
+    }
+  ]
+}

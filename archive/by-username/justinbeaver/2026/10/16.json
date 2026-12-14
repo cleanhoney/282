@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-16",
+      "time": "14:16",
+      "account": "justinbeaver",
+      "community": "automotobike",
+      "kind": "comment",
+      "quote": "Два вопроса: зачем и нахуя? Очередная паибень для лохов вроде цыкаки. А вот х***ы на это уже дрочить не будут, увы. В англ. яз. есть устоявшееся выражение \"dog and pony show\", по–русски можно перевести как \"понты для приезжих\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2597717/#32911789",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-16",
+      "time": "19:50",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "Но есть нюанс, х***ы опять облажались, с нижней стороны фильтра есть пробка, которую надо снять, иначе нельзя дышать. На видео на 1:12 пробка на месте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2597776/#32912004",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-16",
+      "time": "21:50",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], х***ы поверили в \"европейские зарплаты и пенсии\" Яйценюка, поверят и в это.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2597776/#32912084",
+      "archive": ""
+    }
+  ]
+}

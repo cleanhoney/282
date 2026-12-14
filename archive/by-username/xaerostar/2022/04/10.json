@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-10",
+      "time": "00:57",
+      "account": "xaerostar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "ace–ventura, это какими же блять ущербными надо быть, чтобы кивать на других, когда речь заходит о твоих проебах и недостатках, да, х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275231/#30707533",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-10",
+      "time": "23:45",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Классическое противостояние\nСтарушка более 30 лет живет в Майями за счет Натахи и ее мужа.\n20 лет ее устраивал зять продающий свою жопу, но когда зять отказался продавать Родину х*****а порвалась.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2276402/",
+      "archive": ""
+    }
+  ]
+}

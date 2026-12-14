@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-13",
+      "time": "00:35",
+      "account": "lonestar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Все–таки х***ы это далеко не русские. Обычная балканская азиатская шобла–ёбла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2139409/#29059780",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-13",
+      "time": "22:56",
+      "account": "lonestar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], думаю что когда все разрулится, х********я идеология будет под запретом, как фашистская",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2139791/#29064671",
+      "archive": ""
+    }
+  ]
+}

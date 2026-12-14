@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-25",
+      "time": "00:14",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Резюмируя.\n1) Бриты попытались показать, что они стронг.\n2) Русские защищают свои границы.\n3) А мнение х****в никому не интересно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2166739/#29391895",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-25",
+      "time": "20:32",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да, как же х*****ь бомбануло от собственной никчёмности. Вторые сутки взрывы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2167139/#29396054",
+      "archive": ""
+    }
+  ]
+}

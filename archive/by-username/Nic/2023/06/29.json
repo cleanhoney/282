@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-29",
+      "time": "08:40",
+      "account": "Nic",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Перемогают м*****я?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2376107/#31556085",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-29",
+      "time": "11:30",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Добре обосранку!\nПока одни переписывают алфавит, другие переписывают историю.\nК вопросу адекватности контента русскоязычного сегмента Вики.\nКороче, так, Иисус — х***л, ацтеки — х***ы, французы — тоже х***ы. Всё х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2376166/",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-29",
+      "time": "12:15",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Как правильно: укрынглиш или х********ш?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2376184/",
+      "archive": ""
+    }
+  ]
+}

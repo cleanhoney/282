@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-14",
+      "time": "12:09",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Каждый день в полночь у них очищается оперативная память, а когда прилетает ответка, искренне возмущаются: \"А нас за щоо?\". Х***л забывает что врал или делал еще вчера, это же давно было.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2297556/#30894036",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-14",
+      "time": "12:47",
+      "account": "ripcord",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Смерть, которую вы 8 лет несли жителям Донбасса, вернулась в западенскую Винницу, чьи хлопци все эти годы ездили \"мочить р***ю на бамбасе\". Это называется карма, Тарас. Терпите и кайтесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2297560/#30894125",
+      "archive": ""
+    }
+  ]
+}

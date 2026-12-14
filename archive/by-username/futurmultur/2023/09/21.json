@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-21",
+      "time": "11:00",
+      "account": "futurmultur",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user],\nне раньше. а всегда. было и так и эдак.\n\nесть еще крылатая ракета с ядерным двигателем. но это не для х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2393852/#31678827",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-21",
+      "time": "13:28",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Вот так х****м и победы показывают над русскими на \"фронте\". фотомонтаж, ноль побед, и ебаный стыд (хотя наверное уже врут без стыда — тогда просто \"ебаный\" остается на трибуне?)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2393972/#31679117",
+      "archive": ""
+    }
+  ]
+}

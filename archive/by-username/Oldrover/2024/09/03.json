@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-03",
+      "time": "19:04",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], примечательно, что ты заглядываешь к нам на часок тогда, когда по х****м особо крепко прилетает.\nКаждый раз чувствуешь непреодолимое желание поговорить об этом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455835/#32129140",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-03",
+      "time": "19:27",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вы ж***о обделались. Но можете считать, что мягко обошли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455835/#32129162",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-03",
+      "time": "23:21",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и почему ты так стесняешься? Прямо голубой х******а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455835/#32129419",
+      "archive": ""
+    }
+  ]
+}

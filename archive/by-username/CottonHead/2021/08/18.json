@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-18",
+      "time": "07:02",
+      "account": "CottonHead",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], про укропроебы всего на свете нам рассказывают иногда по 10 раз на дню\n\nсволочи х***ы!!! это они в этом виноваты!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2186319/#29632475",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-18",
+      "time": "07:53",
+      "account": "CottonHead",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], тогда чего он жалуется что ему про них рассказывают по 10 раз на дню? надоело тешиться? или не желает назидаться и хочет быть тупым как х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2186319/#29632539",
+      "archive": ""
+    }
+  ]
+}

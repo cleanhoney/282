@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-24",
+      "time": "08:14",
+      "account": "asianmen",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], да нет, какие цру, х***ы–нацисты жи",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2454044/#32117780",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-24",
+      "time": "13:53",
+      "account": "asianmen",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Жизнь отдают за родину и чтобы защитить самых близких — народ из Якутска даже на Донбасе жизнь отдает за Родину. Не знаю, уж насколько пророссийские х***ы для них самые близкие..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453782/#32117996",
+      "archive": ""
+    }
+  ]
+}

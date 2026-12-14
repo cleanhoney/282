@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-04",
+      "time": "02:11",
+      "account": "ohlol",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], лол, х***********р википедии ужем вертится, чтобы как–то оправдать то, что Украина их не выполнила. Соглашение подписано — его нужно выполнять. В этом суть дипломатического урегулирования вопросов. Если этот способ не работает, используются другие методы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401892/#31742691",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-04",
+      "time": "22:52",
+      "account": "ohlol",
+      "community": "religion",
+      "kind": "comment",
+      "quote": "[user], религию х***ы придумали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2402301/#31743753",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-04",
+      "time": "22:57",
+      "account": "ohlol",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], да нет у них цели, только путь) Ну представь себя на месте украинского рагуля, которого споймав военком. За что он едет умирать? Всем насрать на его убеждения и идеалы, даже если они у него есть. Цель досадить русским у хозяев Зеленьского, а не у х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401351/#31743768",
+      "archive": ""
+    }
+  ]
+}

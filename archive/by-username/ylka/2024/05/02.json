@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-02",
+      "time": "11:36",
+      "account": "ylka",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и действует только на малообразованных, впечатлительных, внушаемых\n\nЭто ж вылитые х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2436090/#31996257",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-02",
+      "time": "12:18",
+      "account": "ylka",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Аукнулось\nСегодня ночью прилетело по складам Новой Пошты в Одессе.\nНарод говорит о как минимум двух прилётах, склады горят, поднимаются огромные языки огня и громадные столбы дыма. Слышны звуки вторичной детонации. Наверное, это канцелярия бумкает. Марки там, конверты.\n\nОх и долго же вам, х***ы, Дом Профсоюзов икаться будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2436137/",
+      "archive": ""
+    }
+  ]
+}

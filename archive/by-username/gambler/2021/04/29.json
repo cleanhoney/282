@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-29",
+      "time": "17:15",
+      "account": "gambler",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Иди нахуй х***л!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2145268/#29138696",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-29",
+      "time": "23:00",
+      "account": "gambler",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Хозлы сбежались)) Я сомневаюсь что россияне идут на укр сайт и пишут всякую хрень, какие же вы жалкие х***ы((",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2145880/#29140439",
+      "archive": ""
+    }
+  ]
+}

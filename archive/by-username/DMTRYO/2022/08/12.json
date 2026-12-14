@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-12",
+      "time": "06:44",
+      "account": "DMTRYO",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], с чего ты решил, что настроение падает? Наоборот, всякая новая вундервафля — повод поржать над тупыми х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302233/#30943233",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-12",
+      "time": "13:52",
+      "account": "DMTRYO",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], а колесо генатьбы — это вообще отдельная тема для поржать над тупыми х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302233/#30943728",
+      "archive": ""
+    }
+  ]
+}

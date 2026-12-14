@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-11",
+      "time": "00:10",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я из Челябинска, действительно полыхает знатно. Но ты там почитал сколько и кого работает? Или обезьянкам похуй?\nРаботают более 600 человек, 142 единицы техники, 3 воздушных судна и 4 пожарных поезда. В регионе из–за пожара ввели режим ЧС. Перекрыты некоторые дороги.\n\nТанцуешь, сука на костях х*****к? Танцуй, сука. танцуй. Только не обижайся потом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2172971/#29466669",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-11",
+      "time": "23:11",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ты там как х*****к, живой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2172928/#29470468",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-11",
+      "time": "23:21",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Звание х*****к какое? А? Как нет? Ну такое...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2172306/#29470514",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-05",
+      "time": "16:37",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Просто все предыдущие шаги были преддверием Профита. А сейчас воруй ни хочу и всё прикрыто и на западе и в Киеве. Идеальная ситуация. Они сейчас в Киеве смеются над собственными х*****и, над русскими, над пиндосами и европейцами. Поперло, так поперло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2282691/#30762184",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-05",
+      "time": "16:53",
+      "account": "nazi",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Если х***ы не коррумпируют всех этих немецких чинуш.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2282707/#30762222",
+      "archive": ""
+    }
+  ]
+}

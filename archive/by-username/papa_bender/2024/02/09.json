@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-09",
+      "time": "19:30",
+      "account": "papa_bender",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], да я уже понял, что вы защищаете х****в изо всех сил. Но вам не хватает ни кругозора, ни памяти об исторических событиях, даже совсем недавнего прощлого. Позор вам!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415749/#31880867",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-09",
+      "time": "19:33",
+      "account": "papa_bender",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], хрюкни еще. чтоб было понятно что вы тут х****м сочувствуете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415749/#31880872",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-09",
+      "time": "22:11",
+      "account": "papa_bender",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***л сдавайся!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415749/#31881042",
+      "archive": ""
+    }
+  ]
+}

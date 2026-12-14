@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-28",
+      "time": "09:04",
+      "account": "xaerostar",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "а почему карандаши на обоих пилонах, а фломастеры только на одном? Всё, у м******й закончились ракеты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272330/#30667088",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-28",
+      "time": "12:03",
+      "account": "xaerostar",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], для х****в есть Буратино.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272347/#30667647",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-28",
+      "time": "23:13",
+      "account": "xaerostar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], я всё забываю, что вы, фашисты, е****в не любите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272418/#30669899",
+      "archive": ""
+    }
+  ]
+}

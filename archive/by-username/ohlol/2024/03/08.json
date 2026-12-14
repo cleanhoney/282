@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-08",
+      "time": "14:43",
+      "account": "ohlol",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], если бы х***ы могли это повторить, они давно бы сами такое делали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426524/#31917310",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-08",
+      "time": "14:56",
+      "account": "ohlol",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], а Пентагон и без х****в такое может сделать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426524/#31917323",
+      "archive": ""
+    }
+  ]
+}

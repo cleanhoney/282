@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-31",
+      "time": "10:45",
+      "account": "Der_RBD",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х********я армия в воспаленном его мозгу занимает сразу 10 мест, с 1–го по 10–е. В мире. Поэтому для этого дебилоида странно 2–е место России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191206/#29685289",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-31",
+      "time": "11:31",
+      "account": "Der_RBD",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у него предки не х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191062/#29685461",
+      "archive": ""
+    }
+  ]
+}

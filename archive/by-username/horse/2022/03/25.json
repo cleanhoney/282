@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-25",
+      "time": "14:50",
+      "account": "horse",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "Да уж. Куда х****м до российской школы живописи\n\n[image: https://cdn.jpg.wtf/futurico/97/71/1502253924-97712d4103897e59eace48d9151e4b16.jpeg]\n\n[image: https://cdn.jpg.wtf/futurico/ce/dd/1648209009-ceddeee6760807b441e7bf88806b3d28.jpeg]\n\n[image: https://cdn.jpg.wtf/futurico/bb/bd/1648209009-bbbd461cf96cc2707143d94f6279c274.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271495/#30658149",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-25",
+      "time": "15:49",
+      "account": "horse",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], эти древние картинки в любом санатории рязанского камвольно–суконного комбината по чуланам рупь пачка\nа новодел как хорош, а? силища духовная! куда там х****м, я ж говорю!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271495/#30658381",
+      "archive": ""
+    }
+  ]
+}

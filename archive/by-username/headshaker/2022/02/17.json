@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-17",
+      "time": "21:51",
+      "account": "headshaker",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], так там одна пропаганда. Жалко, конечно, что х***ы убили еще четверых.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256284/#30491153",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-17",
+      "time": "21:54",
+      "account": "headshaker",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты охуел там указывать мне что делать, х***л? Хватит уже пиздеть тут — пиздуй со своей пропагандой на политоту, тут ты только обосрешься еще сильнее",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256003/#30491172",
+      "archive": ""
+    }
+  ]
+}

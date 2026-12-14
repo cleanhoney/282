@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-22",
+      "time": "11:52",
+      "account": "Zaloginen",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот почему шо не укронацик — то е***й? Может прав [user]?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2234806/#30196706",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-22",
+      "time": "13:10",
+      "account": "Zaloginen",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], негры бывают иудеями. Естественно, е***и не считают их за \"своих\", а тех, что есть — стараются втихаря отгеноцидить.\n\nВ отличие от иудаизма, е*******о — нечто вроде фашистской секты. Верю, что вступить в их ряды при желании можно. Достаточно разделять фашистскую политику Израиля.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2234806/#30197117",
+      "archive": ""
+    }
+  ]
+}

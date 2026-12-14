@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-22",
+      "time": "20:00",
+      "account": "noveloac",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], у тебя таблетки кончились? Везде х***ы мерещатся. Ты сам то чей холоп будешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2560089/#32703369",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-22",
+      "time": "22:54",
+      "account": "noveloac",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну да, ты холоп и х***л. Ну и долбаеб, впрочем это и так очевидно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2560089/#32703476",
+      "archive": ""
+    }
+  ]
+}

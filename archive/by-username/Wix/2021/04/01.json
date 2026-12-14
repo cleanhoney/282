@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-01",
+      "time": "20:33",
+      "account": "Wix",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], и помни сын ж*******я морда, когда ты получишь Нобелевскую премию только тогда станешь великим русским ученым!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134957/#29008999",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-01",
+      "time": "20:58",
+      "account": "Wix",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], тогда не понятно откуда такое возбуждение. Грузины побили какую–то ж*******ю морду — эка невидаль!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134957/#29009150",
+      "archive": ""
+    }
+  ]
+}

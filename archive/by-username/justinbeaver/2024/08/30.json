@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-30",
+      "time": "11:09",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Вы будете смеяться, но предчувствуя пи_дец, х***ы начали жечь остатки пиндосской техники\nУкраинские операторы FPV–дронов уничтожили собственную БМП M2 Bradley, приняв ее за российскую БМП–1. Выражаем благодарность за очистку русской земли от натовской бронетехники.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455143/",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-30",
+      "time": "21:08",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], тут х****в как грязи, сопсна, почему \"как\"... плюс картавая либерда и у всех по 10 акков припасено",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455200/#32125357",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-30",
+      "time": "21:30",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Moonfish, епта, или убожество х****в сравнимо лишь с их  IQ",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455232/",
+      "archive": ""
+    }
+  ]
+}

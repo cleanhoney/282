@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-23",
+      "time": "01:38",
+      "account": "xaerostar",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], Да ты эстет! Ты лучше напиши, как я подорвался на этом новейшем БТРе, заступись за обиженных мною х****в, пока сосед штампует фанерные танки!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119980/#28832523",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-23",
+      "time": "13:06",
+      "account": "xaerostar",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Ахуеть, х***ы выдумали проблему и яростно её линчуют! Скрепы приплели, Рогозина, Пятерочку... Видно, дефицит йода на Украине бьет все рекорды.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2120014/#28833841",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-23",
+      "time": "18:23",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "salami–s–zubami, ты идиот? Какой разумный человек, пусть даже женщина, побежит с х****м?!?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2120201/#28834868",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-07",
+      "time": "23:01",
+      "account": "Marsique",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Х***л, какое пепемирие, только полная, безоговорочная капитуляция!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478490/#32275012",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-07",
+      "time": "23:34",
+      "account": "Marsique",
+      "community": "consumer",
+      "kind": "comment",
+      "quote": "orange–virus, в 94м, х***ы ждали от Москвы денег на бетонку?\nОни уже тогда в кастрюлях ходили чтлле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478518/#32275051",
+      "archive": ""
+    }
+  ]
+}

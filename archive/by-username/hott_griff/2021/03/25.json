@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-25",
+      "time": "09:45",
+      "account": "hott_griff",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], они с х*****и соревнуются в «выбухах».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2132057/#28969590",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-25",
+      "time": "18:11",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не поверил\nПошёл в х***ю\n1984 посмотрел в мою сторону\n[image: https://cdn.jpg.wtf/futurico/9e/ab/1616685091-9eab07a18880fb11cca723a15fbc59d0.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2132286/#28972290",
+      "archive": ""
+    }
+  ]
+}

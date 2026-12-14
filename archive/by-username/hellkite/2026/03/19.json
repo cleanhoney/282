@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-19",
+      "time": "06:33",
+      "account": "hellkite",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Гори, гори ж*****к, ой то есть беги, беги скорее",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2560167/#32699794",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-19",
+      "time": "09:19",
+      "account": "hellkite",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], если бы не русские, е***и бы сейчас пили баварское.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2560014/#32699920",
+      "archive": ""
+    }
+  ]
+}

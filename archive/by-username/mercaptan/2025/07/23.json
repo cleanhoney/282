@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-23",
+      "time": "20:04",
+      "account": "mercaptan",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], да достал этот х*****м, даже на федеральных СМИ уже вовсю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2517132/#32477149",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-23",
+      "time": "20:42",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вспомнил одну историю. Как е***и арендовали церкви на Украине и потом брали дань с пользователей.\nДелало ли это церкви е********и?\nСтёба в вопросе меньше, чем хотелось бы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2516781/#32477193",
+      "archive": ""
+    }
+  ]
+}

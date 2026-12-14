@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-08-17",
+      "time": "21:56",
+      "account": "Tolik_5_let",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "А что, только молодые х***ы остались?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2586635/#32851236",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-17",
+      "time": "23:14",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], от 10 до 15\nСообщают из Х******а\nСперва из бусика надо выйти",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2586644/#32851309",
+      "archive": ""
+    }
+  ]
+}

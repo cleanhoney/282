@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-22",
+      "time": "12:07",
+      "account": "doctorwho",
+      "community": "recommend",
+      "kind": "comment",
+      "quote": "[user], напрасно иронизируете, [user] прикалывается. Он принципиально красным не пользуется.\nИли, что более вероятно, это копипаста из его поста на ФБ, а там надо оправдываться, потому что за ним давно идет охота, и его постоянно банят, уже автоматически за безобидные слова\nх***л, ж*д, ниггер, м*****ь.\nМеня за эту строчку там бы расстреляли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2153909/#29239276",
+      "archive": ""
+    }
+  ]
+}

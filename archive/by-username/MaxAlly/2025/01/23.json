@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-23",
+      "time": "05:34",
+      "account": "MaxAlly",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], \"А как м*****и из Полтавы покрали?\" Это же орки, они даже унитазы с макбуками у пенсионерок с Львивських хуторов крали, а уж с Полтавы так вообще не проблема :))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2481290/#32292373",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-23",
+      "time": "05:39",
+      "account": "MaxAlly",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], \" под такой танк не надо рыть капонир: достаточно накидать на башню немного соломы — и можно воевать!\"\nСамоокапывающийся танк, передовые европейские технологии, не нужно тратить время и силы киборгов, выкусите, м*****и! Потужно! :))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2481471/#32292374",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-21",
+      "time": "17:03",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], господи, х*****к кого–то сравнивает с Гитлером, вот ведь новость какая![image: https://cdn.jpg.wtf/futurico/a1/78/1661090625-a1784876c1a9a76343e84f144b04ebb3.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304927/#30960735",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-21",
+      "time": "20:00",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], США и Великобритания руками захвативших Украину х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304927/#30961086",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-21",
+      "time": "22:16",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], о, опять х******т на рандомчики перешёл. Пните его кто–нибудь, авось перезагрузится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304927/#30961426",
+      "archive": ""
+    }
+  ]
+}

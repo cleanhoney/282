@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-15",
+      "time": "06:37",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], риторический вопрос?\nНу вот серьезно не понимаю как сейчас тем же е****м смотреть на марш престарелых в форме сс. Может прошла обида, раз молчат?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2350677/#31367801",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-15",
+      "time": "16:26",
+      "account": "McArrow",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], то, что е*******й нацист осуждает чубатых нацистов за сотрудничество с русскими нацистами? Я тоже пока не могу сформулировать своё отношение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2351061/#31368768",
+      "archive": ""
+    }
+  ]
+}

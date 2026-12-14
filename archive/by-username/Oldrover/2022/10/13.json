@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-13",
+      "time": "09:15",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "post",
+      "quote": "Мы твой позорный недуг в подвиг превратим\nVia FighterBomber\nСуко, новый анекдот.\n\nИранский мопед сбил х*******й МиГ–29.\n\nЗа потерю винищувача в неравном воздушном бою, х*********а расстреляли за отбойником представили к герою х*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316719/",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-13",
+      "time": "23:19",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], побереги пауэрбэнк, х*****к, неизвестно, когда тебе доведётся его зарядить в следующий раз.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316921/#31071957",
+      "archive": ""
+    }
+  ]
+}

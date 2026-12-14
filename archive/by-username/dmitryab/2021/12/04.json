@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-04",
+      "time": "00:04",
+      "account": "dmitryab",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну пусть и х***л. Ладно ))) Также разрешаю звать меня негром и китайцем, по обстоятельствам",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2227728/#30112248",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-04",
+      "time": "00:22",
+      "account": "dmitryab",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], иди нахуй, х***л ))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2227728/#30112311",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-04",
+      "time": "01:29",
+      "account": "dmitryab",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как–то в статье вообще ни слова про тарасиков, но ватный д всё равно приплёл тарасиков. Такое осчушчэние, что ему за \"х****в\" и \"тарасиков\" капает на карту ВТБ побуквенно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2227843/#30112504",
+      "archive": ""
+    }
+  ]
+}

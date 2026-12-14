@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-18",
+      "time": "08:54",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Попытка лизать х****м. Шок, видео!\nЖурналист Игорь Яковенко   во время стрима на своем канале проанализировал новые высказывания Арестовича о войне с Россией. В частности, Яковенко прокомментировал абсурдное предложение создать “новую Украину”.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2428188/",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-18",
+      "time": "15:02",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], это лекция для х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2428188/#31931323",
+      "archive": ""
+    }
+  ]
+}

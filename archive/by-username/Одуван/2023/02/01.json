@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-01",
+      "time": "12:14",
+      "account": "Одуван",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "Нижний шеврон плохой, срамота и пошлость. Хуже х****в, чесслово. Не надо такое распространять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2341191/#31282980",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-01",
+      "time": "12:37",
+      "account": "Одуван",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], срамота, говорю, и пошлость. Хуже, блядь, х****в, говорю. Не надо, говорю, распространять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2341191/#31283035",
+      "archive": ""
+    }
+  ]
+}

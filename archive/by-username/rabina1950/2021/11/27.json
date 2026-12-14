@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-27",
+      "time": "17:11",
+      "account": "rabina1950",
+      "community": "microproza",
+      "kind": "post",
+      "quote": "Немного об истории\nЯ понимаю, почему так сложилось с названием улиц в украинских городах. Просто в украинской истории нет героев с безукоризненной биографией, вот и приходится идти на компромисс: Богдан Хмельницкий, Петлюра, Бандера, Шухевич...\nКонечно, можно было бы сделать, как американцы: \"сорок вторая стрит — восьмая авеню.\" Но не тот человек х***л, чтобы жить как пешка на шахматной доске.\nХотя, с другой стороны, принято же сумасшедшие дома называть именами великих психиатров.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2225283/",
+      "archive": ""
+    }
+  ]
+}

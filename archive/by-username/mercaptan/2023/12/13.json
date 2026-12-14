@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-13",
+      "time": "01:08",
+      "account": "mercaptan",
+      "community": "red_heat",
+      "kind": "comment",
+      "quote": "[user], и впрямь. Всего–то уронил фекалию в шаровары — а м*****и, ишь, разбегаются. Тю. Мелочные придурки. Не то шо мы, морекопы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2409564/#31796475",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-13",
+      "time": "02:06",
+      "account": "mercaptan",
+      "community": "red_heat",
+      "kind": "comment",
+      "quote": "[user], чтоб быть х****м, надо примерно быть готовым под могилизацию угодить. У народа может быть херовая судьба — но таки эту судьбу надо разделять с ним. Ну или самому себе раз и навсегда сказать — \"я руськомовний пиндос украинського происхождения\".\nЩо там, як диты кажуть \"паляныця\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2409564/#31796521",
+      "archive": ""
+    }
+  ]
+}

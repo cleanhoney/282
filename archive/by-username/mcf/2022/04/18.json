@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-18",
+      "time": "09:25",
+      "account": "mcf",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Если долго кричать м******й на ножи, то м*****и придут и заставят ответить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2278554/#30728501",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-18",
+      "time": "11:57",
+      "account": "mcf",
+      "community": "it",
+      "kind": "comment",
+      "quote": "[user], покричи еще м******й на ножи, вспомни об уважении.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2278582/#30728896",
+      "archive": ""
+    }
+  ]
+}

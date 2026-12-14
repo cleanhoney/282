@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-14",
+      "time": "10:28",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Когда поставили русского на колени, а тот и понятия не имеет, что его тем самым унизили.\nХ***ы — это идиоты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243351/#30302676",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-14",
+      "time": "11:02",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Шо, у дупе пече? Автокефальный бог терпел и х****м велел.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243351/#30302830",
+      "archive": ""
+    }
+  ]
+}

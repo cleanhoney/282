@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-24",
+      "time": "03:08",
+      "account": "cardeur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Давайте радоваться что наши паны х*******х жителей убивают. И горевать когда х*******й пан наших убивает.\nЗаебись мы людоедами стали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2571748/#32765362",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-24",
+      "time": "18:55",
+      "account": "cardeur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Нацист? Считаешь что одни лучше других, ну во всяком случае канадцев надо в печь отправить. Так?\nНачни с себя денацификацию а не лезь к ебанутым х****м!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2571748/#32765936",
+      "archive": ""
+    }
+  ]
+}

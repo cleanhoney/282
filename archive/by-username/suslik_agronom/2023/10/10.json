@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-10",
+      "time": "18:38",
+      "account": "suslik_agronom",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], да, козлина, я посрал на тебя — и сразу стало легче.\n\nА еще, как бывший следак, я замечаю, что ты начал подставлять лепру и дирти под экстремизм. Конкретно в этом посте ты с налетом нацизма высказываешься негативно о е****х.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397547/#31706796",
+      "archive": ""
+    }
+  ]
+}

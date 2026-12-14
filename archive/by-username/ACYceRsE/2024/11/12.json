@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-12",
+      "time": "00:36",
+      "account": "ACYceRsE",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], как говорил Суворов — кто не хочет кормить свою армию — станет х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2467799/#32206785",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-12",
+      "time": "08:38",
+      "account": "ACYceRsE",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], Курска волость по итогу освободится, а х***л уже нет :) а кто кормит тот контингент в 50 тыс человек, который сейчас стирает х***а в порошок и уже более 30 тыс свинов почили в Бозе?)))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2467799/#32206967",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-12",
+      "time": "22:53",
+      "account": "ACYceRsE",
+      "community": "gov",
+      "kind": "comment",
+      "quote": "[user], а цепочку поставщиков и десятки тысяч семей, которые харчуются от нее тоже не жалко? Похерить что угодно не долго — х***ы отличный пример как можно похерить почти все за какие–то 30 лет, вплоть до металлургии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2467951/#32208042",
+      "archive": ""
+    }
+  ]
+}

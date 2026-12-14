@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-16",
+      "time": "09:39",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Зелебом призвал х****в не ссать повидла и заменить кацапню на Турецких пляжах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2140665/#29077189",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-16",
+      "time": "10:16",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "2014. Америка с нами! До последнего патрона! Смерть м******м.\n2021. Быкуете на Америку? С ней и воюйте. Нас то за шо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2140477/#29077356",
+      "archive": ""
+    }
+  ]
+}

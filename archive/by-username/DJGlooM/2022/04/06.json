@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-06",
+      "time": "14:21",
+      "account": "DJGlooM",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну х***ы уже пляшут вовсю, всё стабильно и даже на том же уровне — днище.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274980/#30696423",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-06",
+      "time": "15:08",
+      "account": "DJGlooM",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], с х*****и очень просто понять, когда они врут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274837/#30696574",
+      "archive": ""
+    }
+  ]
+}

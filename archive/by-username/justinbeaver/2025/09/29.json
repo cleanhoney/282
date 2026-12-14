@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-09-29",
+      "time": "10:39",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Ну что, х***ы, \"маскаляку на гиляку\" кричали?\nДокричались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2530074/",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-29",
+      "time": "17:39",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы\nХ***ы, запишите эти простые, но в то же время великие слова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2530119/",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-29",
+      "time": "21:06",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Какие же х***ы потужные! Завидуй, р***я!\nХ*****а–онлифансчица выиграла крупный тендер на поставку противодронных сеток для Херсонской области.\n\n26–летняя  блогерка из Луцка \"Молли Мэй\" получила государственный оборонный заказ на сумму 6,3 миллиона гривен (около 120 000 евро). Настоящее имя Наталья Борщевич.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2530162/",
+      "archive": ""
+    }
+  ]
+}

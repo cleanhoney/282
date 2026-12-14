@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-09",
+      "time": "23:15",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], никто в целом мире, кроме отдельно взятых е****в и подавляющего большинства м******й, ни в чем Украину не обвиняют.\nНу хиба еще килька поляков, нэстэты.\n\nВсе татарин, кроме ты? Или?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2172493/#29462929",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-09",
+      "time": "23:36",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], м*****ь закричал о прыгание на костях. Символично.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2171334/#29463031",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-17",
+      "time": "13:02",
+      "account": "antisanction",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у х****в спроси)) у этих пиздаболтов все прописано в методичках)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310871/#31013580",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-17",
+      "time": "22:29",
+      "account": "antisanction",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], предатели это россияне ненавидящин Россию, готовых подмахивать жопой ради нового айфона или колы, те призывают наказывать Россию.\nВы х***ы таких нахываете коллаборантами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310967/#31014489",
+      "archive": ""
+    }
+  ]
+}

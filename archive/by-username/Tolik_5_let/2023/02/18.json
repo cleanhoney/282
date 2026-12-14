@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-18",
+      "time": "01:53",
+      "account": "Tolik_5_let",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Поза вчера гонял к питерским малахольный. Беглые пидорасы уже обратно потянулись из Казахстана и Грузии.\nСпросил: чего не остались? Х***ы говорят: с 5 января в России мобилизация а с 9 января границы закрыты на выезд.\nОтвет пидорасов был неожиданным: там еще хуже.\nТак хотелось в ебло заехать. Воздежаля.\nВ России действительно сейчас лучше. Да же пидорасы это поняли",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2345348/#31320075",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-18",
+      "time": "02:25",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Что с платками, х***ы?\nдобрые люди пофиксили чепухи. Пора очкарику оправдываться\n\nПонятно, что в любом случае поставят.\nХ****в на колени",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2345358/",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-18",
+      "time": "23:07",
+      "account": "Tolik_5_let",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Будет х****м тесно\nНо пиру небесном",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2345536/#31321338",
+      "archive": ""
+    }
+  ]
+}

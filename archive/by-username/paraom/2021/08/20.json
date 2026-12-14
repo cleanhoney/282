@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-20",
+      "time": "11:36",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], предлагаю подарить х****м якута с петухом из навоза.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187395/#29642551",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-20",
+      "time": "20:39",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], рапс, чувак, рапс. И основная покупашка это Китай. Это говно, которое убивает мадоросские черноземы целиком и навсегда. Рекультивация этих земель бессмысленна.\nРусские же экспортирует зерно и сало для х****в. Почувствуй разницу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187514/#29644899",
+      "archive": ""
+    }
+  ]
+}

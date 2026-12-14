@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-27",
+      "time": "00:05",
+      "account": "clayman",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Тупоголовенький ты наш. За меня фирма платит, а не я плачу. Тебе такой вариант даже в голову прийти не мог, что так можно было. На тебе фирма бабло делает и еще заставляет из своего кармана гостиницу с билетами оплачивать. Ей богу, только жадный и глупый х***л на такой вариант согласится может.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2120680/#28850196",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-27",
+      "time": "01:18",
+      "account": "clayman",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Не ерзай так на стуле, х****к. Говори как мне деньги переводить будешь проигранные. И чем гарантии обеспечишь, что ты это действительно это сделаешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2120680/#28850425",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-27",
+      "time": "01:38",
+      "account": "clayman",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Не ерзай, х****к. И не пытайся сейчас дополнительные условия ставить. Условия такие, какими я их описал. Но ты на них не пойдешь, ты уже понял, что ты обосрался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2120680/#28850469",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-08",
+      "time": "08:57",
+      "account": "justinbeaver",
+      "community": "almazami",
+      "kind": "comment",
+      "quote": "Уезжай к х****м, тебе там понравится!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2596123/#32904876",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-08",
+      "time": "10:43",
+      "account": "justinbeaver",
+      "community": "kurwa",
+      "kind": "post",
+      "quote": "М*****и, курва!\nПо мотивам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2596162/",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-08",
+      "time": "17:18",
+      "account": "justinbeaver",
+      "community": "math",
+      "kind": "comment",
+      "quote": "[user], легко предположить, что это или х***ы или картавая либерда... те, кого тов Сталин недоработал. Слава богу, эта гниль свалила завивать пейсы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2596208/#32905263",
+      "archive": ""
+    }
+  ]
+}

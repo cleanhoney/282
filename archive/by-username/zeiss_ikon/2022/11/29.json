@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-29",
+      "time": "09:52",
+      "account": "zeiss_ikon",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "какое дело х****м до иранских женщин?\nкто–нибудь что–нибудь понимает?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2327177/#31156888",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-29",
+      "time": "12:30",
+      "account": "zeiss_ikon",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***л влюбился в иранскую бабу и требует чтобы в Катаре, на футбольном матче, её уважали?\nТогда дикий респект!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2327177/#31157281",
+      "archive": ""
+    }
+  ]
+}

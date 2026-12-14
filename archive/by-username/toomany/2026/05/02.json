@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-02",
+      "time": "10:41",
+      "account": "toomany",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я примерно медианную взял. Средняя, емнип, ближе к 26.\nНо приплетение х****в ценю. Давай Гитлера ещё, а то чо он.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2568180/#32744501",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-02",
+      "time": "11:27",
+      "account": "toomany",
+      "community": "leprosorium",
+      "kind": "post",
+      "quote": "Neurocartoon в гостях у лепры\nДамы и господа — Ж***н!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2568198/",
+      "archive": ""
+    }
+  ]
+}

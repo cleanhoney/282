@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-08-24",
+      "time": "06:13",
+      "account": "SlafFIG",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "И кстати вот ещё подкину подляну. Чего вы все будете тут писать если вдруг х***ы заявят, что это их рук дело? Ну как с мостом, сначала знать не знаем, а потом официально — да, это мы! Вот смеху будет как вы переобуваться начнёте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2388309/#31639412",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-24",
+      "time": "06:55",
+      "account": "SlafFIG",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Ну я и говорю — х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2388309/#31639424",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-24",
+      "time": "07:07",
+      "account": "SlafFIG",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Не, вангую ошибочное поражение ЗРК в свете налётов х*********в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2388309/#31639434",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-27",
+      "time": "11:00",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Польша избавляется от х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2435318/",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-27",
+      "time": "17:56",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Вычеркиваем из х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2435386/",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-27",
+      "time": "17:57",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***л, сдавайся!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2435384/#31990272",
+      "archive": ""
+    }
+  ]
+}

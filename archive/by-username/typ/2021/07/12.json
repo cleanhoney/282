@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-12",
+      "time": "14:35",
+      "account": "typ",
+      "community": "anecdot",
+      "kind": "comment",
+      "quote": "экскурсия по аду:\nкотел с особо усиленной охраной\n–а здесь у нас е***и варятся, один вылезет и остальных за собой утащит.\nкотел вообще без охраны\n–а тут у нас русские — один полезет, остальные его назад стаскивают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2173519/#29472527",
+      "archive": ""
+    }
+  ]
+}

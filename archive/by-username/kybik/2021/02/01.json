@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-01",
+      "time": "00:07",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], он занят, теперь опять за е****в взялся на Костерке у монгола, прикинь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2109246/#28715978",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-01",
+      "time": "04:30",
+      "account": "kybik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "не по моде темка, щас важнее негры, пидоры, неравноправие, на крайний случай экология, е***и это прошлый век, у немчика просто развитие немного замедленно эмиграцией и постоянным общением с турками и белорусами–невероятными",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2109317/#28716734",
+      "archive": ""
+    }
+  ]
+}

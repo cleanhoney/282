@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-13",
+      "time": "04:04",
+      "account": "Zianovietrusiki",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "А нахера нам этот гопак? И борщ? Унижать тупых х****в? Да надоело уже. Ну реально, может уже закроем тему Украины? Может пусть она займет место в загончике с прибалтикой итд?\nДавайте отьебемся от Украины, в конце концов они сами этого постоянно требуют!\nИ наступит тишина и благорастворение. Которое будет нарушать лишь забегающий иногда ужратый горилкой грозный интернет–ебака snob)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2115696/#28785335",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-13",
+      "time": "04:14",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Коллега, я вас поправлю, это т.н. подвид \"х***л сьебавший\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2115489/#28785345",
+      "archive": ""
+    }
+  ]
+}

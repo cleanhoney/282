@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-23",
+      "time": "00:50",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], У меня создается впечатление, что ты понимаешь х********е наречие. Может пора в отпуск на две недели?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2199522/#29782489",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-23",
+      "time": "16:27",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], генетика и физиология это две большие разницы. Хотя... кому я пишу.\nНацИсты! НацИсты!! Поймать и уничтожить! Фашисти! Укры! Х***ы! Хрю–хрю! Вот это вот всё.\n\nСовременные кацапы это такая лайт–версия движения BLM, с национальным колоритом. Все вокруг их угнетают и ненавидят. Просто так, без причины. Все вокруг нацИсты и ставят Великую Роиссю© с колен раком. Кароче, вы все говно. А я уззкий, и богоизбраный. Всех остальных в расход\nНо нацИст всё равно я. Не перепутай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2199522/#29784913",
+      "archive": ""
+    }
+  ]
+}

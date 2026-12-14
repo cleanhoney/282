@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-16",
+      "time": "00:37",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это то что США уже который год делает с Украиной. В том числе присылая \"геев\" жениться на х****х.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2232208/#30167151",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-16",
+      "time": "14:19",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Что, х*******к, будешь и дальше в фазе отрицания?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2223362/#30169357",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-16",
+      "time": "14:22",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ооооо, тёпленькая_про_15_рублей_за_коммент пошла, да, х******й ты тупорылый мудак? А чтонить поумнее смогёшь придумать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2223362/#30169379",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-10",
+      "time": "13:57",
+      "account": "lusores",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Как я утром х***а кормил\nУтро. Никому не мешаю, птичек слушаю. Колбасы купил на завтрак. От спортплощадки доносятся вопли местных гастарбайтеров, по совместительству х****в. СУГС, говорю, Путин — хуй. Хуле орете, алкаши ебаные? Валите в неньку незалежную!  Мне ихний паспорт суют, Россия Крым отжала, мы тут нах. Я просто спросил: колбасу будешь? Вот и эта вся уркаина. Не Украина. Бгг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2149648/",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-10",
+      "time": "14:15",
+      "account": "lusores",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], какое–то литовское за пицот с копейками рублей палка. Вкусная. Наверное. Первый раз купил. И ту х***л схомячил. ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2149648/#29185395",
+      "archive": ""
+    }
+  ]
+}

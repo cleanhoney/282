@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-24",
+      "time": "22:31",
+      "account": "rongo",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], >> давно принято использовать псевдонимы для благозвучности\nОпа, ты, е***й, считаешь фамилию Зильбертруд неблагозвучной? Видимо, это какая–то аутоимунная реакция — \"я уже пару часов, как русский и как я вас всех ненавижу\". За тобой скоро приедут люди с обрезами в штанах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2296801/#30912539",
+      "archive": ""
+    }
+  ]
+}

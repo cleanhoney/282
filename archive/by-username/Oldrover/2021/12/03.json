@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-03",
+      "time": "13:39",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], если чем кто–то и размахивает, так это х***ы — косяком с дурью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2227240/#30109444",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-03",
+      "time": "15:56",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], Этодругина пережрал, голуба?\nВо–первых, чтобы ты знал, х***ы уже обошлись, так что теперь им ещё надо, ума не приложу.\n[image: https://cdn.jpg.wtf/futurico/dd/ae/1638285450-ddae3c995c53e28a4f5f56447bae9ab6.jpeg]\n\nВо–вторых, х***ы обойдутся. Они будут жить на свои.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2227609/#30110156",
+      "archive": ""
+    }
+  ]
+}

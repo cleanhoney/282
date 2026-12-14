@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-01",
+      "time": "22:10",
+      "account": "remote_Astaroth",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], я так понимаю, что на них просто решили забить, в том числе чтобы не портить отношения с е********и общинами за рубежом, особенно в США, которые хасидов поддерживают. Ну и поддерживать реноме \"свободного общества\" — мол, видите, какие придурки с нами живут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401768/#31739159",
+      "archive": ""
+    }
+  ]
+}

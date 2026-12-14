@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-28",
+      "time": "20:00",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не зеркаль, не зеркаль, х*****к, то, что ты так старательно, со знанием дела описываешь — твоя реальность, не россиян. Это ты страдаешь, нацистский нищеброд, а будешь страдать ещё сильнее, твоему наркокомандующему на тебя насрать, мясо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2382276/#31603515",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-28",
+      "time": "20:47",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], эх, х*****к, опять зеркалишь! Ты же только за деньги можешь за неньку топить.\nКстати, ты вообще как сам по деньгам–то сейчас? Норм? На всё хватает? Могу предложить неплохую подработку. А? Что скажешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2382276/#31603566",
+      "archive": ""
+    }
+  ]
+}

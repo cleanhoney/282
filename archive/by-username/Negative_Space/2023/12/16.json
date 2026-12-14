@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-16",
+      "time": "12:29",
+      "account": "Negative_Space",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "В конце концов, и у гозманов, и у х****в есть подорожание яиц в России. Хоть какая–то отдушина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2410189/#31801455",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-16",
+      "time": "15:39",
+      "account": "Negative_Space",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Причем тут \"часовой\"!? \"Глаза\" — это наблюдатель. Парни шли на наблюдательный пункт.\nХ***л вылез поссать, чуть карты смешал. Получил ножом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2409992/#31801743",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-16",
+      "time": "15:55",
+      "account": "Negative_Space",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Х****м зайдет. Остальное не важно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2409949/#31801762",
+      "archive": ""
+    }
+  ]
+}

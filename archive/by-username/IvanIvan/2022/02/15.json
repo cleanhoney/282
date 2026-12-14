@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-15",
+      "time": "19:46",
+      "account": "IvanIvan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Жалко х****в, конечно.\nНо ведь они даже не пытаются сопротивляться, молча сглатывают все, что им пихают галицийские паны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2255673/#30478700",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-15",
+      "time": "20:48",
+      "account": "IvanIvan",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "Ты довольно тупой х***л. И однообразный.\nУбей себя об стену. С тобой скучно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2255691/#30479042",
+      "archive": ""
+    }
+  ]
+}

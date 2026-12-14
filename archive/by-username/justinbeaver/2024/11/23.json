@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-23",
+      "time": "11:36",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], х****м слова не давали. нарушение правил подсайта, игнорирование предупреждения не писать хуйни.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469881/#32221351",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-23",
+      "time": "11:44",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], даю тебе возможность выбрать, тебя нахуй послать или сразу в бан? Это развлекательный подсайт, здесь смеются над х*****и. Если на тебя это действует как пропаганда, то тебе сюда нельзя, напомню, силой тебя сюда никто не тащил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469706/#32221371",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-23",
+      "time": "23:04",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2470056/",
+      "archive": ""
+    }
+  ]
+}

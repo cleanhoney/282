@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-19",
+      "time": "09:01",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Недоработал художник, многовато ж*****я кругом, многовато.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2544774/#32612428",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-19",
+      "time": "09:06",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], потужно полыхнул, пора тебя на мороз выставлять, х*****а. Иди к своим, там сало, кастрюли, свобода и шаровары.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2544766/#32612433",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-19",
+      "time": "17:28",
+      "account": "justinbeaver",
+      "community": "sakha",
+      "kind": "comment",
+      "quote": "[user], ошибаешься, хуеплет, несусветная глупость, это чисто х******я тактика и именно глупость довела х****в до пиздеца. Но есть и хорошие новости, мучиться х****м осталось недолго. Кстати, а ты сам не х***л случаем? Это бы многое объяснило.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2544838/#32612992",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-19",
+      "time": "20:15",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2544889/",
+      "archive": ""
+    }
+  ]
+}

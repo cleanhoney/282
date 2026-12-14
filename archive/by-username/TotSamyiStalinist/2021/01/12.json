@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-12",
+      "time": "00:13",
+      "account": "TotSamyiStalinist",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], не пизди х***л, был я в Джугбе, там только отдыхающие. Никаких бомжей и казаков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096591/#28590140",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-12",
+      "time": "00:56",
+      "account": "TotSamyiStalinist",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Х***О НаххЪ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2098313/#28590374",
+      "archive": ""
+    }
+  ]
+}

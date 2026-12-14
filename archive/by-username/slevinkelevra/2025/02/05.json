@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-05",
+      "time": "10:24",
+      "account": "slevinkelevra",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Наеби наебщика называется\nх***ы наебали донни.\nРедкоземельное, оказывается, не продают, а показывают только.\nоно все есть, но маленькая проблемка: оно у русских, донни",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484203/#32308115",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-05",
+      "time": "19:38",
+      "account": "slevinkelevra",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы дуреют...)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484278/#32308662",
+      "archive": ""
+    }
+  ]
+}

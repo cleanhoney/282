@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-10",
+      "time": "09:25",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Вы не понимаете.\nЭто героическая боротьба бандеро–пидриотив против м*********й агрессивной пцр–тест системы. Они мужественно уничтожают их, покупая как российское сало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2099090/#28578706",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-10",
+      "time": "17:04",
+      "account": "hott_griff",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], долбоёбушек. Ты со своим фиктивным е********м сидел бы и не вякал, гой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2099005/#28580904",
+      "archive": ""
+    }
+  ]
+}

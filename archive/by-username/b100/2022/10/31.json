@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-31",
+      "time": "15:14",
+      "account": "b100",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], интеллигены, да. Они всегда с е*****и заодно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2320464/#31104428",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-31",
+      "time": "17:49",
+      "account": "b100",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], Вы по второму кругу заходите. А какие должны быть х******и? вот я про тот альбом на который вы ссылку дали. Горький там как родной.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2320464/#31104728",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-31",
+      "time": "18:04",
+      "account": "b100",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], таки теория должна подтверждаться практикой. Я взял фото первого попавшегося литератора — в то время, когда не было миграций — и известного, что он из народа. Русского. И сравнил в вашими х********и типами. Найдите различия. И кто из них похож на ч***у еще вопрос.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2320464/#31104742",
+      "archive": ""
+    }
+  ]
+}

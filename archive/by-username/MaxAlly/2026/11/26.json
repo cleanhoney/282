@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-26",
+      "time": "04:54",
+      "account": "MaxAlly",
+      "community": "inosmi",
+      "kind": "comment",
+      "quote": "[user], \" на Украине не знают, кто этот сайт админит?\"\nДа там и кто кричал \"М*******у на гиляку\" не знают. И \"М******й на ножи\". И кто в Одессе рассрелял и заживо сжёг 50 человек — не в курсе. Так же, как не в курсе, как зовут тех снайперов, что из гостиницы Парубий выводил.\nВообще, куда ни ткни, везде свинорейх получается ничего не знающей и не подозревающей несчастной жертвой :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2605536/#32947066",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-26",
+      "time": "05:36",
+      "account": "MaxAlly",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], \"Прям как в России.\"\nХ******й телемарафон, гейропейский \"телемарафон\" и другие Clinton News Network тебе пиздият о том \"как в России\", у нас тут совсем не так :) Но ты продолжай верить :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2605571/#32947080",
+      "archive": ""
+    }
+  ]
+}

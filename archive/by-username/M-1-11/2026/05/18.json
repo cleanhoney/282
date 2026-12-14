@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-18",
+      "time": "15:29",
+      "account": "M-1-11",
+      "community": "rukojop",
+      "kind": "comment",
+      "quote": "Убогая речь, обильно пересыпанная матом. Типичная х********а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2570863/#32759707",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-18",
+      "time": "16:18",
+      "account": "M-1-11",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Охреневшие х***ы–пиздаболы, на зарплате.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2570855/#32759772",
+      "archive": ""
+    }
+  ]
+}

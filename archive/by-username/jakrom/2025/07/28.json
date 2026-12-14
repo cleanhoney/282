@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-28",
+      "time": "02:16",
+      "account": "jakrom",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], так Шариезнайка значит за всё шарит и не х***л?\nАс этими ватниками и каструлескакунами проспал полжизни я)\nВезёт же мне",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2518099/#32481314",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-28",
+      "time": "02:23",
+      "account": "jakrom",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Так х***ы или ватники недовольны, что к ним в Страну нагрянули?\nЯсно же...\n\nБурят явился в Украину за русский язык)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2518099/#32481316",
+      "archive": ""
+    }
+  ]
+}

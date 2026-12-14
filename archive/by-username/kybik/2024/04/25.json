@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-25",
+      "time": "06:03",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тож х***ы м******м на вид ставят коррупицию, а то м*****и ваще охуели, не знают шо им делать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2434919/#31986708",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-25",
+      "time": "10:59",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], он х***л и ты должен его перевоспитывать, потому что как только х***л умнеет, он становится русским",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2434919/#31987078",
+      "archive": ""
+    }
+  ]
+}

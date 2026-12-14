@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-15",
+      "time": "00:00",
+      "account": "ktibr",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], это х***ы ей тоже продали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452766/#32107934",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-15",
+      "time": "17:07",
+      "account": "ktibr",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "все проще. Правдивую информацию о СВО ВВП получает от Медведева — не Шойгу же верить? А Медведев хитрый, он ТВ не верит, он в интернете ищет и докладывает. А если наших блогеров порежут, х*******х уже порезали, ему что–взламывать Энигму НАТО?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452862/#32108594",
+      "archive": ""
+    }
+  ]
+}

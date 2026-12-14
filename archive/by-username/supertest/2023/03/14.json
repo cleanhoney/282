@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-14",
+      "time": "01:54",
+      "account": "supertest",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну эти вообще отличились, особенно решением е********о \"вопроса\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2350677/#31365547",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-14",
+      "time": "20:29",
+      "account": "supertest",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], откуда в Монголии е***и? Самая восточная община в китайском Кайфенге. Я о прибалтах, и их участии в погромах, устроении концлагерей, один Саласпилсский концлагерь чего стоит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2350677/#31367056",
+      "archive": ""
+    }
+  ]
+}

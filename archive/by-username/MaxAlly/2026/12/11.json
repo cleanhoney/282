@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-12-11",
+      "time": "05:54",
+      "account": "MaxAlly",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], не римляне, а хазары. А дали они вам то, что вами, рабами, управляют те, кто веры иудейской. А вам, х********м, вход в высшие эшелоны власти свинорейха, как некогда в польские трамваи, заказан :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2608530/#32961476",
+      "archive": "https://web.archive.org/web/20261214002816/https://mimezis.d3.ru/kak-nastupil-mordor-2608530/#32961476"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "06:38",
+      "account": "MaxAlly",
+      "community": "rukojop",
+      "kind": "comment",
+      "quote": "[user], а ведь мог бы быть моэлем у е****в :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2608506/#32961496",
+      "archive": "https://web.archive.org/web/20261214002601/https://rukojop.d3.ru/obrezal-2608506/#32961496"
+    }
+  ]
+}

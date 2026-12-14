@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-22",
+      "time": "16:59",
+      "account": "dmitryco",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], спасают не х****в, а от х****в. Разницу улавливаешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325712/#31145172",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-22",
+      "time": "17:16",
+      "account": "dmitryco",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], На Украине все х***ы, уверяю тебя.\nНет, не все.\n\nну вот видишь...\nНет, не вижу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325712/#31145221",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-10-17",
+      "time": "16:21",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***в ее убить не хотят?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2533245/#32547811",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-17",
+      "time": "16:47",
+      "account": "uybaan",
+      "community": "sakha",
+      "kind": "comment",
+      "quote": "[user],\nспроси у х***а, которого освежевал Тута",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2533343/#32547838",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-17",
+      "time": "18:08",
+      "account": "uybaan",
+      "community": "sakha",
+      "kind": "comment",
+      "quote": "[user],\n\nТакой вот герой\nhttps://sakha.d3.ru/tuta–i–sigal–2488356/\n\nНе буду давать ссылки как он освежевал х***а — умрете еще",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2533343/#32547921",
+      "archive": ""
+    }
+  ]
+}

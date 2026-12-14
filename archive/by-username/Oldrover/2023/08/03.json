@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-08-03",
+      "time": "16:16",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "отметьте на картинке то, что мешает х****м наступать.\n[image: https://cdn.jpg.wtf/futurico/de/cf/1691068543-decf816c6f54dbae4249ef343f28cc30.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2384117/#31610999",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-03",
+      "time": "23:38",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы выяснили, что обстреливают сами себя\nВот так вот, вата! Если бы не х***ы и их долги за газ, у России давно бы закончились ракеты!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2384216/",
+      "archive": ""
+    }
+  ]
+}

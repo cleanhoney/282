@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-02",
+      "time": "11:33",
+      "account": "McArrow",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], не могу молчать! При должном производстве мне бы очень пригодились такие вот сапоги для выдавания пенделей х****м, левакам и прочим космополитам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2483586/#32304873",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-02",
+      "time": "12:44",
+      "account": "McArrow",
+      "community": "vopros",
+      "kind": "comment",
+      "quote": "А может ты сам их за дедо нахватал, а теперь пытаешься отмыться? Давай список х**************в, которые тебе не нравятся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2483602/#32304945",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-15",
+      "time": "02:17",
+      "account": "CherieDeVille",
+      "community": "informburo",
+      "kind": "comment",
+      "quote": "[user], Я за здравый смысл, мозги и законность. Под эти три определения ни е***и ни хамас не подходят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150502/#29206516",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-15",
+      "time": "02:36",
+      "account": "CherieDeVille",
+      "community": "informburo",
+      "kind": "comment",
+      "quote": "[user], Вот–вот, именно поэтому е***и проиграют. У них кругом враги. Как у совков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150502/#29206539",
+      "archive": ""
+    }
+  ]
+}

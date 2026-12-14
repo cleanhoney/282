@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-28",
+      "time": "11:54",
+      "account": "yt369",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], не украинцев, а х****в. Любой национальности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556639/#32678845",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-28",
+      "time": "14:54",
+      "account": "yt369",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], мы? Х***ы сами себя метят. Если ты этого не видишь, то ты и есть х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556639/#32679050",
+      "archive": ""
+    }
+  ]
+}

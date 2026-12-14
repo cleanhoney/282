@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-22",
+      "time": "05:22",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/57/f7/1640139411-57f7071880acfba85759a623f3f00258.jpeg]\nВы только что просмотрели миниатюру \"нас там нету, а чё вас там нету, х***ы пиздят\".\nСпасибо за внимание. Вот мой яндекс кошелек.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2233828/#30195680",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-22",
+      "time": "21:04",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Вот когда тобой управляет пыня с корешами, это уже более хорошо. И экономика в порядке, опять же. Не то что у этих х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235036/#30199518",
+      "archive": ""
+    }
+  ]
+}

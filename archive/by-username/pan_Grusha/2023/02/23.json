@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-23",
+      "time": "12:02",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], на чушь всегда сложно ответить. Ты х******а дважды прокололся",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346390/#31330372",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-23",
+      "time": "21:21",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты вызываешь у меня только жалость. Х*****ь, охолонись",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346390/#31331157",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-23",
+      "time": "22:13",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вы могли его просто не выбрать. Тупые х***ы, че с вас взять — теперь воюйте с ним",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346641/#31331248",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-14",
+      "time": "21:02",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это надо х****в спрашивать, что они там насчёт Iплiтов думают себе, лерданка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243514/#30305956",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-14",
+      "time": "21:23",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], конечно. Х***ы строчат днями и ночами посты как хуёво России. Ведь они считают себя союзниками Америки, бгг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243514/#30306062",
+      "archive": ""
+    }
+  ]
+}

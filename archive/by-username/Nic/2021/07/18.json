@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-18",
+      "time": "12:55",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Больной, у вас фиксация на наждаке и подвале. Дупабiль х************с.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175738/#29500256",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-18",
+      "time": "19:55",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А чё х***ы тогда своих побросали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175804/#29501779",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-18",
+      "time": "23:02",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А малоросы теперь не х***ы? И давно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175804/#29502467",
+      "archive": ""
+    }
+  ]
+}

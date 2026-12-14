@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-02",
+      "time": "19:29",
+      "account": "stagod",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user]: я читал, что наши х*******к угнали и размотали пятачков стоящих. И да, 22 год",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2446101/#32064771",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-02",
+      "time": "19:42",
+      "account": "stagod",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: про фен и про мелочь — насрать. Про то что он вдул ей за х****в. Вообще конечно я не совсем понимаю, как толпы по всему миру дрочат на таких рЕперов. Поскакать? Попробовать порошок с его члена? В чем прикол этих пИвцов?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2446076/#32064784",
+      "archive": ""
+    }
+  ]
+}

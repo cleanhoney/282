@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-20",
+      "time": "16:36",
+      "account": "nazi",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Молодцы! Чего не скажешь про генералитет ВС РФ. Выдавливание х*****ы ЧВК Вагнер с Артемовска это из–за невозможности глубоких охватов и окружений, которые не спланированы, не организованы, не подготовлены.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2366369/#31490200",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-20",
+      "time": "17:54",
+      "account": "nazi",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], т.е. ЧВК Вагнер приехлала на фронт, всех выгнала с участка Артемовск и начала хуярится с х*****и? Так?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2366369/#31490359",
+      "archive": ""
+    }
+  ]
+}

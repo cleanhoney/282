@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-12",
+      "time": "13:03",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Чо сразу Гитлер то?\nНью–Йорк, штат Нью–Йорк.\n\nГорожанин обращается к е****м на митинге посвященному 07 октября: \"Вы убийцы. Жаль что здесь нет Гитлера, он бы вас всех вычистил.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2443093/",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-12",
+      "time": "22:46",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Новости Украины: Всё стабильно\nОпять х***ы перемогают Путина дикими перфомансами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2443184/",
+      "archive": ""
+    }
+  ]
+}

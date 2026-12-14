@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-07-27",
+      "time": "08:49",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], это х***ы, они не думают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2582908/#32830180",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-27",
+      "time": "09:24",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], это х***ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2582908/#32830211",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-27",
+      "time": "10:42",
+      "account": "justinbeaver",
+      "community": "boobleek",
+      "kind": "comment",
+      "quote": "[user], езжай к х****м в европейский рай, цыкака, будет тебе щастье.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2582948/#32830272",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-27",
+      "time": "12:48",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], не, х*****а, утрись, именно такую хню едят пиндосы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2582947/#32830370",
+      "archive": ""
+    }
+  ]
+}

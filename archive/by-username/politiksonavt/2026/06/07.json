@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-06-07",
+      "time": "16:10",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Хорошо у х**********в пригорает от Булгакова!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2574237/#32780197",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-07",
+      "time": "17:12",
+      "account": "politiksonavt",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Булгаков молодец, смелый был мужик. Троллил х**********в, как мог. А он ему музей открыли, и гавкают при музее на тех, кто Булгакова цитирует к месту. Таки гуморни.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2574272/#32780260",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-07",
+      "time": "18:38",
+      "account": "politiksonavt",
+      "community": "boobleek",
+      "kind": "comment",
+      "quote": "[user], хуй ты бычый смоктать любишь, х********р.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2574206/#32780356",
+      "archive": ""
+    }
+  ]
+}

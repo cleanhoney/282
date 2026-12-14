@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-20",
+      "time": "09:54",
+      "account": "rood",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Нас то за що\nХ***ы тоже с подобных картиночек начинали. Типичная польская курва очень сильно желает, чтобы русский мир пришёл и к ней. Всему свое время.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338465/",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-20",
+      "time": "10:01",
+      "account": "rood",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Я вообще не видел, чтобы в инсте банили за фашистские символы. Если х***а назвать х****м в комментах, то можно предупреждение получить сразу. А свастики они спокойно постят.\n\nЗа фейсбук не скажу, в ту помойку последний раз лет пять назад заходил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338463/#31257792",
+      "archive": ""
+    }
+  ]
+}

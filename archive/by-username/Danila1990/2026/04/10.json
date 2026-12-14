@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-04-10",
+      "time": "10:00",
+      "account": "Danila1990",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы обсуждают пасхальное перемирие в социальных сетях\nИ самый популярный вопрос там вот такой:\n\"А как насчет перемирия хотя бы на Пасху между псами режима и гражданами Украины?\"\nЭто, конечно, и грустно и смешно.\nКомментарии тут просто зачетные, но снесут все сейчас, а жаль.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2564311/",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-10",
+      "time": "13:47",
+      "account": "Danila1990",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну вот для х****в смысл был бы, если бы ТЦК объявило перемирие с народом.\nА так, конечно, смысла нет, согласен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2564311/#32723061",
+      "archive": ""
+    }
+  ]
+}

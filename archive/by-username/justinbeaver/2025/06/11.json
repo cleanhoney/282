@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-11",
+      "time": "11:00",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Арестович жжот х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2508872/",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-11",
+      "time": "14:04",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], тяжкая х******я доля.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2508872/#32443372",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-11",
+      "time": "19:37",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2508986/",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-11",
+      "time": "23:25",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], это понятно всё, пусть хуесосит х****в, они это заслужили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2509037/#32443947",
+      "archive": ""
+    }
+  ]
+}

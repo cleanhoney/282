@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-12",
+      "time": "10:36",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Платить и каяться! Х***ы vs Жоп–центр*\n*Jobcentre, Arbeitsagentur, центр трудоустройства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548733/",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-12",
+      "time": "13:55",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], х***ы, хуле!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548746/#32632540",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-12",
+      "time": "14:52",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Х***ы такие х***ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548755/",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-12",
+      "time": "18:29",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], тому що х***ы–с.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548750/#32632713",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-12",
+      "time": "18:36",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], да это понятно. Непонятно, почему х***ы до сих пор ведутся на это и жамкают. Хотя, о чем я — х***ы такие х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548755/#32632721",
+      "archive": ""
+    }
+  ]
+}

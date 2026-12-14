@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-09",
+      "time": "14:17",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Sher–Khan, ты в игноре, Босякин, или как там тебя. Утомил тупизной.\nУведомляю из присущей панам м******м гуманности по отношению к сирым и убогим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2253310/#30445352",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-09",
+      "time": "17:48",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тем хуже же, нет? Несмотря на всё активное отсасывание, свидомиты всё равно тянутся за м*********м сухариком.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2253334/#30446372",
+      "archive": ""
+    }
+  ]
+}

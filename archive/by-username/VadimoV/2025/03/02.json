@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-02",
+      "time": "11:06",
+      "account": "VadimoV",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], ты лично пользовался старлинком? Ты был в Курской области и присутствовал при отключении старлинка? Откуда ты всю эту блядь дичь берешь? Всё там у х****в прекрасно работает. И у наших прекрасно работает.\nВы блядь хомячки диванные, когда уже поймёте, что не надо лезть туда, где вы не разбираетесь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2489222/#32338396",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-02",
+      "time": "17:51",
+      "account": "VadimoV",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], у х****в они не перепрошитые, им напрямую поставляют оборудование, а не через три пизды.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2489222/#32338808",
+      "archive": ""
+    }
+  ]
+}

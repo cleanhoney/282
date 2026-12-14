@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-06",
+      "time": "12:53",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\n «Х***ы упрямый народ: им кажется великолепным все то, что они изрекают, и свои х*******е великие истины они ставят так высоко, что жертвуют им не только художественной правдой, но даже здравым смыслом.»\n\n(С) из переписки Антона Чехова с драматургом и издателем Алексеем Сувориным 1893 года",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328603/#31171145",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-06",
+      "time": "17:11",
+      "account": "futurmultur",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\nтем не менее дочери Ильина все–равно теперь в опасности, хотя их у него и нет. придется х****м как–то выкручиваться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328714/#31171674",
+      "archive": ""
+    }
+  ]
+}

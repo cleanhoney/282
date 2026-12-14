@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-10",
+      "time": "01:21",
+      "account": "Douglas_Spaulding",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], почитал. А тебя не смущает, что повествование от женского лица, а автор мужчина?\nэто художественное произведение. Тут нет фактов. И то что горец назвался татом–горным е****м совершенно ничего не значит. Может он вообще осетин. Просто ради барышни хотел казаться не тем, кто есть.\nв Питере во время чемпионата мира по футболу армяне ебали девушек, представляясь итальянцами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2363936/#31470851",
+      "archive": ""
+    }
+  ]
+}

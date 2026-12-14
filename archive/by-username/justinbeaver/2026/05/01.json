@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-01",
+      "time": "09:09",
+      "account": "justinbeaver",
+      "community": "the_kabbalah_of_cuisine",
+      "kind": "comment",
+      "quote": "[user], тут главное, что вы не отрицаете, что вы х***л и едите говно. Миллиарды мух не могут ошибаться — говно вкусно и полезно. Не благодарите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2567692/#32743494",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-01",
+      "time": "09:18",
+      "account": "justinbeaver",
+      "community": "the_kabbalah_of_cuisine",
+      "kind": "comment",
+      "quote": "[user], забыл сказать, х****м тут не место.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2567692/#32743508",
+      "archive": ""
+    }
+  ]
+}

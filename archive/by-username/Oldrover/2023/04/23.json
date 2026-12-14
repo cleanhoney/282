@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-23",
+      "time": "22:45",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот сразу видно, что в ЦИПсО работают спецы. Какое владение вопросом, х*****к!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2360499/#31442876",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-23",
+      "time": "23:39",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не юли, х*****к, глупо выглядишь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2360499/#31442969",
+      "archive": ""
+    }
+  ]
+}

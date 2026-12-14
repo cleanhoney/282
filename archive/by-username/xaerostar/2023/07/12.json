@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-12",
+      "time": "01:02",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Новости Польши: х*****у на гиляку\nПоляки устали от украинских беженцев\n\nПопулярность партии «Конфедерация» в Польше растет из–за убеждения поляков, что их власти обеспечивают украинцам привилегированное положение, пишет wPolityce.\n\nСоциолог Хенрик Доманьский также отметил, что все больше поляков считают участие Польши в конфликте слишком активным.\n\n«Конфедерация — единственная партия, которая реагирует на эти чувства и не стесняется открыто говорить об этом», — добавил академик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379139/",
+      "archive": ""
+    }
+  ]
+}

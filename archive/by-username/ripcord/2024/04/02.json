@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-02",
+      "time": "14:25",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Зашел к х****м в телегу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2430866/",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-02",
+      "time": "15:11",
+      "account": "ripcord",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "\"Взрывчатку в иконы положили не х***ы!\" — сообщил спикер Госдепа США.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2430870/#31955078",
+      "archive": ""
+    }
+  ]
+}

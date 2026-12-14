@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-24",
+      "time": "07:13",
+      "account": "NikVic",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], и? Х***у непонятно, что компания из BVI может управлять сайтом в российской юрисдикции?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235100/#30206294",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-24",
+      "time": "09:41",
+      "account": "NikVic",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], то есть ты, ожидаемо, процитировать таких не можешь, и ссылаешься на свои фантазии. Молодец, х*****к!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235276/#30206643",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-24",
+      "time": "09:56",
+      "account": "NikVic",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], чем ещё может хвастаться х***л, кроме как своей тупостью? Хвастайся дальше, у тебя получается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235276/#30206692",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-21",
+      "time": "03:21",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "volk–kuraga, Погоди, ты опять про говно? У вас там в Канаде не только пидарасы а еще и говноеды? Хоккей, кстати, хуевый. Х***ы лучше играют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2141052/#29099186",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-21",
+      "time": "15:58",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Баранов, с припиской ЕС, х***л, сам пишет что из Латвии в этот момент находится на российском сайте, на подсайте где троллят именно вот таких додиков. Нормальный ли он? Вокруг всем все очевидно. Мазохист?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2140755/#29101639",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-21",
+      "time": "18:46",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "volk–kuraga, От смеха над х********и? Точно, только что–то еще от очередной \"Канады\" прочту и сразу смех. Протер. Ты помыл жёпку, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2141667/#29102424",
+      "archive": ""
+    }
+  ]
+}

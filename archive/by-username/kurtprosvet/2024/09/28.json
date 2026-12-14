@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-28",
+      "time": "00:04",
+      "account": "kurtprosvet",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Считаешь х****в такими тупыми чтоб сидеть в штабе?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2459715/#32156729",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-28",
+      "time": "14:49",
+      "account": "kurtprosvet",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и чего у Украины так не выходит, х***ы тупые?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2459859/#32157244",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-28",
+      "time": "16:32",
+      "account": "kurtprosvet",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да на оба, поочерёдно, это же х***ы, потом ещё и репарации оплатят за два места.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2459770/#32157364",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-22",
+      "time": "09:29",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], это х*****м",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453806/#32115601",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-22",
+      "time": "09:33",
+      "account": "justinbeaver",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Бондаренко. Ж****е аплодисменты Курской постановке\nСмотреть здесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453836/",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-22",
+      "time": "13:20",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], нахуя заглавными? Нахуя жирным? Нахуя цитировать пиндосовских ублюдков? Вам что, Жукова, Суворова или Кутузова мало? Хотите цитировать пиндосов — пиздуйте к тупым х****м на х********и.\n\nНарушение правил подсайта, игнорирование подсказки при написании камента.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453738/#32115815",
+      "archive": ""
+    }
+  ]
+}

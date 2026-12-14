@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-30",
+      "time": "10:10",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Но снизу постучали\nА писал бы на соловьиной — был бы жив до сих пор! Кляты м*****и!11",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2213951/",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-30",
+      "time": "13:23",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "На самом деле нет никакой сверхприбыли. Как следует из отчета компании, опубликованного в пятницу, чистая прибыль \"Газпрома\" по РСБУ за первые три квартала текущего года составила 1,055 триллиона рублей против убытка в 558,226 миллиарда годом ранее. Выручка за отчетный период выросла на 53,6%, до 4,215 триллиона рублей. Себестоимость продаж составила 1,992 триллиона рублей, увеличившись на 9,1%.\nТ.е. ничего особенного не увеличилось. Всё как обычно. Х***ы обосрались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214024/#29945898",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-30",
+      "time": "13:45",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Пизда м******м!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214034/#29945974",
+      "archive": ""
+    }
+  ]
+}

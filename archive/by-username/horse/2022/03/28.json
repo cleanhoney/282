@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-28",
+      "time": "01:19",
+      "account": "horse",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], да боже мой, правда? Ой всё, как хорошо!\nСегодня ты в очередной раз победил х****в. Вынь руки из–под одеяла, сынок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272286/#30666751",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-28",
+      "time": "16:05",
+      "account": "horse",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "Да, белоруские фашисты, е*******е фашисты — МИД РФ очень озабочен...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272373/#30668486",
+      "archive": ""
+    }
+  ]
+}

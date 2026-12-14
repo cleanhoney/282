@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-23",
+      "time": "00:10",
+      "account": "Tolik_5_let",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Мать твоя сказала:\nждёт тебя вальгалла\nБудет х****м тесно\nНа пиру небесном",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2332420/#31205157",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-23",
+      "time": "22:22",
+      "account": "Tolik_5_let",
+      "community": "z",
+      "kind": "comment",
+      "quote": "F–15 х*********и стоят.\nСтояли\n15 — это вместимость",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2332635/#31207105",
+      "archive": ""
+    }
+  ]
+}

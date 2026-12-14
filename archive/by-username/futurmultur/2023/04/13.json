@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-13",
+      "time": "11:44",
+      "account": "futurmultur",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user],\nВещал же Кличко,что надо х****м готовится к земле. И кто–то вещал,что надо еще и положить в карман семечко. Вот и сбылось. Там же где рядом с кладбищами и экономика украины прикопана",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2358058/#31423779",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-13",
+      "time": "14:48",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nну вы прям омерику открыли — что х***ы пиздят везде (ударение в слове пиздят, говоря про х****в,кстати, ставить можно куда угодно).\n\nизвестно же:\n — когда врет х***л?\n — когда открывает рот",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2358067/#31424299",
+      "archive": ""
+    }
+  ]
+}

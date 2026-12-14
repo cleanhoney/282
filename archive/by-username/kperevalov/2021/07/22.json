@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-22",
+      "time": "21:16",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну я не ебу про московию, серьезно. За Урал могу тебе ответить х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2176974/#29521265",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-22",
+      "time": "21:18",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я там не был, я там жил, х*****к. Творог — это творог. Сыр — это сир. Ты чей упсошник, штатовский? По гуглу переводишь? За Киев мне, залупа полечи — ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2176974/#29521278",
+      "archive": ""
+    }
+  ]
+}

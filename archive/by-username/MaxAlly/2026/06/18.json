@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-06-18",
+      "time": "06:34",
+      "account": "MaxAlly",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "нашел этот текст только на \"Одноклассниках\", пишет некий Александр Русский, но у него торчит свиная пятачина, кто не х***л, легко догадается где она торчит :)\n\n[image: https://cdn.jpg.wtf/futurico/b7/8f/1781753667-b78f0951744a16f8f7bc70184907ea81.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2575920/#32790293",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-18",
+      "time": "06:59",
+      "account": "MaxAlly",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а ты не видишь у \"Русского\" торчащий пятак? Х***л? :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2575920/#32790311",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-18",
+      "time": "07:25",
+      "account": "MaxAlly",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], нет, там именно что торчит пятачина.\nКстати, ты же руский? Сможешь показать, где торчит пятак х***а? Это просто :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2575920/#32790336",
+      "archive": ""
+    }
+  ]
+}

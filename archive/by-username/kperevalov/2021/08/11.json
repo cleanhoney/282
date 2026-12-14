@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-11",
+      "time": "19:03",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну очевидно, х*****к. Очевидно, что порохоботиков троллить — это цель этого сайта? Ты в адресную строку глянь, ты не очень понимаешь куда ты пришел? На упс.д3.ру? Разве? Каких же долбоебов в упсошники набирают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2177955/#29605314",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-11",
+      "time": "21:13",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ой вэй, ты нихуя не понимаешь что такое ой–вэй. Ты никогда не был в Одессе, верно? Какого хуя, ты ебаный упсошник, лечишь х***у? Ты туповат, верно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2183514/#29605823",
+      "archive": ""
+    }
+  ]
+}

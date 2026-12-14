@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-11-29",
+      "time": "22:22",
+      "account": "Orient",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], Ты че обидчивый такой? В нос тебе пукнул?\nЯ просто к флоту имел отношение и знаю, как обстоит.\nНе уподобляйся х****м, дружище. )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2541249/#32595069",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-29",
+      "time": "22:34",
+      "account": "Orient",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], И х***ы это понимают. Как и то, что в случае реальных атак, порты Одессы и Николаева превратятся в кучи щебня вместе со стоящими там у стенки и на рейде судами. )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2541249/#32595080",
+      "archive": ""
+    }
+  ]
+}

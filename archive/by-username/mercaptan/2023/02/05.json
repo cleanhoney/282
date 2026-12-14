@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-05",
+      "time": "13:34",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да–да. Джугашвили же, т.е. в переводе — что–то вроде \"Е******в\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2341454/#31292521",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-05",
+      "time": "20:38",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а что такое быть русским? В преамбуле к Конституции написано — разделять историческую судьбу русского народа.\nВот тех, кто не отказался от единой судьбы, и щемят. А вырусь — вырусь не щемят, разумеется.\nМне сейчас татарин, якут и чеченец ближе, чем вся эта беглая сволочь. При том, что я сам ж*д. Русский ж*д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2341454/#31293249",
+      "archive": ""
+    }
+  ]
+}

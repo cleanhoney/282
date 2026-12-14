@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-26",
+      "time": "00:37",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], развалилась рашка, х****к, развалилась. Успокойся. А теперь перевернись на другой бочок и спи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2247670/#30365830",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-26",
+      "time": "21:45",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну так чем дальше х***л от Украины, тем больший он патриот. Самые настоящие патриоты живут в Канаде.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2248016/#30370731",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-26",
+      "time": "21:54",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], м*******у на гиляку, м******й на ножи! Древние братские традиции х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2248025/#30370789",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-09-15",
+      "time": "03:37",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], к чему эти вопросы, х****м уже пизда, а будет еще хуже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2527616/#32522073",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-15",
+      "time": "09:14",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***л–нераб, бросивший свою родину в самый сложный момент истории и сбежавший от ТЦК в Польшу, принимает горделивую позу на кацапском подсайте и рассуждает о РФ, как о сырьевым придатке Востока.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2527609/#32522143",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-15",
+      "time": "12:30",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а можно спросить адреса этих х***********в, хотелось бы сеансу набраться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2527609/#32522252",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-29",
+      "time": "10:45",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Куда х***а ни целуй, везде жопа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2440820/#32030061",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-29",
+      "time": "11:12",
+      "account": "ripcord",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "У Романенко месяц назад на стриме был какой–то х***л–снайпер с закрытым лицом. Говорил, что дроны и планирующие бомбы они придумали, а м*****и это у них украли и за счет этого у м******й теперь преимущество.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2440788/#32030100",
+      "archive": ""
+    }
+  ]
+}

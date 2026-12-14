@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-16",
+      "time": "10:36",
+      "account": "uboot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], слыш, конч, докажи что я х***л то.\nили опять обосрался?\nпросто каждый раз, когда ты пиздишь, что я х***л, киевлянин сует тебе хуй в рот и ты уже начал приезжих обслуживать...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096061/#28616676",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-16",
+      "time": "13:10",
+      "account": "uboot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], сука ты пиздливая, ты сам тут усрался, что я х***л без пруфов. Тебе сказали, где твое место, но ты ж обосрался опять",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096061/#28617296",
+      "archive": ""
+    }
+  ]
+}

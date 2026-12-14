@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-10",
+      "time": "09:09",
+      "account": "VadimoV",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "НЕ ну так–то всё правильно, качка — утка, дзёб — клюв, уткоклюв это! Главное, шо не як у м******в, утконос какой–то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2125972/#28899494",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-10",
+      "time": "16:34",
+      "account": "VadimoV",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user], кто такие х***ы? Это вид тараканов или кто, порода свиней?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2126196/#28901819",
+      "archive": ""
+    }
+  ]
+}

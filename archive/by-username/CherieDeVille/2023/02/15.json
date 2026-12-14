@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-15",
+      "time": "17:25",
+      "account": "CherieDeVille",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], Та шо хлопиц справжний х***л я бачу.\n\nТы на вопрос ответь — значит не было антигитлеровской пропаганды во Франции, верно? Односложно ответь, ты развёрнуто только ахинею несёшь. И продолжим после этого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2344603/#31315413",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-15",
+      "time": "17:31",
+      "account": "CherieDeVille",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Хто не скаче, той м*****ь!\nА ведь предупреждали же, очень давно предупреждали, но нет, надо положить здоровых мужчин страны в могилу, чтобы признать очевидное.\n\nС другой стороны, кто мы, чтобы отговаривать самоубийц?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2344734/",
+      "archive": ""
+    }
+  ]
+}

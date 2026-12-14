@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-27",
+      "time": "01:42",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Хуй знает какая волна мобилизации у х****в, метут всех, не глядя на количество рук, ног и глаз? Результат не очевиден, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2412260/#31817819",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-27",
+      "time": "12:15",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Не понял, грохнут е***и или ебланы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2412420/#31818365",
+      "archive": ""
+    }
+  ]
+}

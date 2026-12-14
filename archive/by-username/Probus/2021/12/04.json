@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-04",
+      "time": "17:50",
+      "account": "Probus",
+      "community": "story_from_life",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/d9/8c/1624440210-d98ce19f4d375fd2c7248ac465826ea9.jpeg][user], вопрос же не в картинке, а в том, что текст не подходит к картинке, да и собственно сам текст нацистский — типа е***и без мамы и шага ступить не могут, лол, во первых это и так, хотя тут все знают — у нас тут таки патриархальное общество, а не вот это всё, а во вторых нет таких ситуаций которые могут произойти только в одном государстве, вот как то так.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2228056/#30114711",
+      "archive": ""
+    }
+  ]
+}

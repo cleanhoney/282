@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-07",
+      "time": "18:16",
+      "account": "McArrow",
+      "community": "gospels",
+      "kind": "comment",
+      "quote": "[user], Або не як у м******в, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275382/#30700911",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-07",
+      "time": "22:10",
+      "account": "McArrow",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], или за Карла. За кого х***ы — тот и проиграл.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275428/#30701612",
+      "archive": ""
+    }
+  ]
+}

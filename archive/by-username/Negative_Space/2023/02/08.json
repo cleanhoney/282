@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-08",
+      "time": "21:44",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nХ***ы плачут\n[image: https://cdn.jpg.wtf/futurico/05/9c/1675881900-059c7fbadc178ef51b9fd2c3c7331048.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343074/#31299900",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-08",
+      "time": "21:48",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Однако, если смогли сфотографировать аппарат сверху — есть недоработки.\nЛибо, не х***ы и не плачут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343074/#31299911",
+      "archive": ""
+    }
+  ]
+}

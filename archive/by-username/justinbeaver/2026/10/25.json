@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-25",
+      "time": "09:30",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "СУГС, м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2599405/",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-25",
+      "time": "21:44",
+      "account": "justinbeaver",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user], это х***ы. Там, где х***ы, там и говно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2599498/#32920583",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-25",
+      "time": "21:47",
+      "account": "justinbeaver",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "Не будет х****в как биологического вида и мир станет чище и лучше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2599498/#32920585",
+      "archive": ""
+    }
+  ]
+}

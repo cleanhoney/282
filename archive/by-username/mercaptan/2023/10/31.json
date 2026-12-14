@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-31",
+      "time": "01:02",
+      "account": "mercaptan",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Чего? Этот ж*****к действительно надеялся выиграть войну?\nИз какого бедлама он вырвался?\n\nХуже только сурикат, который сейчас прочитал это, дрожа и капая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401383/#31736282",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-31",
+      "time": "01:08",
+      "account": "mercaptan",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Там наши ортодоксы спокойно жили рядом с арабами, пока не приползла вся эта сионистская сволочь.\nСам ж*д. Топлю за Палестину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401381/#31736295",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-31",
+      "time": "01:29",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], та оно даже не украинец и не ж*д. Так, безродный космополит. Жалкий бессмысленный балабол.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401363/#31736318",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-31",
+      "time": "09:30",
+      "account": "mercaptan",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], то есть а) отсутствовало противотанковое вооружение; б) х***ы как–то об этом узнали.\nИначе самоубийство.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2400976/#31736583",
+      "archive": ""
+    }
+  ]
+}

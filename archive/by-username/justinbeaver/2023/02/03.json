@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-03",
+      "time": "13:25",
+      "account": "justinbeaver",
+      "community": "rightmusicvideo",
+      "kind": "comment",
+      "quote": "[user], Пиндосов хуйпойми каких в заголовке упомянул, а Арама Х********а забыл. Как будто эти высерки танец с саблями сочинили. И кто ты после этого, ибанашка?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2341683/#31288148",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-03",
+      "time": "17:26",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А сейчас, дети, вы видите как на самом деле работает х***о–ЦИПСО.\n\nСначала чувак херачит в стиле турбопатриота, потом, хуяк, и не все так однозначно.\n\nИ только \"Гондурас, Теупасенти\" в профиле выдавало в нем кастрюлю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2341750/#31288898",
+      "archive": ""
+    }
+  ]
+}

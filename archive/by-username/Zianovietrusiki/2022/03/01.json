@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-01",
+      "time": "17:06",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Возьмите меня в штат тогда, я уж заебался тут бесплатно х****в тренировать)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262891/#30564689",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-01",
+      "time": "19:02",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Дурашка, я ж не просто так это написал. Ты наверно не в курсе, что по аптечному алкоголизму Украина далеко впереди м******й))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262865/#30565318",
+      "archive": ""
+    }
+  ]
+}

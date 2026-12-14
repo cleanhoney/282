@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-30",
+      "time": "19:23",
+      "account": "liquefactor",
+      "community": "gov",
+      "kind": "comment",
+      "quote": "[user], вас, х****в, мноха!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2477058/#32266408",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-30",
+      "time": "19:24",
+      "account": "liquefactor",
+      "community": "gov",
+      "kind": "comment",
+      "quote": "ugo–chava, да ладно! пусть едять... для наших людей нам ничего не жалко. а вот х****м — фиг!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2477058/#32266411",
+      "archive": ""
+    }
+  ]
+}

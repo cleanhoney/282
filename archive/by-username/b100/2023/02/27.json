@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-27",
+      "time": "15:01",
+      "account": "b100",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], Да хоть бы и так. Если удалось загнать на фронт какие–то нац. части, почему бы и нет? В солдаты годятся все.\nМожет быть, и против е*******х частей не возражали бы, если бы нашлись такие. Русские же были.\nКак их туда загнали, бог ведает, если это так. Но в Синегале и сейчас грамотность 50%.\nПосыл поста был, что неграм при Гитлере было лучше, чем в Америке. После этого к автору относишься мягко говоря с недоверием.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2347386/#31337267",
+      "archive": ""
+    }
+  ]
+}

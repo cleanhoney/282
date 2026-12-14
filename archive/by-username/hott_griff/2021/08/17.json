@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-17",
+      "time": "00:00",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: история повторяется и интервенты и прихвостни х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2186105/#29627197",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-17",
+      "time": "14:32",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Нужно еще напоминать регулярно пшекам за е*******е погромы с 1937 по 1946.\nА еще про миллион немцев, которых поляку выкинули со своей земли после войны и 300000 немцев, которых поляки убили в 1945.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2186189/#29629537",
+      "archive": ""
+    }
+  ]
+}

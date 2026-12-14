@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-29",
+      "time": "13:30",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "И вот так со всеми х*****и: пыжился, кукарекал, гребешком тряс, а как дело дошло до конкретики, юркнул в схрон.\nНу как так–то, [user]? Почему ты ссыкло? Побудь мужиком хоть немного–то!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2168328/#29412583",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-29",
+      "time": "23:19",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], зассал ты как только речь зашла о более–менее приличной сумме. Ты не веришь своей стране настолько, что не готов поставить косарь. Что же. Х***л обыкновенный. Нищее, ссыкливое чмо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2168328/#29415466",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-04",
+      "time": "21:21",
+      "account": "dropit",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], во–первых — не надо мне тыкать. Во–вторых — я ничего не писал про логику, может, она и есть — но явно извращенная. Ну и в третьих — большая часть вашего \"языка\" — обычные русские слова, где просто поменяли буквы — \"або не як у м******й\". Такое характерно для диалектов. Что у вас там свое–то — \"цыбуля\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2181835/#29577528",
+      "archive": ""
+    }
+  ]
+}

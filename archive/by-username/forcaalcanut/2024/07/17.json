@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-17",
+      "time": "14:26",
+      "account": "forcaalcanut",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], слушай, ч******л, а ты сам какой этничности будешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2448427/#32079754",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-17",
+      "time": "20:31",
+      "account": "forcaalcanut",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], а по–моему ты скрываешь что ты сам из азеров или узбеков и лицо заинтересованное в оправдании ч********в и их преступлений против русских.\nТак кто ты по этнической принадлежности, а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2448427/#32080118",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-17",
+      "time": "20:35",
+      "account": "forcaalcanut",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ч******л–говноед, защищающий убийц русских людей, пойдёт Кавказ ермолить? Да ты ещё и наглый лжец!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2448340/#32080121",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-17",
+      "time": "20:37",
+      "account": "forcaalcanut",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], и половина Киргизии у нас. Чё ты с ним общаешься вообще на эту тему? Он сам ч***а, своих же и защищает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2448340/#32080123",
+      "archive": ""
+    }
+  ]
+}

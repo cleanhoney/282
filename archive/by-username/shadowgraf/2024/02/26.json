@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-26",
+      "time": "15:07",
+      "account": "shadowgraf",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], любой кто воюет за Украину, воюет по сути за \"м*******у на гиляку\"\nА значит они мне враги. А гначит эти кладбища меня не расстраивают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423677/#31903350",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-26",
+      "time": "15:08",
+      "account": "shadowgraf",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], ого. Надеюсь эта х*****ь сдохнет на войне.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423677/#31903352",
+      "archive": ""
+    }
+  ]
+}

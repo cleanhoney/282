@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-26",
+      "time": "19:21",
+      "account": "CherieDeVille",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Понятен, конечно. И давно разобран на психологические составляющие. Поэтому я таких как [user] вижу издалека.\n\nОднако, есть тенденция: среди русскоговорящих \"е****в\" (по паспорту израильтян) процент людей с ультраправыми идеями и лозунгами гораздо выше.\n\nДа и в самом Израиле тоже не сладко, сам знаешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2154037/#29259802",
+      "archive": ""
+    }
+  ]
+}

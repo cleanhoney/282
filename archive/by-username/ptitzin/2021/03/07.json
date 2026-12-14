@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-07",
+      "time": "12:24",
+      "account": "ptitzin",
+      "community": "leprosorium",
+      "kind": "post",
+      "quote": "Заголовок должен быть\nЗашел я тут на лепру, а лепры нет — хинкальная. Еще какие–то злобные чуваки заминосованные в комментах. Ебааать — я теперь администратор хинкальной.\n\nНу чо, пошел сделал вам коуб — ведь сраный движок д3 не позволяет просто видео запостить.\nЩа пойду узнаю в молераторской ебашить х************в лопатой или просто в шваброй в ведро с помоями сметать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2124959/",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-07",
+      "time": "13:31",
+      "account": "ptitzin",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], а! Хочу заметить что х***********ы и с другой стороны есть. Потому что срач все равно с обоих сторон поддерживают. Но пока что увидел — о том и написал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2124959/#28889076",
+      "archive": ""
+    }
+  ]
+}

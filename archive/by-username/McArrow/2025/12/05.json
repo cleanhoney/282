@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-05",
+      "time": "07:18",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Это проблема. Х***ы перестают пиздеть и если еще и хэкать перестанут, то отловить эту мразь среди людей будет крайне сложно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2542267/#32599962",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-05",
+      "time": "17:48",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы даны нам на потеху",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2542324/#32600438",
+      "archive": ""
+    }
+  ]
+}

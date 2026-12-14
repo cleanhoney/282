@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-10-27",
+      "time": "09:17",
+      "account": "justinbeaver",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], и самый главный закон — Пизда х****м и либерде!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2535035/#32554711",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-27",
+      "time": "14:49",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], не, гениальные х***ы думали, что удары томогавками по р***е будут под фламинго легендировать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2535051/#32554998",
+      "archive": ""
+    }
+  ]
+}

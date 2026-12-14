@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-23",
+      "time": "10:06",
+      "account": "Bart",
+      "community": "antivaxx",
+      "kind": "comment",
+      "quote": "[user], ну так переписывайся сам с собой.\nХ***ы реально ебанутые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2165507/#29382319",
+      "archive": ""
+    }
+  ]
+}

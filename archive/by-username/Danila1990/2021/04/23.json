@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-23",
+      "time": "20:40",
+      "account": "Danila1990",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], х****м все не в кайф, даже праздники в России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2143519/#29112733",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-23",
+      "time": "21:01",
+      "account": "Danila1990",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "С полигонов видео неинтересно.\nИнтересно, когда в реальных боях.\nБудет время, выложу видео с телефона х********а, что кошмарил Чернухино.\nТам много гнусного, х***ы били прямо по жилым кварталам, суки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2143594/#29112839",
+      "archive": ""
+    }
+  ]
+}

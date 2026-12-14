@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-11",
+      "time": "11:38",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "К сведению кастрюлеголовых\nМало кто из х****в, поклонников Залужного, называющих его то МакАртуром, то  Маннергеймом, знает, что, будучи х**********************м, он довольно продолжительное время находился и продолжает  находиться под следствием по обвинению в держзраде (госизмене).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2421252/",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-11",
+      "time": "22:38",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], наслаждаюсь твоей болью. Если не будет х****в, то не будет и войны. А еcли бы боженька не хотел, чтобы мы смеялись над х*****и, он бы их не создавал!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2421252/#31883155",
+      "archive": ""
+    }
+  ]
+}

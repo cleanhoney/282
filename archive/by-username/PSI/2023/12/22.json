@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-22",
+      "time": "14:38",
+      "account": "PSI",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "заместо м*********х сатаномерзких блюд предлагаю в качестве салатов использовать осушенный БОРЩ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2411442/#31810939",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-22",
+      "time": "17:22",
+      "account": "PSI",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ты можешь только ж***о обсираться. подумай, может быть его твое предназначение?\n\n[image: https://cdn.jpg.wtf/futurico/7b/22/1703254947-7b22841159585f8eb6f0a2e9cf15fd75.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2411422/#31811138",
+      "archive": ""
+    }
+  ]
+}

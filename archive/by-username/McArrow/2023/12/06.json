@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-06",
+      "time": "07:36",
+      "account": "McArrow",
+      "community": "btw",
+      "kind": "comment",
+      "quote": "[user], \"магия\" и вера в запад у х***а не прекращается никогда! Паустовский не даст соврать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2408215/#31785990",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-06",
+      "time": "15:04",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], все у х****в теперь, им без юмора не выжить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2408264/#31786470",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-06",
+      "time": "16:09",
+      "account": "McArrow",
+      "community": "the_kabbalah_of_cuisine",
+      "kind": "comment",
+      "quote": "Зря он вскрывает эту тему, как бы ему е****в в турбинах искать не пришлось!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2407966/#31786547",
+      "archive": ""
+    }
+  ]
+}

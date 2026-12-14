@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-21",
+      "time": "09:01",
+      "account": "vl55",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Не думаю что х****ь парится по этому поводу. Ради своей светлой мрии они готовы сами, и всех своих даже насильно, перекрасить в любой цвет, отпилить ноги, руки,писюны, перетрахать друг–друга всеми способами. Вот такая высокая мрия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2359886/#31438725",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-21",
+      "time": "09:19",
+      "account": "vl55",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ох ну глупый же ты м*****ь! В этой мрии все! В том числе и чтоб у тебя хата сгорела и корова сдохла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2359886/#31438748",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-08",
+      "time": "17:21",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "34 могли бы всяко замесить 4х пидаров, почему такие рабы?\nХ***л=раб?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426549/#31917412",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-08",
+      "time": "17:22",
+      "account": "uybaan",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Почему не ЗСУ? Он ж вроде х***л. Или наш агент?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426546/#31917414",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-12-06",
+      "time": "15:00",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "О, князь Мышкин–Сосискин пожаловали! Что, попёрли с орбитара за тупость или плохо х****м хуи сосал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2607628/#32956554",
+      "archive": "https://web.archive.org/web/20261214010933/https://leprosorium.d3.ru/well-hellou-2607628/#32956554"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "22:22",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], что, оказался р****й, плохо донатил на ВСУ и не поджигал военкоматы в Е–бурге? Х***ы в период активного панувания строго следят за этим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2607628/#32957007",
+      "archive": "https://web.archive.org/web/20261214010933/https://leprosorium.d3.ru/well-hellou-2607628/#32957007"
+    }
+  ]
+}

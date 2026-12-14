@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-05",
+      "time": "04:14",
+      "account": "psidorov",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user], только х***ы могут понять глубину глубин Илона Маска!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2408020/#31784648",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-05",
+      "time": "12:08",
+      "account": "psidorov",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Это просто праздник кокойто! Гундосый Тарасек ищет виноватых\nУ чубанойда все виноваты: американцы переоценили способности х****в к обучению и, суки, не давали сброю и требовали использования дымовой завесы, а кацапы применили неправильную тактику!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2408065/",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-05",
+      "time": "12:23",
+      "account": "psidorov",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], понимают–не понимают, какая в жопу разница... ход мыслей х****в это сорта говна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2408065/#31785060",
+      "archive": ""
+    }
+  ]
+}

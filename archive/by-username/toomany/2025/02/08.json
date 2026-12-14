@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-08",
+      "time": "09:13",
+      "account": "toomany",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], е***и, е***и, кругом одни е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484620/#32311946",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-08",
+      "time": "18:13",
+      "account": "toomany",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Ну, честно говоря, я с 2022 уверен, что рано или поздно х***ы попытаются произвести на нашей территории теракт с грязной бомбой. Может даже и пытались уже, кто знает. И никакая «ответка» для них сдерживающим фактором не будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484698/#32312623",
+      "archive": ""
+    }
+  ]
+}

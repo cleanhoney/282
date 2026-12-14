@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-09-06",
+      "time": "17:59",
+      "account": "Berlidorm",
+      "community": "library",
+      "kind": "comment",
+      "quote": "\"Внучёк, а чи ты знаешь чому у свижёванных кролей хвоста оставляють та лапки?\n–Ни дида, не знаю.\nТому що в вийну, ж**ы поналовили кишок, посвижувалы та продавали на базари як кролей.\nОтака хуйня малый.\n–О цэ да дида!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2526178/#32515816",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-06",
+      "time": "23:05",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Как бы не был туп х***л, всегда найдется х***л тупее\nПолная панамка розвидке укроини.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2526215/",
+      "archive": ""
+    }
+  ]
+}

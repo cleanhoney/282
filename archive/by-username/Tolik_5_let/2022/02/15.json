@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-15",
+      "time": "15:30",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ж*************й, а не ж************й\nда и шаровары это арабское слово, к Украине имеет отношение, только как символ незалежности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2255566/#30477226",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-15",
+      "time": "19:19",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], там восклицательный знак вместо запятой и после \"м*****ь\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2255618/#30478571",
+      "archive": ""
+    }
+  ]
+}

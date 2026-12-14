@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-14",
+      "time": "09:32",
+      "account": "1589",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Смотрю я на Польшу, Литву, Латвию и просто ржу с них. Это реально их бенефис. Ну что такое Литва для Евросоюза? Рабочие руки, как для нас когда–то х***ы. Да большинство в мире вообще не знает где эта пидарская троица находится и что они вообще существуют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316976/#31072394",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-14",
+      "time": "09:50",
+      "account": "1589",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы превращаются в нацию циган, а проебалты превращаются в натуральных х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316976/#31072429",
+      "archive": ""
+    }
+  ]
+}

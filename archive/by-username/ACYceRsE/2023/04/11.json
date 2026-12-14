@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-11",
+      "time": "14:18",
+      "account": "ACYceRsE",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Эта история невозможна, так как х***ы жадные шопиздец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2357533/#31419393",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-11",
+      "time": "17:55",
+      "account": "ACYceRsE",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Крутит жирным задом Фрида, пляшет Лазарь–дурачок,\nВсе поддавшие аиды затевают бардачок,\nУволок Наум плутовку, видит с ней четвёртый сон,\nПьют е***и поллитровку на 14 персон.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2357566/#31419787",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-11",
+      "time": "20:46",
+      "account": "ACYceRsE",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], проще зайти пролистать несколько постов:\nhttps://t.me/nevzorovtv\nhttps://t.me/nevzorovalidia\nСтали рупором русофобии на х*******ю аудиторию + Прибалтику.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2357530/#31420172",
+      "archive": ""
+    }
+  ]
+}

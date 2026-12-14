@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-16",
+      "time": "07:50",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], логика и экономика производства м*******а лженаука, вата.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2196894/#29752325",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-16",
+      "time": "07:53",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], почему печально? На пике цен 14–го х***ы вернули Крым. В 22–м, на очередном пике цен х***ы вернут Одессу, Херсон и Мариуполь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2196894/#29752335",
+      "archive": ""
+    }
+  ]
+}

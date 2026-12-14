@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-11",
+      "time": "00:09",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: и Россия северный кипр не признаёт. И чо.? Всем на х****в плевать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2138630/#29050510",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-11",
+      "time": "11:43",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], или в зуй, выблядок х*******й. Мнение укропа с троещины очень важно для укропа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2138630/#29051702",
+      "archive": ""
+    }
+  ]
+}

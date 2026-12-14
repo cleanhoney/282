@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-24",
+      "time": "01:00",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], погоди, это же х***ы первыми начали кричать \"м*******у на гиляку\", не? Это же они ебашили ракетами с Су–25 по центру Луганска в июне 2014? Это же они смеялись над убитой женщиной возле детской коляски в том же центральном парке Луганска, называлии ее \"самкой колорада\" и, захлебываясь от радости верещали про \"сами себя обстреляли\"?\n\nА х***ы на кладбище сами себя закопали. Все справедливо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423677/#31900285",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-24",
+      "time": "09:37",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], а давно уже знышено, он теперь вот в личку ко мне прибежал ныть, дескать я дискуссию не поддерживаю. Охуеть, дискуссию! С х*****и! Да, [user]?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423677/#31900548",
+      "archive": ""
+    }
+  ]
+}

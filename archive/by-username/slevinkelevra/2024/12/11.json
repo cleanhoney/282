@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-11",
+      "time": "11:19",
+      "account": "slevinkelevra",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], пожалей их еще. Х***ы выбрали свой путь и он их, похоже, устраивает",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2473521/#32243355",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-11",
+      "time": "22:48",
+      "account": "slevinkelevra",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], у х****в мортальная культура. Смерть, кровь, говно и волосы. И еще ненависть ко всему витальному",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2473630/#32244159",
+      "archive": ""
+    }
+  ]
+}

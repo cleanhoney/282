@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-20",
+      "time": "04:56",
+      "account": "Zianovietrusiki",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], языковые дела в Украине не ваше собачье дело\nИ это нам тут будет говорить х***л, который пилит посты про законопроекты об образовании в Государственной Думе Российской Федерации ))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103259/#28639951",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-20",
+      "time": "06:14",
+      "account": "Zianovietrusiki",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Просто забавно, как х***ы верещат про самостийность и незалэжнисть, а сами каждый свой чих сверяют с Россией) Младшие братья, хуле))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103259/#28640047",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-07",
+      "time": "10:01",
+      "account": "gorozanin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Помню, как ещё в начале всей этой хуйни (начало войны в Донбассе) х***ы с d3 постили в комментариях пикчи с двумя военными, символизирующими русского и украинца, и колясками с детьми. Типа украинский военный стоит перед коляской, а русский позади.\n\nНУ ЧЁ, Х***Ы, С ЕБАЛОМ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2301576/#30934952",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-07",
+      "time": "19:50",
+      "account": "gorozanin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Привет либерахи, куда х***ы переехали с d3 или их могилизировали? И второй вопрос, а чё не обсуждаем Amnesty? Вы жё ёпта, так скакали, от каждого из расследования зверств кровавого режима в России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2301528/#30935904",
+      "archive": ""
+    }
+  ]
+}

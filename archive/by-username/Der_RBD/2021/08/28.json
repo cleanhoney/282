@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-28",
+      "time": "14:15",
+      "account": "Der_RBD",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ну, на картинке справа — тоже так себе, с точки зрения нормального человека, не х***а — х****м все надо разломать, разбить, разворотить. Ведь часы или звезда, например, они отломаны не в результате попадания, скажем, снаряда. И почему это существо в лыжной маске? Ведь йододефективные что–то визжали по поводу солдат ВС РФ, когда те скрывали свое лицо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2190309/#29673972",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-28",
+      "time": "14:43",
+      "account": "Der_RBD",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], еб...ый ты дебил, \"м*******у на гиляку\" в Киеве кричали до \"унижения Украины\" на дерти, или после?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2190197/#29674072",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-17",
+      "time": "20:05",
+      "account": "suslik_agronom",
+      "community": "music",
+      "kind": "comment",
+      "quote": "[user], Павел — российский пацан из наших дворов. И ты, х*******я нечисть, не будешь над ним ржать, уебок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2151949/#29216943",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-17",
+      "time": "22:56",
+      "account": "suslik_agronom",
+      "community": "music",
+      "kind": "comment",
+      "quote": "[user], Да я не больно вникаю, чё у них там на уме в каждую секунду.\nСам–то то я недавно делал пост о том, что лепра — это лежбище политошной (вроде моего друга Навухи) и х********й (вроде тебя) нечисти.\n\nТак что иногда они на меня там в обидках.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2151949/#29217671",
+      "archive": ""
+    }
+  ]
+}

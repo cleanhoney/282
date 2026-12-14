@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-23",
+      "time": "22:53",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], не мы пиздли, а ты просто не хочешь потратить 5 минут времени и разобраться в ситуации. Хаймарс не очень мощное оружие, но точное. Поэтому х***ы планомерно били в одно и то же место. Часть ракет перехватывалось, часть ракет отклоняли рэб, но в итоге они всё же перебили пролёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2339063/#31265314",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-23",
+      "time": "23:15",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Но орки при этом м*****и...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2339305/",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-23",
+      "time": "23:16",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Рубрика \"Вопрос редакции\"\nСколько х****в нужно денацифицировать, чтобы получить такой скин на калаш?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2339306/",
+      "archive": ""
+    }
+  ]
+}

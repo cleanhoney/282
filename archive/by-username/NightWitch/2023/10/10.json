@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-10",
+      "time": "12:55",
+      "account": "NightWitch",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], скажите пожалуйста, а кто вам мешает действовать точно так же и покупать политиканов? Если хотите, чтобы ваши интересы соблюдали — платите. Так устроен этот мир, забесплатно никто под вас ложиться не будет. Вот взять к примеру Украину: Запад вкладывает в неё десятки миллиардов долларов, а вы не платите ни копейки, только бомбите. Как вы думаете, кого х***ы будут любить больше?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397446/#31706173",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-10",
+      "time": "14:17",
+      "account": "NightWitch",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], вот видите, вы почему–то считаете, что зарабатывать деньги могут одни е***и, что русские на это не способны. А это вовсе не так — заработать может каждый, если конечно задаться такой целью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397446/#31706378",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-29",
+      "time": "10:06",
+      "account": "McArrow",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], да ты не ч******б, ты просто маленький ссыкающийся нацик...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2500858/#32400963",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-29",
+      "time": "17:27",
+      "account": "McArrow",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Вчи мову, кацапська пропагандистська хуйня, насправді – Ж*****р. ChatKGB, сiка!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2500957/#32401422",
+      "archive": ""
+    }
+  ]
+}

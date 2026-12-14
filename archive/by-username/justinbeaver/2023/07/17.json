@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-17",
+      "time": "08:27",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], прямо гимн х******а или колбасной алии — беги с родины туда, где слаще жрать, там твоя родина... ничего, скоро побегут",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2380132/#31585189",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-17",
+      "time": "09:14",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user] Игорь Петутин Украина, Харьков, что ты, сука, делаешь в бложыке краины–агрессора? Почему не дрочишь в переможном х********е? Почему не на фронте, сука? Пойди, убейся об Вагнера, всем польза будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2380282/#31585213",
+      "archive": ""
+    }
+  ]
+}

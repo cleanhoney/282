@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-05",
+      "time": "01:25",
+      "account": "zinu",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты не этнический русский, сейчас так никто не говорит. Ты самая настоящая йобаная р***я! Просто прими это.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338905/#31291875",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-05",
+      "time": "01:41",
+      "account": "zinu",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], о какой логике ты говоришь на Украине? Там всё сейчас на уровне ощущений и рефлексов. И в этой парадигме ты та самая ебаная р***я. И лучше тикай с города, идеальнее всего к родственникам в Белгород. Запомни этот твит",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338905/#31291896",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-05",
+      "time": "02:02",
+      "account": "zinu",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Это не моя парадигма. Это Украина и ты в ней ебаная р***я, мнящая себя этническим русским.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338905/#31291921",
+      "archive": ""
+    }
+  ]
+}

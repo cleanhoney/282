@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-15",
+      "time": "02:18",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], х****м слова не давали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2443326/#32047679",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-15",
+      "time": "08:14",
+      "account": "psidorov",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], [user] что, картавенький, за х****в волнуешься? Ты, главное, материал для абажура не испорть, для друга прошу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2443524/#32047777",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-15",
+      "time": "11:23",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "/// Все пропало ///\n\"Ситуация принципиально не изменилась. Но это не значит, что все в порядке!\"\n\nОднако,  р***я так  оголодала от санкций, что уже не способна соображать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2443612/",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-15",
+      "time": "13:15",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], х***ы–с!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2441993/#32048008",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-31",
+      "time": "10:39",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], смотри–ка, похоже это стадия торга.\n\nвместо «убить всех х****в!» стало появляться «обычные украинцы устали и хотят мира», но «проклятое сша вредит, испортило им мозги, но ничего, они стали начинать прозревать....»\n\nбля, просто хохотаюсь с вас",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2354959/#31400065",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-31",
+      "time": "14:19",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да–да–да, и «не е***й, а ж*д и это не одно и то же» лол кек. Давай не пизди тут нацист ёбаный",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2354959/#31400574",
+      "archive": ""
+    }
+  ]
+}

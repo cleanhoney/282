@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-15",
+      "time": "09:24",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nто есть про \"не подниматься никогда\" ты соврал,как и подобает х***ы?\n\nи поднимались не за Москву/Кремль вовсе, а против киевских ушлепков и их вооруженного переворота\nА они остались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219151/#30016451",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-15",
+      "time": "10:39",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "а прикиньте, при попытке уничтожения беженцев — х***ы традиционно попадут в котел?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219992/#30016669",
+      "archive": ""
+    }
+  ]
+}

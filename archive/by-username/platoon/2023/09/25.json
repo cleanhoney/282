@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-25",
+      "time": "19:56",
+      "account": "platoon",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nЕсли не строить из себя целку — то х***ы решили задачу по усмирению Одессы на тот момент, быстро и эффективно. А Журавля показательно поставили вне закона, в назидание другим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2394751/#31685235",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-25",
+      "time": "20:23",
+      "account": "platoon",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nТем, что мы не жгем людей, как х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2394751/#31685268",
+      "archive": ""
+    }
+  ]
+}

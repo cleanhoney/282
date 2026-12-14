@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-14",
+      "time": "10:33",
+      "account": "futurmultur",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "мне как–то в цирке светили в фотоаппарат лазерной указкой),чтоб я тигра не сфоткал бесплатно. причем он мене нахер был не нужен –я ребенка фоткал\nдаже не знаю,что теперь про цирк никулина думать! то ли его захватило ДНР, то ли циркачи на войну с х*****и пошли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150885/#29202659",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-14",
+      "time": "11:24",
+      "account": "futurmultur",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user],\nв принципе сбываться начинает. какой пиздец был на выборах? чуть ли не свержение президента по каким–то тупым обвинениям?а штурм капитолия? поклонения негру–преступники? разделение стран на два лагеря? тебе,как х***у, это должно быть знакомо.\n\nа вообще в мире нет ничего вечного.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150910/#29202877",
+      "archive": ""
+    }
+  ]
+}

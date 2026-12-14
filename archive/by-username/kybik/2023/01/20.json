@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-20",
+      "time": "10:03",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "а Ариэль Музикант из е******о–европейского союза дайте денег на холокост уже потребовал у хихлов извинений?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338467/#31257795",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-20",
+      "time": "22:26",
+      "account": "kybik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], да хз сколько там героев. Лева, так что это получается, е***и работают на Лаврова?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338255/#31259122",
+      "archive": ""
+    }
+  ]
+}

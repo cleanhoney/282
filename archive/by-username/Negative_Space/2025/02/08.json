@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-08",
+      "time": "13:09",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "То есть, она публикует видео, в котором рассказывает, какая она тупая? Без самоиронии, на серьезных щах и на мате? Х******а, что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484767/#32312201",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-08",
+      "time": "16:36",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Этих х****в не поймешь. Шутка про русский военный корабль им понравилась, что даже марку выпустили, а тут... Что–то случилось?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484735/#32312493",
+      "archive": ""
+    }
+  ]
+}

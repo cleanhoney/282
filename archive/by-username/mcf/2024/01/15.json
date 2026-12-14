@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-15",
+      "time": "12:44",
+      "account": "mcf",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Х***ы кричат у орков очень много дронов, наши кричат у х****в очень много дронов. Странно это все.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2416130/#31846161",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-15",
+      "time": "17:34",
+      "account": "mcf",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], с израильской вообще сравнивать нельзя, у ХАМАС нет такого оружия, что есть у х****в, у них нет такой поддержки оружием и деньгами, у них вообще ничего нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2416130/#31846550",
+      "archive": ""
+    }
+  ]
+}

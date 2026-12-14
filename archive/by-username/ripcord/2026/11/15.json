@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-15",
+      "time": "12:26",
+      "account": "ripcord",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Повел х***л дочку в парижскую школу\nа там така зрада, так дупу пече, аж сльози на вочах!\n\nЧому воны не вувчают украиньську?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2603567/",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-15",
+      "time": "16:58",
+      "account": "ripcord",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "Ах, этот милый х********й перефорс! Хуторяне держат уровень!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2603580/#32937674",
+      "archive": ""
+    }
+  ]
+}

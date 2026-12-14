@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-30",
+      "time": "17:33",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Ох уж это сбу! Заставляет турок строить азерам завод снарядов для продажи х****м. Вот уж воистину любители многоходовочек!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2518564/#32483498",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-30",
+      "time": "21:48",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ой бля, а каким взрывчатка для крымского моста ехала из х********а в РФ.\n\nНу хватит уже, а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2518564/#32483715",
+      "archive": ""
+    }
+  ]
+}

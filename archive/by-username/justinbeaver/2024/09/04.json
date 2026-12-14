@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-04",
+      "time": "12:49",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "А вот и марочки подъехали!\nХ***ы — молодцы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455971/",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-04",
+      "time": "14:54",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Взагали по загалям или у х****в все как всегда\n\"Зеленского держат в теплой ванне\", х*************а вернулась в 22–й год.\nЧую, скоро вернется мемчик \"кокаиновый карлик\", осталось немножко подождать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455984/",
+      "archive": ""
+    }
+  ]
+}

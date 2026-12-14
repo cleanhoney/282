@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-25",
+      "time": "19:03",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], по поводу воровства вопросов нет?!\nВоруют не на Украине, а в?\nХ***л ты сраный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2200335/#29793496",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-25",
+      "time": "19:06",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], продал страну за иностранную рульку, х*******я морда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2200335/#29793506",
+      "archive": ""
+    }
+  ]
+}

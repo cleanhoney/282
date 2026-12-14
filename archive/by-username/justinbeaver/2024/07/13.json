@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-13",
+      "time": "07:56",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "post",
+      "quote": "Абрамсы  хорошие, р***я — нетехнологичная и нечестная!\nА х***ы просрут все, что им не дай.\n\n[user] 5 days ago\nWhen it was announced, a Russian General was quoted as saying \"They all burn the same to us\".\n\n[user] 5 days ago\nInstilled fear in Russian troops?  Talk about delusions of grandeur.\n\n[user] 5 days ago\nThese tanks are great for fighting men in sandals, but not in a real war",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2447758/",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-13",
+      "time": "08:42",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], ух, какой потужный выбух, порадовал! А скажи, кастрюля, ты тупой или искусно прикидываешься?\nНе совсем понятно, у тебя за пиндосив или за тупых х****в жопа горит?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2447758/#32075303",
+      "archive": ""
+    }
+  ]
+}

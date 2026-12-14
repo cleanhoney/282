@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-05",
+      "time": "00:47",
+      "account": "Tolik_5_let",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], я врубаю режим лютого ж**а, и заебываю сам вопросами.\nЖена, теща, тесть и брат жены уже не спорят со мной. Осталось дядю–философа угомонить, да канадскому дяде нос в голову заколотить (там уже общение бесполезно), а так, вроде, всех е****в в округе отучил влпросом на вопрос отвечть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2301712/#30931790",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-05",
+      "time": "14:44",
+      "account": "Tolik_5_let",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], ))))))))))) из свинца сделаны?\nЕ***и ни чем не особенные. Я с ними не одно десятилетие прожил. Люди как люди.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2301712/#30932645",
+      "archive": ""
+    }
+  ]
+}

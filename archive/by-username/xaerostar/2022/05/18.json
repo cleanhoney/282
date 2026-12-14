@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-18",
+      "time": "12:46",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], и сравни с лостармором, где каждая потеря с пруфами расписала вплоть до заводских номеров. А тут все кучей, х***ы неразборчивы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2285524/#30786191",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-18",
+      "time": "21:55",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Такие дела\n— Треба вырезать р***ю!!!\n\nOne Mariupol later.\n\n — Вот скажите, откуда у ватников столько злобы? Почему они против того, чтобы дать людям второй шанс?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2285658/",
+      "archive": ""
+    }
+  ]
+}

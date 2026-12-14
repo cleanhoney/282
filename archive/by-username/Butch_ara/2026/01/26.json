@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-26",
+      "time": "12:05",
+      "account": "Butch_ara",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А хуйли все говорят, что х****м плохо? Больше ста баксов пожрать выложили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551042/#32644337",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-26",
+      "time": "15:53",
+      "account": "Butch_ara",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], у е****в есть обрезание. У настоящих пацанов — пришивание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551071/#32644517",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-06",
+      "time": "14:35",
+      "account": "Zianovietrusiki",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "А помню, когда еще х****в не выпиздили с дерти, как же они усерались, доказывали, что российский язык никто не ущемляет и никогда не будет)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2466836/#32200168",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-06",
+      "time": "15:38",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Да, пиздливость это глубинное свойство личности х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2466887/#32200240",
+      "archive": ""
+    }
+  ]
+}

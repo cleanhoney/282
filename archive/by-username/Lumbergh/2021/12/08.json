@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-08",
+      "time": "10:12",
+      "account": "Lumbergh",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Все будут думать что готовится нападение на х****в, а разбомбят как всегда воронеж!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229385/#30130777",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-08",
+      "time": "21:50",
+      "account": "Lumbergh",
+      "community": "rightmusicvideo",
+      "kind": "comment",
+      "quote": "Е***и в музыке? Это как геи в музыке или как женщины в музыке. Короче самое то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229647/#30134800",
+      "archive": ""
+    }
+  ]
+}

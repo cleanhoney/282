@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-02",
+      "time": "11:51",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Каждый ФАБ оправдан!\nХ***ы  ответят за все!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552210/",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-02",
+      "time": "14:15",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], чтобы смеяться над х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552210/#32651610",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-02",
+      "time": "15:35",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Зачем х***у шаровары?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552233/",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-02",
+      "time": "16:20",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Дай–дай–дай или почему х***ы умные, а Трамп — дурак?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552237/",
+      "archive": ""
+    }
+  ]
+}

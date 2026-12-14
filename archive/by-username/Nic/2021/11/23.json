@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-23",
+      "time": "00:29",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Проход в х***ы защитан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2223396/#30056606",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-23",
+      "time": "00:37",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Не можем. Контракт — это святое. Мы же не х***ы — обещания надо выполнять",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2223396/#30056645",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-23",
+      "time": "14:38",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], МРОТ на Украине не для выполнения социальных обязательств перед гражданами Украины, а для налогового учета. Поэтому ты правильно написал про безнадёжный Х*******н.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2223540/#30058995",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-23",
+      "time": "17:13",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Пастафарианцы не назовут своего сына Байрактором. Это х***ы, сэр.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2223622/#30059792",
+      "archive": ""
+    }
+  ]
+}

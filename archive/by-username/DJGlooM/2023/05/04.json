@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-04",
+      "time": "14:01",
+      "account": "DJGlooM",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], а всех и не надо покупать. Нужно купить ключевых х****в наподобие Арестовича, а они остальным терпилам и лохам расскажут почему они лохи и почему надо терпеть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2362671/#31461330",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-04",
+      "time": "23:16",
+      "account": "DJGlooM",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Не ну а чо если привыкли сбивать где удобно и винить м******й на то что потом упало, че париться?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2362868/#31462253",
+      "archive": ""
+    }
+  ]
+}

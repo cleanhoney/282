@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-02",
+      "time": "09:45",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ты в глаза долбишься или как все х***ы, читаешь только заголовок?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2109896/#28723674",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-02",
+      "time": "19:24",
+      "account": "hott_griff",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], ахахах. Ну все, рыжым пал. Один ссыкун  пальцем по снегу написал « Пыня». Спорим гастарбайтер из х***************и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2109986/#28726955",
+      "archive": ""
+    }
+  ]
+}

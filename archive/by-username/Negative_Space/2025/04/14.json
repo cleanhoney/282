@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-14",
+      "time": "13:23",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Если самим х****м похуй на х****в, почему нам должно быть не похуй?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2498046/#32386446",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-14",
+      "time": "19:20",
+      "account": "Negative_Space",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], ха–ха–ха! И [user] отметилась. Неприятно, понимаю. Но виноваты исключительно сами х***ы в силу врожденной тупости, жадности и чванства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2497654/#32386729",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-07",
+      "time": "12:23",
+      "account": "rinso",
+      "community": "mos",
+      "kind": "comment",
+      "quote": "[user], просто интересно, ты обычный городской дурачок? Или х***л?\nУ тебя есть локальная проблема, у тебя есть инструменты решения — почему ты ими не пользуешься? Блеянье про понаехавших, человейники и прочее выдает в тебе барана обыкновенного",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2436912/#32002286",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-07",
+      "time": "12:42",
+      "account": "rinso",
+      "community": "mos",
+      "kind": "comment",
+      "quote": "[user], по агрессивности больше смахивает на х***а..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2436912/#32002307",
+      "archive": ""
+    }
+  ]
+}

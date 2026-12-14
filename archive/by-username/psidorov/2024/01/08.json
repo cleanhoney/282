@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-08",
+      "time": "15:03",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "post",
+      "quote": "Х********i цэ найкращі  эуропэйцi\nМониторинговый ресурс Flightradar ошибочно показал, что в небе над Запорожской областью пролетает российский пассажирский самолет. На фоне этого жители Украины массово начали писать, чтобы его сбили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2414824/",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-08",
+      "time": "15:57",
+      "account": "psidorov",
+      "community": "retrospectiva",
+      "kind": "post",
+      "quote": "Ну шо, х***ы, как повоевали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2414831/",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-08",
+      "time": "21:41",
+      "account": "psidorov",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], невеселая для х****в. А если бы боженька не хотел, чтобы мы смеялись над х*****и, он бы их не создавал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2414831/#31836576",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-08",
+      "time": "22:28",
+      "account": "psidorov",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], не будет х****в — не будет войн. Не будет столкновения славянских народов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2414831/#31836637",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-31",
+      "time": "09:11",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты объясни мне, чудо в перьях, почему х***л для промо–фоточки выбирает самую большую кучу мусора? Ну посмотри же, вон, слева почище. Можно было, в конце концов, отгрести этот срач в сторону, но нет, х***у норм, флаг повесил, в мусор залез, и вот он, глядите: король хлева!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191373/#29684954",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-31",
+      "time": "13:53",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а срач это, сталбыть, маскировка. Х***ы сливаются с ландшафтом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191373/#29686118",
+      "archive": ""
+    }
+  ]
+}

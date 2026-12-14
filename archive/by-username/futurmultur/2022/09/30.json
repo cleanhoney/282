@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-30",
+      "time": "14:59",
+      "account": "futurmultur",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user],\nвот, блин, выходит я обучен е*******м праздникам?! вот же ж************й заговор ))))\n\nА русскими быть просто, даже если ты е***й, да даже если у тебя прадед вообще негр (как у Пушкина). Главное — да, совестливый и признающий величие русского народа и наш перед ним долг. И знать частушки",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2313822/#31043196",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-30",
+      "time": "15:02",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nФАБ–3000?\nЭто же много озер появится. Выходит надо было не семечки х****м брать, а... икру рыбок?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2313838/#31043206",
+      "archive": ""
+    }
+  ]
+}

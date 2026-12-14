@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-23",
+      "time": "14:12",
+      "account": "NikVic",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], а теперь смотрим сюда.\n\nПеревожу для даунов: \"русские хакеры\" внезапно оказались твоими соотечественниками, х*****к. Что неудивительно, вам же и майдан Путин устроил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235268/#30202648",
+      "archive": ""
+    }
+  ]
+}

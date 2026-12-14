@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-04",
+      "time": "10:55",
+      "account": "Zitron",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user],\nДруже, кохда перемоха? Сроки есть?\nА то там до последнего х***а уже не стесняясь... а ты же, небось, не последний.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2334980/#31227500",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-04",
+      "time": "21:32",
+      "account": "Zitron",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "Мне сдаётся, что по ряду причин, как то переход операции в долгосрочную, новогодние хлопоты и их последствия, относительное затишье на фронте и тп., у пабликов случился заметный просад по просмотрам.\nВ подобной ситуации, когда аудитория уходит, первый рефлекс эту аудиторию у кого–то отжать. У х****в проблематично, приходится рыскать среди своих, вот откуда взаимные наезды.\nНе со зла, понятно, но и не очень красиво.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335143/#31228570",
+      "archive": ""
+    }
+  ]
+}

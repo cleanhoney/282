@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-07",
+      "time": "12:51",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], украинцы и русские — один народ, да, но х***ы–то тут при чем?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252456/#30435280",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-07",
+      "time": "14:11",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не выдумывай, х***ы это вообще не народ, а стыдное психическое заболевание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252456/#30435573",
+      "archive": ""
+    }
+  ]
+}

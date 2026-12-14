@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-21",
+      "time": "10:43",
+      "account": "becuz",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], так они уже дошли до «бургера из м*****я» и разных компотов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2487459/#32327367",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-21",
+      "time": "22:05",
+      "account": "becuz",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Вот с запада мы у х****в чуток отстрежем\nМакрон торганул планом действий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2487649/",
+      "archive": ""
+    }
+  ]
+}

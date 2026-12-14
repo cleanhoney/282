@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-18",
+      "time": "01:03",
+      "account": "becuz",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "Х***ы ответят за всё!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2560066/#32698343",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-18",
+      "time": "10:03",
+      "account": "becuz",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "В нашем случае с Украиной, вероятно, есть замысел, чтобы ситуация дошла до точки во времени, чтобы «бубочку» и всю его е*******ю шоблу свободолюбивый народ разорвал на части, либо позже это сделали американе себе на потеху.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2560095/#32698621",
+      "archive": ""
+    }
+  ]
+}

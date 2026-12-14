@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-27",
+      "time": "07:47",
+      "account": "ACYceRsE",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], ну вот видишь, в этом и есть фундаментальное несоответствие наших с тобой позиций. Ты считаешь, что виновата Россия в этом конфликте, а я считаю, что х***ы и их заокеанские хозяева.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2418188/#31862868",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-27",
+      "time": "16:54",
+      "account": "ACYceRsE",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "У них труба и так настолько изношена и сами х***ы в неё настолько недоинвестировали, что с каждым годом все опаснее и опаснее по ней гнать газ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2418430/#31863525",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-27",
+      "time": "18:02",
+      "account": "ACYceRsE",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], 30 лет, а ума нет. Погугли как русское население административным делением отошло в одни границы с х*****и. Русские, проживающие в Прибалтике тоже не «свои»? Дурочка ты все же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2418188/#31863622",
+      "archive": ""
+    }
+  ]
+}

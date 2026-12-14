@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-06",
+      "time": "09:22",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], нет, это х***ы. Мы несём людям гуманитарку и порядок.\nМы еще даже на начинали в полную силу, так, разогреваемся, гоняем нацистов малыми силами на их территории.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274089/#30695498",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-06",
+      "time": "09:26",
+      "account": "Oldrover",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], этим занимаются х***ы. Мы это остановим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274858/#30695508",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-06",
+      "time": "20:52",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], от пивтонны х***ы, как выяснилось, писяются и даже какаются.\nА как будет по–ихнему полторы тонны взрывчатки?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275095/#30697628",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-06",
+      "time": "21:16",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], так х***ы расстреливают. Вообще, конечно, удивительно, так воевать с собственным народом, убивать своих же соотечественников и разрушать свои же города. Это же болезнь какая–то, необратимое поражение мозга.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275095/#30697743",
+      "archive": ""
+    }
+  ]
+}

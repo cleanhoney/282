@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-25",
+      "time": "16:49",
+      "account": "plus_ultra",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], я же говорю — вы без х****в и дня прожить не можете, братишки 🤣",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2120577/#28843386",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-25",
+      "time": "21:27",
+      "account": "plus_ultra",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], попробуй телеграммой отправить — тут твои х********е бредни цензура не пропускает🤣",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2120577/#28844460",
+      "archive": ""
+    }
+  ]
+}

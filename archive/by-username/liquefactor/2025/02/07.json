@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-07",
+      "time": "09:40",
+      "account": "liquefactor",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я не верю в то, что х***ы в принципе могли им платить.. Это невероятно! а Ходорковского и Абрамовича на всех не хватит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484350/#32310443",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-07",
+      "time": "21:58",
+      "account": "liquefactor",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да, они вдруг обнаружили, что х***ы их обманули, а ведь они х****м так поверили! \"не может быть, как же так?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484350/#32311526",
+      "archive": ""
+    }
+  ]
+}

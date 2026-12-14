@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-05",
+      "time": "15:43",
+      "account": "cameo",
+      "community": "pog",
+      "kind": "comment",
+      "quote": "Баба с наколками — чмо изначально.\nХ******а небось?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552770/#32654993",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-05",
+      "time": "21:19",
+      "account": "cameo",
+      "community": "historydocs",
+      "kind": "comment",
+      "quote": "Звонила мне сегодня какаято баба, типа с Яндекскакой–то хуйни. Предлагала фарцевать какой–то хуйней.\nСразу сказал, что торгую х**********и проститутками в Южном Федеральном Округе, не перезванивают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552688/#32655296",
+      "archive": ""
+    }
+  ]
+}

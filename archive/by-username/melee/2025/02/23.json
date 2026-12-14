@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-23",
+      "time": "06:03",
+      "account": "melee",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], да я про условно наших если ты не понял.\nЩас начнется \"Ааааа! Мы заебенили х****в! Америкаснами! Косоглазые нас предавали всю дорогу! Дадим им пизды! Всем дадим пизды! Мыизсирииушел! Гордо! Не больно то и хотелось! \"\nИ все вафлеры–за–три–рубля, подхватят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2487833/#32329497",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-23",
+      "time": "06:23",
+      "account": "melee",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], долбоебов не жалко.\nКак было не жалко х*******у, так не жалко будет и вас.\nДолбоёбы должны страдать. Это как–то, правильно, что ли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2487833/#32329501",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-23",
+      "time": "12:55",
+      "account": "melee",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ну они вроде как бы наши но как бы непонятно тогда, кто тогда мы.\nпотому что по итогам их деятельности, почему то жиреют только ж**ы, а русские с х*****и идут в земельку, на удобрения.\nа всякая дрисня, вроде тебя — подпевает при этом",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2487833/#32329737",
+      "archive": ""
+    }
+  ]
+}

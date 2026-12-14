@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-04",
+      "time": "13:57",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у х****в всё решает Зеленский.\nШоб ни как у м******й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2489661/#32341127",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-04",
+      "time": "14:08",
+      "account": "Tolik_5_let",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], нет, не понимаю\nУ него ноги панихидой попахивают, а он бабло стрижёт. Шо, е****м можно на тот свет со своим?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2489723/#32341149",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-04",
+      "time": "22:28",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Что не е***й, то за долгую войну х****в\nЭтот долговойновы, обещал, что возьмёт в руки автомат и пойдет воевать, еще сына обещал с собой прихватить.\nСына прихватил, но на войну не явился",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2489884/",
+      "archive": ""
+    }
+  ]
+}

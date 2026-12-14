@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-30",
+      "time": "16:01",
+      "account": "DonAnton",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user], мне любопытно зачем е***й из Израиля, что то обсуждает на русском форуме. Что мало форумов на иврите? Отринь от себя скверну иди общайся среди равных!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2313673/#31043330",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-30",
+      "time": "19:34",
+      "account": "DonAnton",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "ugo–chava, нет конечно, но это отдает странностью, когда приходят ж**ы из Израиля, х***ы из Украины, белорусы из РБ и учат россиян жизни. Говорят куда им идти и что делать тем более в российской доменной зоне.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2313673/#31043994",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-30",
+      "time": "20:21",
+      "account": "DonAnton",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user], у тебя ж*******й пукан полыхает. Если ты думаешь что ты своим гнилыми высерами меня задел, то это зря. Я после первого оскорбления имбицилов просто отправляю их в игнор — прощай чушок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2313673/#31044165",
+      "archive": ""
+    }
+  ]
+}

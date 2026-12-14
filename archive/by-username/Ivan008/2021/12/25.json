@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-25",
+      "time": "10:47",
+      "account": "Ivan008",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну зачем же так сложно представлять?\nУ нас тут, на сайте, далеко и ходить не надо, — куча х*************й, ежедневно высматривающих что же плохого произошло в России, и потом, как стадо обезьян начинают этому радоваться. То доллар по 100, то мост не построят, то вакцину не сделают...то нападут к рождеству.\nКстати, что вы там про газ то....ещё недавно говорили? Будем качать свой...или что там? Как?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2236054/#30211912",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-25",
+      "time": "13:17",
+      "account": "Ivan008",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], пока что, по цитируемости, швабра х***о–символ",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2236069/#30212354",
+      "archive": ""
+    }
+  ]
+}

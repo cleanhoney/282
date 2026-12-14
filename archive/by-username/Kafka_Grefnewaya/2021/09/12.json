@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-12",
+      "time": "21:06",
+      "account": "Kafka_Grefnewaya",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и айфоны работают и гугл плей, и апстор. Только х***ы верят, что весь мир с ними.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2195671/#29738317",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-12",
+      "time": "23:12",
+      "account": "Kafka_Grefnewaya",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ой, слушай, по сравнению с тем, что здесь при х****х было, — сплошные хиппи и помойки, и пляж платный и ржавый, и дороги раздолбанные, и посмотри сейчас на пляжи — всë новенькое и модное, туалеты нормальные, дороги почти идеальные.\nТы прикинь, в Севастополе полно мест в Центре, в частном секторе, где улицы не асфальтированные, и при Украине это была норма — в офигенном городе — с трех сторон море, с четвёртой горы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2195671/#29738748",
+      "archive": ""
+    }
+  ]
+}

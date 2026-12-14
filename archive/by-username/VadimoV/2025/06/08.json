@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-08",
+      "time": "07:33",
+      "account": "VadimoV",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Вот нахрена это было выкладывать в сеть? У Х****в же тоже есть медицинские ножницы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2508072/#32439798",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-08",
+      "time": "11:11",
+      "account": "VadimoV",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], но они же до сих пор не догадались так делать, х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2508072/#32439912",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-08",
+      "time": "11:47",
+      "account": "VadimoV",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], кто, х***ы? Та не, х***ы бы моментально выложили \"як мы м******в найибалы!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2508072/#32439935",
+      "archive": ""
+    }
+  ]
+}

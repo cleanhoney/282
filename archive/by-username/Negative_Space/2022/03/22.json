@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-22",
+      "time": "10:55",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Помню был такой сайт лапша.ру, предтеча панорамы. Там скрипт генерировал диаграмму курса доллара. Графики шли во все стороны, иногда даже спиралью. По–моему, у х****в такой же скрипт генерит наши потери.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270302/#30644822",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-22",
+      "time": "11:06",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Если мужиков призывного возраста из Украины не выпускают, то биться будут х******и.\nХотя, думаю, в данное время для них заграница больше прибежище, чем отпуск. А Турция/Египет/Тунис — не Европа. Там их в попки целовать не будут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270449/#30644859",
+      "archive": ""
+    }
+  ]
+}

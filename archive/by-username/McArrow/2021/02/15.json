@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-15",
+      "time": "09:26",
+      "account": "McArrow",
+      "community": "barbatus",
+      "kind": "comment",
+      "quote": "[user], бля, я похоже с чатботом переписываюсь. И его походу х***ы писали...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2115801/#28794633",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-15",
+      "time": "09:55",
+      "account": "McArrow",
+      "community": "barbatus",
+      "kind": "comment",
+      "quote": "[user], эээх, не прошел, точно х***ы писали..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2115801/#28794759",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-15",
+      "time": "10:24",
+      "account": "McArrow",
+      "community": "barbatus",
+      "kind": "comment",
+      "quote": "[user], блин обычно чат–боты развиваются, а этот — деградирует. воистину х*****и делано!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2115801/#28794885",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-15",
+      "time": "14:57",
+      "account": "McArrow",
+      "community": "barbatus",
+      "kind": "comment",
+      "quote": "[user], явно в словаре все что связано с корнем \"сос\" перечислено дважды. Как ещё объяснить такое частое их употребление. Зато понятно что писали х***ы, они в этом мастера!\n\nВзаписи: исключение из правила.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2115801/#28796122",
+      "archive": ""
+    }
+  ]
+}

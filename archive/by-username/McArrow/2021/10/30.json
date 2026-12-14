@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-30",
+      "time": "17:23",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а х******и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214074/#29946654",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-30",
+      "time": "19:22",
+      "account": "McArrow",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], интересуюсь как в теме про добычу газа в 404 может не быть \"х****в и х********й темы\". Если их нет то ты тут зачем?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214020/#29947200",
+      "archive": ""
+    }
+  ]
+}

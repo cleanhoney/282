@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-10",
+      "time": "20:30",
+      "account": "Loginov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Воистину, не было на Земле еще такой нации как х***ы, которая так самоотверженно служила орудием другой нации.\nЭтот феномен еще только предстоит изучить ученым–психиатрам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2378806/#31574949",
+      "archive": ""
+    }
+  ]
+}

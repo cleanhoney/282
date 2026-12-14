@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сообщества · Доказательства нарушений по статье 282 УК РФ на сайте d3.ru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
+<link rel="stylesheet" href="style.css?v=badf7a7d-49e2-4c3d-86b1-7f2392507147">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html" aria-label="Доказательства нарушений"><img src="logo.png" alt=""><span>282</span></a>
+  <div>
+    <h1>Доказательства нарушений по <a href="https://base.garant.ru/10108000/34cf1a95f263311c1d1e79d6d700631d/">статье 282 УК РФ</a> на сайте <a href="https://d3.ru/">d3.ru</a></h1>
+    <p class="why">На d3.ru вольготно чувствуют себя неонацисты: безнаказанно, методично и уверенно они продвигают свою повестку. Администрация делает вид, что ничего не замечает: на жалобы пользователей советует «игнорировать» таких авторов — по сути, по-страусиному спрятать голову в песок, — а самых настойчивых и неугодных «выпиливает» с сайта. Говорить о 282-й статье на d3.ru не принято, поэтому доказательства возбуждения ненависти по национальному признаку собираются здесь — до лучших времён.</p>
+  </div>
+</header>
+<nav class="nav">
+  <a href="index.html">Журнал</a>
+  <a href="offenders.html">Аллея «славы»</a>
+  <a href="communities.html" class="active">Сообщества</a>
+  <a href="stats.html">Бесполезная статистика</a>
+  <a href="about.html">Что вот это вот все такое?</a>
+</nav>
+
+<main class="page">
+  <h2>Сообщества с выявленными нарушениями</h2>
+  <p class="summary" id="summary">&nbsp;</p>
+  <div class="list-panel">
+    <p class="panel-intro">У каждого сообщества есть модератор, а у большинства — и не один.<br>Авгиевы конюшни, однако, так и стоят нечищеными — видимо, модератор уже не торт.</p>
+    <ol class="offenders" id="communities"><li class="loading"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></li></ol>
+    <img class="page-pic wide" src="answer.jpg" alt="" width="1000" height="420" loading="lazy">
+  </div>
+</main>
+
+<footer>
+  <p class="footer-note" id="footerNote">Записи собираются автоматически, а ошибки случаются.
+  Если <a href="offenders.html">Вы оказались в списке</a> по ошибке, приношу Вам свои извинения, напишите мне<span id="adminContact"></span> —
+  записи будут перепроверены, а ваш username удален с этого сайта.</p>
+  <p>Независимый архив, не связан с администрацией d3.ru.</p>
+</footer>
+
+<script src="common.js?v=badf7a7d-49e2-4c3d-86b1-7f2392507147"></script>
+<script>
+function renderCommunities(communities){
+  const ranked = rankCommunities(communities);
+  const total = ranked.reduce((sum, [, n])=>sum+n, 0);
+  document.getElementById("summary").textContent =
+    `Всего сообществ: ${ranked.length.toLocaleString("ru-RU")} · выявленных публикаций: ${total.toLocaleString("ru-RU")}`;
+  document.getElementById("communities").innerHTML = ranked.length
+    ? ranked.map(([name, n], i)=>
+        `<li${i + 1 === MEDAL_RANK ? ` class="medal-row"` : ""}>${communityListLink(name)}`
+        + `<span class="n">${n}</span></li>`).join("")
+    : `<li class="empty-msg">Сообществ пока нет.</li>`;
+}
+
+function showError(err){
+  document.getElementById("summary").textContent = "Не удалось загрузить список";
+  document.getElementById("communities").outerHTML = errorHtml(err);
+}
+
+fetchJson(COMMUNITIES_URL)
+  .then(data=>{
+    if(!data || typeof data.communities !== "object" || data.communities === null) throw new Error("неверный формат");
+    renderCommunities(data.communities);
+  })
+  .catch(showError);
+</script>
+</body>
+</html>

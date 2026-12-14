@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-10",
+      "time": "09:10",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], жмеринский х**********б–лжепиндос с глючащим впн рассуждает про высокие технологии... Как мило.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2206074/#29852629",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-10",
+      "time": "17:22",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[image: https://a.d-cd.net/b852ddu-960.jpg]Х***ы. 21 век. Мазанка из говна и палок. До чего Зеленский довёл.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2206345/#29854146",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-10",
+      "time": "18:37",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], какие рыдваны боевиков, Вася? Там же русская армия орудует! Ты, пригожинская шваль, говори да не заговаривайся. С кем х***ы уже семь лет воюют тогда? С шахтёрами штоле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2206302/#29854384",
+      "archive": ""
+    }
+  ]
+}

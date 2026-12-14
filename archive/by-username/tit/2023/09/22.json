@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-22",
+      "time": "19:53",
+      "account": "tit",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], По промежуточному результату СВО\nя уже высказывался:истребления х****в и так или иначе русских в меньшем проценте,\nвопрос в том кто поставил такую задачу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2394208/#31681441",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-22",
+      "time": "22:44",
+      "account": "tit",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], денацификация Украины.\n истребления х****в??",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2394208/#31681753",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-22",
+      "time": "22:50",
+      "account": "tit",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], из государственных органов Украины носителей нацистской\nтам вроде все живы,\nи как этого достичь\n  истреблением х****в??",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2394208/#31681765",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-07",
+      "time": "21:39",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], странно, [user] жопы лижет х****м, а пост про США.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252647/#30437976",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-07",
+      "time": "22:32",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], старой х********й подстилке [user] никакие пруфы не подойдут, даже если Камала Харрис на пару с министром обороны выступит на ТВ и прямым текстом заявит, что в США нет непротухших ядерных бомб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252647/#30438196",
+      "archive": ""
+    }
+  ]
+}

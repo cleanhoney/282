@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-08-09",
+      "time": "14:25",
+      "account": "Zitron",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "Самое смешное, что х****м с такими новостями буквально ссут в пятаки на той же трухе.\nИ реакция в стиле \"ну, горе–горе, пойдём дальше почитаем про горящий сарай в Краснодарском край, чутко прислушиваясь к шагам на лестнице...\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2520552/#32492475",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-09",
+      "time": "14:42",
+      "account": "Zitron",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], немцы в плане сми сейчас перещеголяли х****в времён майдана. Абсолютная незамутнённость в самом нелепом пиздеже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2520544/#32492488",
+      "archive": ""
+    }
+  ]
+}

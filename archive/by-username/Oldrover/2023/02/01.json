@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-01",
+      "time": "09:12",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ядерное оружие самим х****м никто не даст, ясен перец; однако есть рабочая схема: американцы размещают своё ядерное вооружение на территории страны.\nТо есть х*****к говорит сейчас «Байден, введи войска».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2341147/#31282669",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-01",
+      "time": "23:25",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это самый жалкий «а нас–то за що?» из всех, что я слышал, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2341178/#31284258",
+      "archive": ""
+    }
+  ]
+}

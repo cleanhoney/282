@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-17",
+      "time": "09:51",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы сегодня проснулись ещё более свободными\nС сегодняшнего дня не желающие идти в мясорубку украинцы будут за это наказываться штрафами от 17 до 25,5 тысяч гривен и могут быть объявлены в розыск.\n\nМайдан работает!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2448408/",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-17",
+      "time": "11:03",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Расово правильные рогули не оценили их прогиб. Куда х***а ни целуй, везде жопа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2448413/#32079466",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-11-09",
+      "time": "08:29",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Ну пишут вот, что х****м в темноте страшно, вот и помогают им ребята, подсвечивают, как могут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2537262/#32565921",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-09",
+      "time": "15:07",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Глумление над либердой даже приятнее, чем над х*****и, как по мне.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2537331/#32566121",
+      "archive": ""
+    }
+  ]
+}

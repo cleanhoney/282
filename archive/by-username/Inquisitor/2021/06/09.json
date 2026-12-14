@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-09",
+      "time": "00:23",
+      "account": "Inquisitor",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], кивайте на х****в сколько угодно, а Позорный Адмирал от этого лучше не становится. На него мои деньги идут и идут, так что только он меня и волнует.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160507/#29318323",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-09",
+      "time": "22:26",
+      "account": "Inquisitor",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "Надеюсь, друг мой, вы это не с родного IP постили? Он доступен товарищу майору и его небескорыстным помощникам. Я тут давеча с украинского VPNа покомментил, и тут же был назван ольгинскими опарышами х****м. Учтите, у них там в гестапо план по посадкам горит...\nНе сочтите за шутку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160712/#29323446",
+      "archive": ""
+    }
+  ]
+}

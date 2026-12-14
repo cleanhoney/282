@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-15",
+      "time": "10:04",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Не пойму, зачем тогда х****м нужна зерновая сделка?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379842/#31582603",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-15",
+      "time": "11:17",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Эталонный чубатый перзидент Свинарнии как квинтэссенция х******а головного мозга.[image: https://cdn.jpg.wtf/futurico/fe/a1/1689409013-fea13b01150ef51c9e11638471dff3f8.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379854/#31582680",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-15",
+      "time": "18:36",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Всем чмоке в нашем чяти!!1\nХ***ы в рамках кампании по «дерусификации» переименовали киевскую станцию метро «Дружбы народов» в «Зверинецкую».\nА чего не во \"Скотный двор\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379972/",
+      "archive": ""
+    }
+  ]
+}

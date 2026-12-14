@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-10",
+      "time": "23:20",
+      "account": "Terran",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], Ты просто сказал так, как будто у нас нет возможности бахнуть. Я думаю, в зоне досягаемости х********а количество носителей даже больше 2–3 штук.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2420801/#31882146",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-10",
+      "time": "23:46",
+      "account": "Terran",
+      "community": "z",
+      "kind": "comment",
+      "quote": "> А сынуля с ними не общается\nНе пали малину. ГРУ–шникам не положено связей во время работы под прикрытием. Потом, после возвращения х********а в состав РФ, вернется к родным и обмоет новое звание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2421163/#31882168",
+      "archive": ""
+    }
+  ]
+}

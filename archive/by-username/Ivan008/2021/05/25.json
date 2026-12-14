@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-25",
+      "time": "06:52",
+      "account": "Ivan008",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], зато ты не первый х***л, который обосрался))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2153881/#29251637",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-25",
+      "time": "07:22",
+      "account": "Ivan008",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], сорт говна тут только один, и ты его яркий представитель — пидарас, русофоб и говноед. Одним словом х************й националист.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2153881/#29251683",
+      "archive": ""
+    }
+  ]
+}

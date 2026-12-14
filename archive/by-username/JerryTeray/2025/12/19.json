@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-19",
+      "time": "13:21",
+      "account": "JerryTeray",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], хуевая попытка, х***л вонючий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2544822/#32612684",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-19",
+      "time": "22:28",
+      "account": "JerryTeray",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Это не обезьяна. Это просто х********ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2544711/#32613256",
+      "archive": ""
+    }
+  ]
+}

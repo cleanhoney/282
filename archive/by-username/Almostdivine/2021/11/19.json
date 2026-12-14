@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-19",
+      "time": "12:13",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Больше непродуманных историй. Х***ы часто напоминают фемебанашек с мояборьба.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2221925/#30038024",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-19",
+      "time": "17:11",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], \"какой–то мудак в пьяном угаре\", президент Болгарии. Х***ы такие х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2221986/#30039539",
+      "archive": ""
+    }
+  ]
+}

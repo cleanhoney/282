@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-19",
+      "time": "11:16",
+      "account": "summer-frvr",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], российским.\nИ что Боинг сбила Украина, и что ихтамнет, и что российскоговорящих притесняют, и украинский язык придумали в генштабе, а Украину придумал Ленин, и все х***ы фашисты, и мальчик в трусиках на самом деле был, и ещё 1488 пунктов, всё на законодательном уровне.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2245050/#30328601",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-19",
+      "time": "22:53",
+      "account": "summer-frvr",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], честно, не мой аккаунт, честно, телевидение вообще не смотрю с 2004г. Помнишь? Майдан намба ван.\nКто такой Бабенко не в курсе.\nРоссийский фашизм будет уничтожен.\nВсем плюсиков в этом чятике.\nАх да! Я не х*****к! Хахахахаха.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2245050/#30332407",
+      "archive": ""
+    }
+  ]
+}

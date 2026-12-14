@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-30",
+      "time": "08:30",
+      "account": "justinbeaver",
+      "community": "mondayhard",
+      "kind": "comment",
+      "quote": "[user], похуй, х****в никто не считает",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2368635/#31505272",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-30",
+      "time": "09:31",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "М*********а лженаука\n— Мыкола, как будет на украинском \"второй\"?\n — Дру́гый\n — А как тогда будет вторник, \"другнык\"?\n — Кляти м*****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2368966/",
+      "archive": ""
+    }
+  ]
+}

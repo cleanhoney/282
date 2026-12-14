@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-26",
+      "time": "00:03",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Путин создал украинцев\nПольский политик так и сказал х****м в лицо, в студии",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2445160/",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-26",
+      "time": "08:41",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], изучайте.\nНепосредственно от х****в\nhttps://m.youtube.com/watch?v=VoOeHvKkzpw",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2443421/#32058489",
+      "archive": ""
+    }
+  ]
+}

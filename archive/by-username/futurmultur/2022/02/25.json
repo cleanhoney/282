@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-25",
+      "time": "11:47",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nи станцию МИР х***ы еще не сбили?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2260346/#30534609",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-25",
+      "time": "11:50",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nх***ы в мриях\n\nони же и пилота Ка–52 \"поймали\",который оказался священником украинской какой–то церкви",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2260346/#30534624",
+      "archive": ""
+    }
+  ]
+}

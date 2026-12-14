@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-13",
+      "time": "11:15",
+      "account": "SillyMonsta",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], ж************ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2509282/#32445033",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-13",
+      "time": "12:58",
+      "account": "SillyMonsta",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], звучит это примерно так: у нас есть ТАКИЕ АРГУМЕНТЫ которые разнесут в пух и прах все ваши нападки! Но мы вам про них не расскажем!\n\nА вот ещё вам в копилочку: у е****в есть замечательное слово хуцпа. Думаю все здесь знают его значение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2509295/#32445134",
+      "archive": ""
+    }
+  ]
+}

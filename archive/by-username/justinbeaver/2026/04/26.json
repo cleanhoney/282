@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-04-26",
+      "time": "09:00",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы повинны страждати",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2567125/#32738164",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-26",
+      "time": "09:21",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/08/1a/1777184468-081a8be97ec362e8fd7dfc7f4f76e322.png][user], тут еще х***ы и картавый впридачу. Картавые всегда предадут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2567125/#32738170",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-26",
+      "time": "13:27",
+      "account": "justinbeaver",
+      "community": "bar3",
+      "kind": "comment",
+      "quote": "[user], х****в и тут корежит",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2567195/#32738384",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-26",
+      "time": "13:55",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], тому що кубинский флаг можно, я х******й нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2567213/#32738400",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-22",
+      "time": "13:25",
+      "account": "aabazh",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я не пишу \"х***а в котел и на мыло\", я как раз буквально пишу \"м*******у на гиляку\". В ироническом смысле",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258734/#30517959",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-22",
+      "time": "16:36",
+      "account": "aabazh",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], М*****ь это житель московии/россии. Кацап — синоним.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258734/#30519052",
+      "archive": ""
+    }
+  ]
+}

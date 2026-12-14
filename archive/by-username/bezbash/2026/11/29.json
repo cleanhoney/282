@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-29",
+      "time": "09:41",
+      "account": "bezbash",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], нихуя он не может, х****в к этому оружию просто не допускают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2606134/#32950000",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-29",
+      "time": "15:37",
+      "account": "bezbash",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Да какая Украина, х****в подпускают только вокруг забора подметать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2606274/#32950404",
+      "archive": ""
+    }
+  ]
+}

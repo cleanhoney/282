@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-14",
+      "time": "00:17",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], посмотрел, действительно интересно, какой–то властитель поросячих загончиков [user] сам лично признался, что превентивнозабанил меня на 40 (sic!) сорока блять Карл подсайтах, это же сколько у человека времени, чтобы мониторить столько херни, да он на д3 как на работу ходит, ну вы х***ы даёте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254916/#30468279",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-14",
+      "time": "00:40",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], всю жизнь вы х***ы живете вна Украине, но лезете на д3.RU рассказывать м******м как жить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254916/#30468381",
+      "archive": ""
+    }
+  ]
+}

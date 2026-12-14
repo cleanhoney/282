@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-13",
+      "time": "18:58",
+      "account": "McArrow",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Зачем ты, бешенец, х*****к находил?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415805/#31843663",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-13",
+      "time": "20:32",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Беженец, а почему салом? Ты что, из этих? Из х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415579/#31843846",
+      "archive": ""
+    }
+  ]
+}

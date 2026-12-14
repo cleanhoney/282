@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-22",
+      "time": "06:10",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], об этом. Потому что украинский язык — он разный, и \"литературный\" полтавский вовсе не распространяется на всю Украину. Сами же х***ы над этим стебутся.\nhttps://youtu.be/ukonBMs0WM0",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399640/#31723818",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-22",
+      "time": "20:31",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да утомило просто всех ваше нытьё про антисемитизм, мозоль натёрло на ушах.\nЕдинственный народец (точнее, племя), додумавшийся торговать своими покойниками.\nСам ж*д, но не до такой же степени...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397062/#31724757",
+      "archive": ""
+    }
+  ]
+}

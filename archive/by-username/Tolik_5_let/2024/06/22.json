@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-22",
+      "time": "14:00",
+      "account": "Tolik_5_let",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Бей ж***в — спасай Израиль!\nЭтот лозунг, надеюсь, не считается антисептиком?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2444637/#32054684",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-22",
+      "time": "17:05",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Бибисня придерживается стандартов х******и\nСбили все ракеты, но энерго система Украины в тяжелом положении.\nКоммент под видео понравился\n\"Зеленский просил больше ракет. Путин предоставил их все\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2444658/",
+      "archive": ""
+    }
+  ]
+}

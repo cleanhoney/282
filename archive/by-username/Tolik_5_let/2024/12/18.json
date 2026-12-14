@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-18",
+      "time": "15:30",
+      "account": "Tolik_5_let",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], куда х***у без мрии?\nТолько в окоп, под фабы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474784/#32251519",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-18",
+      "time": "23:18",
+      "account": "Tolik_5_let",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "Этот Арни Грин, прости Господи, полгода, до осени, пел о пэремогах и скорой победе.\nСейчас не такой бодрый. Да, и давно уже не воюет. Х***ы вообще сомневаются, что он где–то воевал",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474873/#32252281",
+      "archive": ""
+    }
+  ]
+}

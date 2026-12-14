@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-11",
+      "time": "15:34",
+      "account": "kurtprosvet",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***ы не субъект, а объект, так что предложение об их сдачи нужно направить в сша.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309606/#31000489",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-11",
+      "time": "23:15",
+      "account": "kurtprosvet",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], где где несколько тысяч х****в полегло, причём мы ещё ничего не начинали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309685/#31001530",
+      "archive": ""
+    }
+  ]
+}

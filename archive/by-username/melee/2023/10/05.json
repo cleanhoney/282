@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-05",
+      "time": "19:41",
+      "account": "melee",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], да хоть бы и не сразу. Венгерский — самый сложный язык в мире.\n\nЛатвия не выдержала экзамен на государственность.\nПриготовиться на выход, сразу за х*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2396588/#31699755",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-05",
+      "time": "20:19",
+      "account": "melee",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], вот жеж горит сопло у х*******ы))\nАж светится!\n\nТы в кейпташке–то был хоть раз, чучело?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2396588/#31699812",
+      "archive": ""
+    }
+  ]
+}

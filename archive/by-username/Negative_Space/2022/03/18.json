@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-18",
+      "time": "19:40",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это хорошее видео. Его удобно показывать х****м, кричащим \"Выходите на улицы! Остановите войну!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269332/#30634194",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-18",
+      "time": "21:07",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы стали форсить ВС РФ как \"вторую армию в мире\" с какого перепугу?\nА первая — кто? Американско–китайская?\nПиздец, рагулям покой только снится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269402/#30634516",
+      "archive": ""
+    }
+  ]
+}

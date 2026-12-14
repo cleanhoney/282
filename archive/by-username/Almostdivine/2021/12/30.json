@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-30",
+      "time": "14:00",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вся суть х***********в, троллить россиян белорусскими креветками, но при этом рассказывать, что электричество они закупают белорусское.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2237947/#30236675",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-30",
+      "time": "14:57",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Помнится, как х***ы радостно улюлюкали когда подрывались опоры и прерывалось электроснабжение в Крыму. Колесо генотьбы как всегда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2237949/#30236869",
+      "archive": ""
+    }
+  ]
+}

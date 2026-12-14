@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-05",
+      "time": "01:09",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и вот тут возникают некие обоснованные подозрения, что Калифорния и есть тот самый боевой коллективный аккаунт ЦИПсО.\nЗаметил, как оно появляется в самых неудобных для х****в темах и принимается флудить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2097087/#28548163",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-05",
+      "time": "21:35",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], про украинца никто и не говорит, х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2097087/#28552510",
+      "archive": ""
+    }
+  ]
+}

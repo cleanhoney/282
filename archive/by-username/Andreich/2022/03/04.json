@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-04",
+      "time": "13:14",
+      "account": "Andreich",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Это не тоже самое. Это, как е***и преследовали бы других е****в за то, что они поддерживают победу России над Гитлером.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264213/#30581101",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-04",
+      "time": "13:18",
+      "account": "Andreich",
+      "community": "america2024",
+      "kind": "comment",
+      "quote": "[user], В РФ их не было и нет.\nНацисты с Украины куда денутся? Те, кто орал \"м*******у на гиляку\"? Кто проводил марши СС?\nКто сжигал в Одессе людей заживо, кто убивал женщин и детей на Донбассе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264065/#30581117",
+      "archive": ""
+    }
+  ]
+}

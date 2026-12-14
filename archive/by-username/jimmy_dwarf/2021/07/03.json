@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-03",
+      "time": "16:05",
+      "account": "jimmy_dwarf",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я вообще не жалуюсь, я чай пью. Меня спросили — я ответил. То, что мой ответ тебе не понравился — не делает его менее правдой. Навязывать свою правду я не стану: х****м или канадским эмигрантам всегда виднее, как мы тут в России живем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2170005/#29433097",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-07",
+      "time": "10:21",
+      "account": "C-Real",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Не путайте Хамас с Хезбаллой. От США до Хамаса путь намного короче.\nКстати, единственная существенная разница между демами и респами в том, что первые дружат с глобальными е*****и, вторые с израильскими.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2396875/#31701917",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-07",
+      "time": "13:05",
+      "account": "C-Real",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Пришло время и е****м городить мангалы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2396875/#31702161",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-07",
+      "time": "21:52",
+      "account": "C-Real",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Спасибо Украине, смерть Израилю\nНеназванный представитель Палестины рассыпается в благодарностях Зеленскому за предоставленную материальную возможность сражаться за свободу и демократию против е*******х оккупантов.\nУже засветились ПЗРК, NLAW, Panzerfaust 3 и пр.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397002/",
+      "archive": ""
+    }
+  ]
+}

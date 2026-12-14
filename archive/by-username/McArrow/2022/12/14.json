@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-14",
+      "time": "07:55",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Сотни тысяч х****в в топку за сдерживание растущего влияния России. Цена адекватная, конечно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2330373/#31186552",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-14",
+      "time": "08:21",
+      "account": "McArrow",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], а как без этого? А их то за що?! Х******а головного мозга — штука заразная.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2330382/#31186575",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-08-04",
+      "time": "09:54",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], и запомните (цитирую Германа Геринга) — Кто здесь е***й – в люфтваффе решаю я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2384265/#31611904",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-04",
+      "time": "10:40",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], ну ок, допустим, только зачем этот достойный человек меня нахуй послал и х****м обозвал, а не объяснил по–человечески?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2384265/#31611962",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-04",
+      "time": "10:53",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Это пестня, друзья! ЖИРНОВ: Гіркіна РОЗСТРІЛЯЮТЬ через Кабаєву. Путін злив ГОЛОВНОГО ШПИГУНА. Сі почне ЯДЕРНУ ВІЙНУ\nКак х****м срут в голову.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2384285/",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-04",
+      "time": "13:40",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы — молодцы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2384311/",
+      "archive": ""
+    }
+  ]
+}

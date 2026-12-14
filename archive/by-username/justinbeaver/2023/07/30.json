@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-30",
+      "time": "16:48",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Сеанс одновременного прозрения либерды и лизания х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2383253/",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-30",
+      "time": "22:00",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], если долбоебов вроде вас не учить русскому языку, то они деградируют в х****в. А вот х*******у действительно учить не надо, это ублюдочный волапюк, который каждый может себе сам придумать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2383318/#31605946",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-30",
+      "time": "22:44",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], ну дык... согласен, хуйни любой дурак напридумывает и у х****в в этом рекорды мировые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2383318/#31606004",
+      "archive": ""
+    }
+  ]
+}

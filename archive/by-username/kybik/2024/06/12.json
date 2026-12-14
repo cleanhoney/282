@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-12",
+      "time": "07:05",
+      "account": "kybik",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "это ты еще не читал мамочки бей эрии, или закрытые группы х*******х мамаш, у меня одного приятеля туда по ошибке пригласили, где то с месяц лузлы поставлял, потом спалили",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2442902/#32044486",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-12",
+      "time": "10:00",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], можно будет сделать красивую марку, как х***ы делают",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2442899/#32044608",
+      "archive": ""
+    }
+  ]
+}

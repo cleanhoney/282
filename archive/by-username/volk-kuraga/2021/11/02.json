@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-02",
+      "time": "05:44",
+      "account": "volk-kuraga",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ага, давай отмазывайся нацик. Смотри даже е****в е*****и стал называть, а не ж****и, как раньше",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2213013/#29957015",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-02",
+      "time": "05:53",
+      "account": "volk-kuraga",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], \"Два ж**а в три ряда — оппозиция)))\"\nО, ща предвижу новую отмазу. Типа ты не е****в имел в виду, а кого–то еще, да?\nНу–ка давай расскажи, нацик",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2213013/#29957030",
+      "archive": ""
+    }
+  ]
+}

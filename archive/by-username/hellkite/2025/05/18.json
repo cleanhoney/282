@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-18",
+      "time": "09:21",
+      "account": "hellkite",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "Строго говоря, нам похуй, что там у х****в. Не согласятся — их проблемы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2504292/#32419382",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-18",
+      "time": "13:27",
+      "account": "hellkite",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], ни в коем случае нельзя бродячих собак кормить лекарствами от туберкулеза.\n\nДля воды даже прозрачной нужен фильтр с обратным осмосом.\n\nБез фонаря ездить по темени любят лютые ебобо.\n\nВ больницах треша нет. А хотя есть, у х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2504029/#32419526",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-24",
+      "time": "22:09",
+      "account": "_rar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Вот причина разворота Вагнера восвояси! Эти самые бабки!\nЭх, Евгений Викторович, Евгений Викторович... Так ж***о обкакаться!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2375067/#31548717",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-24",
+      "time": "23:42",
+      "account": "_rar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Умом Россию не понять...\nПредставляю как поплавились поплавки у наших (бугага) западных партнеров от происходящего. Даже вроде как наши не наши х***ы и то охуели...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2375229/#31549011",
+      "archive": ""
+    }
+  ]
+}

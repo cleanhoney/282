@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-13",
+      "time": "22:14",
+      "account": "papa_bender",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], То что вы сюда принесли, это х***о–пропаганда, цель которой, очернить и принизить человека, маргинализировать. Эта информация, полезна только х****м. А то Чили, перестанет украине мед. препараты слать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415749/#31844011",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-13",
+      "time": "22:22",
+      "account": "papa_bender",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ну так и мы не знаем до конца, Миф про \"Распятого мальчика\", не х***о–пропаганда ли!? А про Бучу? Не использует ли эту Бучу украинская пропаганда в собственных целях?\n\nА вот Пригожинские/Ольгинские тролли... может с самого начала, это все были х***ы!?(не могу убрать \"красненькое\" с этой фразы)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415749/#31844024",
+      "archive": ""
+    }
+  ]
+}

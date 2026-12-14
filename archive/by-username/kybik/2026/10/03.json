@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-03",
+      "time": "09:24",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "шах и мат м******м",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2595220/#32899599",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-03",
+      "time": "22:52",
+      "account": "kybik",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "тот факт что имя пилота в переводе король туалетов говорит, что ж**ы пытаются продать сценарий не первой свежести\n[image: https://cdn.jpg.wtf/futurico/3c/91/1791057130-3c9156d846bf700b453a2cc0f1db5d9c.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2595277/#32900243",
+      "archive": ""
+    }
+  ]
+}

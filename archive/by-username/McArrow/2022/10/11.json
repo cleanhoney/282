@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-11",
+      "time": "08:06",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я к тому, что х***ы не просто допизделись, они делом доказали правильность с ними происходящего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316245/#31065639",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-11",
+      "time": "13:59",
+      "account": "McArrow",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], здесь отсылка к 2014 году, когда х***л сломал советскую линию электропередачи. в Крыму было темно. потом был энергомост. потом тьма и уныние во львове.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316363/#31066507",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-11",
+      "time": "14:01",
+      "account": "McArrow",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], юридически — вопрос в том, был ли убитый комбатантом.\n\nФактически — х***л должен сдохнуть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316364/#31066511",
+      "archive": ""
+    }
+  ]
+}

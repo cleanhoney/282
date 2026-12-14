@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-14",
+      "time": "02:18",
+      "account": "hellkite",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а ресторан–то причём? У ресторана нет столько денег, чтобы держать свой штат курьеров.\n\nНу и проблема, как выше заметили — х******й вброс. Можете прямо сейчас заказать свинину в свинном соусе, и всем будет насрать.\n\nКстати, а если ослоёб, как вы заметили — татарин, башкир или дагестанец, он тоже в стране не нужен?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2503400/#32415269",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-14",
+      "time": "11:15",
+      "account": "hellkite",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а эти х***ы, которые тебе везде мерещатся, они сейчас с тобой в одной комнате?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2503400/#32415542",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-10",
+      "time": "10:38",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], кто про что, а х***л про Ольгино.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2099007/#28578902",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-10",
+      "time": "13:15",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], ну доказательств того, что ты не х***л у тебя нет, а ведёшь ты себя как заправская вышивата.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2099007/#28579616",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-10",
+      "time": "14:36",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], согласен, пиздабол типа тебя никому ничего не должен, особенно такой х***л–пиздабол как ты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2099007/#28580065",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-01",
+      "time": "21:14",
+      "account": "mongol",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], За ненужную грубость: \"тупой х*****а из пиндосии и срёт с брызгами\".\nЯ тебя люблю и без этого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2263017/#30566152",
+      "archive": ""
+    }
+  ]
+}

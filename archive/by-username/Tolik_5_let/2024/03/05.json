@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-05",
+      "time": "00:10",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кто спорить будет, ЗПР?\nИ... А с какого года, по вашему, идет война?\nХ***ы уверяют, что уже 10 лет. Но сопли на кулак начали на атывать с февраля 2022.\nСтранно, правда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2425741/#31912751",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-05",
+      "time": "11:56",
+      "account": "Tolik_5_let",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], я бы не сказал, что е***и где–то навязывали свою исключительность.\nЕбали их не за это, а за то, что давали в рост, когда это еще не было мейнстримом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2425941/#31913177",
+      "archive": ""
+    }
+  ]
+}

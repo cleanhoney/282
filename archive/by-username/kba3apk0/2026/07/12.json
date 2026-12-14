@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-07-12",
+      "time": "17:03",
+      "account": "kba3apk0",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Согласен. Личность любого айрата–х***а не играет никакой роли. Он будет всегда говорить, что белое — это чёрное и наоборот. Бессмысленно сотрясая воздух.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2580218/#32817176",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-12",
+      "time": "23:01",
+      "account": "kba3apk0",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Опять х***л бессмысленно сотрясает воздух.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2580241/#32817404",
+      "archive": ""
+    }
+  ]
+}

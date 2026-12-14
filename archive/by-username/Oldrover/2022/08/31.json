@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-31",
+      "time": "17:51",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], чу! Слышу, х***ы уже в меня во дворе!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2307217/#30981058",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-31",
+      "time": "18:27",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], бобёр, факт остаётся фактом: укроп косят в промышленных масштабах. Зеленский решил завалить Херсон мясом? Ок, пусть попробует. Потери х****в на этом направлении — уже чудовищные, из них крутят фарш.\nИ всё, на что ты можешь рассчитывать, гнида — что снаряды закончатся раньше х****в. Но это, как ты понимаешь, вряд ли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2307217/#30981138",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-31",
+      "time": "21:31",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты чего разнервничался, голуба? Пишут, польские танки уже потрачены. Не бережёте вы себя, х******и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2307217/#30981481",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-31",
+      "time": "22:12",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "post",
+      "quote": "Спокойной ночи всем…\n… кроме х****в.\nКонтрнаступ дело такое, безнаказанным не останется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2307319/",
+      "archive": ""
+    }
+  ]
+}

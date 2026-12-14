@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-08-29",
+      "time": "14:22",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nЧо, у пердануло у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2588761/#32862989",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-29",
+      "time": "14:23",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\n\nЧо, у пердануло у х****в?\n\nДумали мы нищи, а ракет у нас тыщи )))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2588761/#32862990",
+      "archive": ""
+    }
+  ]
+}

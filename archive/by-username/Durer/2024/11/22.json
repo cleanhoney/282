@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-22",
+      "time": "14:03",
+      "account": "Durer",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Всё як бы не у м******i\nКто делал скрин, жмакнул клоуна )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469754/#32220288",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-22",
+      "time": "17:48",
+      "account": "Durer",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], там канадский пан угрожает съесть е********о пана. Ты какой стул выбираешь? Канадский или е*******й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469776/#32220587",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-01",
+      "time": "10:25",
+      "account": "sevik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а это разве не твои соплеменники?\nПо развитию так один в один, что ватный долбоёб Толик, что чубатый х***л Мыкола.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2465983/#32193518",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-01",
+      "time": "20:46",
+      "account": "sevik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как мало надо для счастья.\n\nСлушай, а зачем ты смотришь или слушаешь х****в? И не одного–двух, а кучу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2466080/#32194244",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-01",
+      "time": "22:15",
+      "account": "sevik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну точно, селюк безграмотный.\nПоэтому тебя к х****м и тянет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2466080/#32194385",
+      "archive": ""
+    }
+  ]
+}

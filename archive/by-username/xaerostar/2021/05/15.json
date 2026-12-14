@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-15",
+      "time": "10:13",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Вопрос редакции\nПодскажите, отчего наши укрополитотошные юзеры сейчас так яростно вписались за Израиль? Разве в Киеве фашиствующие бандеровцы не призывают \"ж***в геть\"? Прям, ж************ы какие–то получаются.\nЧто за непоследовательность такая?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2151359/",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-15",
+      "time": "13:01",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так разберись! Ты так старательно топишь за х****в и при этом не разбираешься в их сортах? Не удивил, типичная политотошная позиция.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2151359/#29207605",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-15",
+      "time": "13:04",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну разумеется, разве американцы своих братушек кинут? Им не сложно любую статистику нарисовать.\nИ ты еще забыл добавить, что и президентов украинский народ выбирает е*******х корней. А потом ходят с плакатами –\n[image: https://cdn.jpg.wtf/futurico/80/a2/1621029287-80a2238fa618c1d616cf923bb03db16e.jpeg]\nОдним словом — х***ы, что с них взять!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2151359/#29207613",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-15",
+      "time": "18:34",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], но не против гопнических поступков американского режима, е********о режима, х*********а и т.д.\nКонечно, я понимаю разницу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2151359/#29208671",
+      "archive": ""
+    }
+  ]
+}

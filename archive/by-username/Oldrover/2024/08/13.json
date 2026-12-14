@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-13",
+      "time": "10:07",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], нацисты это х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452495/#32105643",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-13",
+      "time": "16:11",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], на КДПВ синее пятнышко видишь? Так это не где х***ы находятся, а просто область, где видели х******и ДРГ. Так что попытка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452534/#32106152",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-13",
+      "time": "23:43",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "«Х****м пизда» — добавил Полянский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452621/#32106714",
+      "archive": ""
+    }
+  ]
+}

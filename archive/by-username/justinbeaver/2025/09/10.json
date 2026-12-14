@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-09-10",
+      "time": "12:07",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Альфред Кох насовывает полную панамку Яценюку и каждому х***у в отдельности\nЮтуб\nФрагмент шоу \"ГОРДОН\". 10.02.2022",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2526788/",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-10",
+      "time": "21:23",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "К сведению х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2526851/",
+      "archive": ""
+    }
+  ]
+}

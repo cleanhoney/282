@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-24",
+      "time": "21:52",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], У меня, блять есть вопросы. Я местный цербер. россия — это у вас в х**********е деревня такая? Там бабки жрут навоз и газ за сто баксов? А из продуктов — только макароны в сельпо? Охуенной у вас россия. А про Россию поспрашивай. Может быть. Ты блять по–русски пишешь порохоботик, пытайся не опиздюлится от местных. Попробуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2178098/#29529560",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-24",
+      "time": "22:15",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ты же не в курсе чем этот пассажир занимался и как поднялся? Ну да, ну да, х*****к. У вас так можно. В России уже нельзя (как и в любой развитой стране).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2177955/#29529652",
+      "archive": ""
+    }
+  ]
+}

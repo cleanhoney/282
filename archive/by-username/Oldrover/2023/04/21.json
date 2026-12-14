@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-21",
+      "time": "21:00",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], х***а спросить забыли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2360034/#31440101",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-21",
+      "time": "21:26",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], ну вот, а кокетничал! Х*****а х*****а и есть. Пшёл отсюда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2360034/#31440154",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-21",
+      "time": "22:04",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], именно об этом и говорит Дмитрий Анатольевич, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2360034/#31440229",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-21",
+      "time": "22:36",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], ты не в состоянии вспомнить свой предыдущий комментарий, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2360034/#31440287",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-21",
+      "time": "22:40",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], х***а забыли спросить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2360034/#31440298",
+      "archive": ""
+    }
+  ]
+}

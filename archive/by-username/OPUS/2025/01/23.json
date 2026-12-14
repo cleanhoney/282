@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-23",
+      "time": "02:24",
+      "account": "OPUS",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], Понимаю, надо ж пернуть что–то в ответ, когда по существу сказать нечего. (Не станут ли х***ы той соломиной, которая сломает хребет верблюду? Как знать... как знать...).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2481361/#32292338",
+      "archive": ""
+    }
+  ]
+}

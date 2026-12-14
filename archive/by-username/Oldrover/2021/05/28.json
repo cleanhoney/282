@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-28",
+      "time": "16:11",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***а видно издалека!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2156222/#29269946",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-28",
+      "time": "20:44",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Кстати действительно, интересное наблюдение. Х***ы и политота на троллитоту приходят с настолько натужными и унылыми постами, что просто диву даёшься. Ни пошутить не могут нормально, ни подъебнуть, делают пост и замирают в напряжённой позе, со взглядом, устремлённым в никуда и плотно сжатыми булками. Вот уж действительно, импотенция.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2156432/#29271273",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-28",
+      "time": "22:12",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], белорусы, опять же, чинят препятствия украинской туалетной бумаге.\nЧот походу х***ы реально всех уже заебали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2156513/#29271670",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-25",
+      "time": "13:54",
+      "account": "jimmy_dwarf",
+      "community": "serbia",
+      "kind": "comment",
+      "quote": "[user], а почему вы все, борцы за все хорошее, такие агресивные хамы? Вроде вежливо с вами общаешься, да все не в прок. Кого и за что перебанили — у администрации спроси. Я вот не исключаю, что причины были, ненавидеть и убивать р***ю тут призывали уже давно, а меры последовали лишь сейчас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271366/#30657889",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-25",
+      "time": "15:11",
+      "account": "jimmy_dwarf",
+      "community": "citatio",
+      "kind": "post",
+      "quote": "Давайте ответим товарищу на его вопрос\n[user], много уже р***и в Канаде поубивал, м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271508/",
+      "archive": ""
+    }
+  ]
+}

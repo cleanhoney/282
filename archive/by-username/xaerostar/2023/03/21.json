@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-21",
+      "time": "19:58",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], весь актив х****в уже выбили, а эти несчастные, которых ловят по городам Украины на войну не мотивированы. Так что убьём, всех убьём. Не волнуйся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2352377/#31381387",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-21",
+      "time": "23:36",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Бог х****в\nТак усё и було",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2352638/",
+      "archive": ""
+    }
+  ]
+}

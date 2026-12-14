@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-18",
+      "time": "13:13",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], этих детей убил поганый х***л. Взял автомат, навёл пушку, выстрелил и убил. И ничего у него в душе не шевельнулось. Точка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304053/#30954476",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-18",
+      "time": "15:24",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], ещё раз: конкретный х***л,\n навёл конкретную пушку на Донецк и произвёл выстрел, убив гражданских, в том числе детей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304053/#30954709",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-28",
+      "time": "08:09",
+      "account": "imawida",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], да,слава ей и хуй тебе в рот! Тебя дуська скоро бигудями в асфальт воткнут, а ты все какашки расбрасываешь. Иди подмойся лучше. М*****и не любят ебать неподмытых чушек, ещё убьют, не дай бог.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2261989/#30555214",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-28",
+      "time": "08:12",
+      "account": "imawida",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], мне интересно, почему это х********я все ещё на русском сайте",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2261989/#30555224",
+      "archive": ""
+    }
+  ]
+}

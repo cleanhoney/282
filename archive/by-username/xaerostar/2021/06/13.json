@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-13",
+      "time": "13:02",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ось, сразу видно х***а!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161342/#29338757",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-13",
+      "time": "22:04",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я был убеждён, что украинская власть не пойдёт на применение авиации в отношении аэропорта… У нас есть «Иглы». Но мы даже не брали их с собой — не предполагали, что у Украины хватит ума применить авиацию. Всё–таки аэропорт — это многомиллиардный проект. Его только к Евро–2012 сделали… А украинская власть решила пойти на принцип.\n\nХ****м сразу было очевидно, что регион уже не вернуть, поэтому и они разбомбили всё нахрен по принципу — ни себе, ни людям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2162414/#29340509",
+      "archive": ""
+    }
+  ]
+}

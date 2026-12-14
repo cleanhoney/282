@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-09-24",
+      "time": "18:54",
+      "account": "Shpimbot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Да кто его знает, может, перешел дорогу влиятельным ж***м...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2529180/#32529749",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-24",
+      "time": "20:20",
+      "account": "Shpimbot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Прогрев гоев на постановку на колени по любому поводу, прежде всего перед избганными. Слыш, гой, два раза ку и присел перед ж***м с Патриков!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2529269/#32529796",
+      "archive": ""
+    }
+  ]
+}

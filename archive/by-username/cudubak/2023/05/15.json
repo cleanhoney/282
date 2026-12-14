@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-15",
+      "time": "16:46",
+      "account": "cudubak",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], а кто такие ч*******ы с российским гражданством? ч*******ы — это кто?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365151/#31480562",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-15",
+      "time": "17:16",
+      "account": "cudubak",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], причем тут толерасты? Ч*******ы — это кто? Не можешь ответить — иди нахуй просто..чо на публичные форумы то вылезло? Сопли подотри да иди уроки делай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365151/#31480600",
+      "archive": ""
+    }
+  ]
+}

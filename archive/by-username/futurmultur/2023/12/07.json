@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-07",
+      "time": "10:29",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nвсех исполнителей других терактов х****в — всех задержали. и этого задержат.\nа убить можно кого угодно (в сша хоть президента).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2408369/#31787609",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-07",
+      "time": "12:17",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nубийца известен. дело времени только.\nпро Дугину вообще мало понятно, там точно х***ы?\nспроси у своих — это они?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2408369/#31787724",
+      "archive": ""
+    }
+  ]
+}

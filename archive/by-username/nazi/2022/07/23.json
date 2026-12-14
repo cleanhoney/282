@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-23",
+      "time": "09:55",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], именно поэтому у них нацлидер е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2299278/#30910323",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-23",
+      "time": "10:09",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот засада, избрали нацлидера, а он совершенно случайно оказался е****м. Ну да, смешно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2299278/#30910344",
+      "archive": ""
+    }
+  ]
+}

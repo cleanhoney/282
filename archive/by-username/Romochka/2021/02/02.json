@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-02",
+      "time": "15:00",
+      "account": "Romochka",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кляти м*******и цену подняли. Это они во всем виноваты!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2110010/#28725422",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-02",
+      "time": "19:37",
+      "account": "Romochka",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], чо бля, опять м*****и виноваты?11",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2110010/#28727043",
+      "archive": ""
+    }
+  ]
+}

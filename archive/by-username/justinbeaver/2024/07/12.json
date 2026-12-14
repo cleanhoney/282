@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-12",
+      "time": "06:04",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], вот ты зря про молоток написал, пархатенький, ты же по сути такой же чурбан как и он. Прими это и знай свое место, ч***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2447563/#32074240",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-12",
+      "time": "09:47",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "post",
+      "quote": "Х***********ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2447609/",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-12",
+      "time": "10:28",
+      "account": "justinbeaver",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Гундосая х*****а и лысый махровый\n[user]–igirdas 15 minutes ago\n\"Тамавгавки\"))))\n\n[user]–ll7gn6tx2o 43 minutes ago\nТільки чуєш слово\"F 16\"–починає нудити. Скільки можна годувати нас тими ефемерними \"завтраками\"?\nЛюди,агов,нас тут вбивають!!! А вам все пофігізм...\n\n[user]–ud4kj8ot7w 16 minutes ago\nБолее противного голоса, чем у этой тети я не слышал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2447627/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-16",
+      "time": "05:02",
+      "account": "serezha_tozhe",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Р***я в край обнаглела, перестала рожать украинских киборгов, даже сам Путин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2404349/#31758661",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-16",
+      "time": "12:51",
+      "account": "serezha_tozhe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], чернуху элегантней подавать нужно, как по мне\n\nНу типа: Негра дауна в отделение нейрохирургии привозят, помогите, хотябы когнитивные функции чтобы были.\nХирурги делают трепанацию, смотрят у мозга — две параллельные извилины, взяли их и закоротили.\nПациэнт приходит в себя, к зеркалу подходит: \"Якой гарный хдлпец, ваще не м*****ь!\"\n\nВот так элегантно я по черным, голубым и желтым прошелся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2404368/#31759044",
+      "archive": ""
+    }
+  ]
+}

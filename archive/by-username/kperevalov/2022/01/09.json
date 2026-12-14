@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-09",
+      "time": "17:28",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я реально х****е всех х****в на этом ресурсе. Серьезно. Откуда вот эта вся бото–пиздобратия — неизвестно. Это, полагаю, ты сам мне сейчас расскажешь, верно?\n\nпс. другой вопрос, что я х***л, но русский. Я не определяю даже близко себя с \"украинской нацией\" (ты заметил порохоботик что это в кавычках надеюсь). И причем я родился в Комсомольске, и всю жизнь прожил в Челябинске. У моей бабушки есть паспорт Украины. Живет правда не там, она конечно старая, но не ебанутая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241050/#30277465",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-09",
+      "time": "17:31",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], отлично, малой. Пока все идет по плану — х***ы очень просто и быстро выключаются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241050/#30277473",
+      "archive": ""
+    }
+  ]
+}

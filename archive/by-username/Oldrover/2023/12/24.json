@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-24",
+      "time": "16:36",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], проблема в том, что по–русски «комната грязи» не говорят.\n\nкстати, не видел новость? У бабы этой доверенные лица прямо топят за х****в в тележеньке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2411687/#31813618",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-24",
+      "time": "19:14",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], я так–то не слежу за перипетиями, что там?\nбаба перестала топить за х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2411687/#31813795",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-24",
+      "time": "23:41",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], всем всё понятно. У х****в всё херово, у тебя от этого пригорает, и поэтому тебе нужна хоть какая–нибудь переможенька. Любая, даже придуманная. Ох, лол! Гуляй отсюда, недотыкомка, Америца не придёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2411910/#31814159",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-24",
+      "time": "23:57",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], ух как ж***о обосрались в новостях! Тем временем, выдвиженец от х****в слита в парашу. Оок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2411687/#31814186",
+      "archive": ""
+    }
+  ]
+}

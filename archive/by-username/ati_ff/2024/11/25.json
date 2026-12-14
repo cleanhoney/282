@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-25",
+      "time": "16:50",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не прочная, а крепкая. Это же спецпиво двойного назначения — охота крепкое. Вот так мирный бабоукладчик наводит шороху у х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2470274/#32224146",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-25",
+      "time": "17:02",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], саркома позвоночника умеет ждать. Ещё лет тридцать–сорок и путен помрёт. Х***ы окажутся правы, как всегда!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2470248/#32224169",
+      "archive": ""
+    }
+  ]
+}

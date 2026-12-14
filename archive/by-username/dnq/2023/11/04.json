@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-04",
+      "time": "21:14",
+      "account": "dnq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], я тоже считаю, что дохлые х***ы хорошо пахнут.\nМеня интересует вопрос, за что они дохнут?\nВедь нет объективных резонов..\nНу убьем мы их больше на 100 тысяч, мы ведь все–равно их убьем.\nНеужто цель хахлятины — досадить м*****ю? то бишь, хрестоматийно \"назло обосрутся в шаровары\", ад какой–то!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401351/#31743566",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-04",
+      "time": "21:55",
+      "account": "dnq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], я наблюдаю лица этих убогих х****в, возможно они до сих пор хотят \"перемочь\", но мозги то у них должны быть, по идее, они же люди все–таки.\nПонятно, что кукловодят те, кто на передовую не пойдет, но и у стада и у кукловодов рацио должно включаться же..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401351/#31743641",
+      "archive": ""
+    }
+  ]
+}

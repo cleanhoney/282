@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-09",
+      "time": "14:11",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Да, этих \"боги, спустившиеся с небес\", достойны только президентских люксов 5–ти звездочных гостиниц.\nХ***ы — молодцы. Делают прививки от эмпатии европейцам с гарантией 100 проц.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275852/#30706318",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-09",
+      "time": "14:16",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "В прошлом году поймали чувака, который с Басаевым заходил в Буденновск.\nНо х***ы пока этого не знают и весело гогочут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275932/#30706327",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-06-08",
+      "time": "06:43",
+      "account": "Spooky",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user],\nОдин х***л это партизан.\nДва х***а это партизанский отряд.\nТри х***а это партизанский отряд с предателем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2574230/#32780648",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-08",
+      "time": "07:11",
+      "account": "Spooky",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], анекдот старый, тогда было так. сейчас сразу: Один х***л это партизан–предатель",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2574230/#32780652",
+      "archive": ""
+    }
+  ]
+}

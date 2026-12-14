@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-23",
+      "time": "10:30",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да, давай поторгуемся, из чего бравый х*******н промазал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235260/#30201390",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-23",
+      "time": "21:33",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Плохо скрываемая зависть х***а.\nДа, дружок, вас на медийном поле уделывает тридцатилетняя девушка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235517/#30204983",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-23",
+      "time": "21:45",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], аххах! Когда х***л пиздит? Когда открывает рот.\nСсуко, ну какие же вы жалкие недотыкомки, примитивные уёбища :D",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235517/#30205031",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-23",
+      "time": "21:50",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], она может в одиночку разорвать под сотню х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235517/#30205059",
+      "archive": ""
+    }
+  ]
+}

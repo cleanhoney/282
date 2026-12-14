@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-10-22",
+      "time": "13:23",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Соевая либерда и диванные х***ы возвращаются на D3",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2534235/",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-22",
+      "time": "16:34",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], вот удивляюсь я вам, соевым и либерде, стоит получить штраф в \"клятой РашкеТМ\" так сразу стон о произволе властей, а как выехали на пмж в Пиндосию или Ж*****ю и там штрафов хапанули, так другая пестня льется — \"закон суров но это закон\". Нарушать законы РФ не надо и будет вам счастье.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2534240/#32551349",
+      "archive": ""
+    }
+  ]
+}

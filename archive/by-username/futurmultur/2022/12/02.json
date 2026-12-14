@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-02",
+      "time": "09:15",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "«Х***ы упрямый народ: им кажется великолепным все то, что они изрекают, и свои х*******е великие истины они ставят так высоко, что жертвуют им не только художественной правдой, но даже здравым смыслом.»\n\n(С) из переписки Антона Чехова с драматургом и издателем Алексеем Сувориным 1893 года",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2327777/#31163600",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-02",
+      "time": "09:33",
+      "account": "futurmultur",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user],\nв турции вроде  — водитель должен иметь в \"аптечке\" автомобиля и мешок для вывоза трупов. типа чтоб не забывался на дороге. может и х***ы так решили мотивироваться?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2327569/#31163640",
+      "archive": ""
+    }
+  ]
+}

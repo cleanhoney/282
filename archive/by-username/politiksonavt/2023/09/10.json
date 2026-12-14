@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-10",
+      "time": "09:20",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это потому, что навальнята уверены в силе сетевого слова. И воюют в интернете — безопасно, сытно, тепло. Как и х***ы, впрочем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2389909/#31662903",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-10",
+      "time": "09:32",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "vorchuchelo, странно, что \"пыль\" — \"пил\", а \"запылённый\" — \"запорошенный\". Гении создавали этот волапюк, гении. Ну, оно и ясно — времени нет, або нэ як у м******в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2390734/#31662920",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-10",
+      "time": "17:02",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это особый вид тупых — х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2391823/#31663403",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-10",
+      "time": "18:18",
+      "account": "politiksonavt",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], так же ты из Турции вещаешь, соевый куколд? Что ты ещё можешь проквакать, кроме одобрямса х*************ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2391815/#31663531",
+      "archive": ""
+    }
+  ]
+}

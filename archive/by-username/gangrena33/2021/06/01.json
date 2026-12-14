@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-01",
+      "time": "23:18",
+      "account": "gangrena33",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Австралия, там и без х****в странных существ хватает",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2157943/#29287599",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-01",
+      "time": "23:39",
+      "account": "gangrena33",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Как сказал один х********й шакал–подполковник \"еби ближнего, сри на нижнего\". И пока х***ы пытаются ебать друг друга, оказались по уши в собственном говне. А участие Европы/России/США в этом процессе косвенное и незначительное",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2157943/#29287703",
+      "archive": ""
+    }
+  ]
+}

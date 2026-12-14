@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-03",
+      "time": "12:02",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], такой же пидарас как и ты, х*****а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2430453/#31956241",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-03",
+      "time": "14:04",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Х***ы такие х***ы или ибо нутым нет покоя\nСколько у Путина двойников? А тройников?  Чем занят настоящий Путин в то время, как его двойники выдают себя за главу России?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2431037/",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-03",
+      "time": "15:51",
+      "account": "psidorov",
+      "community": "music",
+      "kind": "comment",
+      "quote": "[user], вся х*******а это пиздец какое заëбаное убожество и выделять отдельные слова из всей массы убожества это глупость. Если бы боженька не хотел, чтобы мы смеялись над х*****и, он бы вас, х****в, не создавал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2341731/#31956610",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-03",
+      "time": "15:56",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user] ну что, х*****а, корежет тебя? Это хорошо. Когда х***у плохо, хорошим людям — хорошо. Тоби пизда, кастрюля.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2431037/#31956618",
+      "archive": ""
+    }
+  ]
+}

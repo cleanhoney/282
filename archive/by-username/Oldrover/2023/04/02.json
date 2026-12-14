@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-02",
+      "time": "18:00",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], не зеркаль, х*****к, у вас–то, обладателей палеолитического мышления, подобное давно в ходу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2355501/#31404291",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-02",
+      "time": "19:00",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], ты чего это взвился, х*****к? Прогар кормовой дюзы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2355501/#31404373",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-02",
+      "time": "19:18",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Ну что же. За неимением реальных военных успехов х***ы взорвали блогера.\nНе просто террористы, а террористы беспомощные, заменившие реальность интернетом и количеством подписоты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2355588/#31404402",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-02",
+      "time": "19:20",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], не трепыхайся, х*****к, не суетись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2355501/#31404404",
+      "archive": ""
+    }
+  ]
+}

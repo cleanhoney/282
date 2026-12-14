@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-01",
+      "time": "05:09",
+      "account": "Frostbite",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Я согласен, никаких мирных переговоров с х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2273452/#30681391",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-01",
+      "time": "05:13",
+      "account": "Frostbite",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Какие нахрен переговоры с х*****и? Зачем?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2273247/#30681394",
+      "archive": ""
+    }
+  ]
+}

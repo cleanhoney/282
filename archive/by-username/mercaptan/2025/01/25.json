@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-25",
+      "time": "06:27",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как обычно, беглый колбасник переживает за Россию.\n\n[user] склонился над картой Российской Федерации. Его болезненно рвало на родину.\n\nИли ты из Х******а сбежал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2481252/#32294608",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-25",
+      "time": "22:23",
+      "account": "mercaptan",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а что, оно ещё и нацик?\nДай угадаю — коренной м*****ь? \"Мой прабабушка под Ахмет–хана жёппу подставляль\"?\n\nКоренные москвичи — они вон там, под памятником дивизиям народного ополчения. Аиды в том числе.\nПовезёт свой геморрой на жоповозке — пусть посмотрит.\n\n..Ариец, блядь.\nГомункул.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2479436/#32295373",
+      "archive": ""
+    }
+  ]
+}

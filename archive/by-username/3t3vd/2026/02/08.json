@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-08",
+      "time": "17:10",
+      "account": "3t3vd",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Микроволновку с собой захвати\n— электромагнитными волнами выживших х****в добивать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553251/",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-08",
+      "time": "18:42",
+      "account": "3t3vd",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], чё, бля, в х*****е не понимают смысла слова \"органолептически\" тупой свиноёб?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553251/#32658532",
+      "archive": ""
+    }
+  ]
+}

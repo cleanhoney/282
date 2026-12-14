@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-16",
+      "time": "09:45",
+      "account": "Damns",
+      "community": "oil",
+      "kind": "comment",
+      "quote": "[user], прямо вовсю работает? И как с окупаемостью при падении цен вдвое? Когда отобьем зарытые в землю 60 миллиардов? Планировали за 15–20 лет а теперь за 50? А почему молчим что у силы Сибири был аналог в 5 раз дешевле это газопровод Алтай? И что случилось с аналитиками сбербанка которые этот проект предлагали? Российский государственный бизнес нерентабелен. Сечин покупает ложечки за миллиарды а потом клянчит бюджетные деньги для Роснефти. Именно поэтому Россия и нищая убогая помойка.\n\nИ я не русофоб. Я русский и гражданин России. И только кремлебот типа тебя путает страну и государство.\n\nА сейчас ты должен нахамить мне и кукарекнуть про х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2163282/#29350252",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-16",
+      "time": "09:46",
+      "account": "Damns",
+      "community": "oil",
+      "kind": "comment",
+      "quote": "[user], ну тут все ожидаемо. У ваты как обычно анально фекальные темы вперемешку с вскукареками про х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2163282/#29350260",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-16",
+      "time": "09:49",
+      "account": "Damns",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "У ваты как обычно кудахтанье про х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2163312/#29350274",
+      "archive": ""
+    }
+  ]
+}

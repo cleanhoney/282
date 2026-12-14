@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-28",
+      "time": "21:02",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Какой–то перец оказался в курсе про \"Азов\". На глаза ему попался х***л в национальном мерче. Перец стал требовать объясниться за шмот, вспоминая дедушку, воевавшего с наци. Х***л делает вид, что про \"Азов\" слышать не слыхивал. Перец не унимается и продолжает грязно ругаться, обвиняя х***а в поддержке нациков.\nПо всей видимости, перец видел фото азовцев с флагами и теперь \"тризуб\" для него типа \"свастики\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272399/#30669387",
+      "archive": ""
+    }
+  ]
+}

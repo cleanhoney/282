@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-13",
+      "time": "09:34",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], идут годы, проходят десятилетия, всё, что могут выдавить из себя х***ы — «Курск».\nНичего не меняется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254686/#30464637",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-13",
+      "time": "20:03",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], очередной х*****к в поте лица зарабатывает на хлеб как может.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254686/#30467020",
+      "archive": ""
+    }
+  ]
+}

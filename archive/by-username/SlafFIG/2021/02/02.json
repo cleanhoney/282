@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-02",
+      "time": "09:54",
+      "account": "SlafFIG",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "За последние дни это не первый подобный пост, где предлагают договариваться, обсуждать чего–то. Получили по ебальнику штолле?\nА самое прикольное в этом посте, это блять наши непримиримые! Это я про х****в, они суки спят и видят коктейли молотова и кровищщщууу!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2109900/#28723703",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-02",
+      "time": "19:35",
+      "account": "SlafFIG",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], я своё отсидел, а будет за что и ещё посидим!\nИ да, дурашка, не путай свою х*******ю с Россией. И читай поменьше х*******ю прессу...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2110120/#28727030",
+      "archive": ""
+    }
+  ]
+}

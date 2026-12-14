@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-22",
+      "time": "13:14",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Крымский портвейн прекрасен, ты просто в этом ничего не понимаешь. Хотя при поздних х****х конечно малость подиспортился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2516961/#32475908",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-22",
+      "time": "21:22",
+      "account": "rongo",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Количество х****в в партизанском отряде с предателем сократилось с трёх до двух.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2517152/#32476250",
+      "archive": ""
+    }
+  ]
+}

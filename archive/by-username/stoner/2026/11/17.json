@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-17",
+      "time": "10:14",
+      "account": "stoner",
+      "community": "inosmi",
+      "kind": "comment",
+      "quote": "[user], Крымский мост это тебе не Балтиморский, 6 лет на дне лежать не будет. Через 5–7 месяцев будет как новенький!\n\nА х****в опять колотить будут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2603798/#32939571",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-17",
+      "time": "15:59",
+      "account": "stoner",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "Х****м уже в этом месяце будут отключать АЭС и все 750КВ линии. Этот анонс не успел войти в тираж.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2603948/#32939884",
+      "archive": ""
+    }
+  ]
+}

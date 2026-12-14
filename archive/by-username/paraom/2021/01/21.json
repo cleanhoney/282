@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-21",
+      "time": "13:36",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], смотрят: а как мы там?! через газифицированное м*******и экологичное окно в Европу.\n[image: https://cdn.jpg.wtf/futurico/5a/63/1611225409-5a6397f15ed8b2f2d16577345e4e53ff.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103918/#28648732",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-21",
+      "time": "13:39",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], бог х****в все строит и строит дворцы, но никак не нападёт, курва.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103918/#28648753",
+      "archive": ""
+    }
+  ]
+}

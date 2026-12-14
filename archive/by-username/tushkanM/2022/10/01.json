@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-01",
+      "time": "18:48",
+      "account": "tushkanM",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ссышься, воЕн? Призовут — ещё и сраться начнешь. Будешь с ностальгией вспоминать, как отважно ты громил х****в в интернете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2314088/#31045884",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-01",
+      "time": "20:00",
+      "account": "tushkanM",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Кто тебе сказал, что я хахоль(с)? Я очень даже наоборот, ж*д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2314088/#31046028",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-19",
+      "time": "21:25",
+      "account": "C-licker",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], ну ок, давайте называть гитаристов которые нам не нравятся бренчалами, программистов, которые нам не нравятся — говнокодерами, неприятных итальянцев — макаронниками, а если какого украинца невзлюбили, то он из украинца станет х****м. Хорошие украинцы останутся украинцами, а вон тот, неприятный нам — он чмо и х***л, а не украинец.\n\nОтличная идея. Надо побольше обидных слов ввести в обиход, чтобы сразу было ясно — где наши, а где враги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103016/#28638241",
+      "archive": ""
+    }
+  ]
+}

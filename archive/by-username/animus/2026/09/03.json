@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-09-03",
+      "time": "14:04",
+      "account": "animus",
+      "community": "inosmi",
+      "kind": "comment",
+      "quote": "[user], проблемы х****в — это проблемы х****в. Меня волнуют жизни наших солдат. Но таких пропагандов как вы интересует лишь бабло за бравурные отчеты о перемогах.\nА про конкретные цифры — такие провокаторы как вы — прекрасно знаете, что их запрещено озвучивать. Так что умойся, стукачок. Пойди поминусуй еще.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2589473/#32868692",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-03",
+      "time": "20:53",
+      "account": "animus",
+      "community": "rukojop",
+      "kind": "comment",
+      "quote": "[user], отец–основатель Х*******и (вместе с германским генштабом).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2589687/#32869084",
+      "archive": ""
+    }
+  ]
+}

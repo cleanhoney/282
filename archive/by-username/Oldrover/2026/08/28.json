@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-08-28",
+      "time": "00:16",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "А нас–то за що?\nСамое забавное в х****х, друзья — их тотальное неумение просчитать события хотя бы на шаг вперёд.\n\"Наши планы ударов по гражданской инфраструктуре России были великолепны, но не предусматривали того, что Россия начнёт бить в ответ\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2588498/",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-28",
+      "time": "08:12",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну, с этим просто. До последнего х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2588498/#32861921",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-05",
+      "time": "12:21",
+      "account": "illarion958",
+      "community": "wilddolphin",
+      "kind": "comment",
+      "quote": "[user], ну так ж*****я же Иисуса Христа распяла, пусть и страдает, у нас заповедей всего десять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2124103/#28880374",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-05",
+      "time": "12:23",
+      "account": "illarion958",
+      "community": "wilddolphin",
+      "kind": "comment",
+      "quote": "[user], Гагарин же летал, и Бога не видел! А е*******й космонавт сразу сгорел!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2124103/#28880387",
+      "archive": ""
+    }
+  ]
+}

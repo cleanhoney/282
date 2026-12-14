@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-13",
+      "time": "12:24",
+      "account": "brodsky_roman",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Привыкайте, ордынцы. Вы все это заслужили. Скоро р***ю будут везде грузить в скотовозы и доставлять к ближайшему пограничному столбу с Оркостаном(РэФэ). И от него пешим порядком и бурлацкой песней будете брести к местом новой дислокации.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2284387/#30776519",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-13",
+      "time": "14:21",
+      "account": "brodsky_roman",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], А чего это ты, \"дочь охфицера\" такая рэзкая? Почему не на х*********е?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2284387/#30776766",
+      "archive": ""
+    }
+  ]
+}

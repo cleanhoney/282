@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-20",
+      "time": "11:40",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], во–первых, обещать не значит жениться, во–вторых, сначала эту сумму сами пиндосы попилят, у них там узаконенная коррупция и лоббизм, потом на Украине \"х***ы с пейсами\" кой чо спиздят, Зеле же точно новая вилла нужна, ну или новая квартира на Бейкер Стрит, потом уже просто х***ы при власти спиздят и так до самого низу. Чтобы х***л, да не спиздил? Я вас умоляю!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399397/#31721452",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-20",
+      "time": "22:58",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], потомушто ебать х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399459/#31722401",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-20",
+      "time": "23:00",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], если правильно ебать х****в, то будет хорошо!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399406/#31722408",
+      "archive": ""
+    }
+  ]
+}

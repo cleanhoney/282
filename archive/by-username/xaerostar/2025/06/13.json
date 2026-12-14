@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-13",
+      "time": "18:19",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Х***ы\nСамый известный учитель украинского языка Александр Авраменко, вероятно, сбежал из Украины и проживает в Испании, — СМИ\n\nУчитель украинского языка Александр Авраменко, ранее активно ведший просветительский блог в сети и часто появлявшийся на телевидении, больше года практически исчез из информационного пространства.\n\nНаибольшее количество вопросов у подписчиков вызывает геолокация профиля Авраменко, которая, по их словам, указывает на пребывание в Испании.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2509345/",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-13",
+      "time": "21:27",
+      "account": "xaerostar",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Как ты можешь такое говорить!! Мы же не террористы какие–то и не е***и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2509325/#32445670",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-09",
+      "time": "12:01",
+      "account": "supertest",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], е***и есть и Израиль есть, а Рима, как и Вавилона и Империи Македонского, Ахеменидов уже нет, так и арабы со временем сгинут в пучине веков — много оккупантов приходило, но они все перестали существовать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2408762/#31790845",
+      "archive": ""
+    }
+  ]
+}

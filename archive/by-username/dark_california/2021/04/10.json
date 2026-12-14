@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-10",
+      "time": "01:41",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], если ты еще и на половину е***й, то очень четко вписываешься в местную тусовку",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2138360/#29047161",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-10",
+      "time": "01:49",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], > е*******е\n\nя так и знал, здесь на бложеке все такие предсказуемые..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2138360/#29047182",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-10",
+      "time": "02:19",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], какой грозный укро–е***й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2138360/#29047258",
+      "archive": ""
+    }
+  ]
+}

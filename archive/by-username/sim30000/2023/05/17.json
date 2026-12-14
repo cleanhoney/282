@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-17",
+      "time": "10:30",
+      "account": "sim30000",
+      "community": "z",
+      "kind": "comment",
+      "quote": "А почему все так уверены, что отработал кинжал? Потому что об этом х***ы говорят, что они их пачками сбивают?\nЯ так думаю, что это \"обычные\" крылатые ракеты, типа калибра и т. п.\nА, патриот ещё у саудовцев показал, что это далеко не вундервафля.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365494/#31483660",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-17",
+      "time": "12:45",
+      "account": "sim30000",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], вот и я про то.\nНе слишком ли беспонтовая цель для гиперзвуковой ракеты?\nА то, с лёгкой подачи х****в, все уцепились за этот кинжал.\nНе... Ну, с медийной точки зрения конечно, да. Только, сдаётся мне, что 80% людей, которые об этом пишут, что с нашей, что с их стороны, вообще не секут разницу. Кинжал это или вообще БЕТАБ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365494/#31484000",
+      "archive": ""
+    }
+  ]
+}

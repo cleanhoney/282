@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-17",
+      "time": "21:22",
+      "account": "322223",
+      "community": "oil",
+      "kind": "comment",
+      "quote": "[user], Что ж ты так быстро слился, х*****к?\nА начинал–то как вежливо, но хватило тебя ровно на два коммента. Слабак!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2209126/#29885756",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-17",
+      "time": "22:52",
+      "account": "322223",
+      "community": "oil",
+      "kind": "comment",
+      "quote": "[user], И чтоб два раза не вставать: х*****м — это не национальная принадлежность к украинцам, не территориальная принадлежность к Перемогадишо, а перманентное состояние головного мозга. Максимально эгоистичное, феноменально жадное и фантастически тупое. Эрго — флажок может быть любым.\n\nВпрочем, судя по твоему комменту, вряд ли ты это поймёшь. Ну да я сильно горевать не буду :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2209126/#29886213",
+      "archive": ""
+    }
+  ]
+}

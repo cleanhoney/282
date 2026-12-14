@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-09",
+      "time": "20:00",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а есть такой вопрос. Почему х***ы законодательно запретили своим гражданам публиковать какие либо снимки с подбитой техникой, зданиями, и тд и тп, но сами же выложили картинки в стиле Бориса Бритвы «хуй тебе, не попал»? Х***ы [user] и [user] тоже призываются к ответу на вопрос.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336053/#31237507",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-09",
+      "time": "20:05",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], х*****к, не надоело надрачивать на США? ”Критика и расследования”? Как там с критикой и расследованиями Хантера Байдена? Много уже расследовали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336053/#31237519",
+      "archive": ""
+    }
+  ]
+}

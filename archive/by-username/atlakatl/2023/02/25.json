@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-25",
+      "time": "05:29",
+      "account": "atlakatl",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], не, про это бородатый анекдот:\nЗаходит Косыгин к Брежневу:\n — Леонид Ильич, у меня две новости, хорошая и плохая.\n — Ну, давай с плохой.\n — Е***и на Марс улетели.\n — Ай–яй–яй, американцы на Луну, е***и на Марс... А хорошая?\n — Они все улетели...\n\nНарод в ролике поста, скорее всего, по–русски говорит лучше, чем на иврите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346985/#31333313",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-25",
+      "time": "14:57",
+      "account": "atlakatl",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], в посте про е****в 3 нееврея учат друг друга жизни, не касаясь темы поста. Сейчас придёт Эксперов и всем сделает обрезание по самые яйца.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346985/#31333893",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-25",
+      "time": "22:04",
+      "account": "ai-acme",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user], тебе чего надо то? Когда поют и готовят шашлык в горах, тогда клёвые кавказцы, а когда свою ментальность у меня дома демонстрируют — это уже х**и ебаные. Просто ж всё!\n\n p/s/ немцы ничего такого не считали — нациков не поддерживало большинство, но они хитрожопо и по беспределу захватили власть, как собственно и коммунисты у России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2132188/#28973572",
+      "archive": ""
+    }
+  ]
+}

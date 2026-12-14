@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-03",
+      "time": "10:23",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "А потом мне дадут деньги...\nСотрудники ФСБ задержали 23–летнюю пособницу х****в, пытавшуюся взорвать сотрудника оборонного предприятия в Петербурге.\n\nПо данным ФСБ, в 2024 году она связалась с кураторами из Украины и сообщила о готовности участвовать в диверсиях. По их указаниям, девушка наносила проукраинские надписи в общественных местах и пыталась поджечь объект железнодорожной инфраструктуры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2513471/",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-03",
+      "time": "14:19",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], он инициативщик. Сама вышла с х*****и на связь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2513471/#32460859",
+      "archive": ""
+    }
+  ]
+}

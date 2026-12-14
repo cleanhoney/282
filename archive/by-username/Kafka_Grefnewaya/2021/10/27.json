@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-27",
+      "time": "18:32",
+      "account": "Kafka_Grefnewaya",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не, корона это общемировая беда, а наследие х****в — это гнилые трубы, убитые дороги, ржавые крыши и осыпающиеся фасады. И ещё — осколки х*******й гнилой ментальности, типа — не наебешь–не проживешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212754/#29932718",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-27",
+      "time": "18:37",
+      "account": "Kafka_Grefnewaya",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212754/#29932740",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-07",
+      "time": "08:46",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Буданов: украинцам не нужно знать правду о войне\nИначе у х****в появятся разные мысли, а это вредно, х***у думать не положено!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2496750/",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-07",
+      "time": "12:11",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], надо! Все ж*******е обморачивание — в печку!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2496739/#32379680",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-07",
+      "time": "12:22",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Не ту проблему решаете, надо по ж***м бомбить!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2496739/#32379690",
+      "archive": ""
+    }
+  ]
+}

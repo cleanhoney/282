@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-05",
+      "time": "11:41",
+      "account": "SlafFIG",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Вот ведь суки какие это х***ы, накурятся нашего \"сушених картопляних пластівці\" и шмаляют потом хуй пойми куда!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2097132/#28549333",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-05",
+      "time": "13:17",
+      "account": "SlafFIG",
+      "community": "caramba",
+      "kind": "comment",
+      "quote": "[user], Вряд–ли, если только Новую Х*******ю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2097195/#28549735",
+      "archive": ""
+    }
+  ]
+}

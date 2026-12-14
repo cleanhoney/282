@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-11",
+      "time": "23:00",
+      "account": "avatsur",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Несчастные украинцы уже за..али redit\nХ***ы, с вами скоро перестанет разговаривать \"цэ\" Йевропа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267157/",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-11",
+      "time": "23:48",
+      "account": "avatsur",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], на основе возмущений наглым поведеним х****в подтвержденных разными жителями ЕС.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267157/#30609926",
+      "archive": ""
+    }
+  ]
+}

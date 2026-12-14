@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-17",
+      "time": "00:55",
+      "account": "Lerdan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], 90–ми шта?\nили по вашему незаконно установленный х******и вагончик в городе — это нормально?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2244349/#30316400",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-17",
+      "time": "01:02",
+      "account": "Lerdan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], во первых я не баран, во вторых — х**и мне друзья. В третьих — ты как их видишь — тебе сразу от страха швабра к глотке подходит и ты быстренько сваливаешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2244349/#30316419",
+      "archive": ""
+    }
+  ]
+}

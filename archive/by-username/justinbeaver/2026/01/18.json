@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-18",
+      "time": "10:48",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], а кто тут не х***л, назови?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549596/#32637482",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-18",
+      "time": "10:48",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Ну что, х***ы, теперь смешно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549757/",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-18",
+      "time": "19:35",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Х***ы — молодцы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549845/",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-18",
+      "time": "20:11",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы... так будет с каждым!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549849/",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-18",
+      "time": "21:09",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, свитло е? А если найду?\nПоеи Тина Кароль (Татьяна Либерман).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549865/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-02",
+      "time": "01:00",
+      "account": "lev_bulochkin",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Видишь ли, мил–человек, силы сторон, конечно, не равны. Вы очень сильные. А х***ы злые и упрямые. Очень злые и очень упрямые. Это не легенда, я там вырос — на советской Украине — я это знаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2483067/#32304637",
+      "archive": ""
+    }
+  ]
+}

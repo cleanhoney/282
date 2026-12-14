@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-07",
+      "time": "10:45",
+      "account": "hott_griff",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], потрясающе. Жгли, убивали,насиловали,грабили, бомбили мирных х***ы, а фашисты у тебя, выблядка пацаватого — русские.\nТы нос из своего нужника возле тына высуни и подыши свежим воздухом, а то ты угорел.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159854/#29310106",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-07",
+      "time": "10:53",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это при х****х, на их вкус, бродяжило фуфломицин из спирта и красителя.\nСейчас в Крыму лучшие вина и недорого. Даже я, непьющий, оценил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159709/#29310139",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-07",
+      "time": "14:02",
+      "account": "hott_griff",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], да. Х***ы убивали украинцев. И до сих пор убивают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159854/#29310847",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-07",
+      "time": "19:19",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Жаль, что просто выгнали ибо х***л по паспорту. Надо было его в Ухтинскую лесозаготовку запечатать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160036/#29312250",
+      "archive": ""
+    }
+  ]
+}

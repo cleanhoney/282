@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-30",
+      "time": "20:53",
+      "account": "DJGlooM",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], какой тыл? Тарасики через VPN российский сидят, перемогают ахрэссора. Судя по его надроченной кармочке и моей отметки в ней — он обычный стандартный х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2300719/#30923010",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-30",
+      "time": "22:35",
+      "account": "DJGlooM",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], надроченная кармочка и два минуса от меня в ней — значит либо либерда либо х*****а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2300719/#30923126",
+      "archive": ""
+    }
+  ]
+}

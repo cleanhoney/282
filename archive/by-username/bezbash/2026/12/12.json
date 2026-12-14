@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-12-12",
+      "time": "11:04",
+      "account": "bezbash",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "А этот бодро говорящий на х*******м (причем, классическом школьном), почему живой ещё? Штабной?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2608827/#32962627",
+      "archive": "https://web.archive.org/web/20261213234814/https://mp.d3.ru/poteri-vsu-2608827/#32962627"
+    }
+  ]
+}

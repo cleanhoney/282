@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-26",
+      "time": "19:39",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], эй, х***л! Чего тебя так распидорасило?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2106562/#28683423",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-26",
+      "time": "19:42",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], если бы вас х****в–долбоебов на д3 было меньше никто бы про вас и не вспомнил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2106562/#28683449",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-26",
+      "time": "20:34",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы приехали к русским на д3. А не попиздовать ли тебе обратно к своим? Внаукраину?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2106562/#28683748",
+      "archive": ""
+    }
+  ]
+}

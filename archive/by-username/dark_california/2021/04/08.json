@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-08",
+      "time": "18:37",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как то старый ватный пердун более яркое продолжение пропустил:\n\n — Может быть, а х***л все–таки заплачет. Вы говорите: язык... Да разве существует малороссийский язык? Я попросил раз одного х***а перевести следующую, первую попавшуюся мне фразу: \"Грамматика есть искусство правильно читать и писать\". Знаете, как он это перевел: \"Храматыка е выскусьтво правыльно чытаты ы пысаты... \" Что ж, это язык, по–вашему? самостоятельный язык?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2137670/#29040683",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-08",
+      "time": "23:30",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нe скажи, тут на подсайтике походу большая часть посетителей — ватные х***ы отлично понимающие украинский язык.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2137667/#29042009",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-17",
+      "time": "00:47",
+      "account": "rinso",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], если слухи и сливы верны — истребляют сейчас х****в, в целом. Жаль, очень жаль.\n\nМне, как жителю страны с тысячелетней многонациональной историей, глубоко омерзителен любой национализм.\nНацизм и объединенный им «просвещенный свет» убил более 20млн моих предков не так давно.\nДаже мою родину, СССР, раздергивали по национальному признаку. Нацизм — смерть для России. Так что не похуй кто что там кричит и как вздергивает ручки. Если х***ы этого так и не поняли — это их проблема, смертельная. Увы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2345045/#31318225",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-17",
+      "time": "01:27",
+      "account": "rinso",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а, точно малохольный х***л\nпошел вон отсюда",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2345045/#31318254",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-17",
+      "time": "02:06",
+      "account": "rinso",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л малохольный, ты, похоже, даже не отличаешь понятие нацизма и фашизма\nи посылают тебя нахер не как х***а, а как малохольного дибила",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2345045/#31318274",
+      "archive": ""
+    }
+  ]
+}

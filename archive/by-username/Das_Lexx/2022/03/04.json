@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-04",
+      "time": "01:12",
+      "account": "Das_Lexx",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Вот ты видел хоть одно факельное шествие в России с криками Россия превыше всего — х***а на ветку — помни иностранец здесь хозяин русский — порошенко хуйло!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264090/#30579389",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-04",
+      "time": "02:16",
+      "account": "Das_Lexx",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Я стараюсь.\nНо дюже тяжко.\nДонести хоть что–то до людей, которые нашли в России аналог факельных шествий.\nС криками — х****в на ножи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264090/#30579575",
+      "archive": ""
+    }
+  ]
+}

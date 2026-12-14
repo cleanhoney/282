@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-10",
+      "time": "14:58",
+      "account": "Papagalo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Раньше говорили, что разрушать мосты х****м бесполезно, потому что они сразу восстанавливаются, а теперь, оказывается, нам наводить их бесполезно, потому что они сразу уничтожаются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323060/#31121882",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-10",
+      "time": "21:48",
+      "account": "Papagalo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Ага, Франция целых шесть САУ х****м передает, ужас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323060/#31122680",
+      "archive": ""
+    }
+  ]
+}

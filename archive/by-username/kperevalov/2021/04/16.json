@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-16",
+      "time": "19:16",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Эээээ, это вообще забавно. А Мотор–Сич ускоглазым вернули уже? То есть х****ы спиздили бабла горы у китайцев и сейчас у тех же китайцев просят помощи? Сказочные долбоебы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2140909/#29079878",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-16",
+      "time": "19:22",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну этот подсайт, насколько я понял, для того и создавался, что бы порвались х******и, типа тебя. Но ты давай, не унывай, придумывай что–то написать тут — нам нужно кого–то хуесосить, калифорния чего–то запаздывает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2140909/#29079906",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-16",
+      "time": "23:50",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это очень врядли х*****к, соси как–нибудь без меня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2140162/#29080860",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-22",
+      "time": "07:38",
+      "account": "VadimoV",
+      "community": "imperium",
+      "kind": "comment",
+      "quote": "Когда отключили и заглушили всех операторов за 30 км до передка и связи не было никакой, х***ы в 70 метрах от нас прямо в окопах тик–ток смотрели и домой названивали, связь как раз была у них киевстаровская, потом, когда брали их опорники, забирали себе их симки и была у нас связь, был 4джи интернет, когда не могли докричаться по радейке, скидывали информацию в телеге.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463958/#32182213",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-22",
+      "time": "12:01",
+      "account": "VadimoV",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], в Афганистане погибали советские люди, тогда никого не делили по национальности. Это сейчас х****м упаривают, про украинские фронта на Второй Мировой, которые всех победили потому, что украинцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463742/#32182521",
+      "archive": ""
+    }
+  ]
+}

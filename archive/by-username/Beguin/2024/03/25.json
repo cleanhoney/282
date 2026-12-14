@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-25",
+      "time": "09:21",
+      "account": "Beguin",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], по сути нечего ответить? Мозгов не хватает? Ну жди своих братьев из ципсо, скоро позвонят, вербовать будут. Прикинь, за целую тыщу сможешь выйти с плакатиком \"бей ч***к\" на улицу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429346/#31942438",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-25",
+      "time": "18:11",
+      "account": "Beguin",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], прошлый адепт \"выслать всех ч***к, даже тех, которые со времен Российской Империи живут в России\" так и не смог осилить вопрос: где терроризм в стрельбе в воздух? Хулиганка — да, незаконное владение — возможно, ещё что–то — не знаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429346/#31943265",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-25",
+      "time": "20:13",
+      "account": "Beguin",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], и где тут терроризм? Что сказать–то хотел, как и эти адепты \"выслать всех ч***к, даже тех, которые со времен Российской Империи живут в России\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2429346/#31943482",
+      "archive": ""
+    }
+  ]
+}

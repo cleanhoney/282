@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-04",
+      "time": "21:00",
+      "account": "NeKolia",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну и что?\nЯ может автор самой самой неприличной статьи в Лукоморье.. но когда припрут, скажу, что злые е***и с х*****и логи подбросили.\nА может это вообще не люди были. При чем здесь мой IP?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2295512/#30877051",
+      "archive": ""
+    }
+  ]
+}

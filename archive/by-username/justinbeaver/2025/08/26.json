@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-08-26",
+      "time": "10:13",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Завидуй, р***я!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2524138/",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-26",
+      "time": "11:00",
+      "account": "justinbeaver",
+      "community": "gov",
+      "kind": "comment",
+      "quote": "[user], громче перди в шаровары, х*****д",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2524055/#32506342",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-26",
+      "time": "16:35",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Это ж**ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2524183/#32506640",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-26",
+      "time": "16:39",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы,  в Голливуде свой майдан, все, как вы любите!\nidiod video",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2524204/",
+      "archive": ""
+    }
+  ]
+}

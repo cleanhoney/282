@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-28",
+      "time": "18:54",
+      "account": "DJGlooM",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я тоже поначалу пользовался бритвой Оккама, но потом прихуел от реальности и от того как х***ы пиздят и на какие фальсификации готовы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2300392/#30919282",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-28",
+      "time": "19:06",
+      "account": "DJGlooM",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Лавров просто очень добрый. Он не хочет чтобы х*****и зимой сдохли без хлебушка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2300317/#30919299",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-18",
+      "time": "00:20",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а сказать, что твоя вилоносная империя за тридцать лет самостийности потеряла треть населения, а на заветы Бандеры бороться проти ляха та ж**а молча положила вялый и рада дупомойствовать ляхам и возить на горбе клоуна–ж**а — это оскорбление? Или данность?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243670/#30321800",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-18",
+      "time": "00:51",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дупомойствовать в Польше, возить на горбе е****в и при этом гордо выкрикивать про свою независимость от Москвы — вот концепт украинского национального счастья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243670/#30321898",
+      "archive": ""
+    }
+  ]
+}

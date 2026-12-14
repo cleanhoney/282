@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-19",
+      "time": "02:01",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х*****к, ты не думай, что ты умеешь в троллинг. Неа. Тебя больно обижу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175221/#29502890",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-19",
+      "time": "02:03",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Так блять ваши х******и вообще дохуя чего видят. То Крым украинский, то Бандера херой, то армия великая у Украины. Ваши х******и дохуя чего видят. Вы там солевые наркоманы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175221/#29502893",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-19",
+      "time": "02:49",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну дурачок еще считает себя каким–то особенным и дюже цикавым. Долбоебов море, но почему–то х***ы вообще по пизде пошли в плане мозгов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175918/#29502942",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-19",
+      "time": "02:53",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Байден сдохнет когда Зеля в МСК приедет? Верно? Сука х******и прикольные. Че еще умеешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175886/#29502946",
+      "archive": ""
+    }
+  ]
+}

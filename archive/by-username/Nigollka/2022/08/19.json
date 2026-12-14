@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-19",
+      "time": "05:53",
+      "account": "Nigollka",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в начале 2006 года НБП было в пятый раз отказано в регистрации как политической партии, а в 2007 году НБП была признана судом экстремистской организацией и её деятельность была запрещена на территории РФ.\n\nУмеренных много да. Либо не высовывающихся. Но, многократно орать на площади во всеуслышание \"х***а на ножи\" безнаказанно не получится, это разжигание розни по национальному признаку по отношению к миллионам этнических украинцев — граждан России. Такое поощряется только в стране богов спустившихся с небес.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304451/#30955984",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-19",
+      "time": "21:35",
+      "account": "Nigollka",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ты хотел сказать р***я, но постеснялся?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304550/#30957767",
+      "archive": ""
+    }
+  ]
+}

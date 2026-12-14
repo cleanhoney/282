@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-08",
+      "time": "13:11",
+      "account": "fenrirchik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нет! вот, например, он послал х****в воровать у себя самих деньги на поставках электричества из Белоруссии. И что же, они пошли! а что делать\n\nили вот, Мотор Сич! ну ведь ясно же, что Путин в бессильной злобе подсылает своих наймитов! а те и рады поглумится, аж в Гаагу бедняжек затащили, для сугубого стыда...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229446/#30131779",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-08",
+      "time": "16:45",
+      "account": "fenrirchik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], прям не уникальный? а за что тогда весь сыр–бор? почему так растет цена неуникального товара? почему все скулят и подвывают? почему х*******ы себе уже все руки сгрызли и ноги до жопы стерли, валяясь в ногах у всех подряд?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229541/#30133126",
+      "archive": ""
+    }
+  ]
+}

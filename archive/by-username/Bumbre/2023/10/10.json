@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-10",
+      "time": "16:33",
+      "account": "Bumbre",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], Польша, очевидно, не Европа, потому что там к бегунам с самого начала строгое отношение. У меня дружок сдрыснул в Гданьск со всей семьей еще задолго до СВО, работает сейчас такситом. Так вот: стандартный дискурс, когда вечером пятницы домой едут бухие поляки это \"Хули ты х***л тут сидишь, пиздуй родину защищай, и вообще, вертайте взад Львов, который вам комунняки подарили\". Пару раз отбрехался от драки, доказав таки что он русский родом из Казахстана.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397547/#31706663",
+      "archive": ""
+    }
+  ]
+}

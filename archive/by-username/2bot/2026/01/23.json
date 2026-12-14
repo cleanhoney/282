@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-23",
+      "time": "04:38",
+      "account": "2bot",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], быстро ты до х****в скатился",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2550422/#32641809",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-23",
+      "time": "10:06",
+      "account": "2bot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Какие–то неправильные х***ы в этом сервисе работают",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2550532/#32641929",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-23",
+      "time": "10:57",
+      "account": "2bot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х****в правильных не бывает",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2550532/#32641975",
+      "archive": ""
+    }
+  ]
+}

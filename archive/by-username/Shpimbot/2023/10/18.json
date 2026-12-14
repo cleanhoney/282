@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-18",
+      "time": "02:04",
+      "account": "Shpimbot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "ж******ы, были и вечно останутся ими.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399031/#31718425",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-18",
+      "time": "02:06",
+      "account": "Shpimbot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а еще во что тебе, ж*д, не верится?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399021/#31718427",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-18",
+      "time": "02:09",
+      "account": "Shpimbot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Ж***е такое ж***е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399043/#31718428",
+      "archive": ""
+    }
+  ]
+}

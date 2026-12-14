@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-04",
+      "time": "12:15",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Казалось бы, при чем тут файлы Эпштейна?\nНовиков: российский шоу–бизнес состоит из е****в и п..дерастов, причем иногда в одном лице.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552541/",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-04",
+      "time": "21:42",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы такие х***ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552647/",
+      "archive": ""
+    }
+  ]
+}

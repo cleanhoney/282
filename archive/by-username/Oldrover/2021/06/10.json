@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-10",
+      "time": "17:38",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л в первую очередь хуторянин, поэтому, становясь россиянином, он привозит с собой хутор.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161180/#29326975",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-10",
+      "time": "23:39",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], делу время, дружище, а потехе час. Вечером после трудового дня всегда найдётся время хорошей шутке, потешному х***у.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161342/#29328528",
+      "archive": ""
+    }
+  ]
+}

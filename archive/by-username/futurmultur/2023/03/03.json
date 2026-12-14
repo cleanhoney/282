@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-03",
+      "time": "06:54",
+      "account": "futurmultur",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], там где х***ы есть, там где нет х****в, как говорил один фашист про своего зама е***я, он сам будет решать, кто у него е***й, а кто нет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2348334/#31344853",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-03",
+      "time": "15:28",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nне отвоевали. боя не было же.\nв пустой херсон, не познавший войны, х***л сутки боялся заходить — всё подвоха ждали от нашего ухода.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2348448/#31345659",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-03",
+      "time": "15:46",
+      "account": "futurmultur",
+      "community": "btw",
+      "kind": "comment",
+      "quote": "а что удобно. в итоге все х***ы в русскоязычном запрещенном интернете (яндекс,вконтакте или там комменты к советским мультикам) — будут сотрудники ипсо/сбу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2348450/#31345694",
+      "archive": ""
+    }
+  ]
+}

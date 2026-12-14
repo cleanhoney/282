@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-22",
+      "time": "11:14",
+      "account": "begimod",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], Ничего исключать нельзя, в такое время живём. А если честно, то я этих персонажей не знаю никого. Подумалось, что если ни на ком из е****в не подписано \"Израиль\", то по иронии судьбы это должен быть грузин. Перепутывать Тель–Авив и Телави не я придумал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2374357/#31543655",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-22",
+      "time": "16:39",
+      "account": "begimod",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Москвичи, а как вообще на Ленинградке изменился спрос на х******к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2374566/#31544132",
+      "archive": ""
+    }
+  ]
+}

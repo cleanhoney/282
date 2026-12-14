@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-28",
+      "time": "08:47",
+      "account": "serezha_tozhe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так они е***и и есть, а дальше уже приплод который по маме\nто что у всех по отцу, а тут вот такое — должно вызывать вопросы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476628/#32263821",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-28",
+      "time": "12:16",
+      "account": "serezha_tozhe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А кто е***и по твоему?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476628/#32264037",
+      "archive": ""
+    }
+  ]
+}

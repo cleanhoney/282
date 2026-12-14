@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-27",
+      "time": "15:45",
+      "account": "CherieDeVille",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну у меня тут весь спектр. Умеренные, средней паршивости и х***ы. Последние две категории выпали из моего круга общения, они там друг дружке чубы поглаживают и рашку проклинают. \"Смерть ворогам\", вот это всё. Но захищать нэньку — фиг!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2306330/#30973365",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-27",
+      "time": "22:04",
+      "account": "CherieDeVille",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Как хорошо в стране американской жить!\nВ Миссури возвращают телесные наказания для школьников. Специально обученные люди будут бить аккуратно, но сильно. Написал в интернете \"м*******у на гиляку\" или \"долой жуликов и воров во власти\" — получи веслом по жопе! Да, веслом. Ручное такое, удобное.\n\nНеплохо придумано! Нет, это не фейк и не шутка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2306435/",
+      "archive": ""
+    }
+  ]
+}

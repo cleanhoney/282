@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-24",
+      "time": "22:46",
+      "account": "FREX",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну ее же х***ы за такое порвут. Я от этого и пляшу. Украинская звезда и в мордор выступать. Вот не верю. А то что мошенники как тут так и там могут схему раскрутить такую вполне.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2353042/#31388500",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-24",
+      "time": "23:00",
+      "account": "FREX",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да, читаю теперь за неё. Короче х***ы её выгнали из страны типа, за то что она пыталась быть вне политики и своё мнение по поводу всего не озвучила. Короче там типичная х***о шиза в источниках. А вот пивице долгих лет жизни. Явно в шоке от того что идиоты со своей страной сделали. Жила в России как и многие украинцы, так вынудили уехать. Теперь в Испании вроде, но долбаебам которые на волне хейта к рф поднялись все нет покоя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2353042/#31388539",
+      "archive": ""
+    }
+  ]
+}

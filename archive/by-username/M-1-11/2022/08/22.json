@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-22",
+      "time": "14:18",
+      "account": "M-1-11",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х********к топчут, х********в тоже вовсю топчуть, а территорию нет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2305033/#30962462",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-22",
+      "time": "15:17",
+      "account": "M-1-11",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Казахи и армяне, очень любят вешать на машины левые номера от похожих. Х***ы тоже в это могут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2305168/#30962615",
+      "archive": ""
+    }
+  ]
+}

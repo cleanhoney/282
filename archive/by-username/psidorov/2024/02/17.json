@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-17",
+      "time": "09:57",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Х**********а для чайников",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2422399/",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-17",
+      "time": "12:46",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Что может быть смешнее идиотии х****в?\nТолько старческий маразм Пионтковского!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2422430/",
+      "archive": ""
+    }
+  ]
+}

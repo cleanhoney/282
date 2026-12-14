@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-06-24",
+      "time": "07:34",
+      "account": "justinbeaver",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], во–первых, речь не о России, а о цветущей Женеве. Во–вторых, езжай к х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2577009/#32797147",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-24",
+      "time": "07:35",
+      "account": "justinbeaver",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], доебаться до платочка, когда не до чего больше доебаться это очень умно. Езжай к х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2577009/#32797148",
+      "archive": ""
+    }
+  ]
+}

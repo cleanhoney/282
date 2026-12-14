@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-14",
+      "time": "00:15",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], если бы сдетонировал БК, хрентпотом докажешь, что это была не российская ракета. Орали бы, что напали на нату. 5 статья.\nНо! Рукожопость и тупость Х****в, как всегда. Как и с боингом",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267801/#30616717",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-14",
+      "time": "19:51",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], зарьте на поца, который мне е***ю говорит за идиш.\nСлышь, маланец, бен зона.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267961/#30619605",
+      "archive": ""
+    }
+  ]
+}

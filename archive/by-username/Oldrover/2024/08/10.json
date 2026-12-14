@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-10",
+      "time": "17:09",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], ну, классика! Х***л не может себе представить, что кто–то решает самостоятельно, везде ищет пана. Раб, что с тебя взять?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451748/#32103197",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-10",
+      "time": "21:15",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], я смотрю, х***ы приободрились в последнее время. Хочешь в котёл?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452134/#32103327",
+      "archive": ""
+    }
+  ]
+}

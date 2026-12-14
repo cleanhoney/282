@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-31",
+      "time": "00:39",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], хрюкаешь и исходишь гноем только ты здесь, пидарасина чубатая. Выстрел Мсты поднять смогу, здоровья хватит. Я же не такой пропитой х********н, с гнилой печенью и мозгом дырявого хуеглота, как ты.\nА швабру оставь в своей прямой уишке. Ей там самое место, плевок ректальный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214104/#29948797",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-31",
+      "time": "19:35",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а чо, Сорос х***л чи вато, чи Тарас з жмеринки?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214318/#29951140",
+      "archive": ""
+    }
+  ]
+}

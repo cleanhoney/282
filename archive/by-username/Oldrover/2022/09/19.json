@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-19",
+      "time": "09:57",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], «а нас–то за що?», да, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311148/#31017108",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-19",
+      "time": "10:43",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нет, ты просто х*****к, из которого непроизвольно льётся коричневое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311148/#31017204",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-19",
+      "time": "11:22",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], бинго! Всё же вы, х***ы, невероятно тупые. Но ничего, мы вас исправим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311148/#31017270",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-19",
+      "time": "20:56",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты про Омск мне не заливай, друг. Твои жизненные зарисовки читали мои друзья–омичи, говорят, такого тупого х***а ещё поискать надо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2306350/#31018368",
+      "archive": ""
+    }
+  ]
+}

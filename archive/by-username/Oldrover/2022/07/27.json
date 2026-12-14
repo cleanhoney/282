@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-27",
+      "time": "00:01",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты удручающе однообразен. Впрочем, ничего необычного, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2300000/#30916288",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-27",
+      "time": "00:15",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], плохо просишь, х*****к. Попробуй встать на колени, как это у вас принято.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2300000/#30916308",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-27",
+      "time": "19:55",
+      "account": "Oldrover",
+      "community": "astronautics",
+      "kind": "comment",
+      "quote": "[user], она сейчас вполне успешно х****в денацифицирует, аххах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2300027/#30917727",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-27",
+      "time": "21:19",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], вы не заживёте, вас денацифицируют, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2299830/#30917830",
+      "archive": ""
+    }
+  ]
+}

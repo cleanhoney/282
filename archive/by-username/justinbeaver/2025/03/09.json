@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-09",
+      "time": "19:49",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Знову котил! Пятачки и кастрюли! Жопанеза унижает х****в! Шок, видео!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2491017/",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-09",
+      "time": "23:11",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Увага! Х***ы включили режим мегапотужности\nНу до чего же эти инфантильные и неблагодарные твари убоги!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2491062/",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-09",
+      "time": "23:30",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы, почему вы выглядите и говорите как животные?\nПодсмотрено в американских твиторах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2491070/",
+      "archive": ""
+    }
+  ]
+}

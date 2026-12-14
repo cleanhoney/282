@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-13",
+      "time": "20:34",
+      "account": "orange-virus",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "В целом поддерживаю, но что мне делать с моими пацанами, которые русские, служили со мной в СА, но сегодня тупо отравлены вот этой х********й идеей?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485852/#32318702",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-13",
+      "time": "23:29",
+      "account": "orange-virus",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], город красивый, не спорю.\nНо его надо выровнять на фиг, чтобы больше ни у кого не возникало идей: ни у поляков, ни у х****в.\nНу ладно, исторический центр можно оставить, как напоминание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485852/#32318867",
+      "archive": ""
+    }
+  ]
+}

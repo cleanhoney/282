@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-31",
+      "time": "21:31",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], а в прошлом году, если не ошибаюсь, дотла выгорал Красноярский край?\nВы безумно унылые идиоты, х*****а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180598/#29559677",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-31",
+      "time": "23:53",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], то есть х***у, по его хуторской натуре, не понять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180598/#29560146",
+      "archive": ""
+    }
+  ]
+}

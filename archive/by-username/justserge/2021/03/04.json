@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-04",
+      "time": "15:19",
+      "account": "justserge",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "В Черном море встречаются два парохода, битком набитые е*****и, один идёт из Одессы в Хайфу, второй обратно. На бортах обоих столпились пассажиры и крутят пальцем у виска. Старпом парохода из Хайфы спрашивает у капитана:\n— Сэр, вы понимаете что происходит?\n— Возможно у них такое национальное приветствие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2123780/#28875474",
+      "archive": ""
+    }
+  ]
+}

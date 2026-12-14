@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-30",
+      "time": "22:25",
+      "account": "Wix",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Х***ы совсем берега потеряли\n[image: https://cdn.jpg.wtf/futurico/97/5e/1369411845-975e9dae78e3691d954bfa62342d15cb.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134332/#28998213",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-30",
+      "time": "23:03",
+      "account": "Wix",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], думаешь х***ы изменились?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134332/#28998392",
+      "archive": ""
+    }
+  ]
+}

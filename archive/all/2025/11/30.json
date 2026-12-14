@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-11-30",
+      "time": "00:37",
+      "account": "McArrow",
+      "community": "infodrom",
+      "kind": "comment",
+      "quote": "[user], х***а спросить забыли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2541218/#32595200",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-30",
+      "time": "10:03",
+      "account": "McArrow",
+      "community": "imperium",
+      "kind": "comment",
+      "quote": "[user], вот после того, как даже отсталым стало понятно, что х****м пизда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2541223/#32595377",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-30",
+      "time": "17:30",
+      "account": "Zduba",
+      "community": "imperium",
+      "kind": "comment",
+      "quote": "[user], я не понимаю, пизду х****м нельзя было устроить раньше. Черноморский флот — одна из самых бесполезных сущностей на свете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2541223/#32595681",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-30",
+      "time": "21:01",
+      "account": "rongo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], брешешь тут только ты.\nСледи за руками, тупой е*******й лавочник — ВЛКСМ ушёл вместе с СССР. К тому же на членство были возрастные ограничения, о которых ты даже не слышал.\nСиний бред.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2501489/#32595863",
+      "archive": ""
+    }
+  ]
+}

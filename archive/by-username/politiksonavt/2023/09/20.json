@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-20",
+      "time": "15:04",
+      "account": "politiksonavt",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], это не армяне, это русские. Они учились на русском языке, сдавали на кандидатский минимум на русском языке, в русском городе, они русские.\nКакие, они, нахуй, армяне? По разрезу носа или ямочке волосатой жопы?\nРусские они. А ДНК–тест пусть делают те, кому делать нехуя.\nТам они многое обнаружат, так–то и я генетически чех, а где–то даже и х***л, и оркнеец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2393581/#31677162",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-20",
+      "time": "17:34",
+      "account": "politiksonavt",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ч***а да, это такое полешко, его в печку закладываешь, газету \"Красная звезда\" подложил, и занялось пламя, зализало изнутри печкино нутро, побежало тепло по жилам. А снаружи шепчет прибой, медведи воркуют, шумят бамбуки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2393581/#31677415",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-20",
+      "time": "22:31",
+      "account": "politiksonavt",
+      "community": "shestakov",
+      "kind": "comment",
+      "quote": "[user], да, их клыки давно сверкали. Ещё в начале двухтысячных это племя спалилось. Все эти х********и–холивары не на пустом месте были, нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2393228/#31678005",
+      "archive": ""
+    }
+  ]
+}

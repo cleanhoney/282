@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-23",
+      "time": "10:25",
+      "account": "vl55",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "На КДПВ самые лучшие средства от ксенофобии и ненависти. И немцев ими вылечили, и финнов. И вас, х***ы, вылечат, и будете вы нормальными укранцами!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2259056/#30522395",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-23",
+      "time": "20:28",
+      "account": "vl55",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "У пациента х******а в терминальной стадии. В одной стране эта болезнь приняла масштаб эпидемии и бушует более 30–ти лет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2259363/#30525268",
+      "archive": ""
+    }
+  ]
+}

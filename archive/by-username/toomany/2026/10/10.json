@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-10",
+      "time": "21:10",
+      "account": "toomany",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Эх, блять, вообще–то я хотел написать классическое NYPA, но сам готовлю пост про контору пидарасов, которую на днях слегка попячили х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2596677/#32907334",
+      "archive": ""
+    }
+  ]
+}

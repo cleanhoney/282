@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-06",
+      "time": "10:06",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Россия берёт за основу ваши х******у? А можно пример?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159523/#29306182",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-06",
+      "time": "11:20",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это же просто пиздетс. Дякую боже, шо я не х***л...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159523/#29306422",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-06",
+      "time": "11:26",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Похоже, пиндосы переносят кальку с русского характера на украинский. В русском варианте санкции сработали не на депрессию экономики и свержение режима, а на создание чего–то нового. Но с х*****и, как мы это видим, это не работает. Ну отправят в небо самый большой шмат сала или переплетут жёлтыми и голубыми лентами шестеренки двигателей Мотор–Сича. А потом поедут собирать клубнику.\nКарго–культ, хуле.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159566/#29306436",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-06",
+      "time": "11:47",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], \"Усрусь, но м*****ю не покорюсь!\" Бггг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159566/#29306518",
+      "archive": ""
+    }
+  ]
+}

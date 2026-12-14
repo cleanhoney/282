@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-04",
+      "time": "14:23",
+      "account": "mynameAstaroth",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Потужнейшая армия Европы\nВ рамках минуты юмора на politics: сегодня на арене цирка влажные мечты малороссийских селюков.\n\n«М*****ь не хочет мирно жить,\nпоэтому мы будем его бить,\nи в плен не нужно брать —\nна месте будем убивать.\n\nБей, пулемет,\nстреляйте, пули,\nа м******м покажем дули,\nи в жопу пусть целуют нас,\nвернем Крым, за ним Кубань,\nи прогоним м*********ю срань,\nмы воевать будем умело,\nв Москве будет 6 гривен пиво,\nбей, пулемёт, стреляйте, пули»\n\nДля начала было бы неплохо хотя бы научить этот сброд идти в ногу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096878/",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-04",
+      "time": "14:48",
+      "account": "mynameAstaroth",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], чисто технически Шевченко сам был военнослужащим Российской Империи, а значит \"м******м\". Так что он на том свете точно офигевает, какие песни потомки про него поют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096878/#28545501",
+      "archive": ""
+    }
+  ]
+}

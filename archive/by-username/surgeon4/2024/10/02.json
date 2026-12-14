@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-02",
+      "time": "16:48",
+      "account": "surgeon4",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Звезда всегда со мной.Был занят. Каждый е***й немножко из Моссада. ПОЧЕМУ КОНСЕРВА??",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460482/#32162094",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-02",
+      "time": "16:58",
+      "account": "surgeon4",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], е******а не дала в юности или какие то глубинные причины?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460482/#32162111",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-02",
+      "time": "17:11",
+      "account": "surgeon4",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Е***и нашисты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460482/#32162140",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-15",
+      "time": "09:54",
+      "account": "eJho",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Sher–Khan, Как там \"люди со светлыми лицами\" любят говорить: если кто–то говорит, что хочет вас убить, — поверьте ему! Ну что, м******й на ножи и на гилляку, да? Чы цэ иншэ та розумиты трэба?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268055/#30621657",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-15",
+      "time": "17:08",
+      "account": "eJho",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Sher–Khan, Ну вот же, умеете, могёте. Тут главное на \"чубатых\" и \"х****в\" не обижаться. Ведь мы же понимаем, что это другое. Верно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268055/#30623069",
+      "archive": ""
+    }
+  ]
+}

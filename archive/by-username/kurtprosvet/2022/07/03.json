@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-03",
+      "time": "15:38",
+      "account": "kurtprosvet",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], зачем ты врёшь? Сложивших оружие Россия не обижает. Это х***ы озверевшие пытают и убивают наших пленных, мы не такие, не теряем человеческого обличья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2295281/#30874528",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-03",
+      "time": "22:54",
+      "account": "kurtprosvet",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], М*******у на гiлляку. Не враги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2295281/#30875259",
+      "archive": ""
+    }
+  ]
+}

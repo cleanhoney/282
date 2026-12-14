@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-02",
+      "time": "04:55",
+      "account": "CherieDeVille",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Кто мои герои, будь ласка, расскажи. Пока тут только речь о нациках, которых посольство осудило. При этом вырезание е****в — национальная украинская забава, которой много сотен лет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2238975/#30245914",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-02",
+      "time": "05:15",
+      "account": "CherieDeVille",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "О! Первый х*****к уже отминусовал ровно через 1 секунду. Як у тя справы, [user]?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2238981/#30245921",
+      "archive": ""
+    }
+  ]
+}

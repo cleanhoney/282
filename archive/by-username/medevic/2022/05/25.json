@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-25",
+      "time": "12:25",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ссылка на википедию, которую пишут те же х***ы? Достоверный источник.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2287104/#30799523",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-25",
+      "time": "14:39",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ты так и не ответил на вопрос. С чего ты решил, что ты бы продолжал жить дальше как европеец?\nЛивийцы, наверное, не думали, что их разбомбят к херам. Или те же х***ы и представить не могли, что ракеты будут взрываться в Киеве.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2287104/#30799786",
+      "archive": ""
+    }
+  ]
+}

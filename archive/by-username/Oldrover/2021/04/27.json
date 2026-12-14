@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-27",
+      "time": "07:23",
+      "account": "Oldrover",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], и американцы об этом прекрасно осведомлены. Поэтому всё, что они могут — боевито петушить х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2144616/#29127175",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-27",
+      "time": "21:54",
+      "account": "Oldrover",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], у тебя чуб из шаровар вывалился, кастрюлька.\nСкачи отсюда, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2144636/#29130725",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-27",
+      "time": "23:55",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], да, х*****к, на ваших.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2145009/#29131223",
+      "archive": ""
+    }
+  ]
+}

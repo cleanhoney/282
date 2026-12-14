@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-01",
+      "time": "04:17",
+      "account": "rongo",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Что–то мне кажется х****в начали откровенно дурить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2407211/#31779517",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-01",
+      "time": "04:32",
+      "account": "rongo",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], рабочие. Чтобы яд кацапский из х****в отсасывать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2407210/#31779524",
+      "archive": ""
+    }
+  ]
+}

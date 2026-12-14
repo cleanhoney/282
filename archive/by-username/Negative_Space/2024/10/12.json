@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-12",
+      "time": "11:15",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], И у тебя даже в голове не щелкнуло, что выборы будут в Америке, а очко Трампа полируют на российском ресурсе. Ты — тупой х***л, что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462101/#32171403",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-12",
+      "time": "15:06",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], И снова не щелкнуло ничего. Ты самый тупой х***л или на хуторе есть еще тупее?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462101/#32171603",
+      "archive": ""
+    }
+  ]
+}

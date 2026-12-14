@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-18",
+      "time": "13:01",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Традиционная рубрика \"Х*******и\"\nНАТО заборет рашку и вернет Крым незалежной!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175752/",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-18",
+      "time": "15:31",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Х*****к, мы придем за вашими детьми. Хотя, скорее, они сами придут к нам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2175657/#29500856",
+      "archive": ""
+    }
+  ]
+}

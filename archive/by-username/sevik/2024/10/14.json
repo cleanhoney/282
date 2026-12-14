@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-14",
+      "time": "16:20",
+      "account": "sevik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л зашёл в Курскую область. Х***а сам Герасимов, лично Верховному, обещал выбить за несколько дней.\nМожем повторить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462458/#32173818",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-14",
+      "time": "21:47",
+      "account": "sevik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "провокация м******й, очевидно же",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462570/#32174245",
+      "archive": ""
+    }
+  ]
+}

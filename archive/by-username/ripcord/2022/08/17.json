@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-17",
+      "time": "21:13",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Русским х***ы были нужны как братья, западу как пушечное мясо. У х****в был выбор, они его сделали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304217/#30953487",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-17",
+      "time": "21:28",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Або не як у м******в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304241/#30953512",
+      "archive": ""
+    }
+  ]
+}

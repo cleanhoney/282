@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-30",
+      "time": "00:14",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ради х****в катапульты убрали. Чтоб на взлете не катапультировались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455070/#32124237",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-30",
+      "time": "16:02",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я имел в виду, из х******а долетел\nИх из области запускают",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455166/#32125092",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-30",
+      "time": "16:07",
+      "account": "Tolik_5_let",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Сегодня у х****в читал: три самолета дружественным огнем ушатали. Ф16 был третим",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455173/#32125098",
+      "archive": ""
+    }
+  ]
+}

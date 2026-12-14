@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-13",
+      "time": "01:24",
+      "account": "kperevalov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], причем тут вообще Россия? На слово джентельменам вообще никто не верит в научном мире. Даже стране, которая вам нравится. И этой стране не очень нравятся не очень умные, вы ведь в курсе?\nОпять про веру, в научных сообществах, которые там атомы расщепляют и днк? Хуйли тут мне умерить еще? Блять как заебали х*******ы шо пиздец блять нахуй.\nПростите вырвалось, о чем мы говорили? А. Точно, вы же не очень в курсе что такое научные рецензируемые журналы, вы же не очень умный, правильно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2126664/#28914299",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-13",
+      "time": "01:35",
+      "account": "kperevalov",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Е****м для сохранения лица? Им ваще похую на всех.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2126760/#28914331",
+      "archive": ""
+    }
+  ]
+}

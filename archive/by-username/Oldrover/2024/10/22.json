@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-22",
+      "time": "09:33",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], огого, и кто же это в Киеве сжёг кафе РДКшника (пидарасы и севики) за то что он переметнулся к х****м? Зрадничаешь, х*****к! Ещё",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463945/#32182309",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-22",
+      "time": "10:05",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], какая–то неприятная для х****в история, походу, судя по панической антикризе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463945/#32182349",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-22",
+      "time": "18:17",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это такой же х***л как ты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464063/#32182960",
+      "archive": ""
+    }
+  ]
+}

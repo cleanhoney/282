@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-20",
+      "time": "22:22",
+      "account": "psypepper",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], это что–то вроде оптической иллюзии, на фоне массового падежа х****в так действительно может показаться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2405161/#31764594",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-20",
+      "time": "22:45",
+      "account": "psypepper",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], да гибнут войны, кто с этим спорит, просто всё относительно... относительно массового вымирания х****в, надёрганных за шкирку с улиц, всё не так драматично, не кукси рожу)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2405161/#31764616",
+      "archive": ""
+    }
+  ]
+}

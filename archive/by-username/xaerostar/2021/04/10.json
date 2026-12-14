@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-10",
+      "time": "12:04",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Новости Украины: Всё стабильно\nКогда военные успехи людей, к которым ты не имеешь никакого отношения, вызывают такой приступ национального самодовольства?\n\nВидимо, совсем плохи дела у х****в, если два старых корабля третьей страны в насквозь простреливаемом море вызывают такую бурную радость!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2138496/",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-10",
+      "time": "22:17",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и чо, и чо? Ну, заявил и чо? Мечтаешь, что турки впишутся за х****в? Хочешь поспорить, что не впишутся? Так что, говоря про снова удар сзади сначала подумай, кому опять в три короба наобещают, а потом сзади... того.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2138630/#29050117",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-10",
+      "time": "23:39",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ага, и никто не догадается. Хоспаде, чому х***и такие наивные?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2138630/#29050394",
+      "archive": ""
+    }
+  ]
+}

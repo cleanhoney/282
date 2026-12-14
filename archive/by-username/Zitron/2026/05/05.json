@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-05",
+      "time": "18:53",
+      "account": "Zitron",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\n\n\"Рассказывают, что Фельдман говорил речь каким–то крестьянским «депутатам»:\n – Товарищи, скоро во всем свете будет власть Советов!\n И вдруг голос из толпы депутатов:\n – Сего не буде!\n Фельдман яростно:\n – Это почему?\n – Ж***в не хвате!\n\n И. Бунин \"Окаянные дни\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2568678/#32747829",
+      "archive": ""
+    }
+  ]
+}

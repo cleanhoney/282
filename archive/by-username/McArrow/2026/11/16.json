@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-16",
+      "time": "16:39",
+      "account": "McArrow",
+      "community": "imperium",
+      "kind": "comment",
+      "quote": "[user], болезный, а х***ы — нация? С чего ты взял, что это именно нацизм?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2508488/#32938769",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-16",
+      "time": "19:40",
+      "account": "McArrow",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user], животное, здесь–то ты на что возбудился?! Так и знал, что для тебя и тренер х****в будет 282 и нацизмом. Плохо быть одновременно и имбецилом, и психопатом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415805/#32939122",
+      "archive": ""
+    }
+  ]
+}

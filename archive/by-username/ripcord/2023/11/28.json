@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-28",
+      "time": "10:10",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Крепостным велено не пользоваться электроприборами\nПилососом, обiгрiвачом, праской и микрохвiльовкой, а то Путин победит.\n\nА телебаченнем не пользоваться не велели. Потому что пiтрiотiчный х***л должен сидеть грязный, голодный, замерзший и смотреть членопианиста и перемоги на едином марафоне новын.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2406625/",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-28",
+      "time": "19:17",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Поэтому отправили бесплатных х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2406731/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-13",
+      "time": "06:58",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тебя х***ы покусали? Срочно уколы и бешенства!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254617/#30464354",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-13",
+      "time": "19:47",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], было! Сечь! Обещали верность (и невинность) Петру, предали, переметнулись к шведам, обрекая тех на поражение и погибель. Х***ы — мировая сифа. С кем х***ы — тот проиграл.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254724/#30466946",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-13",
+      "time": "22:03",
+      "account": "McArrow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Ты что, м*****ь? Чому не скачешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254916/#30467718",
+      "archive": ""
+    }
+  ]
+}

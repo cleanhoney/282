@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-02",
+      "time": "17:01",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Кто–нибудь может в двух словах объяснить, зачем вообще русскому человеку поклоняться чужому е********у богу?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2466213/#32195359",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-02",
+      "time": "19:59",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], удобство для слабакаов и лентяев. Зачем русскимм поклоняться чужому кровожадному ж********у богу?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2466213/#32195574",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-07",
+      "time": "20:21",
+      "account": "322223",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Так ты это безграмотно и тупо так говоришь о Российской Федерации? Тогда вдвойне смешнее: канадский х***л считает один из трёх центров силы в грядущей ядерной войне чем–то слабым и несущественным.\n[image: https://cdn.jpg.wtf/futurico/5a/fc/1589306918-5afc32f7ed2266d5f16cdd6c7abf4b1b.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2217221/#29981113",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-07",
+      "time": "22:33",
+      "account": "322223",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Того уёбка фамилия — Бандера. Тебя премии лишат за коверкание фамилии х**********о.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2217221/#29981754",
+      "archive": ""
+    }
+  ]
+}

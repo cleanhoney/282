@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-04",
+      "time": "17:28",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Какой–то левый сайт решил ранжировать армии по только ему одному понятному алгоритму. России досталось второе место. Один х***л прочитал это и понеслось. Рагули подхватили формулировку \"вторая армия мира\", как если бы Путин вышел на трибуну мавзолея и заявил, что российская армия — вторая армия мира.\nНа х****в слово \"мир\" производит магическое действие. Достаточно вспомнить каноническое \"весь мир с нами\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460898/#32164220",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-04",
+      "time": "21:40",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х***ы решили покосплеить немцев на дорогах Европы. Но что–то пошло не так.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460887/#32164449",
+      "archive": ""
+    }
+  ]
+}

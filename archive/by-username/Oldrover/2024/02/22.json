@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-22",
+      "time": "22:23",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не учи Россию\nебать х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423511/#31898630",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-22",
+      "time": "22:59",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "post",
+      "quote": "Развалинами «Абрамса» удовлетворён\nСообщают о подбитой штурмовой машине разминирования М1150 х****в.\nНа базе «Абрамса», ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423532/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-11-12",
+      "time": "05:23",
+      "account": "MaxAlly",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], нет же, х*****а, это декоммунизация :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2537662/#32568289",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-12",
+      "time": "05:41",
+      "account": "MaxAlly",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Обеспечивать население водой и светом на оккупированных территориях должен оккупант! ©х***ы\nНо когда это касается самих х****в, они почему–то начинают недовольно хрюкать :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2537857/#32568293",
+      "archive": ""
+    }
+  ]
+}

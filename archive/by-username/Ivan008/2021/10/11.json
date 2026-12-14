@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-11",
+      "time": "09:38",
+      "account": "Ivan008",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], задорная песенка! Ритм мелодия прям — ахуенно!\nТак и представляется....степи по Иловайском, по полю в припрыжку бежит укроп, держа обоими руками спадающие засратые шаровары, взбрыкивает от разрывов и напевает — А м*****я нема, немае м*****я.....а я насрав в штаны.....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2206561/#29856230",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-11",
+      "time": "23:49",
+      "account": "Ivan008",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как там Киев дружище? Ссанье и блевотину у вокзала уже убрали? Или фантазийные реляции в м*********х новостях покоя не дают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2206834/#29859639",
+      "archive": ""
+    }
+  ]
+}

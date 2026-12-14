@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-13",
+      "time": "00:30",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], А на видео у неё прям хата?\nКакой высер? Это новостной подсайт, просто новости. Пост в котором японка рассказывает о своей жизни. Это ты и твои чубатые ебанаты всюду выискивают какие–то происки, какую–ту пропаганду, скрытый смысл и, конечно же, Путина! Ну как же х***ы и без Путина?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2139187/#29059767",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-13",
+      "time": "09:39",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кто вы? Ты с х****м общаешься, он только чистоту в своих шароварах ликвидировать может.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2139494/#29060684",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-13",
+      "time": "16:07",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Уймись уже, какой запад? Япония на востоке. А х****в мусолим потому, что это смешно. Важно людям поднимать настроение, это улучшает качество жизни.\nВ России, конечно, тоже проблем много, но это подсайт МЕЖДУНАРОДНАЯ ПАНОРАМА!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2139187/#29062778",
+      "archive": ""
+    }
+  ]
+}

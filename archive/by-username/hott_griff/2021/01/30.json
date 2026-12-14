@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-30",
+      "time": "00:00",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], то есть ты, всё –таки, педераст, как и [user]?\nЗабойцевидный заднеприводный х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108125/#28704130",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-30",
+      "time": "00:23",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у х***а полыхнул пердачелло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2107860/#28704222",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-30",
+      "time": "11:22",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да брось. В х*******о среде это уже нормально. Каждого евроукра должен иметь чёрный. Так что следи за шарованным трендом укропов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108125/#28705946",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-30",
+      "time": "22:56",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты пидор, ещё и е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108125/#28709844",
+      "archive": ""
+    }
+  ]
+}

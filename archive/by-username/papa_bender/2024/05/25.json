@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-25",
+      "time": "14:35",
+      "account": "papa_bender",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], интересно, я всегда считал, что более компетентные люди обычно выражаются более простым языком. Что–бы всем было понятно. А не просто защищают х****в тупейшей ахинеей безсвязной.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2439284/#32024980",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-25",
+      "time": "16:13",
+      "account": "papa_bender",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], я же не х***л из ципсо, что бы закрываться от любого неподходящего мнения. К тому же, ваши \"победы\" меня никак не задевают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2439284/#32025083",
+      "archive": ""
+    }
+  ]
+}

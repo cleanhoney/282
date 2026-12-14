@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-26",
+      "time": "12:10",
+      "account": "shadowgraf",
+      "community": "z",
+      "kind": "comment",
+      "quote": "ну что сказать, спасибо х****м. Никакая российская пропаганда не смогла бы так убедительно доказать, что всратый хутор это нацистская помойка и должен быть выжжен до бетона.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453473/#32119925",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-26",
+      "time": "17:22",
+      "account": "shadowgraf",
+      "community": "z",
+      "kind": "comment",
+      "quote": "После сегодняшего удара х***ы почти полностью пропали из Твиттера.\nТак то минимум одна цель достигнута, твиттер почти дехохлоизирован.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2454474/#32120447",
+      "archive": ""
+    }
+  ]
+}

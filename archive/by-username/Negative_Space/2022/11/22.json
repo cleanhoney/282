@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-22",
+      "time": "10:18",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Он не х***л, случайно? Мировоззрение просто один в один.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325618/#31144183",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-22",
+      "time": "10:29",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это называется комплекс неполноценности. Родовая болезнь х****в, кстати. Какая тебе разница, чем признают Россию какие–то мутные персонажи с манией величия?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2325500/#31144198",
+      "archive": ""
+    }
+  ]
+}

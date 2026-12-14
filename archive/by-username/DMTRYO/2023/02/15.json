@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-15",
+      "time": "16:53",
+      "account": "DMTRYO",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это значит, что им глубоко похуй на территориальную целостность Украины. А Путин не доллар, чтобы всякий х***л его любил. Он без этой любви вполне проживёт. Устроили ромашку — \"любит, не любит\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2344009/#31315352",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-15",
+      "time": "16:56",
+      "account": "DMTRYO",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], сколько х*******х мужиков сдохло от красных среди петлюровцев и махновцев? И ничего, жили много лет, к Советской власти претензий не предъявляли, карьеру в этой власти делали.\nСколько чеченцев погибло — и на чьей стороне сейчас чеченцы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2344009/#31315356",
+      "archive": ""
+    }
+  ]
+}

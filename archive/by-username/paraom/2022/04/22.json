@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-22",
+      "time": "18:38",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], кстати, то, что судмеды там работают не покладая рук я лично знаю. Адовая работа. Эксгумация, описание, вскрытия... И все в аопилочку.\nВешать там уебков х*********х не перевешать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2279666/#30738907",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-22",
+      "time": "19:25",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "G–Host, ну так бери паспорт в гнилые зубы и вали в х*******ю, коли ты не в тренде. Боцману привет. Он уже труп, кстати.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2279603/#30739013",
+      "archive": ""
+    }
+  ]
+}

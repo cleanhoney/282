@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-31",
+      "time": "02:49",
+      "account": "smartov",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "orange–virus, а вы чего вопросом на вопрос отвечаете, вы что е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2248960/#30393332",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-31",
+      "time": "02:50",
+      "account": "smartov",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], о чём думают х***ы не свинособачье дело так–то",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2248960/#30393334",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-28",
+      "time": "07:53",
+      "account": "serfarus",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Глупые х***ы..ой глупые. Еще бы у Греции попросили",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2368445/#31502283",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-28",
+      "time": "08:31",
+      "account": "serfarus",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "У них есть навыки. Постепенно х***ы начнут вас сжигать заживо, опыт есть и видео кадры, гадюку не грейте на своей груди",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2368441/#31502301",
+      "archive": ""
+    }
+  ]
+}

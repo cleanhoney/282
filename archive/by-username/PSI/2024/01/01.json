@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-01",
+      "time": "09:06",
+      "account": "PSI",
+      "community": "aa-dav",
+      "kind": "comment",
+      "quote": "Продай тухлое.. какие же блядь е***и гандоны",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413520/#31826636",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-01",
+      "time": "09:16",
+      "account": "PSI",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Может и до зелёного е***я очередь дойдет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2413526/#31826644",
+      "archive": ""
+    }
+  ]
+}

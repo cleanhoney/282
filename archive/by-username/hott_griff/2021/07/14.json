@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-14",
+      "time": "20:46",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: в общем то да. С каждого спижженого куба, каждый х***л имел свой маленький гешефт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2174465/#29484060",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-14",
+      "time": "21:01",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: типо эуропейцы не в курсе, кто такие х***ы. Всё они прекрасно знают, простотиспользуют этих проституток на свое усмотрение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2174449/#29484116",
+      "archive": ""
+    }
+  ]
+}

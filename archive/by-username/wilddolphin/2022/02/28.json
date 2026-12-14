@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-28",
+      "time": "19:22",
+      "account": "wilddolphin",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Политота зигует\nТо самое выражение \"М*******у на гиляку\" всего лишь часть четверостишия, написанного одним украинским эмигрантом в США. И звучит это стихотворение так:\n\n\"На слов'ян вести атаку\nв США придумали давно:\nм*******у на гіляку,\nа потім х***а в г..но!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262413/",
+      "archive": ""
+    }
+  ]
+}

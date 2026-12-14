@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-26",
+      "time": "20:00",
+      "account": "Varashilo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], кто–то, скоро.\n\nА вот и х******а к нам пожаловала.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271170/#30662801",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-26",
+      "time": "20:04",
+      "account": "Varashilo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], украинец!= х***л\nНо тебе х******е не понять. Борщ то хоть варить умеешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271170/#30662816",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-26",
+      "time": "20:14",
+      "account": "Varashilo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], х******а не умеющая в борщ, до чего деградировали, однако.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271170/#30662857",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-26",
+      "time": "20:39",
+      "account": "Varashilo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], да фигли тут умничать, ты все сама делаешь, ну истинная х******а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271170/#30662934",
+      "archive": ""
+    }
+  ]
+}

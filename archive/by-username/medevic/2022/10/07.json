@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-07",
+      "time": "11:34",
+      "account": "medevic",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], да–да, есть такое слово \"контекст\".\nНо х***ы уже слились, что даже не удар имели в виду, а санкции. Видимо вспомнили, что было после предыдущей угрозы создать ЯО.\nВсё–таки плохо быть тупым наркоманом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315352/#31057014",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-07",
+      "time": "11:40",
+      "account": "medevic",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], а Зеленский выиграет в казино в Лас–Вегасе. Потому поедет на свою виллу на берегу, где дунет дорожку и может быть вспомнит х****в–лошков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315352/#31057030",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-22",
+      "time": "17:55",
+      "account": "322223",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], То есть ответить нечего после того, как обосрался, начитавшись х**********в. Бывает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2153284/#29240324",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-22",
+      "time": "18:57",
+      "account": "322223",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], Х*****к, ты совсем головой ебанулся так внаглую нарушать правила на моём подсайте, да ещё и мне самому тут так тупо хамить? Пошёл нахуй отсюда в свой зассаный барак!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2153284/#29240522",
+      "archive": ""
+    }
+  ]
+}

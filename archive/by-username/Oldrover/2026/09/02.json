@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-09-02",
+      "time": "18:24",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а вот и знаменитое хуторское зеркалирование! Воистину, вы, х***ы, единственные человеческие существа, которые стыдятся самих себя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2589436/#32867925",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-02",
+      "time": "18:52",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], скатертью по жопе, х*****к, беги в метро, к вам там опять репарации летят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2589436/#32867950",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-02",
+      "time": "18:54",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], бессмысленное умствование. Ты х********о решил собрать, хуторянин?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2589436/#32867953",
+      "archive": ""
+    }
+  ]
+}

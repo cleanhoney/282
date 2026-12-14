@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-08-16",
+      "time": "07:44",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Российские Вооруженные Силы тупо сидят в траншеях, которые они накопали, не приобретая никакого опыта\nА у х****в–то опыта приобретено — огого! Идет подготовка следующей фазы наступления ВСУ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2386723/",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-16",
+      "time": "18:03",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***л хитер, смекалист и мудёр",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2386830/",
+      "archive": ""
+    }
+  ]
+}

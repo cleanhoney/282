@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-09",
+      "time": "07:55",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Что у них вместо мозгов?\nМощный у х****в ИИ, найпотужный! Даже лысину не просчитал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2363786/",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-09",
+      "time": "10:19",
+      "account": "justinbeaver",
+      "community": "anti_7_tism",
+      "kind": "comment",
+      "quote": "[user], это ж*******й пиздешь, они ничего не задокументировали. Все их \"документы\" лишь сказки картавых ослоебов никак не подтверждаемые археологией.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2363817/#31469596",
+      "archive": ""
+    }
+  ]
+}

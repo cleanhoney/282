@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-16",
+      "time": "01:00",
+      "account": "dropit",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], бытового нацизма — не бывает, это вы с антисемитизмом перепутали. Собсно, глубоко фиолетово — как вы это назовете. Я действительно не люблю ч***к, ж***в и х****в — ничего не могу с собой поделать. И не вижу в этом ничего плохого. Вон правосеки русских не любят — и это совершенно не мешает им быть уважаемыми гражданами Всраины, не правда ли? Но это — другое, конечно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2185233/#29622803",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-16",
+      "time": "18:34",
+      "account": "dropit",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], у вас такая каша в голове — нет желания лечить, это не лечится. Русский или нерусский — хорошо видно в зеркале, без всякой там генетики. С х*****и сложнее — поскольку многих переделали еще в 30–е. Я про Иванова писал — вашего гражданина, компрене? Погуглите \"вырусь\" и \"нерусь\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2185233/#29625733",
+      "archive": ""
+    }
+  ]
+}

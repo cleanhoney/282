@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-01",
+      "time": "05:05",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Строили советские люди, а х***ы просто жили рядом. не путай, дурачок)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180603/#29560634",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-01",
+      "time": "05:10",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не знаю, как так получается, что х****м на канашку дают денег, а они и деньги просрут, и речку дерьмом переполнят.\n\nКак вообще твое чубоместилище решило в посте про кораблики и ракеты на сортиры перейти? Сортир — пик чубатых технологий?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180603/#29560637",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-01",
+      "time": "20:27",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Чубатый, ты где видел, чтоб у х***а что–то спиздили? Это по вашей части...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180851/#29563238",
+      "archive": ""
+    }
+  ]
+}

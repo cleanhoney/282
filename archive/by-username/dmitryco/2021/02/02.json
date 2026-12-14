@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-02",
+      "time": "14:38",
+      "account": "dmitryco",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Так уже осмелейте и начните называть \"их\" традиционным русским словом — ж**ы.\nЭто слово несёт в себе отрицательную историческую коннотацию, хоть и является всего лишь исковерканным словом Juden, не более того.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2109779/#28725281",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-02",
+      "time": "15:57",
+      "account": "dmitryco",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], А чего вы стесняетесь?\nЯ ничего не стесняюсь.\n\nКого может ранить эта отрицательная историческая коннотация?\nЕ****в.\n\nОткуда это кокетство?\nЯ же Вам написал уже, что слово \"ж**ы\" несёт отрицательную историческую коннотацию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2109779/#28725799",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-21",
+      "time": "22:35",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], М*****и уверены, что творог и сыр разные вещи. Как и все нормальные люди.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2176974/#29516887",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-21",
+      "time": "22:37",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А откуда жители Ирака решили попиздеть о чем–то тут? И почему по–русски, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2176974/#29516895",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-07",
+      "time": "02:48",
+      "account": "experov",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], 21 апреля 1996 года российские спецслужбы запеленговали сигнал от спутникового телефона Дудаева в районе села Гехи–чу в 30 км от Грозного.\n\nВо время разговора х****в с нашим лётчиком наши тоже запеленговали сигнал от спутникового телефона?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2542589/#32601614",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-07",
+      "time": "11:59",
+      "account": "experov",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], российские спецслужбы внедрили Pegasus в телефон х****в, звонивших нашему лётчику?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2542589/#32601857",
+      "archive": ""
+    }
+  ]
+}

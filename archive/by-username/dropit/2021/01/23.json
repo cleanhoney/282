@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-23",
+      "time": "11:37",
+      "account": "dropit",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вы — ебнутый, хоть и не х***л. Так бывает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104830/#28661039",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-23",
+      "time": "12:01",
+      "account": "dropit",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], смешные вы, х******и со змагарами, никак до вас не дойдет, что ничего, кроме смеха ваши мовы у нормальных людей не вызывают. И вот что интересно: ни один другой славянский язык так на русских не действует, ну разве что польский — пропердоливает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104830/#28661138",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-23",
+      "time": "12:10",
+      "account": "dropit",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот тыкать мне не надо — тыкалка у вас такая еще не выросла. Я — русский, а вы — не ж***к ли, часом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104830/#28661167",
+      "archive": ""
+    }
+  ]
+}

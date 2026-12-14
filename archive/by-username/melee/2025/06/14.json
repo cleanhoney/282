@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-14",
+      "time": "06:25",
+      "account": "melee",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Что то больше не слышно бодрого ж********о гыгыканья? Куда все попрятались то?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2509436/#32445886",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-14",
+      "time": "12:55",
+      "account": "melee",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Не сцы, х***л. Найдется и без тебя, кому продать.\nРусичей, кстати, тоже касается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2509503/#32446117",
+      "archive": ""
+    }
+  ]
+}

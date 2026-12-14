@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-05",
+      "time": "11:52",
+      "account": "Berlidorm",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], Мопс, дядя Пёс.\nГоворят он помер уже. Канал удалили.\nХ***л с Киевской обл.\nБывший зек, наркоман.\nМалолетки пёрлись с его треш–стримов. пару раз лещей отсыпал своим мелким племяхам, за то что смотели его. Но не помогало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2513761/#32462603",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-05",
+      "time": "18:38",
+      "account": "Berlidorm",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], я ж не ж*д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2513768/#32462871",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-05",
+      "time": "20:29",
+      "account": "Berlidorm",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], так а с хуяли я тогда х****м стал? Ты не охуел там?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2513837/#32462961",
+      "archive": ""
+    }
+  ]
+}

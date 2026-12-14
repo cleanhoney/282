@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-14",
+      "time": "14:43",
+      "account": "lonestar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Х****м не привыкать воровать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310225/#31007649",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-14",
+      "time": "19:12",
+      "account": "lonestar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Уже вернули Херсон? Мариуполь? Крым? Донецк? Луганск?\nДремлет хлопец у дороги снятся хлопцу перемоги. То что х***ы трупами завалили войска РФ это так себе перемога.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310220/#31008162",
+      "archive": ""
+    }
+  ]
+}

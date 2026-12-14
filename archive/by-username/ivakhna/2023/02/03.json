@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-03",
+      "time": "09:11",
+      "account": "ivakhna",
+      "community": "oil",
+      "kind": "comment",
+      "quote": "[user], \" — Ой, что деется! Вчерась траншею рыли —\nОткопали две коньячные струи!\n— Говорят, е***и воду отравили, гады, ядом.\nНу, а хлеб теперь — из рыбной чешуи!\" ©",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2341556/#31287444",
+      "archive": ""
+    }
+  ]
+}

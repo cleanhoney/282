@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-21",
+      "time": "19:47",
+      "account": "papa_s_perforatorom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nукраинец — это национальность. Ее не выбирают. Поэтому если уж ты решил заняться афоризированием, что должно звучать так:\n\nХ***л — это Русский человек, который настолько не хотел быть Русским, что перестал быть человеком.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2286324/#30793062",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-21",
+      "time": "20:45",
+      "account": "papa_s_perforatorom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Чойта соплями, когда ж****м говном?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2286372/#30793141",
+      "archive": ""
+    }
+  ]
+}

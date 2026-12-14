@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-10",
+      "time": "09:58",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], бгг, х***ы скоро себе в достижения начнут ставить восход Солнца.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302528/#30940105",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-10",
+      "time": "10:06",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], это х***ы ни при чём.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302528/#30940132",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-10",
+      "time": "21:34",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], шёл второй день виртуальной перемоги. Ебомый х***л продолжал сладко жмурить глаза.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302574/#30941314",
+      "archive": ""
+    }
+  ]
+}

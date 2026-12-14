@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-15",
+      "time": "08:41",
+      "account": "visituranus",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], о вы даже тут бываете с мойвой своей ебаной\nвойва = ебаный х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2543963/#32608800",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-15",
+      "time": "08:44",
+      "account": "visituranus",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "хули, теория заговора, е*****ы не виновны!!!!1 вы антисемит, ADL уже выехало\nконечно вызывает удивление, что е*****ы вроде умные, а живут в такой ебано убогой стране как австралия",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2543960/#32608804",
+      "archive": ""
+    }
+  ]
+}

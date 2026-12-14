@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-31",
+      "time": "11:37",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Подарки от х****в–полубогов уже в Московской области. Фото сделано в Пушкино!\nНе клал — не поднимай…!!! Друзья, золотое правило, от которого зависит ваша жизнь.\nБудьте предельно внимательны и осторожны, расскажите детям, родным и знакомым.\nВ посте  распаковка подарка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551892/",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-31",
+      "time": "13:34",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], это х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551892/#32649638",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-09",
+      "time": "18:00",
+      "account": "Kotana",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Как мы, в свое время, ебашили Чечню ту же.\n\nИ х***ы и прибалты и прочие националисты им помогали.\nА теперь они ждали, что РФ не будет помогать Донбассу?\nПолучают по старой памяти ответку.\nНу и заодно за это: (2012 год)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2329344/#31178555",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-09",
+      "time": "22:18",
+      "account": "Kotana",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],  а у х****в есть что–то типа росгвардии?\nА это тут при чём? МВД у них точно есть.\nДля подавления гражданских протестов и наведения порядка армия не применяется, так у них по конституции.\nА так же, по конституции президента не свергают.\n\n Грозный снесли чтобы кого полюбили больше?\nОтвечу в твоём стиле — а Киев, Харьков и Днепропетровск снесли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2329344/#31179003",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-09",
+      "time": "12:40",
+      "account": "Rinoa",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], хочешь сказать, х***ы настолько тупые, что даже не попытались не допустить попадания сбитой хозяйской ракеты в руки злых русских? Они может и рады бы, но, уверен, костлявая рука сразу тряхнула говнокомандующего за шкебот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2377865/#31572629",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-09",
+      "time": "13:01",
+      "account": "Rinoa",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], судя по успешной газификации всех окрестных луж на д3 от х****в и сочувствующих, проблем с этим у них не будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2378465/#31572647",
+      "archive": ""
+    }
+  ]
+}

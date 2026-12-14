@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-15",
+      "time": "06:58",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], жалуется мелкий клерк из юнилевера, на встрече вообще ни одного серьезного человека от х****в не приехало (за неимением), так кого следовало отправлять?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2515623/#32470776",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-15",
+      "time": "11:45",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х****м жалко только себя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2515687/#32470932",
+      "archive": ""
+    }
+  ]
+}

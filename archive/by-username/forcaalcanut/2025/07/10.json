@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-10",
+      "time": "22:12",
+      "account": "forcaalcanut",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], ебааать! а я то думал, чего х***ы лапшу в список продуктов для борща включают!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2514856/#32467631",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-10",
+      "time": "22:28",
+      "account": "forcaalcanut",
+      "community": "politika",
+      "kind": "comment",
+      "quote": "[user], я тем более ничего от тебя, русофоба–ч**********а, не ждал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2514784/#32467644",
+      "archive": ""
+    }
+  ]
+}

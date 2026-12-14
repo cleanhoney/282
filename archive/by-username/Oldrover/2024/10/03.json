@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-03",
+      "time": "16:59",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот и х***ы в Шереметьево так же недоумевают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460756/#32163321",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-03",
+      "time": "19:28",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], тебя чего так задело, чудо? Ну выебали х****в, ну е****в выебали, было бы о чём сожалеть! Да тьфу на них!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460731/#32163466",
+      "archive": ""
+    }
+  ]
+}

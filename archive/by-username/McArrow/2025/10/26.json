@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-10-26",
+      "time": "12:02",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Тюрки полонят х****в. Никогда такого не было.\n\nНе рабы, блядь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2534905/#32554007",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-26",
+      "time": "17:11",
+      "account": "McArrow",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "Ту би х***л пизди лайк х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2534952/#32554263",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-26",
+      "time": "20:38",
+      "account": "McArrow",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Был х***л и нет х***а,\nЛишь бы Хайфа расцвела!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2534978/#32554400",
+      "archive": ""
+    }
+  ]
+}

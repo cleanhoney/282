@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-30",
+      "time": "16:19",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы, как дешман рабочей силы. Хуже даже Нигеров или арабов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134029/#28996130",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-30",
+      "time": "19:44",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "vorchuchelo, мухахахахахаха!: [user], х***л тупой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134029/#28997047",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-30",
+      "time": "19:47",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], шмяк–хуяк. Х***л опять наебнулся, наступив в обосраных шароварах, мордой в желтое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134029/#28997071",
+      "archive": ""
+    }
+  ]
+}

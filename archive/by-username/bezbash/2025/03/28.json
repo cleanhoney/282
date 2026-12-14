@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-28",
+      "time": "14:52",
+      "account": "bezbash",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], ну там типа в радиообмене, уж не знаю, подлинный или нет, наш сказал: \"Товарищи х***ы, с вами говорит [user] военный корабль. Сдавайтесь сразу.\" А х***ы отвечают по правилам чата с цитатой как на dirty: \"[user] военный корабль, идите нахуй\".\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2494726/#32370073",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-28",
+      "time": "18:26",
+      "account": "bezbash",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], при чем тут русский–нерусский? Какой–то х***л на радиостанции далеко от берега бухал — услышал обмен, и решил выебнуться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2494726/#32370229",
+      "archive": ""
+    }
+  ]
+}

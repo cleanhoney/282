@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-15",
+      "time": "17:46",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Ладно, ребятки, давайте серьёзно. Помогите разобраться с вопросом. Зачем х***ы, которым и так–то тяжело, прилагают столько усилий чтобы ещё больше сплотить россиян вокруг своего лидера?\nОни что, настолько тупы, что не понимают, что после обстрелов мирняка последняя лежачая бабка, каждый прыщавый навальнёнок сходит и проголосует, приговаривая «давай, родной, уеби их нахуй, вколоти по жопу в чернозём»?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427720/#31926675",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-15",
+      "time": "17:58",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], в смысле «начнёт»? Она вовсю идёт!\nНо ты на вопрос ответь, х*****к. Вы зачем самоубиваетесь–то?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427720/#31926704",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-15",
+      "time": "18:07",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], ты лежачая бабка или прыщавый навальнёнок?\n\nВпрочем, неважно. Вот скажи мне, с твоей точки зрения, к какому эффекту в разрезе выборов президента РФ приведут обстрелы х*****и мирных городов?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427720/#31926724",
+      "archive": ""
+    }
+  ]
+}

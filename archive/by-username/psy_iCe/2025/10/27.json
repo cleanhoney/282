@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-10-27",
+      "time": "08:58",
+      "account": "psy_iCe",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], Ты там как, уже вынул ж*******й обрез из своего рта и ушей?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2534778/#32554700",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-27",
+      "time": "16:14",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это же х***л в Колумбии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2535023/#32555084",
+      "archive": ""
+    }
+  ]
+}

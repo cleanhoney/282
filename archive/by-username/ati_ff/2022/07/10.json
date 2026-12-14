@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-10",
+      "time": "03:02",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], байрактар подзалупко, джавелина пидорчук, хаймарс пердыщенко — цэ гидно, завидуй, м*****ь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2296673/#30885833",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-10",
+      "time": "21:27",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], однажды, мой приятель зашёл на d3, а там все заставлено пластиковыми контейнерами с х*****и, рагулями, бандеровцами, нациками с азива, либераста и и прочая. Вот поэтому я здесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2296820/#30887082",
+      "archive": ""
+    }
+  ]
+}

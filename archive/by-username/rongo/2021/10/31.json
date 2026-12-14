@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-31",
+      "time": "16:01",
+      "account": "rongo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кто не любит — упоротые х***ы, светлолицые идиоты и прочие пальцем деланные всех мастей? Это правильно, так и должно быть.\nКстати, показателен слив Кушаверы на лепре — вот чего стоят здешние заслуги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214387/#29950467",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-31",
+      "time": "20:24",
+      "account": "rongo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ох там сейчас начнётся — с углём проблемы, хаз у клятых м******й теперь не спиздишь. Всё конечно весело, но простых украинцев жалко — страдают за то, что были обмануты кучкой майданных дебилов, типа здешних [user] [user]–Khan [user] или [user]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214450/#29951331",
+      "archive": ""
+    }
+  ]
+}

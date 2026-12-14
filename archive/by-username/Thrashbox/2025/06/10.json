@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-10",
+      "time": "08:25",
+      "account": "Thrashbox",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы же.\nПро подвалы и убежища предупреждали их — сбылось\nПро Нюрнберг новый предупреждали — до сих пор думают, что не сбудется.\nЛогика — м********а лженаука.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2508603/#32442189",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-10",
+      "time": "10:12",
+      "account": "Thrashbox",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], там не со зданиями, там у х****в с лицом что–то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2508622/#32442276",
+      "archive": ""
+    }
+  ]
+}

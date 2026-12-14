@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-09",
+      "time": "19:20",
+      "account": "horse",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], в детстве угощали — Да тут эксперт! Нет повода не поверить, ага.\nА меня не угощали, я сам в этой столовке жрал. Ж****й суп из семи залуп, серое пюре с зелёной маринованой помидоркой и рыбной, блядь, котлетой с костями. На третье — мутный компот с плавающей в нём мумией яблочного оргызка. Рупь пятьдесят за всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2098756/#28575602",
+      "archive": ""
+    }
+  ]
+}

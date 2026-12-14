@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-04",
+      "time": "16:37",
+      "account": "xaerostar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], смешно. Но россияне не ездят на Т–64, это украинские танки. Т–72 такой модификации тоже нет. А что там бахнуло и с каким результатом ваще непонятно.\n вот тут притча про х***о–перемоги\nhttps://armata.d3.ru/peremogi–2272946/",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274282/#30691085",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-04",
+      "time": "16:39",
+      "account": "xaerostar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], расскажи ещё что нибудь, обожаю слушать сказки про х***********и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274282/#30691097",
+      "archive": ""
+    }
+  ]
+}

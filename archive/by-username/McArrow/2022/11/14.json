@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-14",
+      "time": "21:19",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Надо определить как х*****м передался европейцам и американцам: половым путем, через укус, или таки воздушнокапельно. Половым путем через укус также нельзя исключать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323998/#31130784",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-14",
+      "time": "21:45",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], зачем х****м Киев?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324004/#31130833",
+      "archive": ""
+    }
+  ]
+}

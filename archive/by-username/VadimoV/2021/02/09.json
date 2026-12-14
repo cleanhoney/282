@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-09",
+      "time": "07:00",
+      "account": "VadimoV",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], короче долго объяснять, предлагал х****м прийти в Россию и убить всех, кто не с политоты потому, что наша либерда ссыкуны, нытики и вообще беспомощные пиздоболы и сами ни на что не способны, кроме как тут говном швырять в сторону вентилятора.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2113243/#28763910",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-09",
+      "time": "19:06",
+      "account": "VadimoV",
+      "community": "moscow",
+      "kind": "comment",
+      "quote": "[user], вся публика давно ушла, комментируют одни х***ы, белорусы и хуй пойми кто вообще и все с политоты и это мы тут всех разгоняем? Это вы всех почти москвичей, кто был на этом подсайте разогнали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2113639/#28767113",
+      "archive": ""
+    }
+  ]
+}

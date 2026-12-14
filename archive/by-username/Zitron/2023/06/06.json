@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-06",
+      "time": "09:29",
+      "account": "Zitron",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Я х****в это в крови прямо. Хватать, вязать, казарма как тюрьма — не сбежишь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370796/#31517911",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-06",
+      "time": "22:41",
+      "account": "Zitron",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Волкiв не совсем тупой. Объяснять, что Путин взорвал, потому что очень плохой, с учётом всех сопутствующих просто невозможно. Не то чтобы х****м надо быть, чтоб такое травить, а эдаким особенным подоляком, который в тюрьме будет досиживать пожизненное, но рассказывать другим постояльцам, как весной поедет на набережную в Ялту...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2371007/#31519750",
+      "archive": ""
+    }
+  ]
+}

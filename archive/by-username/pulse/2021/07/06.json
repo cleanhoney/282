@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-06",
+      "time": "21:13",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А в армии оно ведь как — что и как хочешь то и делай. Приказы? Какие приказы? У меня вот русский дух воспылал, нехочу я ваши х*******е приказы исполнять. Я узкий, и всё узкое.\nКак так то мне приказы отдавать, да ещё те, которые мне не нравятся.\nЗаставили пАнимаешь... И, что характерно, ВСЁ!\nУдивительно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2171334/#29447540",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-06",
+      "time": "22:21",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Причём тут \"русский\" и х***ы? У нас что \"на\" что \"в\" без разницы. Это м*****и сделали культ из пары литер, и теперь форсят как небываую пэрэмогу.\n\nМожешь хоть \"через\" называть. Мнения унтерков никого не заботит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2168842/#29447922",
+      "archive": ""
+    }
+  ]
+}

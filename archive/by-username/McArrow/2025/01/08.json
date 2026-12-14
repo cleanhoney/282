@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-08",
+      "time": "13:55",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], знаешь, почему не разводят х****в? Не на что!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478497/#32275662",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-08",
+      "time": "16:37",
+      "account": "McArrow",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Не подскажете, где чаще всего скрываются х**********ы уже трех–четырех поколений? Вооот. Полковник Трампов и майор Масков просто доводят цели СВО до конца.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478626/#32275844",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-08",
+      "time": "21:27",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ч******б, зачем здесь твоё селфи?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478641/#32276195",
+      "archive": ""
+    }
+  ]
+}

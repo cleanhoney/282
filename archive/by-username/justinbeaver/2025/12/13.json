@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-13",
+      "time": "18:02",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], за е********о боженьку кровь пролить не западло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2543703/#32607573",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-13",
+      "time": "19:19",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], ох, блин, вот не хочу в этой е*******й канители копаться",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2543703/#32607630",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-13",
+      "time": "20:55",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user] слышь, говнарь, ты х***л или пидор или все вместе?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2539621/#32607676",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-13",
+      "time": "20:58",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user] пидарасы и х***ы должны страдать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2539621/#32607679",
+      "archive": ""
+    }
+  ]
+}

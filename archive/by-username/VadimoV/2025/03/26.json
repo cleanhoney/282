@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-26",
+      "time": "01:10",
+      "account": "VadimoV",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Подъезжает такой новенький Панцирь модернизированный за кучу миллионов рублей на позицию, даже развернуться не успевает, как в него прилетает х*******й беспилотник за 500 долларов и сжигает нахер. Реальная и совсем недавняя история. Откуда х*******й беспилотник знал где, когда и во сколько приедет эта штука, вопрос другой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2494363/#32367136",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-26",
+      "time": "14:11",
+      "account": "VadimoV",
+      "community": "imperium",
+      "kind": "comment",
+      "quote": "[user], запретили стрелять по энергетике только мы сами себе, х***ы сегодня, вчера, позавчера ебошили и будут продолжать ебошить и это идёт не к остановке бд, а к продолжению.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2494292/#32367620",
+      "archive": ""
+    }
+  ]
+}

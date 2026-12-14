@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-20",
+      "time": "13:00",
+      "account": "dropit",
+      "community": "newperec",
+      "kind": "comment",
+      "quote": "[user], вот кого уж точно не жаль — так это переобувшихся русских: всех этих Ондриев и Олексиев с русскими фамилиями. А на х****в — просто срать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103416/#28641737",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-20",
+      "time": "16:42",
+      "account": "dropit",
+      "community": "newperec",
+      "kind": "comment",
+      "quote": "[user], вам — это х**********м, разумеется. Нравиться вам телячья мова — мычите, кто ж вам доктор? Нормальных, русскоговорящих ваших граждан — оставьте в покое. Так вас Донбасс ничему и не научил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103416/#28643362",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-20",
+      "time": "23:40",
+      "account": "dropit",
+      "community": "newperec",
+      "kind": "comment",
+      "quote": "[user], я понимаю, что здесь типа сайт украинского юмора, но реально не смешно. Лишний раз убедился — вменяемых х****в не бывает. Дякую тоби, боже, що я не хохил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103416/#28646000",
+      "archive": ""
+    }
+  ]
+}

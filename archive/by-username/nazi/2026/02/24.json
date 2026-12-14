@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-24",
+      "time": "13:54",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Пидар Груша, ч***а ебаная, как же в тебе говно кипит, ахаха!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2555515/#32674361",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-24",
+      "time": "17:25",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Пидар Груша, пришел своей сракой торговать, ч***а ебаная, ахаха!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2555509/#32674494",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-24",
+      "time": "17:29",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Пидар Груша, ч***а ебаная, как у тебя пердак разорвало знатно! Ахаха!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2555515/#32674500",
+      "archive": ""
+    }
+  ]
+}

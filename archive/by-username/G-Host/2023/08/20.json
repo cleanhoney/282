@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-08-20",
+      "time": "13:06",
+      "account": "G-Host",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это ты так \"Известия\" записал в политоту и х****в? Оригинально!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2387552/#31633762",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-20",
+      "time": "15:57",
+      "account": "G-Host",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], проход в х***ы защитан. Получи медальку.\n[image: https://cdn.jpg.wtf/futurico/4d/67/1681674461-4d67ede4fd941415ffb0291fea27b045.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2387412/#31633989",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-20",
+      "time": "15:59",
+      "account": "G-Host",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты мне расскажи. Это ж ты нашёл в новости от Известии радости х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2387552/#31633992",
+      "archive": ""
+    }
+  ]
+}

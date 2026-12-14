@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-23",
+      "time": "15:02",
+      "account": "cudubak",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а почему вопрос к каким–то ч********м, а не к системе правосудия, которая это допускает?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2417597/#31857703",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-23",
+      "time": "22:01",
+      "account": "cudubak",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "у х****в чот совсем фляга потекла, походу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2417701/#31858109",
+      "archive": ""
+    }
+  ]
+}

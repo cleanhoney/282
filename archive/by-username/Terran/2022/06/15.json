@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-06-15",
+      "time": "01:12",
+      "account": "Terran",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А я как вижу такую ересь, даже не пытаюсь переводить. Захожу вечером после работы мозги расслабить не для того, чтобы их напрягать. Весь день мозги мучаю сотнями страниц технической доки на инглише, не до х************й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2291702/#30837714",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-15",
+      "time": "19:49",
+      "account": "Terran",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], Нее, мне этой учетке либерастия и х***ы карму в охеренные минуса загнали, но я еще здесь. Там до репапукку путь в 40 минут",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2287386/#30839374",
+      "archive": ""
+    }
+  ]
+}

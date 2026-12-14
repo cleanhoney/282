@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-15",
+      "time": "14:32",
+      "account": "GlRen",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], эти земли сейчас населены х*****и. Тут остается только ждать, ну не геноцидить же их в самом деле.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2207918/#29876248",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-15",
+      "time": "15:06",
+      "account": "GlRen",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], никогда цэевропа не станет покупать м*********е шины:\n[image: https://cdn.jpg.wtf/futurico/d7/8d/1634299607-d78dbab01bd1de79dc4d622660a44b19.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2207989/#29876381",
+      "archive": ""
+    }
+  ]
+}

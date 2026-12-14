@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-04",
+      "time": "11:50",
+      "account": "xaerostar",
+      "community": "mos",
+      "kind": "comment",
+      "quote": "[user], тебя кормлю. Що, бомбит от видов того, как м*****и живут? Ну страдай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096604/#28544908",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-04",
+      "time": "15:56",
+      "account": "xaerostar",
+      "community": "mos",
+      "kind": "comment",
+      "quote": "[user], погоди, ты приходишь в мой пост, несешь всякую херню и пир этом пишешь, что я не могу успокоиться? Да, х*********у сразу заметно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096604/#28545822",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-04",
+      "time": "23:20",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "К сожалению, магическое мышление удел не только х****в, сейчас этим многие страдают по всему миру.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2097087/#28547816",
+      "archive": ""
+    }
+  ]
+}

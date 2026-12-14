@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-08",
+      "time": "22:19",
+      "account": "Onagr",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], Х*****к Перевалов проецирует свои мрии на других? Это не ко мне — это к психиатру. ;),\nМне как–то похуй, ха–ха тебе или не ха–ха, развлекать тебя я не нанимался, это к твоему штатному герою, Бабетте, он тебе и яндекс–кошелек укажет, если развеселит.\nТы — очередная Пепка? Тогда прыгай! Хто не скаче — тот м****л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2171840/#29458168",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-08",
+      "time": "22:35",
+      "account": "Onagr",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], А, давай! Покидаемся какашками на радость либерде и х****м. Я за любой кипешь, кроме голодовки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2171840/#29458241",
+      "archive": ""
+    }
+  ]
+}

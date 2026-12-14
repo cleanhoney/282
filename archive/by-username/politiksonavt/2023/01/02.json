@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-02",
+      "time": "17:43",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это не грустно, а закономерно. Такое бывает, когда ты жадный и одновременно завистливый и ленивый. Вот это самая выпуклая х*******я черта. Пануваты за чужой счёт, воровать, что плохо лежит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2334540/#31224879",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-02",
+      "time": "18:33",
+      "account": "politiksonavt",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], большая разница. Х***ы — это бесхеребетные бессловесные твари. У них нет ничего своего, даже своей воли. Они находятся все 30 лет своей неэзалэжности под американским управлением, и делают только то, что им велят из Белого Дома делать с Капитолийского холма. Если ты этого не понимаешь, у тебя серьёзные пробелы в образовании. И не тебе судить Лаврова в таком случае.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2334435/#31224999",
+      "archive": ""
+    }
+  ]
+}

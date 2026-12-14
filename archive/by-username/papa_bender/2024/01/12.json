@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-12",
+      "time": "17:08",
+      "account": "papa_bender",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "х********я — звучит даже как название заразного лишая",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415574/#31841944",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-12",
+      "time": "23:08",
+      "account": "papa_bender",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], И не только вики, а еще и ФБ, Инста, жж, и много еще чего. Все почемуто под контролем х****в, с 2013 года(а некоторые и раньше). Это говорит только о том, что это были плановые мероприятия по перехвату контроля над повесткой, в стольк важных соцсетях.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415574/#31842453",
+      "archive": ""
+    }
+  ]
+}

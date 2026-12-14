@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-19",
+      "time": "00:21",
+      "account": "yt369",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], знаешь, значит, что Крым — это Россия. Вот и не следовало х****м рот на РК разевать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463314/#32179482",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-19",
+      "time": "23:14",
+      "account": "yt369",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], от х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463502/#32180395",
+      "archive": ""
+    }
+  ]
+}

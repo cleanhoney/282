@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-21",
+      "time": "22:31",
+      "account": "lexlutter",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nЗдесь, на д3 на подсайте троллитота, безусловно, собрались только самые лучшие представители РФ.\nОднако, если зайти в более приземленные к обычному плебесу ТГ каналам, то там можно много чего увидеть плохого. К примеру, почти такие же призывы, но резать \"х****в\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2331239/#31202553",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-07",
+      "time": "17:51",
+      "account": "xaerostar",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну х****в–то он точно знатно затроллил! Герои...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2112693/#28755947",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-07",
+      "time": "21:36",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ко мне никто не придет, потому что вы не детективы, а ДОЛБОЁБЫ!! Ну, и в целом эти смешные х*******и, что тебе выдадут кожаное пальто, красные шаровары и маузер, и ты будешь ходить карать неугодных, настолько умилительные, ты даже не представляешь!\n[image: https://cdn.jpg.wtf/futurico/85/db/1612722980-85db28faf2e5b601067cff1e1f0c0ebf.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2112587/#28757332",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-07",
+      "time": "23:16",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Какая хорошая аналогия! Теперь понятно, почему х***ы без яиц!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2112736/#28757889",
+      "archive": ""
+    }
+  ]
+}

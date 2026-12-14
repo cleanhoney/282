@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-16",
+      "time": "05:55",
+      "account": "justinbeaver",
+      "community": "vanga-way",
+      "kind": "post",
+      "quote": "Гундосая х***о–геополитика\nМестами крайне забавно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2486354/",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-16",
+      "time": "12:33",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "orange–virus, пусть сами ищут, во–первых, во–вторых, на мой взгляд песня эта полная хуйня, его проза намного интересней, хотя все, что я из его творчества видел можно описать одной фразой \"ж**а корежит\". Но местами интересно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2486395/#32321247",
+      "archive": ""
+    }
+  ]
+}

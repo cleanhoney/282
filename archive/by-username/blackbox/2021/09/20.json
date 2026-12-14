@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-20",
+      "time": "17:45",
+      "account": "blackbox",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Пермь, стрелок. Ватноголовые голосовавшие за \"Единую Россию\" еще не спрашивали, — \"х***ы, че вы нам не сочуствуете?\". Странно, ждем",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2198495/#29771312",
+      "archive": ""
+    }
+  ]
+}

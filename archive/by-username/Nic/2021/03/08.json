@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-08",
+      "time": "14:35",
+      "account": "Nic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Точно так же со стороны выглядят навальнёныши и х*****а. Но они хронически не способны этого понять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2125360/#28892726",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-08",
+      "time": "17:47",
+      "account": "Nic",
+      "community": "ukropetit",
+      "kind": "post",
+      "quote": "Х***ы явно что–то затеяли",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2125505/",
+      "archive": ""
+    }
+  ]
+}

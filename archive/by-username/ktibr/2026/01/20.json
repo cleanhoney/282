@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-20",
+      "time": "11:14",
+      "account": "ktibr",
+      "community": "rukojop",
+      "kind": "comment",
+      "quote": "[user], ж****е мыло и массаж заодно. Как в анекдоте про бобра/хомячка, который умеет делать минет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2550080/#32638896",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-20",
+      "time": "18:44",
+      "account": "ktibr",
+      "community": "plancus",
+      "kind": "comment",
+      "quote": "[user], да я больше про трупы и политиков)), х***ы как–то сами прорезались. Ои такие)))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2550067/#32639484",
+      "archive": ""
+    }
+  ]
+}

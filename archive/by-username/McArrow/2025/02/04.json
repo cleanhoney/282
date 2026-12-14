@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-04",
+      "time": "13:21",
+      "account": "McArrow",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Зомби — идеальная форма х***а: непонятно кряхтит, еле шевелится и постоянно чего–то от нормальных людей хочет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484001/#32307276",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-04",
+      "time": "13:30",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ха! Сначала гниде безопасность дадут. О чем еще справжнему х***у думать, как не о гнидобезопасности?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2484013/#32307291",
+      "archive": ""
+    }
+  ]
+}

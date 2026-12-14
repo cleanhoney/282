@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-18",
+      "time": "09:14",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nо да,кстати. если б они молчали, психоз и нацизм х****в не так был заметен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463100/#32178409",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-18",
+      "time": "10:02",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Min–Net,\nе***и могли и пошутить про рак, и просто его так мучали и проводили опыты (заодно отрабатывали технику сомнительных операций). их идейные предки (фашисты) так тоже делали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463150/#32178505",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-18",
+      "time": "13:25",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nони ее у себя в киеве взорвут же. назло м******м",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463250/#32178760",
+      "archive": ""
+    }
+  ]
+}

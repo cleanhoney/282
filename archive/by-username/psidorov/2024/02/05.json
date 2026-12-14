@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-05",
+      "time": "23:09",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], [user] ну шо, кастрюли, палают дупы? Идите к своим, х***ы, хули вам тут надо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2420142/#31875254",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-05",
+      "time": "23:14",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], это х***ы пытаются закосить от контрнаступа",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2420142/#31875266",
+      "archive": ""
+    }
+  ]
+}

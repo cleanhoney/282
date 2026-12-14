@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-08",
+      "time": "20:17",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Где не по–русски написано, в каком конкретно месте? Прочитал внимательно свое же предложение. Не увидел проблем. Где там тебе не по–русски? Возможно одной запятой не хватает, но и то спорно. По русскому у меня была четверка. Может в вашей Жмеринке русский преподают какие–то недоученные х***ы с запада? У них там \"в Украине\" правильно и прочий \"русский\" язык.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2158190/#29317220",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-08",
+      "time": "22:42",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], завязывай, х*****к, завязывай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2158190/#29317941",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-08",
+      "time": "23:04",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х*****к, ты мне скажи вот что. Почему Маршал, трижды герой, решил умереть в Москве, а не в Жмеринке или во Львове?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160510/#29318017",
+      "archive": ""
+    }
+  ]
+}

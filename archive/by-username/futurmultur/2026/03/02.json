@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-02",
+      "time": "13:27",
+      "account": "futurmultur",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Ну они же сразу смерть кричали, а не то что некоторые — про м*******у на неведомую гиляку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2557090/#32681116",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-02",
+      "time": "17:59",
+      "account": "futurmultur",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Формально американское оружие и по России било. а кто там на кнопке сидел (х***л или нигер с нью йорка) — вообще еще и не доказано",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2557224/#32681407",
+      "archive": ""
+    }
+  ]
+}

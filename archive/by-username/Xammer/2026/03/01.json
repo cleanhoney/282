@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-01",
+      "time": "17:40",
+      "account": "Xammer",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Дональд свалит все на злых Е****в, это для него в порядке вещей…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2557017/#32680405",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-01",
+      "time": "23:09",
+      "account": "Xammer",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], этот Е***й порвался, несите нового",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2557090/#32680716",
+      "archive": ""
+    }
+  ]
+}

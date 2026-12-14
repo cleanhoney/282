@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-06",
+      "time": "03:13",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Что может быть смешнее аналитики от х***а? — Аналитика от другого х***а.\nСхрон иди копай. Путин напасть со дня на день собирается, а ты в интернетах шаришься.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2240246/#30261518",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-06",
+      "time": "15:15",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я понимаю. Президент старенький. С кем не бывает.\nХ****м–эмигрантам хочется гордится тем, что их–то президент — точно не клоун. А не получается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2240284/#30263331",
+      "archive": ""
+    }
+  ]
+}

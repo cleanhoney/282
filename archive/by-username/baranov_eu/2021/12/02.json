@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-02",
+      "time": "20:53",
+      "account": "baranov_eu",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ничего не будет, тщетны надежды кремлешлюшек )\n\nСмотрю теперь за штурвалом этого многострадального аккаунта любитель х*******в ) держись там, скоро у тебя пересменок, пайка короткий тревожный сон 😁 ну конечно пайка будет только если настрочишь 120 комментов 😉",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2226497/#30106265",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-02",
+      "time": "21:00",
+      "account": "baranov_eu",
+      "community": "clip",
+      "kind": "comment",
+      "quote": "[user], у тебя х******а, чувак. Выпей бояры, накорми медведя, потереби балалайку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2224836/#30106284",
+      "archive": ""
+    }
+  ]
+}

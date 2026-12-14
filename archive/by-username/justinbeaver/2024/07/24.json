@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-07-24",
+      "time": "09:35",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], уж если говорить о х****х и о том, что они угнетают, то х***ы угнетают здравый смысл. Причем, делают это фактом самого своего существования.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2449451/#32085673",
+      "archive": ""
+    },
+    {
+      "date": "2024-07-24",
+      "time": "16:17",
+      "account": "justinbeaver",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Пиндосы о х****х: Как только им сообщаешь особо секретные сведения, они через полчаса в прессе\n7:20–10:02 Просто пестня, х***ы такие х***ы.\n\nСмотреть здесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2449461/",
+      "archive": ""
+    }
+  ]
+}

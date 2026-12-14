@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-10",
+      "time": "00:42",
+      "account": "mercaptan",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Это политический вопрос. Важно, как отреагирует мирняк на \"освобождение\". Не телевизор, а реальные люди.\nХ***ы под РФ идут достаточно спокойно. А вот россияне под \"гейропейцев\"... сомнительно. Лучше уж с Путиным.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452020/#32102762",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-10",
+      "time": "09:50",
+      "account": "mercaptan",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Белгород, Воронеж, частично Курск — регион полухохлов, даже Мыкыта Хрущ был родом оттуда, в вышиванке ходил под настроение. Для местных в порядке вещей обзывать жителей соседнего села \"м*********и\".\nТак что я — мирняк слегка другой породы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452020/#32102923",
+      "archive": ""
+    }
+  ]
+}

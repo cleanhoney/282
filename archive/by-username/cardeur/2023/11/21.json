@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-21",
+      "time": "03:02",
+      "account": "cardeur",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Да хули радоваться? Даже если предположить что потери России вдвое меньше х********х то получается все равно сильно дохрена положили народу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2405161/#31764851",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-21",
+      "time": "23:55",
+      "account": "cardeur",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], может и больше, но не с туземцами же воюем чтобы потери 100 к 1 были. Х***ы ничем не хуже русских и оружие у них не с помойки, или такое же советское или НАТОвское.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2405161/#31766163",
+      "archive": ""
+    }
+  ]
+}

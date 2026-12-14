@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-14",
+      "time": "17:57",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Тут пишут, при любом х**********е Европе кранты!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2543897/",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-14",
+      "time": "19:41",
+      "account": "justinbeaver",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а прикинь, картавый х*********к будет в клетке на Красной площади сидеть. Это если вдруг не перестанет дышать по забывчивости. Так что клетка это неплохой вариант.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2543882/#32608461",
+      "archive": ""
+    }
+  ]
+}

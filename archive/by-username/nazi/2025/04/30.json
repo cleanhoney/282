@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-30",
+      "time": "11:13",
+      "account": "nazi",
+      "community": "infodrom",
+      "kind": "comment",
+      "quote": "[user], это как в анекдоте, группа е*******х альпинистов обошла Эверест.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2501105/#32402264",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-30",
+      "time": "17:21",
+      "account": "nazi",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], ой, снова х*****м! Да что ж такое–то!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2501153/#32402687",
+      "archive": ""
+    }
+  ]
+}

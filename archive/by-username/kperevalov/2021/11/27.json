@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-27",
+      "time": "15:24",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я весьма умное хамло, а вот ты — ебанутое тупло, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2224971/#30081039",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-27",
+      "time": "20:02",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так мы в чебурнете уже. Нахуй х******а в чебурнет–то приперлась. И перестань переводить мову на гугл–переводчике. Ну никто так на рагульском не говорит. В Киеве–то и подавно. Трищ капрал вас там в Техасе, Айдахо (или где ваши упсошники сидят) — наебали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2224263/#30081992",
+      "archive": ""
+    }
+  ]
+}

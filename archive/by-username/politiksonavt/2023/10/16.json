@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-16",
+      "time": "23:13",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нет, слился ты, с профузным звуком. Объясни, что делали х***ы в Чечне, которая внутренне дело РФ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398567/#31716554",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-16",
+      "time": "23:24",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы в Чечне были, они убивали российских граждан, федералов, воевавших против чеченских боевиков.\nСкажи, что этого не было, и ты утонешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398567/#31716577",
+      "archive": ""
+    }
+  ]
+}

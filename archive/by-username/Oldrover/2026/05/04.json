@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-04",
+      "time": "11:00",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], марш под лестницу, х*****к, сапоги не чищены!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2568295/#32746303",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-04",
+      "time": "11:01",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], только у х***а ничего нет. И не будет. Да и х***а не будет, чего уж там.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2568295/#32746304",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-04",
+      "time": "22:06",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], на х****в уже всем насрать. Посыл в том, что если х***ы дёрнутся, смотреть, куда там в Кукуеве что прилетит, уже не будут.\nИ моментальный вскукарек Зеленского про то, как он там односторонне оглашает день тишины с пятого числа, говорит о том, что предупреждение услышано.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2568587/#32747071",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-04",
+      "time": "22:13",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы ответят за всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2568587/#32747083",
+      "archive": ""
+    }
+  ]
+}

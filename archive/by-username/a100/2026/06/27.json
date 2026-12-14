@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-06-27",
+      "time": "14:12",
+      "account": "a100",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "[user], надо же сравнить самую длинную сцепку в сша и локомотив в рф. Х***л писал, не иначе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2577496/#32800211",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-27",
+      "time": "14:16",
+      "account": "a100",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А сколько х****в полегло при стройке московского метро, просто ужас! До чего довели...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2577585/#32800219",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-27",
+      "time": "07:13",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х***л уехал в Эфиопию, пишет всякую ебанину на российском сайте на русском языке, думая что он тем самым помогает х*******и? И у кого тут зацикленность?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2106705/#28685838",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-27",
+      "time": "07:16",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Когда это х***ы были вменяемыми? Есть вменяемые украинцы, которых еще не запугала мразота с галичины, но их с каждым майданом становится всё меньше, увы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2106705/#28685845",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-27",
+      "time": "15:43",
+      "account": "psy_iCe",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Влажные мечты х*******о нацистского рагулья\nДа да, господа, ЭТО крутят по украинскому ТВ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2107110/",
+      "archive": ""
+    }
+  ]
+}

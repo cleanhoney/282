@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-18",
+      "time": "20:43",
+      "account": "Berlidorm",
+      "community": "rightmusicvideo",
+      "kind": "comment",
+      "quote": "Это не кубанская балачка.\nТам больше на х*******й суржик смахивает, а тут чисто русский северный говорок, с протяжными гласными и твёрдыми согласными.\nКубаноиды так не умеют. Стааничные так ваще балакают, как х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549847/#32637869",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-18",
+      "time": "21:24",
+      "account": "Berlidorm",
+      "community": "rightmusicvideo",
+      "kind": "comment",
+      "quote": "[user], вы наверное не бывали на Кубани.\nЯ в Кореновске бывал по работе, меня там м******м называли.\n\"А шо цэ м*****и сюды понайихалы?\" Вот прям вот так спрашивали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549847/#32637892",
+      "archive": ""
+    }
+  ]
+}

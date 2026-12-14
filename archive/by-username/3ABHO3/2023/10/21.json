@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-21",
+      "time": "11:15",
+      "account": "3ABHO3",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не звезди. Мова очень проста для понимания м*********и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399640/#31722818",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-21",
+      "time": "23:26",
+      "account": "3ABHO3",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ты какой–то недомоскаль. Большинство м******й более мнее понимают украинский, так же ка и белорусский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399640/#31723607",
+      "archive": ""
+    }
+  ]
+}

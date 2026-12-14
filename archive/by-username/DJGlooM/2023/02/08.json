@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-08",
+      "time": "02:57",
+      "account": "DJGlooM",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Я все жду пока х***ы что–то спизданут про турков в аспекте недопоставки им оружия и связи с землетрясением. Я верю, они всё еще могут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2342876/#31298107",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-08",
+      "time": "11:40",
+      "account": "DJGlooM",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], сдаются маломальски слаженные подразделения, где есть хоть какое–то доверительное общение и где ситуация безвыходная, когда командиры бросили а так не забывай, что три х***а это партизанский отряд с предателем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2342946/#31298605",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-03",
+      "time": "01:45",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ЭЭ, овцееб, а где про мамку, становишься человекос, что ли?! Неее! Ты Овцееб, из тех, кто не расследует зверства на своей территории... такими вы пока и останитесь, дикие обезьяны, х***е сраное, крючконосое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2171284/#29568959",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-03",
+      "time": "01:48",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Sher–Khan, х***л, таки попався... но не знал что такая крупненькая рыба попадется...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180882/#29568961",
+      "archive": ""
+    }
+  ]
+}

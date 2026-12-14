@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-22",
+      "time": "14:12",
+      "account": "mcf",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], согласен. Хотя в разговорной речи мы употребляем слово х***л в совершенно не оскорбительном смысле (и это всегда так было просто как краткое обозначение национальности), но в последнее время мне кажется многие обижаются.\nИ наоборот слово м*****ь всегда имело оскорбительный смысл, потому что это не национальность, не русский, не москвич, а нечто другое.\n\nУкропы и укры однозначно в сад. Это прямое оскорбление.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258734/#30518232",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-22",
+      "time": "14:36",
+      "account": "mcf",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а давай спросим х****в, считают ли они это слово оскорблением в свой адрес? Нормальных х****в, не упоротых нациков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258734/#30518389",
+      "archive": ""
+    }
+  ]
+}

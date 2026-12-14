@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-20",
+      "time": "16:38",
+      "account": "Der_RBD",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "volk–kuraga, ну, извиняюсь, не туда посмотрел. Тем более, я не возмущаюсь. А зачем России вообще разрушать город, дома? Нашим это не нужно — слишком добрые, чтобы просто бомбить за то, что х***ы хотят посадить \"м******й на ножи\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269712/#30639139",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-20",
+      "time": "23:31",
+      "account": "Der_RBD",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "volk–kuraga, Россия никогда не врала, и признавала, что это наши войска обстреливали Грозный. А х***ы врут, когда только рот открывают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269712/#30640401",
+      "archive": ""
+    }
+  ]
+}

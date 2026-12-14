@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-25",
+      "time": "00:13",
+      "account": "Tolik_5_let",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Чё пиздите?!\nЦекака казал: цэ отечественная война для х****в (не путать с украинцами)\nТам, в военкомат, очередь как в сэконд\n\nПидрила [user] сюда иди",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2353435/#31388665",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-25",
+      "time": "09:23",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Как так?\nВот ведь, только вчера х***ы объявили о наступлении на запорожском направлении\nТопливо не подвезли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2353460/#31388978",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-31",
+      "time": "08:58",
+      "account": "psidorov",
+      "community": "vanga-way",
+      "kind": "comment",
+      "quote": "[user], эткуда у х***а книги, это джыпег на заставке!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2418768/#31868265",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-31",
+      "time": "13:36",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], м*********и покидьки!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415966/#31868678",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-31",
+      "time": "22:27",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "post",
+      "quote": "Эуропэйськэ жыття\nСмотрим здесь.\n\nПавло ШехтманЪ.\n[user]\nРоссияне, знаете что это такое? Цэ сэконд–хэнд. Цэ шмоткапродавач, хдэ мiжно бачiть самие моднувальнiе одеждувачи з Еуропы😍. Признайся м*****ь — слюни потиклi,да?\nСУГС!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2419306/",
+      "archive": ""
+    }
+  ]
+}

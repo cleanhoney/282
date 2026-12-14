@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-13",
+      "time": "00:32",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], ты сообщил, что, цитата:\nХ***ы разъебали брянский полупроводниковый завод, где производили комплектуху для ракет, которыми ебошат х****в.\nИ прочитал ты об этом у Эксперова.\nЯ тебе сообщаю, что разьебали — это такая гипербола, суть художественое преувеличение, ибо тот же РБК, на который ты ссылаешься, упоминает похожие атаки на завод в прошлом, с абсолютно теми же симптомами и последствиями.\nТеперь понятнее, почему я считаю, что ты пркушал у Эксперова говна?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2559185/#32692832",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-13",
+      "time": "00:43",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], и что же мобилизованные украинцы будут делать с отсиживающимися в тылу х*****и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2558992/#32692835",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-13",
+      "time": "01:13",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], в смысле \"когда поймут\"? Опять х****м должны? Нахуй пройдите, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2558992/#32692848",
+      "archive": ""
+    }
+  ]
+}

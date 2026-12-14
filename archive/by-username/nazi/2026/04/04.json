@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-04-04",
+      "time": "11:08",
+      "account": "nazi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], что не рассказывай, а геополитический расклад на долгие годы после этой войны был в пользу ж***в. Это исторический факт.\nВот тебе картинка про голожопых, изучай:\n[image: https://cdn.jpg.wtf/futurico/59/88/1775290098-5988f01837f73e04df0453b261aaea1e.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2562871/#32716643",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-04",
+      "time": "18:38",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Если верить Блумбергу, то в Тольятти х***ы нанесли удар по \"КуйбышевАзот\":\nУкраина заявляет о попадании в завод по производству азотных удобрений в российском городе Тольятти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2563258/#32717129",
+      "archive": ""
+    }
+  ]
+}

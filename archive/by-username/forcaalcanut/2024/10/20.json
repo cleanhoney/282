@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-20",
+      "time": "11:24",
+      "account": "forcaalcanut",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "и тут ж**ы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463593/#32180633",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-20",
+      "time": "12:23",
+      "account": "forcaalcanut",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], чё, ты Тюркие пишешь–говоришь, или Турция? Нахуй пошла эта редактируемая сбежавшими в Ригу х*****и википукия!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463558/#32180667",
+      "archive": ""
+    }
+  ]
+}

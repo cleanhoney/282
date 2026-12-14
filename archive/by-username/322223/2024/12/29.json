@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-29",
+      "time": "17:39",
+      "account": "322223",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], На этом дурацком предположении мы и завершим ваши нелепые попытки отмазать очередной тупой х********с: сове больно, а глобус сломался. Dixi.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476797/#32265188",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-29",
+      "time": "23:13",
+      "account": "322223",
+      "community": "oil",
+      "kind": "comment",
+      "quote": "[user], Да ну, да брось. Х***ы наше топливо гораздо быстрее американским заменили — за несколько лет. Вернуть всё взад — это ещё более быстрый процесс, тем более когда есть та производственная база, на основе которой ЗАЭС в своё время и строилась.\n\nНо да, ты прав: это не произойдёт уже в следующем году — тот отпущен на подготовку(!) к запуску.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476986/#32265527",
+      "archive": ""
+    }
+  ]
+}

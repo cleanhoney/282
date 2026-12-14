@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-12",
+      "time": "20:10",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ого))) 46летний пиздабол [user] в чатике про мамаш и папаш, как же опустилась х********я ципсота, неужели твоих старших поубивали и пригнали такое никчёмное говно типа тебя?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309474/#31003633",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-12",
+      "time": "22:17",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а, что мешает тебе засратому ссыкливому ципсошнику быть из Питера? Ципсошник обязательно из х********й Жмеринки должен быть? Блять какой же ты беспросветно тупой, это пиздец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2309474/#31004112",
+      "archive": ""
+    }
+  ]
+}

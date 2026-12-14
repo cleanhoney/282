@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-22",
+      "time": "07:26",
+      "account": "Tolik_5_let",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Наверно, это больно...\nБыть х****м, а не казаться",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2493527/#32362894",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-22",
+      "time": "18:32",
+      "account": "Tolik_5_let",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "Х***ы педалят, что мы сами подорвали ))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2493649/#32363384",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-22",
+      "time": "20:02",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Простите, не расслышал. Для чего вам нужно перемирие?\n\"М******в на ножі\" (2014 год) уже не так весело?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2493667/",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-22",
+      "time": "20:39",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л\nАндрогин",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2493667/#32363458",
+      "archive": ""
+    }
+  ]
+}

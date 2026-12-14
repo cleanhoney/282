@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-20",
+      "time": "20:26",
+      "account": "Zitron",
+      "community": "shestakov",
+      "kind": "comment",
+      "quote": "[user],\nА я может и уважаю, например уроженца Днепропетровска поэтам Михаила Светлова.\nОн медлит с ответом,\nМечтатель–х***л:\n— Братишка! Гренаду\nЯ в книге нашел.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269947/#30639835",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-20",
+      "time": "20:32",
+      "account": "Zitron",
+      "community": "shestakov",
+      "kind": "comment",
+      "quote": "[user],\nВот истинно!\nЛюбой текст юмориста–е***я это такое \"евангелие\" на 4–5 языках разом, надо, чтоб на каждом хотя бы улыбнулись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269947/#30639854",
+      "archive": ""
+    }
+  ]
+}

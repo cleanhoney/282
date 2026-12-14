@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-19",
+      "time": "13:06",
+      "account": "Butch_ara",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], е***и, кто ж ещё?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2492977/#32359342",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-19",
+      "time": "15:25",
+      "account": "Butch_ara",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да нет, он просто чушь какую–то говорит. Это свойственно многим гейропейским политикам.\nНу или он отождествляет себя с х*****и. Хер его поймёшь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2493041/#32359539",
+      "archive": ""
+    }
+  ]
+}

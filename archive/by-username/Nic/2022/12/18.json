@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-18",
+      "time": "11:08",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Казалось бы, причем тут х***ы?..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2331264/#31195153",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-18",
+      "time": "23:08",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Бригада уже тут.\nНапиток, который никогда не существовал: спиртовая настойка из дохлого крота.\nКротовуха — типичный пранк, который вышел из–под контроля. Просто получилось как–то смешно, ибо явно был виден х******й чуб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2331438/#31196541",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-04",
+      "time": "20:31",
+      "account": "Der_RBD",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Это как х***ы гордятся, что \"Carol of the Bells\" основана на украинской песне \"Щедрик\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2228064/#30115329",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-04",
+      "time": "20:55",
+      "account": "Der_RBD",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Это называется красивым х********м словом \"Незалежность\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2227944/#30115411",
+      "archive": ""
+    }
+  ]
+}

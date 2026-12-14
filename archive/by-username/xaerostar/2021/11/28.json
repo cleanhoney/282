@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-28",
+      "time": "00:36",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], знаешь, что самое прекрасное в х********х? Они никогда не сбываются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2225173/#30083254",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-28",
+      "time": "00:43",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да, да, джедаи прилетят и нашего Дарт Вейдера скрутят. Знаешь, что самое прекрасное в х********х? Они никогда не сбываются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2225173/#30083291",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-28",
+      "time": "20:46",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Новости Украины: Всё стабильно\nНа политоте сейчас стоны, приуроченные к очередной годовщине мнимого голодомора — мол, коварные м*****и–коммунисты уморили голодом десятки миллионов украинцев.\nХочется спросить, а кто сейчас морит голодом украинцев? Опять м*****и? Путин лично? Кто сейчас устроил промышленностьмор, сельскохозяйствомор, наукомор, образованиемор, культуромор и т.д.?\nКто сейчас довел украинских пенсионеров до такого??!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2225700/",
+      "archive": ""
+    }
+  ]
+}

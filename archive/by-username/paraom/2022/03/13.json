@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-13",
+      "time": "21:31",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Кстати, панове. Вам не кажется, что святые джавелины и байрактары ж***о обделались в условиях настоящей войны?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267702/#30616087",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-13",
+      "time": "23:13",
+      "account": "paraom",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], ты дурачок у нас тут на зарплате, или шо? [image: https://cdn.jpg.wtf/futurico/5a/d4/1647202365-5ad4e1ba544bdbe48b5037b08ef675e8.jpeg]\nВой х*****ы по всем пабликам и только ты у нас весь в белом...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267751/#30616472",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-13",
+      "time": "23:42",
+      "account": "paraom",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], блять, что ты несешь, Тарасик?\nГугли в телеге сегодняшнюю бомбардировки Яворива.. Смачного. Истерика х*****ы доставляет неимоверно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267751/#30616564",
+      "archive": ""
+    }
+  ]
+}

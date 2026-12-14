@@ -1,0 +1,71 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-22",
+      "time": "12:25",
+      "account": "Есения",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], а тебе? Ты ж наполовину х***л.\nЯ нормально. Люблю Москву и Питер. У нас все потужно, ебем вас во все дыры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399637/#31724072",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-22",
+      "time": "13:06",
+      "account": "Есения",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], много ты для м*****я знаешь слов.\nЯ сама СБУ, дурачок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399637/#31724136",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-22",
+      "time": "15:14",
+      "account": "Есения",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "[user], все–таки к х****м, по последнему комменту.\nОни что, всю его семью вырезали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399788/#31724317",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-22",
+      "time": "15:44",
+      "account": "Есения",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], не поняла, забанил или передумал, морда ж*******я?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399637/#31724357",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-22",
+      "time": "16:46",
+      "account": "Есения",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], не заметил, что по–русски, м*******у? Это вам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399847/#31724423",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-22",
+      "time": "16:57",
+      "account": "Есения",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], потужно у кого–то пукан выбухнув.\nКак м*****и быстро стали учить украинский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399847/#31724433",
+      "archive": ""
+    }
+  ]
+}

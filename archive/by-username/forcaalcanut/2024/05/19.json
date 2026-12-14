@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-19",
+      "time": "10:27",
+      "account": "forcaalcanut",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], он х***л московский",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2439040/#32018195",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-19",
+      "time": "13:58",
+      "account": "forcaalcanut",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], модную удавку на шее заимствовали всё же у хорватских наёмников, которые если кого и угнетали, то боснийских крестьян и портовых шлюх из Дубровника. Впрочем, х*********и вполне могли оказаться на Балканах в качестве наемников османских султанов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2439016/#32018419",
+      "archive": ""
+    }
+  ]
+}

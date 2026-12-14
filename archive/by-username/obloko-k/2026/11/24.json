@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-24",
+      "time": "08:58",
+      "account": "obloko-k",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Хуже х****в только упёртые \"патриоты\", которым \"ссы в глаза, а им всё Божья роса\". Вы, как я понял — из таких.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2605116/#32945217",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-24",
+      "time": "09:01",
+      "account": "obloko-k",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х********й запахло...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2605116/#32945225",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-11-11",
+      "time": "10:54",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Фрикативное \"г\"* на 0:44\nФСБ сорвала украинско–британскую операцию по угону российского МиГ–31 с гиперзвуковой ракетой \"Кинжал\".\n_____________________________________\n*То,  на чем палятся х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2537730/",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-11",
+      "time": "11:03",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], именно, как правило, х***ы отчаянно ноют и гундосят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2537730/#32567535",
+      "archive": ""
+    }
+  ]
+}

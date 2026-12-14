@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-03",
+      "time": "11:13",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да похуй, тут математика простая — если не будет х****в, то не будет войны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2419776/#31872506",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-03",
+      "time": "21:59",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Думаю пора, наконец, из Би–2 переименовать их в Ж***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2419748/#31873085",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-03",
+      "time": "23:08",
+      "account": "psidorov",
+      "community": "the_kabbalah_of_cuisine",
+      "kind": "comment",
+      "quote": "[user], [user], [user], дгузья, хотел бы напомнить, что силой вас сюда никто не тащит, а за нарушение правил подсайта здесь банят. А х****в вдобавок еще и ебут с особым цинизмом и удовольствием. Не будьте как х***ы, дгузья!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2419818/#31873129",
+      "archive": ""
+    }
+  ]
+}

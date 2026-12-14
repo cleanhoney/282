@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-08-16",
+      "time": "12:46",
+      "account": "xaerostar",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], х***ы за это ответят!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2586399/#32849596",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-16",
+      "time": "12:49",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ну да, ведь без таких видео х***ы и не узнаю, попали они куда–то или нет. Ведь вся разведывательная группировка НАТО на них не работает, правда же?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2586060/#32849599",
+      "archive": ""
+    }
+  ]
+}

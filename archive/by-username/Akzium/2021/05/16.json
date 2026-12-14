@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-16",
+      "time": "09:22",
+      "account": "Akzium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "К х*********у, херя, не имею никакого отношения. И флажок рядом с моим ником тебе тому простое доказательство.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2151359/#29210500",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-16",
+      "time": "09:32",
+      "account": "Akzium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Израильские гражданство арабам, рабочие места на е*******й территории, социальные выплаты — нет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2151608/#29210521",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-16",
+      "time": "13:22",
+      "account": "Akzium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Все просто херя. Ответь на вопрос, кого бы ты хотел виделись соседом по лестничной клетке — е***я или палестинского араба. И все сразу станет понятно :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2151787/#29211374",
+      "archive": ""
+    }
+  ]
+}

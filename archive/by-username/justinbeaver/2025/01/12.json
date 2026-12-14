@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-12",
+      "time": "10:41",
+      "account": "justinbeaver",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "Ебать, х*****а ты тупая, ошибку в слове рестлинг ты после моей подсказки исправила, но тупой х******й быть не перестала. И космонавтику, вы, х***ы, по той же вашей врожденной тупости просрали. Стиранием корявых постов этого вашего просера не исправить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2479363/#32280743",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-12",
+      "time": "19:39",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "ж***в слушать — себя не уважать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2479478/#32281385",
+      "archive": ""
+    }
+  ]
+}

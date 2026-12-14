@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-23",
+      "time": "01:14",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я из России х*****к, тут у нас строят, и налоги уходят на это. Родной. Как там у вас — хуй знает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2177048/#29522043",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-23",
+      "time": "01:23",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х*****к, нужно больше скобочек. Скобочки весу прибавляет. А эуропейцам деньги платят",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2176647/#29522057",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-23",
+      "time": "19:16",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну вот опять порвался, х*****к. А мы еще даже не начали за борщ. Порох баблишка не дает? Берут совсем имбециллов по объявлению за мелкий прайс, верно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2176974/#29525482",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-23",
+      "time": "23:53",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А на украине как, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2176647/#29526734",
+      "archive": ""
+    }
+  ]
+}

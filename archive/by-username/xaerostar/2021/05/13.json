@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-13",
+      "time": "18:56",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], чому как х***л, так непременно долбоёб?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150747/#29200153",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-13",
+      "time": "23:19",
+      "account": "xaerostar",
+      "community": "retrospectiva",
+      "kind": "post",
+      "quote": "Х*******и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150910/",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-13",
+      "time": "23:55",
+      "account": "xaerostar",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], да все аккаунты, с которых ванговали невероятные успехи Украины и крах рашки, фейковые. Чего уж мелочиться. А на самом деле х***ы знали, что будет жопа. Ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150910/#29201490",
+      "archive": ""
+    }
+  ]
+}

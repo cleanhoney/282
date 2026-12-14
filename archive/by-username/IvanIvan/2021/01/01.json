@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-01",
+      "time": "19:20",
+      "account": "IvanIvan",
+      "community": "ukraine_facts",
+      "kind": "comment",
+      "quote": "[user], нацики из России решали вопрос с фашистами, но они нацики. Ха–ха–ха. Не получится переписать историю, не надейся, х******т.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2095901/#28534885",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-01",
+      "time": "19:44",
+      "account": "IvanIvan",
+      "community": "ukraine_facts",
+      "kind": "comment",
+      "quote": "[user], карма на Д3 — это показатель вовлеченности пользователя в местные разборки. У кого позитив — тот х******т. У кого минус — тот за Россию. Все ведь очевидно и прозрачно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2095901/#28534980",
+      "archive": ""
+    }
+  ]
+}

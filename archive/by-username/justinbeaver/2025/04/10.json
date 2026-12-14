@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-10",
+      "time": "13:14",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2497359/",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-10",
+      "time": "14:01",
+      "account": "justinbeaver",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], постой, и вот это УГ — все, на что ты способен? Ради чего я тут время трачу? Слушай, а может ты х***л? Это бы идеально объяснило твою тупость.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2497165/#32382796",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-10",
+      "time": "23:41",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "А у х****в — выходной!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2497473/",
+      "archive": ""
+    }
+  ]
+}

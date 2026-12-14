@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-23",
+      "time": "16:42",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Свиньи как обычно\nАктивисты перекрасили в цвета украинского флага асфальт перед посольством России в Лондоне.\n\nАнгличанам привет, не забудьте скинуться на поддержку х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346634/",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-23",
+      "time": "20:46",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Задница х***а не достаточно подробно снизу прорисована, так сходу и не понятно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346684/#31331081",
+      "archive": ""
+    }
+  ]
+}

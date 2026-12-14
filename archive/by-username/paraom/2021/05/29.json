@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-29",
+      "time": "14:39",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а расскажи–ка лучше за успехи х***************и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2156599/#29273787",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-29",
+      "time": "21:03",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], видишь, Рома, обосрал ты хорошего, доброго, умного и зрелого гражданина России и вечер не прошёл зря у либерального уебка–х**********а Козлова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2156763/#29274785",
+      "archive": ""
+    }
+  ]
+}

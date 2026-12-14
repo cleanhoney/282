@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-02",
+      "time": "19:41",
+      "account": "Souznik",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], есть у меня такой знакомый из Донецка. Орал \"За ДНР, смерть х****м!!!\" А однажды ночью к нему пришли ополченцы и уволокли в яму. К счастью, родственники смогли его вызволить дней через пять.\nСамое смешное, что он продолжил топить за ДНР.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2110120/#28727080",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-21",
+      "time": "14:16",
+      "account": "father_gorry",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну да, все верно, армяне и грузины — х****и, потому что православные. Казахи, узбеки, азеры, туркмены — ч***и, потому что тюркоязычные, тюрки. Но кто таджики? Просто чероножопые?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2433830/#31981058",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-21",
+      "time": "17:48",
+      "account": "father_gorry",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], может, потому что не все х****и — говно? Например, Серж Танкян.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2433830/#31981308",
+      "archive": ""
+    }
+  ]
+}

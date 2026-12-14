@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-12",
+      "time": "06:30",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ты какой–то меркантильный даже для х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2206834/#29860212",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-12",
+      "time": "21:53",
+      "account": "McArrow",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Троебалт [user] тоже вангует плохо, и не известно достоверно, не х***л ли он.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2207189/#29864122",
+      "archive": ""
+    }
+  ]
+}

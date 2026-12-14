@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-19",
+      "time": "16:59",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], пока повода не вижу.\nПодкинь повод, будет про \"х****в\"\nСтранно, что ты украинцев х*****и называешь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2222025/#30039496",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-19",
+      "time": "17:51",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я еще раз скажу, троллю я в ответ тем, как вы говорите \"х****м\", которые лучше меня знают, как живется в России.\nА что плохого в том, что народу раздадут по касарю? Если не сложно, объясните.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2222025/#30039681",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-19",
+      "time": "19:56",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], меня и всех кого я знаю, не парит быть кацапом и м******м. Вообще похуй. На ход машины не влияет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2222025/#30040222",
+      "archive": ""
+    }
+  ]
+}

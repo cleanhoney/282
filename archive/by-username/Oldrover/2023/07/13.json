@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-13",
+      "time": "08:10",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], не переживай, х*****к, мы чистим. Где Залужный, кстати?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379384/#31579659",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-13",
+      "time": "12:05",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], да, кстати, так же интересен момент появления этого сообщения — сразу после эпических обосратушек зелибобы на саммите НАТО. Х*******м надо срочно перебивать негативную информповесточку.\nВот и наша домашняя ципсота активизировалась, скачет по всему посту. Хрювня сама себя не заработает, да, [user]?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379384/#31579968",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-13",
+      "time": "23:42",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Упс, зей дид ит эгейн\nВы не поверите, но х***ы снова сделали это!\nСнова наваяли графического контента в честь нового, ещё более лучшего вундерваффе.\nПравда, в этот раз зрада наступила прям сразу: Пентагон по результатам саммита НАТО назвал поставки F–16 Украине «несвоевременными».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379573/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-09",
+      "time": "00:43",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну так да дитятко по украинским учили блять, получатся. В Ленинграде — в нем. Но как ты выжил–то с бандеровской этой хуйней в СССР? Красава. Самому блять не противно? В Канаде сейчас обитаешь на всех своих тебе ссать с колоколни — верно, х*****к? Ну блять, очевидно. Ленинград, блять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2217587/#29987408",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-09",
+      "time": "00:46",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я нихуя не понямаю че ты мне хочешь возразить, но это и не суть. Питер — пришел Питер он же первый и сделал в болоте город. Че там кто ссал в это болото и какие бактерие в него фотосинтезировали — это поебать. Но х****м получается опять обидно? Сука — это не Киев, это ебаное болото.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2217587/#29987414",
+      "archive": ""
+    }
+  ]
+}

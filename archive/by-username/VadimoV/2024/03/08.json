@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-08",
+      "time": "14:20",
+      "account": "VadimoV",
+      "community": "z",
+      "kind": "comment",
+      "quote": "И х***ы это заполучили. Заебизззь чё!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426524/#31917282",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-08",
+      "time": "14:47",
+      "account": "VadimoV",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], а х***ы для себя это подбирают? Оно уже давно в Пентагоне.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2426524/#31917313",
+      "archive": ""
+    }
+  ]
+}

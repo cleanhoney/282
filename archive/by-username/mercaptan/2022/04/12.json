@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-12",
+      "time": "19:28",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], а при чём тут \"е***й\"? И у тех нацистов служили е***и.\nА сионизм вообще откровенная разновидность нацизма. С тем же \"понад все\" в форме \"б–гоизбранного народа\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2276812/#30714321",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-12",
+      "time": "19:31",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], сотни \"городских сумасшедших\" ещё в первую Чечню ездили \"убивать м******й\". Причём по возвращении у них не было никаких проблем с властью из–за этого. Тем самым власть Украины указала на своё отношение к убиванию м******й как к не вызывающей нареканий идее. Уже тогда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2276812/#30714324",
+      "archive": ""
+    }
+  ]
+}

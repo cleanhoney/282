@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-01",
+      "time": "14:07",
+      "account": "stavanger",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], [user]\nя вылез, твой ход, лаптеногий.\nСмерть м******м! Всем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191720/#29691413",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-01",
+      "time": "17:16",
+      "account": "stavanger",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], лопать, лапоть!\nи засунь себе свои статьи себе в жопу. ну, или маме своей.\nмочить м******й — нет такой статьи даже в рф.\nСлава Украине, смерть м******м!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191720/#29692344",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-01",
+      "time": "17:21",
+      "account": "stavanger",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "₽[user] забирайте их себе, м********в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191944/#29692372",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-01",
+      "time": "17:31",
+      "account": "stavanger",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], смерть м******м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191944/#29692424",
+      "archive": ""
+    }
+  ]
+}

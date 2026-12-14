@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-10",
+      "time": "12:03",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], не, х***ы ещё не отметились. Что–то тупят сегодня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2126005/#28900196",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-10",
+      "time": "15:18",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], им нужны великие потрясения, нам нужна великая Россия. Всё. Пример х****в сломавших систему и получивших последствия — перед глазами, но они его предпочитают не замечать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2126005/#28901342",
+      "archive": ""
+    }
+  ]
+}

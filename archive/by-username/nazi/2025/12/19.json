@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-19",
+      "time": "14:04",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ну как же. Х***ы подсуетились уже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2544828/#32612739",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-19",
+      "time": "14:16",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Сикорский, Челомей, Глушко, Королев и Кибальчич. Все записаны в х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2544828/#32612753",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-19",
+      "time": "14:20",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], понятно же, что все с фамилией оканчивающейся на \"О\" — х***ы. Их сразу в список.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2544828/#32612762",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-19",
+      "time": "14:25",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дважды х***л, ненуачё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2544828/#32612771",
+      "archive": ""
+    }
+  ]
+}

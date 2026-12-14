@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-26",
+      "time": "02:15",
+      "account": "ohlol",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****м — точно не стоит",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2382009/#31599315",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-26",
+      "time": "20:02",
+      "account": "ohlol",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], однако, пока в основном обольщаются х***ы, которым мриется, как они будут вести партизанскую войну на востоке. Я же уверен, что после всего, там за одно слово \"бандера\" их будут сразу же пиздить, причем ногами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2382009/#31600345",
+      "archive": ""
+    }
+  ]
+}

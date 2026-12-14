@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-14",
+      "time": "12:17",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], занесли палочку Коха х****м",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415864/#31844673",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-14",
+      "time": "13:41",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Arty–Uoff, а они все врут. Х***ы, например, врут всегда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415864/#31844779",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-14",
+      "time": "14:50",
+      "account": "psidorov",
+      "community": "btw",
+      "kind": "comment",
+      "quote": "[user], ебать ты лошара. Х****м слова не давали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415955/#31844893",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-14",
+      "time": "17:43",
+      "account": "psidorov",
+      "community": "btw",
+      "kind": "comment",
+      "quote": "[user], возможно, ты и прав. Сначала котам, а потом и х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415955/#31845143",
+      "archive": ""
+    }
+  ]
+}

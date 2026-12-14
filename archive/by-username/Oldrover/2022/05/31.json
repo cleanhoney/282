@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-31",
+      "time": "18:13",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Аэродинамика и сопромат це м*********е лженауки, к тому же этот очкарик не смог правильно ответить на вопрос «чё самый умный штоле, падла?»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2288527/#30810900",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-31",
+      "time": "18:51",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], а зачем им это? Чего добиваются х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2287544/#30810950",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-31",
+      "time": "20:38",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "«Надо просто немного подождать» — главная мантра любого х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2288567/#30811131",
+      "archive": ""
+    }
+  ]
+}

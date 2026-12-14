@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-27",
+      "time": "12:35",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Сколько раз надо повторить х***у, чтобы он понял?\nСовсем не пророссийский комментатор распедаливает Бибику с  Фабрицы новын за х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2440458/",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-27",
+      "time": "20:17",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], если бы боженька не хотел, чтобы мы смеялись над х*****и, он бы их не создавал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2440509/#32027820",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-27",
+      "time": "21:42",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Полный видео–пранк с певцом Шарлотом...\n...как он сам про себя сказал,  наполовину е****м, желающим противостоять русской мордорской тупости и погрузиться в украинскую культуру.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2440567/",
+      "archive": ""
+    }
+  ]
+}

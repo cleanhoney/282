@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-20",
+      "time": "16:31",
+      "account": "forcaalcanut",
+      "community": "historydocs",
+      "kind": "comment",
+      "quote": "[user], ёба, тут про ч**********в речь и их говнонравы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2153255/#29231450",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-20",
+      "time": "17:01",
+      "account": "forcaalcanut",
+      "community": "historydocs",
+      "kind": "comment",
+      "quote": "[user], а Ч*******н — нет, они в белых халатах и чалмах, невинные? А русские за них виноватые? Тьфу те в глаз и срать тебе в панамку!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2153255/#29231619",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-20",
+      "time": "17:32",
+      "account": "forcaalcanut",
+      "community": "historydocs",
+      "kind": "comment",
+      "quote": "[user], пиздобол ты! Узбекистан в Россию не входит — какого хуя автобус Россию сразу обвинил в ч************х нравах? В 32ом Узбекистан сколько лет под Россией был, а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2153255/#29231788",
+      "archive": ""
+    }
+  ]
+}

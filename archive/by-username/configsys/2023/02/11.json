@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-11",
+      "time": "09:37",
+      "account": "configsys",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], То есть не покажешь?\nИ пруфов нет\nА ну как х******а ложкой? Ему же так и надо!!! Нужно точно все установить\nБеги ищи пруфы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343497/#31305675",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-11",
+      "time": "09:42",
+      "account": "configsys",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Ах ты еще и х******а....\nА в 12 году у вас тама в футболян гоняли и никто никого не ненавидел\nКак так получилось?\nГде вы были эти 10 лет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343497/#31305679",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-11",
+      "time": "10:25",
+      "account": "configsys",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], А моделька это запад?\nОна отменила?\nЧот вот на западе–то как раз и не отменяют\nЭто всяким бамбассятам мерещится\n\nИ кстати сдай тест. А ну как х******а??? Как ты будешь жить дальше?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343497/#31305741",
+      "archive": ""
+    }
+  ]
+}

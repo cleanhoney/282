@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-21",
+      "time": "09:20",
+      "account": "Zianovietrusiki",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], Пушнина у х****в своя)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2428749/#31935201",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-21",
+      "time": "15:13",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы неоднократно, словами и делами проявляли крайнее неуважение к Китаю — одному из ключевых партнеров своего главного врага. Ну не долбоебы ли? Вся козацька сущность в этом. Все анекдоты про х****в — об этом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2428745/#31935768",
+      "archive": ""
+    }
+  ]
+}

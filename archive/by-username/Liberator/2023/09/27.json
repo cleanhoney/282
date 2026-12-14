@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-27",
+      "time": "20:13",
+      "account": "Liberator",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а можно было бы переиначить.\nпидарас Гоголь продался м******м\nили наоборот, украинский народ нищенствует, потому что м*****и все забрали, и приходится печататься на языке платежеспособного читателя.\nсарказм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2394894/#31688266",
+      "archive": ""
+    }
+  ]
+}

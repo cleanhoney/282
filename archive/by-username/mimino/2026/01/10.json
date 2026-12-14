@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-10",
+      "time": "11:29",
+      "account": "mimino",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user], не обязательно ж*****а. Не исключаю, что молдаванка",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548417/#32630619",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-10",
+      "time": "17:47",
+      "account": "mimino",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user], но ты–же не русский. Если человек надевает кокошник и косоворотку, срёт на площади, снимает это на видео и выкладывает в интернет — это или журналист bbc или х***л пропагандист. Или ещё какая шляпа, но никак не русский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548417/#32630923",
+      "archive": ""
+    }
+  ]
+}

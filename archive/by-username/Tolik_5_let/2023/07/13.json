@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-13",
+      "time": "08:34",
+      "account": "Tolik_5_let",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Маленькими ложечками говно х****м скармливает)))\nНашла себе антисептик",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379370/#31579692",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-13",
+      "time": "08:41",
+      "account": "Tolik_5_let",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "))))))) 9 минут терла х****м уши салом, а потом такая, хуякс: я ничего не понимаю, что происходит",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379370/#31579705",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-13",
+      "time": "08:56",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Он нулевой пациент х*********а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379407/#31579727",
+      "archive": ""
+    }
+  ]
+}

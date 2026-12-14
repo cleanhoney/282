@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-23",
+      "time": "07:48",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не переживай, х***ы вольный народ, они хозяева в своей стране. Захотят — и вмиг скинут злочинну владу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2434536/#31983590",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-23",
+      "time": "23:15",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Не надо полумер, рассказывай уже всю правду:\n1) Иванов был фигурантом расследований ФБК\n2) Х***ы в тот же день уволили у себя зам.министра обороны Половенко.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2434757/#31984847",
+      "archive": ""
+    }
+  ]
+}

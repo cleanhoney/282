@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-30",
+      "time": "00:22",
+      "account": "Akzium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х*******й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2145705/#29140755",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-30",
+      "time": "21:07",
+      "account": "Akzium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Эта х*******я нищета из Одессы по себе людей оценивает?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2146257/#29145037",
+      "archive": ""
+    }
+  ]
+}

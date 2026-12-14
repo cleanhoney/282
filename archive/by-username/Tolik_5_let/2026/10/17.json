@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-17",
+      "time": "08:49",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/03/dc/1792216177-03dc8e723d457b1b73585cccda815ea4.jpeg]\nЕС — ералаш, х***ы — просто нытики, Смешной карнавал мелюзги.\n От службы, от дружбы, от прелой политики Безмерно устали мозги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2597842/#32912345",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-17",
+      "time": "13:13",
+      "account": "Tolik_5_let",
+      "community": "2ch",
+      "kind": "comment",
+      "quote": "[user], как знать\nЕ*****и грудастые",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2597828/#32912476",
+      "archive": ""
+    }
+  ]
+}

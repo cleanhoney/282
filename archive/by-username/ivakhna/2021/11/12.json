@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-12",
+      "time": "13:40",
+      "account": "ivakhna",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***а расстраивает, что в России, даже БАД нужно сертифицировать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219118/#30004162",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-12",
+      "time": "19:57",
+      "account": "ivakhna",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Что значит \"первые потери\"? Х***ы же убили уже всех.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2219225/#30006162",
+      "archive": ""
+    }
+  ]
+}

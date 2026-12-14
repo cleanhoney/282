@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-08-24",
+      "time": "00:23",
+      "account": "rongo",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Глупую эээстонскую буратинку сейчас х***ы с говном сожрут. Но для начала изнасилуют на Миротворце.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2388323/#31639288",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-24",
+      "time": "18:26",
+      "account": "rongo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Есть ещё потрясающее по своей лингвистической тупости слово \"Вiдчизна\". Переделка из \"Отчизны\" по принципу \"не так как у м******й\" \"От\" –> \"Вiд\". Вот теперь у х****в есть отец ветчины Вiдче Наш.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2388441/#31640257",
+      "archive": ""
+    }
+  ]
+}

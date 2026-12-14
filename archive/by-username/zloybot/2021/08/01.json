@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-01",
+      "time": "21:05",
+      "account": "zloybot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х*****к я тебя в хуй разебу ты понимаешь?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180912/#29563408",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-01",
+      "time": "21:06",
+      "account": "zloybot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х*****к я тебя в хуй разъебу ты понимаешь?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180912/#29563414",
+      "archive": ""
+    }
+  ]
+}

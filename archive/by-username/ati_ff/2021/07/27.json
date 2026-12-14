@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-27",
+      "time": "15:45",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Отож. Давайте жить дружно, х***ы ебучие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2178890/#29540798",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-27",
+      "time": "16:04",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Просыпается, смотрит в окно на суседа, шепчет под нос — дякую божи, шо я не х***л, и идет работать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2178900/#29540888",
+      "archive": ""
+    }
+  ]
+}

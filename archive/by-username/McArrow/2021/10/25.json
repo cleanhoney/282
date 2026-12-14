@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-25",
+      "time": "21:05",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Забыл чтоле, рыбка моя? не надо на людей ч*****и обзываться, мразь нацисткая.\n\nЗы: Пипец у леммингов память короткая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212132/#29923234",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-25",
+      "time": "22:25",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], абы не як у м******в.jpg",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212222/#29923564",
+      "archive": ""
+    }
+  ]
+}

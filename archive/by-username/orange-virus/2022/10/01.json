@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-01",
+      "time": "18:22",
+      "account": "orange-virus",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], я свои 2 года отслужил, когда твои мамка с папкой на горшках сидели.\nИ дружбу народов х********ю внимательно еще тогда рассмотрел.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2314088/#31045839",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-01",
+      "time": "18:36",
+      "account": "orange-virus",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], война — не футбол. В защите не выиграть.\nНе хватает пехоты, — выноси мосты, подстанции, нефтехранилища, долби по всему, что шевелится.\nА у нас, такое ощущение, большая часть начальства всё ждёт, что завтра х***ы сдадутся.\nБомбим в основном \"русские\" области, а основу на Захiде бережем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2314088/#31045858",
+      "archive": ""
+    }
+  ]
+}

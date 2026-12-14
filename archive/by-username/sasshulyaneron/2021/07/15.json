@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-15",
+      "time": "16:55",
+      "account": "sasshulyaneron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], аааа, вон какой угар у умалишённых. Х***л купил колбасу с опарышем, аааааа, пиздец, угораем, накормили своих детей опарышем — ну чё, нормально.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2174722/#29487449",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-15",
+      "time": "18:29",
+      "account": "sasshulyaneron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ага, сидят по уши в дерьме, но на повестке дня вопрос: чё там у х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2174722/#29487857",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-15",
+      "time": "20:43",
+      "account": "sasshulyaneron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дурик, это лахта вся горит. Нормальная растопка, акурат перед олимпийскими играми. Там зарево более лучше будет. С новостями чё там у х****в не запаздывай. И работай не так топорно, как сегодня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2174722/#29488495",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-17",
+      "time": "16:12",
+      "account": "NikVic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я думаю, в этом виноваты х***ы. Если бы они на нас не напали, то нам и оборонятся не надо было бы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453023/#32110882",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-17",
+      "time": "16:16",
+      "account": "NikVic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а ты не знал?! Я ещё и х***л к тому же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453023/#32110887",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-17",
+      "time": "21:32",
+      "account": "NikVic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это ты сейчас жителей Крыма, ЛДНР, Запорожья и Херсонщины назвал \"хитрожопыми воинствующими х********и\"?! Вот это да. Круто.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453023/#32111112",
+      "archive": ""
+    }
+  ]
+}

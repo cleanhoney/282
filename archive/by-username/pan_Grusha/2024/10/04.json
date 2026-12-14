@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-04",
+      "time": "22:48",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], гомосевик ты же пиздабол. Твои слова это пыль. А х****м — пизда. Это правда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460889/#32164525",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-04",
+      "time": "23:27",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нет такого слова урашник. Тебе, х******а, надо подучить русский язык. Без этого не возьмем тебя сортиры мыть. Хехе",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460889/#32164570",
+      "archive": ""
+    }
+  ]
+}

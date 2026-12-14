@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-05",
+      "time": "00:05",
+      "account": "Oldrover",
+      "community": "ura",
+      "kind": "comment",
+      "quote": "[user], а вот и оно, знаменитое магическое мышление, характерное для палеолитических общин вроде х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2595471/#32901110",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-05",
+      "time": "00:08",
+      "account": "Oldrover",
+      "community": "ura",
+      "kind": "comment",
+      "quote": "[user], \"надо просто немного подождать\", ещё один классический х******й нарратив.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2595471/#32901116",
+      "archive": ""
+    }
+  ]
+}

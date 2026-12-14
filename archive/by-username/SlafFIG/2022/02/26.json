@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-26",
+      "time": "16:39",
+      "account": "SlafFIG",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Блять, а обращение к Красному Кресту катойто х*******ы с просьбой забрать тысячу убитых русских военнослужащих?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2261051/#30543745",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-26",
+      "time": "17:26",
+      "account": "SlafFIG",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот вы х***ы ебанаты, у вас блять Украину отключают, а вы всё про штоп у соседа поряся здохла!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2261130/#30544081",
+      "archive": ""
+    }
+  ]
+}

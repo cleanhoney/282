@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-30",
+      "time": "23:06",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Перепись х**********в закончил. Пара новых синегонойных заняли свое место в пантеоне чубатых говномесов. Маловато.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108125/#28709888",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-30",
+      "time": "23:13",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кто пришел вступиться за х**********в? Х********р заокеанский. И почему я не удивлен?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108125/#28709924",
+      "archive": ""
+    }
+  ]
+}

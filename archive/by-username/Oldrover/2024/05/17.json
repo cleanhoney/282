@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-17",
+      "time": "15:00",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], х***ы ржали–то, вот где ирония.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2438847/#32016405",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-17",
+      "time": "20:10",
+      "account": "Oldrover",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], Норвегия — искусственная страна с искусственным языком, придуманным одним–единственным литератором. Этакая х******а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2438888/#32016801",
+      "archive": ""
+    }
+  ]
+}

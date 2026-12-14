@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-01",
+      "time": "11:10",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Либерасты и х***ы, выбирайте свободу!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552017/",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-01",
+      "time": "17:43",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы диктуют свою непреклонную волю Владу Путену",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552082/",
+      "archive": ""
+    }
+  ]
+}

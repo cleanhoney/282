@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-04",
+      "time": "09:28",
+      "account": "Clementine",
+      "community": "kotiki",
+      "kind": "comment",
+      "quote": "[user], это мелкая е*******я версия нашего Гава — котенок Соломон",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455794/#32129681",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-04",
+      "time": "10:03",
+      "account": "Clementine",
+      "community": "kotiki",
+      "kind": "comment",
+      "quote": "[user], он самый. Выглядит как дикий. Притворяется е****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455942/#32129732",
+      "archive": ""
+    }
+  ]
+}

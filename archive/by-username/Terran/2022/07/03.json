@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-03",
+      "time": "15:03",
+      "account": "Terran",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Аааа, это многое объясняет. ну ок, поставлю ему коммент \"х********р\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2295425/#30874476",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-03",
+      "time": "16:15",
+      "account": "Terran",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Распидорасить мирное население — это, конечно, радикальный способ решения проблемы. Нет людей — нет проблем. Как говорил Гитлер. Но кроме фашистов в Киеве и других гороах есть и нормальные люди. Мы — не х**********ы и не НАТО–фашисты, это — не наш метод. А так то да, было бы эффективно, согласен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2295425/#30874602",
+      "archive": ""
+    }
+  ]
+}

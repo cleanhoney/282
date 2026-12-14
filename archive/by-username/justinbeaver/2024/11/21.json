@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-21",
+      "time": "17:10",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы, а у вас есть такое?\nОбращаюсь к х****м в збройныйх силах. Увидев в небе подобную картину, в первую очередь нужно вытянуть вперед руки с автоматом, чтобы капающая сталь не испортила кирзовые сапоги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469584/",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-21",
+      "time": "17:19",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], а это чтобы х****м больше осталось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469584/#32219074",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-21",
+      "time": "22:59",
+      "account": "justinbeaver",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Х**********д доповидаэ\nР***я зассала бить по посольствам! Российский \"Авангард\" — шняга!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2469644/",
+      "archive": ""
+    }
+  ]
+}

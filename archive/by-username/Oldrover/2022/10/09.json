@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-09",
+      "time": "19:26",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], результаты весьма любопытны: кремлеботы проявили себя обладателями холодной головы и трезвого ума, считающими идею нанесения удара возмездия ненужной;\nХ***ы же так и не нашли ничего, объединяющего их народ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315693/#31062003",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-09",
+      "time": "20:12",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а на что–то надо влиять?\nКстати, о влиянии, подумай вот над чем: х***ы на что–то повлияли? Нет. Очередная твиттер–перемога, не более того. И самое смешное, что х***ы это прекрасно понимают и от этого бесятся и пуканят, прямо как ты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315693/#31062087",
+      "archive": ""
+    }
+  ]
+}

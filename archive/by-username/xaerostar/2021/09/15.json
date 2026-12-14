@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-15",
+      "time": "00:59",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], зацени какая чудесная проекция у политотошника [user] –\n[image: https://cdn.jpg.wtf/futurico/77/9e/1631656455-779e097da7cb446dcadd60f9b03e3a5f.png]\n\nРасскажи нам чубатый долбоёб [user] о том, как вы мечтаете м******к на гиляку, на Абрамсе по Красной площади, смерть ворогам и ради этой цели живете в говне. Живете в говне и с каждым годом всё глубже в него погружаетесь. Всё назло м******м, абы як не у м******й. Украина ничего вообще не производит. Не умеет. Ничего, даже кривые табуретки не умеет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2196605/#29747460",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-15",
+      "time": "23:39",
+      "account": "xaerostar",
+      "community": "retrospectiva",
+      "kind": "post",
+      "quote": "Любая перемога оборачивается, как известно, зрадой\nНу и кормить х****в мнимыми перемогами и просто обещаниями уже старая добрая традиция. Since 2014",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2196928/",
+      "archive": ""
+    }
+  ]
+}

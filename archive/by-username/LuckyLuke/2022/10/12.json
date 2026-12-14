@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-12",
+      "time": "17:25",
+      "account": "LuckyLuke",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты дурилка картонная если считаешь, что это случайно так вышло. Нам не выгодно загонять всю европу в аграрии, чтобы шёлковый путь стал ненужным и произошла х*********я европы. Больше похоже на страховку и демонстрацию всем лживости и несоблюдений договорённостей запада.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316605/#31069008",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-12",
+      "time": "17:48",
+      "account": "LuckyLuke",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], Кстати по Харькову 24 февраля думаю х***ы хреначили, чтобы взбодрить население и им это удалось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316570/#31069054",
+      "archive": ""
+    }
+  ]
+}

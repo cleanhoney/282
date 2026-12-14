@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-14",
+      "time": "12:45",
+      "account": "Berlioz1",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Хорошая формула, помнится х***ы такую использовали одно время.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310222/#31007437",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-14",
+      "time": "17:13",
+      "account": "Berlioz1",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], так их уже около 20 с хвостиком.Вся х*******я примерно как 2 Москвы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310248/#31007950",
+      "archive": ""
+    }
+  ]
+}

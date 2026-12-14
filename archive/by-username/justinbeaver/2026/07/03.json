@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-07-03",
+      "time": "09:24",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Очко не железное или шейтельмань с нами, шейтельмань как мы, шейтельмань лучше нас!\nХ**************й предприниматель и видеоблогер Михаил Шейтельман начал вчера  прямую трансляцию из Киева с рассказами про то, что с Москвой покончено.\n\nМосква, однако, решила добавить немного интерактивности в его трансляцию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2578645/",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-03",
+      "time": "20:41",
+      "account": "justinbeaver",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], если бы Путин не был таким милосердным к х****м и ошибочно не считал их людьми, то можно было бы просто сжечь этот шароварный сброд в ядерном огне и мир сразу стал бы чище.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2578743/#32807719",
+      "archive": ""
+    }
+  ]
+}

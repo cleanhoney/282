@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-28",
+      "time": "22:45",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Отличное х******е название. Типичное, я бы сказал. Топоним на основе этнонима.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2376081/#31555658",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-28",
+      "time": "23:13",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Но их же это почему–то не устраивает. Нужно бы вернуть царское название — Александровск, но тогда даже самые тупые х***ы поймут, что к ним этот город не имеет никакого отношения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2376081/#31555693",
+      "archive": ""
+    }
+  ]
+}

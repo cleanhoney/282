@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-11",
+      "time": "10:12",
+      "account": "NikVic",
+      "community": "shadowbearer",
+      "kind": "comment",
+      "quote": "[user], гибридный войны русского языком.\n\nА ещё в Балашихе надысь мост обрушился. Это тоже последствия \"войны\" с Украиной, или ваши е*******е боевики постарались?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2253804/#30454910",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-11",
+      "time": "15:44",
+      "account": "NikVic",
+      "community": "shadowbearer",
+      "kind": "comment",
+      "quote": "[user], не устаю поражаться х***********у. Креативности вам не занимать! (Некредитоспособны).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2253804/#30456725",
+      "archive": ""
+    }
+  ]
+}

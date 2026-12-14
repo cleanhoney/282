@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-28",
+      "time": "21:43",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], У Миротворца аналогов нет. Х***ы в этом смысле уникальные придурки)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2248886/#30382353",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-28",
+      "time": "21:55",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "У казахов такое сплошь и рядом, у х****в — неожиданно) Может диаспора?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2248928/#30382402",
+      "archive": ""
+    }
+  ]
+}

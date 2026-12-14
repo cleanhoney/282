@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-09",
+      "time": "01:17",
+      "account": "Der_RBD",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], из окопа пишешь, надеюсь? Или как всегда, по–х*******и в интернетиках, из–за угла?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2266079/#30598282",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-09",
+      "time": "22:07",
+      "account": "Der_RBD",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], только это кричат мразотные х***ы в интернетиках, ибо ссутся. Как обоссался тот, кому эта фраза приписана. Как русские высадились на остров — сложили оружие и сдались без боя. Все, что нужно знать о смелых боксеров по интернету и в реальности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2266247/#30601504",
+      "archive": ""
+    }
+  ]
+}

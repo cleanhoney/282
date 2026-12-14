@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Доказательства нарушений по статье 282 УК РФ на сайте d3.ru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
+<link rel="stylesheet" href="style.css?v=badf7a7d-49e2-4c3d-86b1-7f2392507147">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html" aria-label="Доказательства нарушений"><img src="logo.png" alt=""><span>282</span></a>
+  <div>
+    <h1>Доказательства нарушений по <a href="https://base.garant.ru/10108000/34cf1a95f263311c1d1e79d6d700631d/">статье 282 УК РФ</a> на сайте <a href="https://d3.ru/">d3.ru</a></h1>
+    <p class="why">На d3.ru вольготно чувствуют себя неонацисты: безнаказанно, методично и уверенно они продвигают свою повестку. Администрация делает вид, что ничего не замечает: на жалобы пользователей советует «игнорировать» таких авторов — по сути, по-страусиному спрятать голову в песок, — а самых настойчивых и неугодных «выпиливает» с сайта. Говорить о 282-й статье на d3.ru не принято, поэтому доказательства возбуждения ненависти по национальному признаку собираются здесь — до лучших времён.</p>
+  </div>
+</header>
+<nav class="nav">
+  <a href="index.html" class="active">Журнал</a>
+  <a href="offenders.html">Аллея «славы»</a>
+  <a href="communities.html">Сообщества</a>
+  <a href="stats.html">Бесполезная статистика</a>
+  <a href="about.html">Что вот это вот все такое?</a>
+</nav>
+<div class="focus" id="focus" hidden>
+  <span class="who" id="focusUser"></span>
+  <span class="who-n" id="focusCount"></span>
+  <a href="#">← все записи</a>
+</div>
+
+<div class="wrap">
+  <div class="left">
+  <aside class="cal">
+    <div class="cal-top">
+      <button id="prev" aria-label="Предыдущий месяц">‹</button>
+      <span class="cal-title" id="calTitle">
+        <select id="calMonth" aria-label="Месяц"></select>
+        <select id="calYear" aria-label="Год"></select>
+      </span>
+      <button id="next" aria-label="Следующий месяц">›</button>
+    </div>
+    <div class="grid" id="dow"></div>
+    <div class="grid" id="days"></div>
+  </aside>
+  <aside class="top total">
+    <a class="total-period" id="totalPeriod" href="stats.html" title="Бесполезная статистика" hidden></a>
+    <div class="total-stats">
+      <div>
+        <h3>Нарушителей</h3>
+        <a class="total-n total-users" id="totalUsers" href="offenders.html" title="Все нарушители">—</a>
+      </div>
+      <div>
+        <h3>Нарушений</h3>
+        <div class="total-n" id="totalCount">—</div>
+      </div>
+    </div>
+    <div class="total-sub" id="totalSub" hidden>нет данных</div>
+  </aside>
+  <aside class="top">
+    <h3 id="topTitle"><a href="offenders.html" title="Все нарушители">Аллея «славы»</a></h3>
+    <ol id="topList"></ol>
+  </aside>
+  <aside class="top">
+    <h3><a href="communities.html" title="Все сообщества">Сообщества</a></h3>
+    <ol id="topCommunities"></ol>
+  </aside>
+  <div class="side-art">
+    <img class="side-pic" src="bender.webp" alt="" loading="lazy">
+    <span class="logo side-logo" aria-hidden="true"><img src="logo-animated.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="66" height="56"><span>282</span></span>
+  </div>
+  </div>
+
+  <section class="records">
+    <div class="head-row">
+      <h2 id="recTitle">&nbsp;</h2>
+      <div class="user-filter">
+        <input id="userFilter" list="userOptions" type="search" placeholder="Поиск по username"
+               autocomplete="off" aria-label="Показать записи нарушителя">
+        <datalist id="userOptions"></datalist>
+      </div>
+    </div>
+    <div id="recList"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+  </section>
+</div>
+
+<footer>
+  <p class="footer-note" id="footerNote">Записи собираются автоматически, а ошибки случаются.
+  Если <a href="offenders.html">Вы оказались в списке</a> по ошибке, приношу Вам свои извинения, напишите мне<span id="adminContact"></span> —
+  записи будут перепроверены, а ваш username удален с этого сайта.</p>
+  <p>Независимый архив, не связан с администрацией d3.ru.</p>
+</footer>
+
+<script src="common.js?v=badf7a7d-49e2-4c3d-86b1-7f2392507147"></script>
+<script>
+const MONTHS = ["январь","февраль","март","апрель","май","июнь","июль",
+  "август","сентябрь","октябрь","ноябрь","декабрь"];
+const DOW = ["пн","вт","ср","чт","пт","сб","вс"];
+
+let COUNTS = {};       // "YYYY-MM-DD" -> record count, from the loaded month indexes
+let BY_DATE = {};      // "YYYY-MM-DD" -> [records], for the days whose file is loaded
+let view = new Date(); // month currently shown
+let selected = null;   // "YYYY-MM-DD"
+
+const pad = n => String(n).padStart(2,"0");
+const key = (y,m,d) => `${y}-${pad(m+1)}-${pad(d)}`;
+const todayKey = (()=>{const t=new Date();return key(t.getFullYear(),t.getMonth(),t.getDate());})();
+
+const byTime = records => records.slice().sort((a,b)=>(a.time||"").localeCompare(b.time||""));
+
+function renderDow(){
+  document.getElementById("dow").innerHTML =
+    DOW.map(d=>`<div class="dow">${d}</div>`).join("");
+}
+
+function renderCalendar(){
+  const y = view.getFullYear(), m = view.getMonth();
+  renderCalPickers(y, m);
+  const grid = document.getElementById("days");
+  const ym = ymOf(view);
+  if(loaded.has(ym) && !ready.has(ym)){
+    // The month's index is still loading: the bird flies where the days will be, keeping the grid's height
+    grid.style.minHeight = grid.offsetHeight + "px";
+    grid.innerHTML = loaderHtml();
+    return;
+  }
+  grid.style.minHeight = "";
+  const first = new Date(y,m,1);
+  const lead = (first.getDay()+6)%7;          // Monday-first
+  const dim = new Date(y,m+1,0).getDate();
+  let cells = "";
+  for(let i=0;i<lead;i++) cells += `<div class="day empty"></div>`;
+  for(let d=1;d<=dim;d++){
+    const k = key(y,m,d);
+    const n = COUNTS[k];
+    const cls = ["day"];
+    if(n) cls.push("has");
+    if(k===selected) cls.push("sel");
+    if(k===todayKey) cls.push("today");
+    cells += `<div class="${cls.join(' ')}" data-k="${k}">${d}`
+      + (n?`<span class="cnt">${n}</span>`:"")
+      + `</div>`;
+  }
+  grid.innerHTML = cells;
+  grid.querySelectorAll(".day[data-k]").forEach(el=>{
+    el.addEventListener("click",()=>select(el.dataset.k));
+  });
+}
+
+
+// The first and last years to offer in the year picker: from the first month with records to this year
+function yearRange(){
+  const years = Object.values(USERS || {}).flatMap(u=>u && Array.isArray(u.months) ? u.months : []).map(ym=>Number(ym.slice(0, 4)));
+  const now = new Date().getFullYear();
+  return years.length ? [Math.min(...years), Math.max(now, ...years)] : [now, now];
+}
+
+// The month and year pickers above the calendar, set to the month shown; the year shown is offered even outside
+// the range, when the arrows went past it
+function renderCalPickers(y, m){
+  const month = document.getElementById("calMonth"), year = document.getElementById("calYear");
+  if(!month.options.length)
+    month.innerHTML = MONTHS.map((name, i)=>`<option value="${i}">${name[0].toUpperCase()}${name.slice(1)}</option>`).join("");
+  month.value = String(m);
+  const [first, last] = yearRange();
+  const years = [];
+  for(let n = Math.min(first, y); n <= Math.max(last, y); n++) years.push(n);
+  const html = years.map(n=>`<option value="${n}">${n}</option>`).join("");
+  if(year.innerHTML !== html) year.innerHTML = html;
+  year.value = String(y);
+}
+
+// Picking a month or a year opens that month
+for(const id of ["calMonth", "calYear"]){
+  document.getElementById(id).addEventListener("change", ()=>{
+    view = new Date(Number(document.getElementById("calYear").value), Number(document.getElementById("calMonth").value), 1);
+    showMonth();
+  });
+}
+
+function renderRecords(){
+  const title = document.getElementById("recTitle");
+  const list = document.getElementById("recList");
+  if(!selected){
+    title.textContent = "Выберите дату";
+    list.innerHTML = `<div class="empty-msg">Дни с записями отмечены числом записей.</div>`;
+    return;
+  }
+  title.textContent = longDate(selected);
+  if(COUNTS[selected] && !BY_DATE[selected]){
+    list.innerHTML = loaderHtml();
+    return;
+  }
+  const recs = BY_DATE[selected] || [];
+  if(!recs.length){
+    list.innerHTML = `<div class="empty-msg">За этот день записей нет.</div>`;
+    return;
+  }
+  list.innerHTML = recs.map(r=>recordHtml(r, USERS)).join("");
+}
+
+function select(k){ selected = k; renderCalendar(); renderRecords(); writeHash(); showDay(k); }
+
+const loaded = new Map();      // "YYYY-MM" -> Promise of that month's index load in the current mode
+const ready = new Set();       // "YYYY-MM" months whose index has loaded in the current mode
+const loadedDays = new Map();  // "YYYY-MM-DD" -> Promise of that day's file load in the current mode
+const DEFAULT_TOP = 10;
+let TOP_N = DEFAULT_TOP;
+let TOP_COMMUNITIES = DEFAULT_TOP;
+let MIN_OFFENCES = 1;     // min_number_of_offences_to_enlist from config.json: fewer records keep an author out of the suggestions
+let COMMUNITIES = null;    // community -> {count} from COMMUNITIES_URL
+let USERS = null;          // username -> {count, months} from USERNAMES_URL
+let FOCUS_USER = null;     // username the page is focused on, or null for the full journal
+let GEN = 0;               // bumped on every mode switch, so late loads of the previous mode are dropped
+
+const ymOf = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}`;
+
+// The folder of the records shown: the full journal or the focused author's
+const base = () => FOCUS_USER === null ? ALL_BASE : userBase(FOCUS_USER);
+
+function showError(what, err){
+  document.getElementById("recTitle").textContent = `Не удалось загрузить ${what}`;
+  document.getElementById("recList").innerHTML = errorHtml(err);
+}
+
+// Load the month's index, which gives the calendar its days and counts; no index means nothing recorded
+function loadMonth(ym){
+  if(!loaded.has(ym)){
+    const gen = GEN, b = base();
+    loaded.set(ym, loadMonthIndex(b, ym)
+      .then(days=>{
+        if(gen!==GEN) return;
+        for(const d of days) if(d && d.date) COUNTS[d.date] = Number(d.count)||0;
+        ready.add(ym);
+      })
+      .catch(err=>{ if(gen===GEN){ loaded.delete(ym); showError(monthIndexPath(b, ym), err); } }));
+  }
+  return loaded.get(ym);
+}
+
+// Load the day's file, if the index lists the day, and show its records while the day is still selected
+function showDay(k){
+  if(!COUNTS[k] || BY_DATE[k]) return;
+  if(!loadedDays.has(k)){
+    const gen = GEN, b = base();
+    loadedDays.set(k, loadDay(b, k)
+      .then(records=>{ if(gen===GEN) BY_DATE[k] = byTime(records); })
+      .catch(err=>{ if(gen===GEN){ loadedDays.delete(k); if(selected===k) showError(dayPath(b, k), err); } }));
+  }
+  const gen = GEN;
+  loadedDays.get(k).then(()=>{ if(gen===GEN && selected===k && BY_DATE[k]) renderRecords(); });
+}
+
+function showMonth(){
+  const ym = ymOf(view), gen = GEN;
+  const load = loadMonth(ym);
+  renderCalendar();
+  load.then(()=>{ if(gen===GEN && ymOf(view)===ym) renderCalendar(); });
+}
+
+document.getElementById("prev").onclick = ()=>{view.setMonth(view.getMonth()-1);showMonth();};
+document.getElementById("next").onclick = ()=>{view.setMonth(view.getMonth()+1);showMonth();};
+
+
+// The view in the URL: #user=<name>&date=YYYY-MM-DD, both optional; an invalid date is ignored
+function stateFromHash(){
+  const params = new URLSearchParams(location.hash.replace(/^#/, ""));
+  const user = params.get("user") || null;
+  let date = params.get("date");
+  if(date && DATE_RE.test(date)){
+    const [y,m,d] = date.split("-").map(Number);
+    const day = new Date(y, m-1, d);
+    if(day.getFullYear()!==y || day.getMonth()!==m-1 || day.getDate()!==d) date = null;
+  } else {
+    date = null;
+  }
+  return {user, date};
+}
+
+// Put the author and the selected day into the URL without adding a history entry or reloading the view
+function writeHash(){
+  const params = new URLSearchParams();
+  if(FOCUS_USER !== null) params.set("user", FOCUS_USER);
+  if(selected) params.set("date", selected);
+  const query = params.toString();
+  const url = query ? `#${query}` : location.pathname + location.search;
+  if((query ? `#${query}` : "") === location.hash) return;
+  history.replaceState(null, "", url);
+}
+
+const plural = n => pluralForm(n, ["запись","записи","записей"]);
+
+let PERIOD = null;   // {from, to}: the first and last record dates of the archive
+
+function renderPeriod(){
+  const period = document.getElementById("totalPeriod");
+  period.hidden = !PERIOD;
+  if(PERIOD) period.textContent = `Выявлено с ${longDate(PERIOD.from)} по ${longDate(PERIOD.to)}`;
+}
+
+function renderTotal(){
+  renderPeriod();
+  const count = document.getElementById("totalCount"), users = document.getElementById("totalUsers");
+  document.getElementById("totalSub").hidden = USERS !== null;
+  if(USERS === null){ count.textContent = "—"; users.textContent = "—"; return; }
+  const ranked = rankOffenders(USERS);
+  const total = ranked.reduce((sum, [, n])=>sum+n, 0);
+  count.textContent = total.toLocaleString("ru-RU");
+  users.textContent = ranked.length.toLocaleString("ru-RU");
+}
+
+function renderTop(){
+  renderTotal();
+  document.getElementById("topTitle").innerHTML = `<a href="offenders.html" title="Все нарушители">Аллея «славы»</a>`;
+  const list = document.getElementById("topList");
+  if(USERS === null){ list.innerHTML = `<li class="empty-msg">нет данных</li>`; return; }
+  const top = rankOffenders(USERS).slice(0, TOP_N);
+  if(!top.length){ list.innerHTML = `<li class="empty-msg">нет данных</li>`; return; }
+  list.innerHTML = top.map(([name, n])=>
+    `<li class="${name===FOCUS_USER?"cur":""}">${offenderTag(name, USERS)}<a href="#user=${encodeURIComponent(name)}" title="${esc(name)}">${esc(name)}</a>`
+    + `<a class="n" href="${esc(offencesLink(name))}" title="Все нарушения">${n}</a></li>`).join("");
+}
+
+// The communities with the most records, each linking to its d3.ru page
+function renderTopCommunities(){
+  const list = document.getElementById("topCommunities");
+  const top = COMMUNITIES === null ? [] : rankCommunities(COMMUNITIES).slice(0, TOP_COMMUNITIES);
+  list.innerHTML = top.length
+    ? top.map(([name, n])=>
+        `<li>${communityListLink(name)}`
+        + `<span class="n">${n}</span></li>`).join("")
+    : `<li class="empty-msg">нет данных</li>`;
+}
+
+function renderFocus(){
+  const bar = document.getElementById("focus");
+  if(FOCUS_USER === null){ bar.hidden = true; return; }
+  const n = (USERS && USERS[FOCUS_USER] && Number(USERS[FOCUS_USER].count)) || 0;
+  document.getElementById("focusUser").innerHTML = esc(FOCUS_USER) + offenderTag(FOCUS_USER, USERS);
+  document.getElementById("focusCount").textContent = `${n} ${plural(n)}`;
+  bar.hidden = false;
+}
+
+// The offender filter: every author by offence count, showing the focused one
+function renderUserFilter(){
+  const input = document.getElementById("userFilter");
+  const ranked = USERS === null ? [] : rankOffenders(USERS);
+  const listed = enlisted(ranked, MIN_OFFENCES);
+  document.getElementById("userOptions").innerHTML = offenderOptions(listed);
+  input.disabled = !listed.length;
+  input.value = FOCUS_USER ?? "";
+  input.classList.remove("invalid");
+}
+
+// One line per suggestion, "name (count)"; the count is dropped again when the name is applied
+// The author named in the field: the exact name, or a suggestion with its count
+const userFromField = value => offenderFromField(value, USERS);
+
+// Focus the page on the picked author, or go back to the full journal when the field is empty
+function applyUserFilter(value){
+  const input = document.getElementById("userFilter");
+  const name = value.trim();
+  if(!name){
+    input.classList.remove("invalid");
+    if(FOCUS_USER !== null) location.hash = "";
+    return;
+  }
+  const user = userFromField(name);
+  if(user === null){
+    input.classList.add("invalid");
+    return;
+  }
+  input.classList.remove("invalid");
+  input.value = user;
+  if(user !== FOCUS_USER) location.hash = `user=${encodeURIComponent(user)}`;
+}
+
+(()=>{
+  const input = document.getElementById("userFilter");
+  // Apply a pick from the suggestions or a cleared field right away, but not every typed letter
+  input.addEventListener("input", e=>{
+    input.classList.remove("invalid");
+    if(!input.value || !e.inputType || e.inputType === "insertReplacementText") applyUserFilter(input.value);
+  });
+  input.addEventListener("change", ()=>applyUserFilter(input.value));
+  input.addEventListener("keydown", e=>{
+    if(e.key === "Escape"){ input.value = FOCUS_USER ?? ""; input.classList.remove("invalid"); }
+  });
+})();
+
+// The month a mode opens on: the user's latest month with records, or the current month for the full journal
+function startMonth(){
+  if(FOCUS_USER !== null){
+    const u = USERS && USERS[FOCUS_USER];
+    const months = u && Array.isArray(u.months) ? u.months.slice().sort() : [];
+    if(months.length) return months[months.length-1];
+  }
+  return ymOf(new Date());
+}
+
+// Show the month and select the given day, or else its latest day with records, if it has any
+function openMonth(ym, preselect){
+  const gen = GEN;
+  const [y,m] = ym.split("-").map(Number);
+  view = new Date(y, m-1, 1);
+  const load = loadMonth(ym);
+  renderCalendar();
+  renderRecords();
+  return load.then(()=>{
+    if(gen!==GEN) return;
+    renderCalendar();
+    if(!loaded.has(ym)) return;   // the load failed: keep its error message
+    if(preselect){
+      selected = preselect;
+    } else {
+      const dates = Object.keys(COUNTS).filter(d=>d.startsWith(ym) && COUNTS[d]).sort();
+      if(dates.length) selected = dates[dates.length-1];
+    }
+    renderCalendar();
+    renderRecords();
+    writeHash();
+    if(selected) showDay(selected);
+  });
+}
+
+// Switch to the view in the URL (full journal or one user, and the selected day) and open its month
+function openMode(){
+  GEN++;
+  const state = stateFromHash();
+  FOCUS_USER = state.user;
+  COUNTS = {};
+  BY_DATE = {};
+  loaded.clear();
+  ready.clear();
+  loadedDays.clear();
+  selected = null;
+  renderFocus();
+  renderTop();
+  renderUserFilter();
+  openMonth(state.date ? state.date.slice(0, 7) : startMonth(), state.date);
+}
+
+view = new Date(view.getFullYear(), view.getMonth(), 1);
+window.addEventListener("hashchange", openMode);
+
+Promise.all([
+  fetchJson("config.json").catch(()=>({})),
+  fetchJson(USERNAMES_URL).catch(()=>null),
+  fetchJson(COMMUNITIES_URL).catch(()=>null),
+]).then(([config, users, communities])=>{
+  const topCount = value => { const n = Number(value); return Number.isInteger(n) && n > 0 ? n : DEFAULT_TOP; };
+  TOP_N = topCount(config && config.top_offenders);
+  TOP_COMMUNITIES = topCount(config && config.top_communities);
+  MIN_OFFENCES = minOffences(config);
+  COMMUNITIES = communities && communities.communities && typeof communities.communities === "object"
+    ? communities.communities : null;
+  renderTopCommunities();
+  USERS = users && users.usernames && typeof users.usernames === "object" ? users.usernames : null;
+  openMode();
+  loadPeriod(USERS).then(period=>{ PERIOD = period; renderPeriod(); });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-25",
+      "time": "11:34",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х****м уже объяснили, что это русские? Х***ы уже чавкают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2260346/#30534519",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-25",
+      "time": "17:52",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], В любом случае, х***ы с мотивацией справляются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2260521/#30536855",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-27",
+      "time": "01:23",
+      "account": "Sher-Khan",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], русские — не м*****и.\n\nНе будь м******м — всё хорошо будет. Ценить будут как представителя великой нации учёных, поэтов, художников, мастеровых, купцов и ремесленников.\n\nА м******м... Быть портянкой сцаря... Ну, фу... Сцарь — не Россия, а её позор. Фу, быть таким.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2261354/#30547432",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-27",
+      "time": "01:26",
+      "account": "Sher-Khan",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], пока же палим м******й... А что делать? Нахуй оккупанта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2261354/#30547448",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-02",
+      "time": "13:58",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Конечно скучает, это же переваренный в котле х***л, которого спасли в РФ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2238981/#30246887",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-02",
+      "time": "14:13",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Слышь, говнина тупая, ты меня в ебанутые х***ы не записывай, это ты тут РОГУЛЬ_тракторист_пиздабол.\nЧто, уже не вышлешь мне дешманский телефон за 200$, ссыкло ты тупое?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2237947/#30246925",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-02",
+      "time": "16:40",
+      "account": "psy_iCe",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], Эй, наркоша ссыкливый, я тут перестал что–то постить, поскольку тут пасётся орда припизднутых х****в с политотой наперевес. Если наркота совсем разъела твой мозг, то заставь себя посмотреть сюда. И нахуй иди, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2238881/#30247300",
+      "archive": ""
+    }
+  ]
+}

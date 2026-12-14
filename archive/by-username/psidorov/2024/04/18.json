@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-18",
+      "time": "06:36",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Как правильно прожаривать х****в или почему трусливая Америка не защищает Украину\nАгент АВМЯК доповидаэ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2433678/",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-18",
+      "time": "11:41",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], прекрати возвеличивать кровожадного ж********о идола.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2433718/#31976847",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-18",
+      "time": "11:54",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], х***ы и хакнули!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2433678/#31976862",
+      "archive": ""
+    }
+  ]
+}

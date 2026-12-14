@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-11",
+      "time": "15:22",
+      "account": "Tolik_5_let",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], у меня какие могут быть проблемы?\nЯ не х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2432450/#31967483",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-11",
+      "time": "22:27",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Не взваливай на себя больше, чем сможешь унести\n10 лет назад школьники в Виннице прыгали под кричалку \"кто не скачет — тот м*****ь\".\nСейчас они все военнообязанные.\nКто не сдриснул, уже червей кормит.\n\nВот такой, украинский патриотизм\nЛибо жмур, либо чужбину топчешь.\nБез вариантов.\nУ х****в нет родины. Есть только бородьба.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2432605/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-18",
+      "time": "20:11",
+      "account": "orki",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Все бы в этой шутке было смешно, если бы войска РФ не запускали дроны на Киев. А так получается что просто расписываются в бессилии перед х*****и. Жалкое релище как россия пытается воевать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2373698/#31538474",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-18",
+      "time": "21:07",
+      "account": "orki",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Твой дед не Байден случаем? Ты с кем разговариваешь? Ау, кто там, х***ы? Покажитесь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2373698/#31538586",
+      "archive": ""
+    }
+  ]
+}

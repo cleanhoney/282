@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-09",
+      "time": "12:52",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот ты вата, очевидное отрицаешь! Ты еще скажи, что Иисус был не х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2371626/#31524614",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-09",
+      "time": "20:42",
+      "account": "McArrow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], кто–то вон и к х****м толерантен, но это не означает, что все такими должны быть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2371721/#31525213",
+      "archive": ""
+    }
+  ]
+}

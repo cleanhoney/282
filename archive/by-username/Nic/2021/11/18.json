@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-18",
+      "time": "13:46",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы — это убийцы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2221566/",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-18",
+      "time": "21:33",
+      "account": "Nic",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Пиздливая х*******о Галина Пыжняк. Ваша, родная, х******я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2221568/#30035729",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-18",
+      "time": "23:52",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это где я тебя хвалил и чествовал? Похоже, у тебя русский не родной. Х******ш?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2221704/#30036360",
+      "archive": ""
+    }
+  ]
+}

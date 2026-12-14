@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-05",
+      "time": "10:20",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], У него хронический бомбит с х*******й–ккккомбо по жизни.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216221/#29970182",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-05",
+      "time": "21:47",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Есть украинцы и х***ы, так же как прибалты и проебалты. Компренде?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216460/#29973220",
+      "archive": ""
+    }
+  ]
+}

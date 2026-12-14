@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-25",
+      "time": "00:35",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], почему х***ы настолько тупые, что даже понять смысл сказанного не могут? Речь шла\n о мемориальном комплексе «Дорога памяти», где хранится в том числе костюм фюрера Третьего рейха Адольфа Гитлера.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2178189/#29530098",
+      "archive": ""
+    }
+  ]
+}

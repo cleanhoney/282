@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-28",
+      "time": "17:59",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], не вижу ничего плохого в том, что будут сажать блохеров, работающих на х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2605960/#32949542",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-28",
+      "time": "21:02",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], и где же тут польза х****в? Х***ы занимаются терроризмом и им выгодно, чтобы результаты их ударов пиарились как можно шире, для запугивания. Прямо на d3 этим некоторые занимаются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2605960/#32949717",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-13",
+      "time": "08:29",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], \"в дупы\" — ты так разволновался, что на мову перешёл. Ах ты, отсосевик, кусок х********о пидораса. Хехехееее",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462199/#32172282",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-13",
+      "time": "10:11",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], мне твои привычки без надобности, х****ш.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462199/#32172348",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-13",
+      "time": "11:27",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты х******а пиздабол, поэтому скорее всего под хвост тебя балуют частенько. Хе–хе–хе",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462199/#32172404",
+      "archive": ""
+    }
+  ]
+}

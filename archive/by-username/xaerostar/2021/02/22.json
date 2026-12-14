@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-22",
+      "time": "13:43",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Казалось бы, причем тут вождь? А дело в том, что Путин бог х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119688/#28829426",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-22",
+      "time": "15:50",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], у меня вообще админский аккаунт и х***а ты от меня за флажком не спрячешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119688/#28829998",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-22",
+      "time": "16:02",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], именно. Или х***ы, или долбоёбы, одно из двух. Выбирай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119688/#28830045",
+      "archive": ""
+    }
+  ]
+}

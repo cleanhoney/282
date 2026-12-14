@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-09-10",
+      "time": "12:11",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nА чьи дроны? Не х***ы ли запустили?\nА тут белорусы однозначно обозначили сторону — Россия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2526784/#32518670",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-10",
+      "time": "16:50",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],[image: https://cdn.jpg.wtf/futurico/86/d5/1757512211-86d5e8e80b78a96a0b59922c7f9b6b97.jpeg]\nУ Х****в пердануло!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2526784/#32518883",
+      "archive": ""
+    }
+  ]
+}

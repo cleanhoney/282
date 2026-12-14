@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-01",
+      "time": "16:20",
+      "account": "stagod",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  и чё? Вас х****в штоли рядом с нашим президентом показывать.? Вы там на свечах варите картофель на оливье. И все будет зер гут!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2334435/#31223371",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-01",
+      "time": "16:35",
+      "account": "stagod",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2334380/#31223393",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-16",
+      "time": "15:05",
+      "account": "xaerostar",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], Я обещал? Пруфы покажи, пиздося. Или ты х***л–пиздабол? Ах, как неожиданно, кто бы мог подумать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2162084/#29351901",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-16",
+      "time": "19:33",
+      "account": "xaerostar",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], Я обещал? Пруфы покажи, пиздося. Или ты х***л–пиздабол? Ах, как неожиданно, кто бы мог подумать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2162084/#29353108",
+      "archive": ""
+    }
+  ]
+}

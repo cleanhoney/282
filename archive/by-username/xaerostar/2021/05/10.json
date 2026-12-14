@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-10",
+      "time": "01:39",
+      "account": "xaerostar",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], божечки, ты как был илиотом, так им и остаешься. Где ты пиздоглазый долбоёб прочтал про на третьем месте в мире среди самых дорогих брендов?\nСкажи, почему как х***л, так непременно долбоёб?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2148936/#29183829",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-10",
+      "time": "01:45",
+      "account": "xaerostar",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], контора ведет рейтинг и локальных брендов, но тебе же пофиг, ты тупой х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2148936/#29183852",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-10",
+      "time": "23:47",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], скажи, чому х***и таки тупенькие и немощные?\nhttps://www.dailymail.co.uk/news/article–9558859/Putin–denounces–return–Russophobia–Victory–Day–parade.html",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2149831/#29187780",
+      "archive": ""
+    }
+  ]
+}

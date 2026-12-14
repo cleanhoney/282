@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-27",
+      "time": "07:26",
+      "account": "psy_iCe",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Понимаешь, х******а очень заразная, особенно если на этом с них–же, х****в, можно денег поиметь.\nНо в итоге всё возвращается на круги своя, и презерватив выкидывают в мусорное ведро. Казалось бы: причём тут Польша и троебалты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2494541/#32368365",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-27",
+      "time": "12:46",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Смешнотупые либерасты+х***ы, попискивающие из реального угла–забавное. На лайно исходят потужно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2494576/#32368712",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-27",
+      "time": "19:46",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Не стоит путать реально больных, юродивых и х****в. Вот последние (х***ы) да, в назидание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2494576/#32369129",
+      "archive": ""
+    }
+  ]
+}

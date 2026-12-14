@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-22",
+      "time": "15:20",
+      "account": "McArrow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], вы, м*****и, должны исчезнуть полностью, а вот русские будут жить долго и счастливо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2504873/#32423783",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-22",
+      "time": "16:31",
+      "account": "McArrow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Психиатор–самоучка, я то расскажу, а ты к доктору. У тебя х******а терминальной стадии похоже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2504873/#32423855",
+      "archive": ""
+    }
+  ]
+}

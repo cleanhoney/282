@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-19",
+      "time": "12:08",
+      "account": "PSI",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Только ж**ы, только холокост.\n\nДругого геноцида быть не может",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338255/#31255790",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-19",
+      "time": "21:45",
+      "account": "PSI",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Бандера?! А он разве не светлоликий освободитель Великой нации Х****в от ж***в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338380/#31256939",
+      "archive": ""
+    }
+  ]
+}

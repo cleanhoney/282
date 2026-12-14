@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-08",
+      "time": "08:38",
+      "account": "Arsen86",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы все лето лепили фейки про терракты на мосту. Это один из них.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315612/#31058912",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-08",
+      "time": "10:26",
+      "account": "Arsen86",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], если он вообще был в курсе, могли и подложить, очень в духе х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315630/#31059161",
+      "archive": ""
+    }
+  ]
+}

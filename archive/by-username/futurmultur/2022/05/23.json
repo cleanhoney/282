@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-23",
+      "time": "07:23",
+      "account": "futurmultur",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user],\nзачем х****м танк, если все их водители уже у нас?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2285524/#30795251",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-23",
+      "time": "10:26",
+      "account": "futurmultur",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "у Пушкина — африканские корни, они шо против чернокожих и БЛМ?\nБродский — вообще е***й. Точно их надо снова мочить? Ну и недавно на примере Зе нам доказывали,что е***й не может же быть плохим?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2286689/#30795465",
+      "archive": ""
+    }
+  ]
+}

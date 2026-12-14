@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-18",
+      "time": "11:52",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Как–то так, да\nХ***ы познают мир.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2351795/",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-18",
+      "time": "16:34",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Надо у х****в спрашивать. Только они м*********ю трешатину смотрят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2351792/#31374932",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-18",
+      "time": "18:12",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Нарекаю его х****м. Аминь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2351795/#31375100",
+      "archive": ""
+    }
+  ]
+}

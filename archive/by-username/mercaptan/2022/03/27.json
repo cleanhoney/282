@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-27",
+      "time": "09:13",
+      "account": "mercaptan",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], зачем ты транслируешь свои йододефицитные мрии, хлоп? Мне они не интересны.\nПост — про небо над Киевом, однако ты сходу начал нести какой–то бред. Из присущих панам м******м гуманистических стремлений говорю тебе: соберись, сконцентрируйся и не выдавай своей ущербности перед хозяевами. Если, конечно, стать удобрением для польского дерева не есть твоё представление о пике еврохлопской карьеры.\nМогилизируют же на раз–два дурачка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272018/#30664237",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-27",
+      "time": "22:26",
+      "account": "mercaptan",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], он тебе скоро начнёт гневно задвигать, что м*****и убили украинского учителя Чикатило. Ровно с той же риторикой.\nПлох стал Кабасин... закапала фляга... всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267843/#30666382",
+      "archive": ""
+    }
+  ]
+}

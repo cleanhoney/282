@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-22",
+      "time": "04:01",
+      "account": "DJGlooM",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], больше х*********ы читай, они ж не соврут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2352550/#31382006",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-22",
+      "time": "22:26",
+      "account": "DJGlooM",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], там уровень жизни уже такой что они не против к любому нормальному государству присоединиться. Только больные нацики с белым билетом и не в окопах хотят воевать до последнего х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2352859/#31383955",
+      "archive": ""
+    }
+  ]
+}

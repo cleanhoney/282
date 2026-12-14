@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-09",
+      "time": "08:31",
+      "account": "Zitron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "У е*****и язык не повернулся, сказать, что она лучше выступила.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2183244/#29593955",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-09",
+      "time": "08:53",
+      "account": "Zitron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nНик, Будапешт, тайские умения, примерный возраст, наличие жены — не развеивает сомнения?\nЯ бы ещё семь к одному поставил, что е***й по дедушке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2183311/#29594008",
+      "archive": ""
+    }
+  ]
+}

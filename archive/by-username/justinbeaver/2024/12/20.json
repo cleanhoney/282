@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-20",
+      "time": "03:31",
+      "account": "justinbeaver",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user], х****м слова не давали, твое место у параши, шароварный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2475125/#32253986",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-20",
+      "time": "03:35",
+      "account": "justinbeaver",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user], не поленюсь процитировать себя: х****м слова не давали, ваше место у параши, свинорылые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2475125/#32253990",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-20",
+      "time": "13:54",
+      "account": "justinbeaver",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], молчи, кацап, х****м видней!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2475197/#32254577",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-20",
+      "time": "16:52",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], нет, неявно, ракета летела по своей траектории дарить ж***м подарки и это прекрасно! Кстати, все ракеты типа земля–земля в конце полета падают вниз.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2475207/#32254786",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-20",
+      "time": "23:34",
+      "account": "justinbeaver",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], похуй, чем больше х****в, тем меньше х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2475271/#32255319",
+      "archive": ""
+    }
+  ]
+}

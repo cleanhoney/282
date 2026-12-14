@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-10",
+      "time": "09:05",
+      "account": "mree",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Послушай, все просто. Вот если ты автомеханик, — будешь давать советы гинеколгу просто так, от нефиг делать, причем еще и рискуя своей должностью? А вот немеций гражданин с какого то буя возомнил себя как минимум еврокомиссаром от России.\nНо переход в х***ы тебе засчитан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2218115/#29992708",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-10",
+      "time": "09:10",
+      "account": "mree",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], Получаетсяя, что тебе нужно перечитать мои комментарии, м******к. Ну и раз ты уже с утреца вскукарекнул на тему несостоявшегося еще величия, то скажи мне о былом. Сколько аэропортов в России построено за последние 30 лет? Ты ж у нас от авиации, не?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216164/#29992725",
+      "archive": ""
+    }
+  ]
+}

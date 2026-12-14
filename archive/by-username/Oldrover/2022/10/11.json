@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-11",
+      "time": "00:54",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], твои жертвы, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316122/#31065360",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-11",
+      "time": "09:15",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], хорошо, что ты не отрицаешь своей вины, х*****к. Уже хоть что–то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316122/#31065741",
+      "archive": ""
+    }
+  ]
+}

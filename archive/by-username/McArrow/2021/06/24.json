@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-24",
+      "time": "21:33",
+      "account": "McArrow",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], ты где в моих тебе ответах \"методичку\" углядел, дурачок? Опять все по шаблону строчишь? Своего ничего не придумал?\n\nУ х****в хоть скакать при декламации идиотизмов надо, а ты — рохля, тебе и поскакать–то невмоготу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2166392/#29391124",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-24",
+      "time": "22:02",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х******у подцепить боится!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2166710/#29391262",
+      "archive": ""
+    }
+  ]
+}

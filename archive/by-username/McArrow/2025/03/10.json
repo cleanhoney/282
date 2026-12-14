@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-10",
+      "time": "10:01",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ты прав. Это россияне виноваты, что напали на неповинных х****в! Поэтому 8 лет громче всех орали про недопустимость геноцида.\n\nЛибералушка, ты обтекаешь. Смирись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2490847/#32347952",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-10",
+      "time": "10:06",
+      "account": "McArrow",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], сдается мне, что француженки там только те, кто интервью дает, остальные — х*****ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2491095/#32347959",
+      "archive": ""
+    }
+  ]
+}

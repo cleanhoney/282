@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-20",
+      "time": "15:59",
+      "account": "Mitten",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user], В космос Мойши не летали, Их с земли не выпускали. Ну, где гарантия, что ж*д В космосе не убежит (с)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103459/#28643009",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-20",
+      "time": "20:24",
+      "account": "Mitten",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "Е***и пусть губу не раскатывают, пока есть Путин!!!!1111",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103626/#28644846",
+      "archive": ""
+    }
+  ]
+}

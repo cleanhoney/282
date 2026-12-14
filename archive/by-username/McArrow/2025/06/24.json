@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-24",
+      "time": "15:27",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы против сала?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2511855/#32454343",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-24",
+      "time": "18:22",
+      "account": "McArrow",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Я и говорю, 1488 — снабжать снарядами х****в не бросим.\n\nНахрен нам его проблемы, пусть думает как допустил такой пиздец. Майданофоб хуев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2511879/#32454483",
+      "archive": ""
+    }
+  ]
+}

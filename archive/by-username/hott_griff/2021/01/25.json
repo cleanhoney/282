@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-25",
+      "time": "09:54",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], это х***л–свиноёб. Любитель порно с изнасилованием дам за 60.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2105250/#28673481",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-25",
+      "time": "19:55",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "\"Наша норма – 120 комментов в день\"\nНе останавливайся. План сам себя не сделает.\nКстати, ты поц зашкварный, мусор х******й?\nЯ так понял, что вас, беспонтовых шалав на воскресник вчера, как пидарасов погнали. Пайку отрабатывать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2105250/#28676828",
+      "archive": ""
+    }
+  ]
+}

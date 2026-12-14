@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-11",
+      "time": "20:29",
+      "account": "IvanIvan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], а ты чего так переживаешь, х********к? Волнуешься, что заставят рисовать стенгазеты?\nТак тебе не впервой подстраиваться под линию партии. Сам писал про это.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2242292/#30289020",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-11",
+      "time": "21:05",
+      "account": "IvanIvan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Майор Вихрь, оказывается, х******т. Не ожидал. Измена!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2242292/#30289216",
+      "archive": ""
+    }
+  ]
+}

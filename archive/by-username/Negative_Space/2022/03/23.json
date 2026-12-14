@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-23",
+      "time": "14:28",
+      "account": "Negative_Space",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Только за то, что бедная женщина должна рассказывать это всё на позабытом языке х***ы обязаны платить и каяться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270771/#30649352",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-23",
+      "time": "19:01",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "У х****в всё просто — М*******и с гиляки, пидоры, выходите против войны!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270899/#30650739",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-23",
+      "time": "22:42",
+      "account": "Negative_Space",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Какой шантаж? Газ качается, продается. Только теперь за рубли.\nШантаж — это к х****м и их старшим товарищам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270853/#30651703",
+      "archive": ""
+    }
+  ]
+}

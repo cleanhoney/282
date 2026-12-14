@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-20",
+      "time": "23:14",
+      "account": "McArrow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], вот х***ы в прошлый раз сокрушлись, что при вакцинации москвичам мороженку выдают,в мороз то! Но у самих ни мороженки, ни вакцинации...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119069/#28823281",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-20",
+      "time": "23:16",
+      "account": "McArrow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], бля, х****в бы куда спровадить... Азиаты хоть сами в 2020 домой уехали, а эти — нет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119069/#28823292",
+      "archive": ""
+    }
+  ]
+}

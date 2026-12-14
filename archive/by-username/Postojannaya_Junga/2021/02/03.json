@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-03",
+      "time": "11:53",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Бедные х***ы. Как же стремительно они деградируют. Мне уже даже стыдно, что я на 1/4 украинец. Хорошо, что есть ещё 1/4 польского е***я и 1/2 русского.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2110432/#28731306",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-03",
+      "time": "12:00",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], про сериал согласен. А вот реальной Х*******и стремительно наступает пизда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2110356/#28731348",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-03",
+      "time": "13:05",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], сразу три мои знакомые х******и из Германии заблокировали все свои контакты с украинскими родственнками с примерно одинаковыми формулировками: \"Страна ёбнутых\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2110356/#28731783",
+      "archive": ""
+    }
+  ]
+}

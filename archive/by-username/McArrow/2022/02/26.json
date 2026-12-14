@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-26",
+      "time": "15:24",
+      "account": "McArrow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а ты можешь поскакать и потрать \"м******й на ножи\", например.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2261016/#30543323",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-26",
+      "time": "22:58",
+      "account": "McArrow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], не похоже. Что заставляет вас оправдывать бесчеловечные действия х********а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2260965/#30546200",
+      "archive": ""
+    }
+  ]
+}

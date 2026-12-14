@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-06",
+      "time": "01:09",
+      "account": "rongo",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Да рендер это, рендер. Не сцыте х***ы с болгарами и прочей молдавской пиздобратией, вы ещё лет 50 будете на фрукты в Греции с Италиями на подработки ездить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2377698/#31567218",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-06",
+      "time": "01:16",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "О, нарисовался, хуй сотрёшь. Чо не в контранаступе? Вон на реддите ебанат Фарберадио, возомнивший себя (как выяснилось) щирым х****м, даёт отчёты сколько р***и замочил. У тебя какие победы? Что там с нервным Пиздатием? В Польше уже? Или дальше лыжи двинул?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2377640/#31567220",
+      "archive": ""
+    }
+  ]
+}

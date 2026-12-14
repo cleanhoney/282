@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-18",
+      "time": "18:53",
+      "account": "mynameAstaroth",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], с китайским кабаном лучше. Х******м привычнее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256867/#30496171",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-18",
+      "time": "18:55",
+      "account": "mynameAstaroth",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я тоже думаю, что она употребляла внутрь кабана. Х******м такой секс привычнее.\nВот так же и у твоей мамы сын появился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256867/#30496181",
+      "archive": ""
+    }
+  ]
+}

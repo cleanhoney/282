@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-13",
+      "time": "18:46",
+      "account": "Shakestirr",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], был у меня знакомый молдаван. Работал на стройках в Москве, проедать нажитое ездил в Молдавию. Дочку в Москве в университете выучил, сказал, что нахуй дальше так жить, сделался е****м и свалил в Израиль. Но что там той Молдавии, да еще и Румыния рядом — там можно батрачить. А украинцы в товарных количествах кому нужны теперь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150722/#29200103",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-13",
+      "time": "19:06",
+      "account": "Shakestirr",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], вот и я о том: сравните соотношение населения Румынии и Молдавии, а затем Польши и Украины. В первом случае 10 к 1, во втором 1 к 1. Надо сморить 90% х****в, чтобы их могла прокормить Польша. Чем там, похоже и заняты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150722/#29200198",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-09-29",
+      "time": "23:11",
+      "account": "justinbeaver",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], что, горит жопа? Пиздуй к х****м, там тебя заждались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2594567/#32896315",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-29",
+      "time": "23:13",
+      "account": "justinbeaver",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], господа пидарасы, картавые либерасты и прочие х***ы! У меня для вас хорошие новости! Заводите трактор и убывайте! Вам – пизда!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2594567/#32896319",
+      "archive": ""
+    }
+  ]
+}

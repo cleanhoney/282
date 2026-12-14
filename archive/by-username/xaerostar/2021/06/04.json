@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-04",
+      "time": "09:18",
+      "account": "xaerostar",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], знаешь, чем хороши х***о–политотошные прогнозы? Они никогда не сбываются! Это доказано уже тысячу раз.\nОк, запомнил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2158676/#29298115",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-04",
+      "time": "15:10",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], божи, чому х***ы такие тупые? Ты даже кдпв не смог осилить!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2158720/#29299705",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-11",
+      "time": "08:20",
+      "account": "bantik",
+      "community": "bantik",
+      "kind": "post",
+      "quote": "Два е***я, нацист и русский встречаются в парламенте Украины\nРечь Рабиновича в Верховной Раде принадлежит к отдельной категории — той, которая больше похожа на кульминацию из ранее неизвестного рассказа Шолом–Алейхема: где е*******й парламентарий может называть е********о президента своей страны нацистом от имени Матери России? Только в Украине, дети мои, только в Украине.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2114686/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-08",
+      "time": "07:27",
+      "account": "justinbeaver",
+      "community": "the_kabbalah_of_cuisine",
+      "kind": "comment",
+      "quote": "[user], ну мы же не х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2602169/#32931309",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-08",
+      "time": "13:08",
+      "account": "Zitron",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user],\n\nАга, тем более, что кроме ж****й хрюканины из себя давить тебе нечего, хлопчик.\nА говна там в котелке как за баней ))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2600384/#32931475",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-08",
+      "time": "16:58",
+      "account": "McArrow",
+      "community": "the_kabbalah_of_cuisine",
+      "kind": "comment",
+      "quote": "[user], х***ы не мы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2602169/#32931677",
+      "archive": ""
+    },
+    {
+      "date": "2026-11-08",
+      "time": "18:39",
+      "account": "fenrirchik",
+      "community": "btw",
+      "kind": "comment",
+      "quote": "или черные, или ж/дорожники, и хамзат какой то ж*********т...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2602272/#32931746",
+      "archive": ""
+    }
+  ]
+}

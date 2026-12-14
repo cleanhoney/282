@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-03",
+      "time": "11:39",
+      "account": "mcf",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ага щаз! Хотели м******й на ножи? Хотели. М*****и пришли. Все как заказывали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401892/#31741577",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-03",
+      "time": "11:42",
+      "account": "mcf",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Границу РФ никто не пересекал с 1941 г.\nА было за что? Может РФ обстреливали Цхинвал из градов? Или в РФ проходили массовые митинги с лозунгами х****в на ножи?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401892/#31741584",
+      "archive": ""
+    }
+  ]
+}

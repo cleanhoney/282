@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-04",
+      "time": "09:11",
+      "account": "ambasador",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], тебе специалисты–патриоты кричат, что проект загнётся, но ты–то лучше знаешь!\n\nДобьются того, что \"танкисты\" из \"МТ\" и \"морячки\" из \"МК\" уйдут в \"WoT\" и \"WoW\", которые действительно донатят х****м.\n\nДебилы, блядь!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507263/#32435642",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-04",
+      "time": "09:37",
+      "account": "ambasador",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], х****м за транзит газа сколько задонатили? Предлагаешь посадить гендира Газпрома или надо брать выше?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507263/#32435685",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-04",
+      "time": "11:33",
+      "account": "ambasador",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ты откуда про \"по х******и\" знаешь, подсвинок?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507263/#32435901",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-01",
+      "time": "12:06",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], он кукла с рукой в жопе, у него нет своего мнения, своей воли. Ему платят деньги, он отрабатывает. Никакой он не е***й, он паппет пиндосский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2361995/#31455738",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-01",
+      "time": "15:28",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], такую суку на месте шлёпнуть и всего делов. Он же даже не х***л, просто нацик ёбаный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2362022/#31456125",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-23",
+      "time": "10:04",
+      "account": "stoner",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "Чтобы х***у негде было прятаться, поступило предложение заряд малой мощности направить в тоннель киевского метро.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2571645/#32764695",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-23",
+      "time": "11:10",
+      "account": "stoner",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "[user], разумеется, Советский Союз позаботился о своих гражданах достойным образом. Но тогда не было гиперзвука с феноменальной глубиной проникновения. Х***л и моргнуть не успеет, а спускаться будет некуда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2571645/#32764739",
+      "archive": ""
+    }
+  ]
+}

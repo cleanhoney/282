@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-12",
+      "time": "23:13",
+      "account": "xaerostar",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "В проблемах х****в всегда виноват кто–то другой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2162084/#29336933",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-12",
+      "time": "23:43",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Что такое \"Кризисное открытие подсайта\"? И почему х***ы создают подсайт waffe, а не zbroya, например?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161844/#29337094",
+      "archive": ""
+    }
+  ]
+}

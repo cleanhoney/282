@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-05",
+      "time": "11:07",
+      "account": "slevinkelevra",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А нахуй он такой нужон непостоянный. Щас зима — сговорчивый. Лето придет — опять выкуривай х***а из блиндажей как вшу.\nТакое ощущение, что там опять спектакль разыгрывают на двоих с западной дуркой",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472388/#32236188",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-05",
+      "time": "13:30",
+      "account": "slevinkelevra",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], я бы сказал, да обвинят в жестокости. Что–то вроде украинского салата хорошо показано на знаменитом видео — когда х***ы пошли в контрнаступ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472395/#32236407",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-05",
+      "time": "18:32",
+      "account": "slevinkelevra",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], это что ж получается — и у х****в Путин будет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472396/#32236785",
+      "archive": ""
+    }
+  ]
+}

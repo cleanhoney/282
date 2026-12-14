@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-05",
+      "time": "13:55",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну, раз у х****в из–за действий фигурантов разваливается фронт, воюют они в правильную сторону.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2461048/#32165044",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-05",
+      "time": "16:52",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Бибиюгенд\nЕ***и–таки обскакали х****в: пока те жуют сопли со снижением возраста мобилизуемых, в Ливане гибнут девятнадцатилетние сержанты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2461074/",
+      "archive": ""
+    }
+  ]
+}

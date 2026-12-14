@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-24",
+      "time": "08:59",
+      "account": "raggamuffin",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/d2/e4/1748066363-d2e4e13e795acc42a406d74218a58947.jpeg] Х***ы опять все перепутали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2505393/#32425640",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-24",
+      "time": "18:13",
+      "account": "raggamuffin",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Можно уже спокойно между «украинцы» и «х***ы» ставить знак равенства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2505483/#32425985",
+      "archive": ""
+    }
+  ]
+}

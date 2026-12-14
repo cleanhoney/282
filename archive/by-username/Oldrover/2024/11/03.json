@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-03",
+      "time": "20:10",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], да просто мы по–любому продержимся дольше, да и всё тут. И не смей ныть про несчастненьких х****в, они своим людоедством заслужили каждую Герань и каждый ФАБ, понял?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464209/#32196651",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-03",
+      "time": "20:57",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], ты прекрасно знаешь, что доказательства зверств х****в даже искать не надо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464209/#32196707",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-03",
+      "time": "21:35",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], «х***л» — ярлык? Oh wow!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464209/#32196752",
+      "archive": ""
+    }
+  ]
+}

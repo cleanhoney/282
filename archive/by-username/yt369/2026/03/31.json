@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-31",
+      "time": "13:08",
+      "account": "yt369",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], украинцы или х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2562354/#32712616",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-31",
+      "time": "22:55",
+      "account": "yt369",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****м бы у финнов поучиться, но гордыня обуяла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2562317/#32713194",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-08-25",
+      "time": "08:37",
+      "account": "becuz",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], америкосы и отбомбились, х***ы лишь резинка на пенис.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2523904/#32505367",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-25",
+      "time": "08:57",
+      "account": "becuz",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], это правда, предусмотрено место для х***а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2523899/#32505384",
+      "archive": ""
+    }
+  ]
+}

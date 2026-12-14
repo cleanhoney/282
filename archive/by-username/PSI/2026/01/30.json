@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-30",
+      "time": "06:29",
+      "account": "PSI",
+      "community": "img",
+      "kind": "comment",
+      "quote": "эх, жалко не е***й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2550829/#32648512",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-30",
+      "time": "10:35",
+      "account": "PSI",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "сссука...\n\nхоть самому становиться оппозиционером и показывать им как надо, чтобы так ж******е не позориться... ей Богу, тьфу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551712/#32648685",
+      "archive": ""
+    }
+  ]
+}

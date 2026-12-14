@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-17",
+      "time": "11:21",
+      "account": "futurmultur",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user],\nХ****м,сэр!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2285227/#30783803",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-17",
+      "time": "17:36",
+      "account": "futurmultur",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user],\n не,не знаю. а должен?\n\nхотя тут ссылка ниже  — в ней что :\n\n1 июля 2021 года Верховная рада переименовала пгт Новгородское в пгт Нью–Йорк\n\nРазве в Верховной Раде не х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2285227/#30784642",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-17",
+      "time": "23:06",
+      "account": "futurmultur",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], прочитал. там сказано, что в 2021 году х***ы переименовали. врут что ли в вики?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2285227/#30785246",
+      "archive": ""
+    }
+  ]
+}

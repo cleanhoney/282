@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-03",
+      "time": "00:16",
+      "account": "Andreich",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "[user], Собрались х***ы–русофобы, и стали мечтать, когда великая Россия на них нападет. Чтобы сказки о войне с Россией втуне не пропадали).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135501/#29014846",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-03",
+      "time": "10:15",
+      "account": "Andreich",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Не знаю. А что, военнослужащие армии России?\nНу и две фотки в пределах статистической погрешности ни о чем.\nЕсли там воюет, как заявляют скачущие х***ы, армия России, то должны и люди быть в количестве и, конечно, должна быть техника.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135509/#29015922",
+      "archive": ""
+    }
+  ]
+}

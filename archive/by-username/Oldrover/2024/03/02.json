@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-02",
+      "time": "01:45",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], так это ж не последние доллары, дружочек, мы еще заработаем. И уже заработали. Мы же не х***ы, чтобы тупо проедать доставшееся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2425243/#31909174",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-02",
+      "time": "01:49",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], это, конечно, не совсем репрезентативная выборка, но мнение абсолютно всех людей, от которых я так или иначе слышал хоть какие–то умозаключения об СВО, даже тех, кого я слышал, проходя мимо по улице, сводилось к «слабовато ебём х****в».\nДа, будет очень интересно понаблюдать за похождениями кандидата с антивоенной платформой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2424635/#31909182",
+      "archive": ""
+    }
+  ]
+}

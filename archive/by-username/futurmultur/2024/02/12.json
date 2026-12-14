@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-12",
+      "time": "09:32",
+      "account": "futurmultur",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user],\nили очередная е*******я",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2421353/#31883467",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-12",
+      "time": "14:10",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "а почему они не хотят на фронт? ведь там можно и м*******у на гиляку, и на абрамсе на тверскую въехать? а если что не так — снова власть сменить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2421444/#31883738",
+      "archive": ""
+    }
+  ]
+}

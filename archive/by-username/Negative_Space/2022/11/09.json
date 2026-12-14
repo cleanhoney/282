@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-09",
+      "time": "21:32",
+      "account": "Negative_Space",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Х***ы сами денацифицируются, закапываются в могилки, предварительно воткнув флажок рядом, так?\n\n[image: https://cdn.jpg.wtf/futurico/b6/e1/1668018772-b6e193406a2da9f5fe46e56089027fbc.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2322914/#31120608",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-09",
+      "time": "22:57",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "То им не так, это не эдак. Избаловали х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2322971/#31120817",
+      "archive": ""
+    }
+  ]
+}

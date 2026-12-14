@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-14",
+      "time": "09:21",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], В целом согласен, но многие люди не идеально умные и все же были уверены в поддержке и защите. А теперь это мессадж всем остальным — связавшись с США вы потенциально будете вышвырнуты, как использованные гандоны. Хотя, таких месседжей уже было немало, но, напрмер, х*****и, грузинами итд абсолютно не усвоены — есть такие народы–граблеходы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2174206/#29481328",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-14",
+      "time": "12:06",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А что, он мелкий? А парашник высокий был? Никогда это не интересовало, неужели х***ы настолько тупы, что... Ой всё)\nА, Янукович был высокий вот вспомнил, на мемасах с ним видно)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2174192/#29481975",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-14",
+      "time": "13:13",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Когда у меня сосет х******а проститутка я категорически не хотел бы думать о братскости, это сильно отвлекает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2174329/#29482210",
+      "archive": ""
+    }
+  ]
+}

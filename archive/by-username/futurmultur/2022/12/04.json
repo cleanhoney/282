@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-04",
+      "time": "20:05",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "южнокорейский боинг сбили по приказу генерала Третьяка, урожденного х***а, которого назначил ещё брежнев (тоже х***л).\nосью зла предлагаю считать... украинцев!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328293/#31168044",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-04",
+      "time": "20:25",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nну тогда и американцев. и х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328293/#31168090",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-16",
+      "time": "11:13",
+      "account": "melee",
+      "community": "almazami",
+      "kind": "comment",
+      "quote": "[user], не с Марса конечно. Из Нью Йорка, из Чикаго. Учили не покладая рук местных мартышек.\nИ митинги я прекрасно помню, с ж****и во главе,\nМысль одна была — почему эту мразь никто не пристрелит, им же положено по должности! Они же присягу принесли! Как так?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474321/#32248722",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-16",
+      "time": "11:52",
+      "account": "melee",
+      "community": "almazami",
+      "kind": "comment",
+      "quote": "[user], обезьяны — да, местные. А консультанты — экспаты все.\nну вы видно из тех, кто при упоминании ж***в роняет кал в штанину.\nбывайте ))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474321/#32248765",
+      "archive": ""
+    }
+  ]
+}

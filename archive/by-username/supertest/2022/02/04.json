@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-04",
+      "time": "19:03",
+      "account": "supertest",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это спорный вопрос, арабы тут большие чужаки, чем европейцы даже, а уж е***и тут самые местные, если так можно выразится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250263/#30422071",
+      "archive": ""
+    }
+  ]
+}

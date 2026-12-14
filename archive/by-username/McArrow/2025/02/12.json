@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-12",
+      "time": "07:32",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "У них что военный объект, что свиноферма. Тут только х***ы разобраться могут что где.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485456/#32316640",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-12",
+      "time": "16:39",
+      "account": "McArrow",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], надо хотя бы перестать зиговать и желать смерти м******м. Но это не точно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485506/#32317123",
+      "archive": ""
+    }
+  ]
+}

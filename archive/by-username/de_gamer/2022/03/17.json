@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-17",
+      "time": "15:38",
+      "account": "de_gamer",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], да и тот сами х***ы взорвали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268924/#30630016",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-17",
+      "time": "15:53",
+      "account": "de_gamer",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "Хотелось бы России заровнять в пыль города Украины — никто не смог бы помешать. Пидарье с \"миротворческой базы\" у границы Польши может подтвердить с того света. Тупорылым х***о–фейкам с моделями из инстаграмчика и курящими трупами верить может только такой же тупорылый баран как ты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268871/#30630069",
+      "archive": ""
+    }
+  ]
+}

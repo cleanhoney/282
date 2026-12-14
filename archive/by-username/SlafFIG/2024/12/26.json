@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-26",
+      "time": "07:46",
+      "account": "SlafFIG",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Минус лям х****в, это замечательное \"пиздим\". Вы не пИздите, вы пиздИте. Как восемнадцатилетних перебьём, так х***ы чистокровные повыродятся, будут ублюдки натовские. Не, ну а кому ещё х****х ебать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476308/#32261575",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-26",
+      "time": "07:48",
+      "account": "SlafFIG",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Ты тока другим х****м об этом не рассказывай, а то порвут ещё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476308/#32261578",
+      "archive": ""
+    }
+  ]
+}

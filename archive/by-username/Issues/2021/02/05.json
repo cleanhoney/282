@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-05",
+      "time": "05:28",
+      "account": "Issues",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], \"в жопу выебали, хуй изо рта\"... Так вот ты где, настоящий \"русский патриот\" Тебя тут х***ы обыскались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2111059/#28742754",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-05",
+      "time": "13:05",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***л не понимает что такое \"все равны перед законом\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2111519/#28744244",
+      "archive": ""
+    }
+  ]
+}

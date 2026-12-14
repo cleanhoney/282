@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-14",
+      "time": "20:46",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Для ЕС х***ы со своими причудами не дешевле обходятся",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2231903/",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-14",
+      "time": "23:31",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а в Америке негров линчуют! Мне неважно что там у м******й, у меня за Родину душа болит!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2231956/#30162414",
+      "archive": ""
+    }
+  ]
+}

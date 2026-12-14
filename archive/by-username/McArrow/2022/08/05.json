@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-05",
+      "time": "14:39",
+      "account": "McArrow",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "Nemo–j, ты тоже думаешь, что х*****м заразен!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2301240/#30932630",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-05",
+      "time": "22:50",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], он же от триппера сдох, которым его х******а заразила?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2301832/#30933347",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-05",
+      "time": "22:59",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Авотхуй — это е***й или вьетнамец какой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2301664/#30933370",
+      "archive": ""
+    }
+  ]
+}

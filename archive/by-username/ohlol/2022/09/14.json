@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-14",
+      "time": "16:56",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Пусть воспользуются передовым опытом х****в. Если цены, по их мнению, слишком высокие — просто не надо их платить!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310253/#31007914",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-14",
+      "time": "20:45",
+      "account": "ohlol",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "немецкие нацисты, кстати, очень даже хорошо охраняли е****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310298/#31008390",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-14",
+      "time": "22:07",
+      "account": "ohlol",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а то сейчас они нас не ненавидят? Лол. На d3 полно х****в, можешь у них поспрошать, как они к нам относятся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310267/#31008606",
+      "archive": ""
+    }
+  ]
+}

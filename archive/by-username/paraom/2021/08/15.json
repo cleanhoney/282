@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-15",
+      "time": "17:51",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/a4/57/1629039165-a45725bf1e3f78ed45c8b5ea3fb21fcd.jpeg][user], ну и кто все вокруг тебя засрал, дружище? Обама, Путин, ж********ы? Или местные распиздяи?\nИтальяшки, например, те ещё свиньи.\nА уж британцы то!\n\n[image: https://cdn.jpg.wtf/futurico/d2/e3/1629039225-d2e38d9f577d4a9c945ec0555191d882.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2185604/#29621261",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-15",
+      "time": "18:04",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], блять. Не спиздил, не х***л. Кстати, у петуха зрадная русская косоворотка. Куда смотрят нацжены? Ганьба!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2185593/#29621302",
+      "archive": ""
+    }
+  ]
+}

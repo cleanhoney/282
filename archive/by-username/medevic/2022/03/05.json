@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-05",
+      "time": "11:07",
+      "account": "medevic",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], ага, конечно. Именно поэтому х***ы так любят майданы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264665/#30584935",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-05",
+      "time": "15:53",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], убийство х*****и Киреева тут при чём?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264760/#30585947",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-05",
+      "time": "15:55",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тогда ваще круто. Х***ы стронг!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264718/#30585957",
+      "archive": ""
+    }
+  ]
+}

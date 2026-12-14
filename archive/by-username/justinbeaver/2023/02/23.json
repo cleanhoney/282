@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-23",
+      "time": "13:51",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], слышь, чебурашка ссаная, за себя говори чурбан, одной страной он был...\nХ***ы были созданый коммунистами путем искусственной украинизации. Они и есть те самые хомо–советикусы — серое, тупое, узколобое стадо, запоганившее СССР.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346588/#31330509",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-23",
+      "time": "14:50",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], поэтому и замазал мамкиных фантазеров, да, х*****д?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346556/#31330619",
+      "archive": ""
+    }
+  ]
+}

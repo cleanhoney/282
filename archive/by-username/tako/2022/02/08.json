@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-08",
+      "time": "16:12",
+      "account": "tako",
+      "community": "razbor",
+      "kind": "comment",
+      "quote": "[user], автор разбора сделал переход в х****в и притянул за уши порванных либерах (они здесь, с нами, в этой комнате?), то есть сделал всё то же самое, в чём обвиняет \"оппонентов\", хайпанул в обратную сторону. За это пост получил от меня минус. Привет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252995/#30441141",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-08",
+      "time": "17:03",
+      "account": "tako",
+      "community": "razbor",
+      "kind": "comment",
+      "quote": "[user], а так же — переход в х****в. Это претензия к озвученным фактам. Это объективный факт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252995/#30441373",
+      "archive": ""
+    }
+  ]
+}

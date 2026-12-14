@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-04",
+      "time": "14:34",
+      "account": "3t3vd",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], Ну а как эта заведомо уёбищная х********ь могла ещё пойти? Ты удивлён? — Я вот совсем нисколько.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2414111/#31830399",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-04",
+      "time": "15:41",
+      "account": "3t3vd",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], Я в Луганске живу, у нас (исторически как то сложилось) тут больше шахтёры и гопьё, нежели святые х********ы и танцоры. Но что такое гопак я в курсе. Я очень сильно сомневаюсь, что была какая то боевая версия этого танца — скорей это некая легенда. м.б. и относительно старая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2414111/#31830515",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-23",
+      "time": "11:11",
+      "account": "Thrashbox",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], то есть версия, что, как я подозреваю, автор уже устал ржать с х****в, в голову не пришла?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235260/#30201635",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-23",
+      "time": "19:50",
+      "account": "Thrashbox",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Увы, на это дерьмо государство в лице Роскомнадзора, скорее всего, будет вынуждено как–то реагировать.\nХ*****у начнут отсекать на входе (это неприятно, т.к. даже и тут вменяемые украинцы есть), а наваленные начнут заходит в инет по паспорту. С воплями \"ЗАЩО\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235467/#30204484",
+      "archive": ""
+    }
+  ]
+}

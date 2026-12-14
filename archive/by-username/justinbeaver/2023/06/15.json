@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-15",
+      "time": "08:17",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Путенские холуи Даннинг и Крюгер поработили х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2372952/",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-15",
+      "time": "08:44",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], вы это х****м пытаетесь объяснить? Они не поймут, они мечтают с потрохами продаться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2372952/#31533131",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-15",
+      "time": "16:48",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Контрнаступление закончилось не начавшись\nГнусавый х**********д негодуэ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2373064/",
+      "archive": ""
+    }
+  ]
+}

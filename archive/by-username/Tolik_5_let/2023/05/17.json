@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-17",
+      "time": "18:45",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не пиздабол а х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365632/#31484608",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-17",
+      "time": "21:24",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Какое низкое коварство\nХ****в на мемы обдирать\nКинжалы в Киев поставлять\nВздыхать и думать про себя\nКогда же чёрт возьмет тебя?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365712/#31484951",
+      "archive": ""
+    }
+  ]
+}

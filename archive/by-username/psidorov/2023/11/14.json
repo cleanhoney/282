@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-14",
+      "time": "00:39",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], есть тетраграмматон, а есть х************н",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403931/#31755673",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-14",
+      "time": "10:32",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****м слова не давали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403869/#31755978",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-14",
+      "time": "12:11",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], самый обычный х***л\n\n[image: https://cdn.jpg.wtf/futurico/d9/81/1699361920-d981a2b5b361cdd1660037286c44bbbf.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403996/#31756115",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-14",
+      "time": "21:30",
+      "account": "psidorov",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Что–то мне подсказывает, что его пиндосам рисовали те же х***ы, что слепили непобедимый \"Навозец\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2404090/#31756779",
+      "archive": ""
+    }
+  ]
+}

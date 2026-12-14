@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-25",
+      "time": "23:27",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у них керосину не хватит 52 заправлять, опять будут у м******й клянчить",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2247452/#30365521",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-25",
+      "time": "23:54",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "а че хихлы ссуться, у них вон, гляди сколько танков, а надо будет так они малышева еще запусят и наклепают сколько надо чтобы м******м показать кто тут главный",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2247663/#30365669",
+      "archive": ""
+    }
+  ]
+}

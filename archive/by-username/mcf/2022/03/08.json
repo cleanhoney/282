@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-08",
+      "time": "19:43",
+      "account": "mcf",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], а чем Украина от нацистской Германии отличается? Тем, что вместо е****в у них м*****и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2266034/#30597010",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-08",
+      "time": "20:45",
+      "account": "mcf",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], да нахер нам нужен ваш Крым? Сидели бы без оружия и заигрываний с Пентагоном — никто бы вас не тронул. Вообще! Все было бы нормально, жили бы дружно и дальше как обычно.\nНет, блять, надо было запеть опять эти песни про м*******у и прочую хуету.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2266034/#30597220",
+      "archive": ""
+    }
+  ]
+}

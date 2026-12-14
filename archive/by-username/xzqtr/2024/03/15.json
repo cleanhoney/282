@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-15",
+      "time": "07:06",
+      "account": "xzqtr",
+      "community": "serious",
+      "kind": "post",
+      "quote": "⚡️Центризбирком предупреждает, что при голосовании на выборах нужно просто поставить галочку напротив выбранной фамилии.\nНадписи «ебашь х****в, родной!», «на Вашингтон» или цитаты из телеграмма Дмитрия Медведева не будут переданы кандидату, а лишь приведут к порче бюллетеня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427630/",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-15",
+      "time": "11:38",
+      "account": "xzqtr",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "не плачьте, х***ы, у вас тоже когда–нибудь будут выборы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427658/#31926091",
+      "archive": ""
+    }
+  ]
+}

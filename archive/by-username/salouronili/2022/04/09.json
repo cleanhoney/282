@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-09",
+      "time": "03:33",
+      "account": "salouronili",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Их годами выращивали в информационной среде рассказывающей о их исключительности. Они реально в огромной массе верят в то, что им все должны. То что с х*****и сделали, это какой–то страшный психологический эксперимент в масштабах целой страны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275864/#30705436",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-09",
+      "time": "21:54",
+      "account": "salouronili",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], серийный номер и маркировка напрямую указывает принадлежности ракеты к х*************м войскам. Тупорылые животные для этого кровавого фейка даже не подумали замазать эти данные на корпусе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2275659/#30707187",
+      "archive": ""
+    }
+  ]
+}

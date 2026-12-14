@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-26",
+      "time": "07:06",
+      "account": "capmat",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], А она прекращалась разве? Военное положение с 24 февраля. Намедни сообщали, что ВСУ уже вообще нет и там одни наймиты Запада! Хотелось бы определиться, так уже война с НАТО, 101–ая ДШБ или х***ы пока остались?\n\nЯ не разделяю твой оптимизм. С моей колокольни: коготок увяз, всей птичке пропасть. Отдельно хочу поприветствовать твоё заимствование чисто украинских оборотов: могилизация, семена. :–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2319344/#31094683",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-26",
+      "time": "09:01",
+      "account": "capmat",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user],\n\nКончаются, то есть, х***ы? Буряты тоже не резиновые.\n\nСемена рекоммендуется брать с собой, в кармане, тем кто дюже хочет украинской земли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2319344/#31094758",
+      "archive": ""
+    }
+  ]
+}

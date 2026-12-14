@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-24",
+      "time": "07:44",
+      "account": "Varashilo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Буквально несколько дней назад, местные х***ы рассказывали какие у них ПВО, байкатары и джавелины и что они всем покажут и как они 8 лет сражались с ВС РФ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2259504/#30527381",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-24",
+      "time": "09:46",
+      "account": "Varashilo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А вот это уже серьезно, это не наша мышиная возня с х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2259622/#30527942",
+      "archive": ""
+    }
+  ]
+}

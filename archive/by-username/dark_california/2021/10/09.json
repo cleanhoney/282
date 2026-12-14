@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-09",
+      "time": "09:36",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], зачем мне на тупого украинского ж***а бисер тратить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2205487/#29849218",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-09",
+      "time": "17:41",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ахаха, как престарелая фантазюля сама принесла таблицу под урожай, это ок, но как оказалось что опять ж***о обосрался, это уже не те данные.\n\n остальную ахинею игнорирую",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2204819/#29850611",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-09",
+      "time": "19:00",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я не знал что это цифры 2002, ты их сам привел без указания года, но как оказалось ж***о обосрался и начал маневры",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2206074/#29850931",
+      "archive": ""
+    }
+  ]
+}

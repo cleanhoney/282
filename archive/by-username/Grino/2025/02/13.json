@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-13",
+      "time": "11:51",
+      "account": "Grino",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а почему ты в качестве Шарикова представил ВВП, а не х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485709/#32318062",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-13",
+      "time": "21:08",
+      "account": "Grino",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Я думаю что какое бы там ни было соглашение, Зеля скажет что он не согласен, Европа скажет что они не согласны, тогда США выдернут вилку и оставят ЕС и х****в наедине с Россией. И тогда вполне возможно будет и крещатик и дерибасовская. А может и Львов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485852/#32318740",
+      "archive": ""
+    }
+  ]
+}

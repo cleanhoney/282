@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-17",
+      "time": "10:47",
+      "account": "Lumbergh",
+      "community": "neg_karma",
+      "kind": "post",
+      "quote": "Меня не ценят\nНе успел даже ответить в какой серии Морена Баккарин ходит голой, как то ли блохоёбы, толи х***ы слили меня до дефолтного порога.\n\nТак вот в S01E03 она только ходит голой но еще и имеет секс!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2152087/",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-17",
+      "time": "13:58",
+      "account": "Lumbergh",
+      "community": "neg_karma",
+      "kind": "comment",
+      "quote": "[user], Минус 56 за сутки, и главное непонятно, х***ы, собакоебы или лахтаботы. Или все вместе??",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2152087/#29215485",
+      "archive": ""
+    }
+  ]
+}

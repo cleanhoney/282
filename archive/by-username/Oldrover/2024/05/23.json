@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-23",
+      "time": "10:23",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], всё так, нет хуже унижения для х***а и лабуса, чем унижение их пана.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2439778/#32022407",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-23",
+      "time": "22:08",
+      "account": "Oldrover",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], ты когда х****в в вату успел записать, болезный?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2439874/#32023134",
+      "archive": ""
+    }
+  ]
+}

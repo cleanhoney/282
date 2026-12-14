@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-05",
+      "time": "08:53",
+      "account": "melee",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], вера во всевластие Путина выдаёт х***а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552686/#32654575",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-05",
+      "time": "09:21",
+      "account": "melee",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], не, это мараховский.\nОн просто прибалтийский ж*****к на зарплате, которому деньги окончательно снесли башню ещё несколько лет назад.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552686/#32654614",
+      "archive": ""
+    }
+  ]
+}

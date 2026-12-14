@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-16",
+      "time": "11:42",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Там какая–то хуторская драма на фоне, одни х***ы кинули других:\n\n \"Я надул танки, а военные надули меня\".\n\n[image: https://cdn.jpg.wtf/futurico/9f/74/1639644123-9f749f01507994f7de01bd57285f3f46.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2232495/#30168575",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-16",
+      "time": "11:48",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А виноваты м*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2232495/#30168604",
+      "archive": ""
+    }
+  ]
+}

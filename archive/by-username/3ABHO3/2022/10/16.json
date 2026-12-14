@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-16",
+      "time": "21:23",
+      "account": "3ABHO3",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\n>> Сорян, а \"требуется перевод\" это по твоему мнению или по мнению других людей?\nВо–первых, нужно ставить запятые, чтобы тебя поняли правильно.\n Во–вторых, — да, если я полагаю, что текст будут понятен \"м******м\" (а я в этом знаток), то перевод не даю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316628/#31077013",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-16",
+      "time": "23:31",
+      "account": "3ABHO3",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Этот \"порядочный\" с удовольствием принимал медальки от ненавистной ему власти, пел на концертах финансируемых ненавистной ему властью, попутно ругая \"кровавый совок\", во времена которого имел возможность зарабатывать по 3000 необлагаемых налогом рублей за \"чёрный\" концерт. Вот уж действительно, олицетворение всех порочных человеческих черт, приписываемых молвой е****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2317421/#31077196",
+      "archive": ""
+    }
+  ]
+}

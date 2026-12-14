@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-08",
+      "time": "20:41",
+      "account": "Tram",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "> Гоблин (Петербург), Прилепин, Леся Рябцева и другие деятели культуры\n\nИМХО, \"деятели культуры\" здесь лишнее.\nК чему такие мощные эвфемизмы? Просто \"членососы\" было бы достаточно.\nИ после Гоблина не надо делать пометку \"Петербург\" в скобках.\nКировоград, УССР — всё по уставу.\nИли есть какой–то другой Гоблин, который не х***л и не пучков?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2113251/#28762110",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-08",
+      "time": "20:53",
+      "account": "Tram",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "[user], Я не хотел подстебнуть х****в. Просто у нас в Питере больше всех серут х****в те, кто сами х***ы. Как Гоблин, как Валька, например.\nЭто и бесит. Все такие петербуржцы пламенные стали, поцреоды, тьфу...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2113251/#28762177",
+      "archive": ""
+    }
+  ]
+}

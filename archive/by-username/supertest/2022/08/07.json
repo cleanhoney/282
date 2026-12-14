@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-07",
+      "time": "19:53",
+      "account": "supertest",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Тут перк — мегаживучесть, египтяне — мучали, вавилонане — геноцидили, Персы — хорошие, македонцы — мучали, римляне — геноцидили, арабы, османы, британцы — мучали, гитлер — геноцидил, и где все их империи? А е***и мацу пекут в Иерусалиме, как и тысячи лет назад.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302024/#30935911",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-07",
+      "time": "20:52",
+      "account": "supertest",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ты бы посмотрел картинки \"до и после\", как из пустыни делали сад. Будь родина е****в на Тасмании, бабушка бы ла бы Одой Нобунагой, у нее бы был сёгунат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302024/#30936048",
+      "archive": ""
+    }
+  ]
+}

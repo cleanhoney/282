@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-26",
+      "time": "13:53",
+      "account": "Butch_ara",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "у нас на местном сленге\n\n[user], у \"вас\" это у кого? Х****в что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476336/#32261962",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-26",
+      "time": "16:30",
+      "account": "Butch_ara",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кого ебут твои проблемы? Предложила, показывай. Не сливайся так позорно.\n\nА то чо–то вас, х****в, сегодня развезло на попиздеть. Хотя вы ж по–другому и не умеете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476336/#32262163",
+      "archive": ""
+    }
+  ]
+}

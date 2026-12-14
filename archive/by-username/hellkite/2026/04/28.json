@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-04-28",
+      "time": "09:59",
+      "account": "hellkite",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], приходят русские и приносят еду, строят больницы и школы. Приходят ж**ы и учат, что такое скинхеды и почему это плохо",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2567467/#32740406",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-28",
+      "time": "15:45",
+      "account": "hellkite",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], то есть, если бомбить побольше ж***в, боги принесут дожди. Аллилуя!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2567508/#32740935",
+      "archive": ""
+    },
+    {
+      "date": "2026-04-28",
+      "time": "15:47",
+      "account": "hellkite",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], говорят е***и умные, а этот какой–то бракованный наверное. Бросай наркоту, карлан картавый",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2567467/#32740940",
+      "archive": ""
+    }
+  ]
+}

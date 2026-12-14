@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-14",
+      "time": "11:46",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Новости Германии: вредное тепло\nЭто не Гитлер сжёг е****в, а е***и заболели из–за «слишком высокой температуры» и умерли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310218/",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-14",
+      "time": "20:22",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "ХрюХрюсовцы\nОхранники украинского президента, демонстративно причисляющие себя к частям СС «Мëртвая голова», не могут быть нацистами, ведь они охраняют е***я.\n\nА вообще, конечно, всё это лютый х********й сюрреализм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2310298/",
+      "archive": ""
+    }
+  ]
+}

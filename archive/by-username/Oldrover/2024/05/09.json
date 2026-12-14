@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-09",
+      "time": "14:46",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], необходимо различать украинцев и х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437425/#32005809",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-09",
+      "time": "18:58",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "KuroNeko–san, не надо путать «можем» с «хотим». Впрочем, х***ы делают всё, чтобы к первому прибавилось второе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437417/#32006343",
+      "archive": ""
+    }
+  ]
+}

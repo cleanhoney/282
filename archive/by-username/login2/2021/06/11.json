@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-11",
+      "time": "00:15",
+      "account": "login2",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], вот и х****м как–то похуй, что вы за них переживаете...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161342/#29328687",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-11",
+      "time": "00:21",
+      "account": "login2",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], А костромская область вам зачем? что–бы там всё плохо было пока вы над х*****и шутки шутите и назидаетесь одновременно? Можете не отвечать — знаю что вам по хуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161342/#29328711",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-11",
+      "time": "00:22",
+      "account": "login2",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], это отменяет то, что напиток популярен в России не меньше? Типа вам легче от того, что х***ы ни чуть ни умнее?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161342/#29328714",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-11",
+      "time": "00:42",
+      "account": "login2",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], давай дружок ты сам сначала туда приедешь и недельку поживёшь, а то учить то ты я вижу хорошо умеешь других. вот х*****в учил, сейчас за меня взялся",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161342/#29328777",
+      "archive": ""
+    }
+  ]
+}

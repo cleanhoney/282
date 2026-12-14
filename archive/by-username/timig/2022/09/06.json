@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-06",
+      "time": "13:20",
+      "account": "timig",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Они еще на СВО и зарабатывают!\nЕ***и удавятся от зависти!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2308540/#30991069",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-06",
+      "time": "23:52",
+      "account": "timig",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Ну что и требовалось доказать. Я был прав. Это туфта.\nТупо минусят пост, а сказать нечего.\nУже ясно, что этот видос сами х***ы сняли, но два варианта, вбросили по телеграмм каналам сначала короткую, потом длинную версию, на которой якобы трупы встают.\nЧтоб показать, что типа россияне снимают фейки про уничтоженных десант...\nВойна на информационном поле...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2308093/#30992353",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-14",
+      "time": "08:19",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дак он тут не один, из тех что у меня не забанены, только за сегодня\n\n — Леня Троцкий, е*******й пенсионер с израиля, менеджер здания (это его слова), сегодня опять боролся со Сталиным, цитировала Латынину и раздувал сопли в комментах, и грозил банить всех некультурных\n\n — Тупая овца, по совместительству е*******я хабалка с нью–йорка (оригинально походу с какого х*********о зажопинска) среда–четверг–пятница, напостила фотографий каких то людей на подсайте израиль, громко подписав их холокостовским лозунгом Never again, never forget",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150925/#29202244",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-14",
+      "time": "20:33",
+      "account": "kybik",
+      "community": "informburo",
+      "kind": "comment",
+      "quote": "[user], по моим личным наблюдениям, нет хуже человека, чем е***й из союза, который пожил в израиле, а потом сбег от туда в сша",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150502/#29205274",
+      "archive": ""
+    }
+  ]
+}

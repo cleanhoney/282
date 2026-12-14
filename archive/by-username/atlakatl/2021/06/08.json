@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-08",
+      "time": "11:24",
+      "account": "atlakatl",
+      "community": "marty",
+      "kind": "comment",
+      "quote": "[user], приведи источник, ни разу не слышал...\nпогуглил. Смысл: кроме негра он ещё и е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160287/#29314961",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-08",
+      "time": "13:03",
+      "account": "atlakatl",
+      "community": "marty",
+      "kind": "comment",
+      "quote": "Ему трубу и кров\nВручили именно е***и.\nИ подивись статистике притом:\nПрогресс толкают иногда затеи,\nЯкие с их культурой не ладом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160287/#29315192",
+      "archive": ""
+    }
+  ]
+}

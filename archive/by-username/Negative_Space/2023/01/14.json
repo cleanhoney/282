@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-14",
+      "time": "16:57",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Лживая х********я пропаганда — это какая–то тавтологическая тавтология.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2337143/#31246469",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-14",
+      "time": "17:11",
+      "account": "Negative_Space",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Можете ругаться, но х****м уже веры нет. Слишком изворотливая нация.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336874/#31246491",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-14",
+      "time": "19:15",
+      "account": "Negative_Space",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user], Вот вечно эти м*****и... Захватят и ну отстраивать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2337222/#31246637",
+      "archive": ""
+    }
+  ]
+}

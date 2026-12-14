@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-01",
+      "time": "05:53",
+      "account": "JerryTeray",
+      "community": "jewellery",
+      "kind": "comment",
+      "quote": "Главный вопрос: какого фрэла ублюдков которых я давно кинул в игнор, я снова вижу!? Вали обратно в адъ х*******я псина!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401498/#31738007",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-01",
+      "time": "13:52",
+      "account": "JerryTeray",
+      "community": "humor",
+      "kind": "comment",
+      "quote": "Кто о чем, а х***ы о пидарских фильмах. Штош...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401613/#31738493",
+      "archive": ""
+    }
+  ]
+}

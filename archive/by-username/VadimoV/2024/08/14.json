@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-14",
+      "time": "18:34",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты видел такого чистенького штурмовика на боевой задаче, как этот воин в зелёном? Я ни разу. У него даже берцы начищены. Таких броников, как на \"пленном\", я ни разу на х****х не видел, такие у нас выдаются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452733/#32107620",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-14",
+      "time": "18:54",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], что мы можем, уподобляться тупому х***у, снимающему и распространяющему такие фейки? #Мыженетакие, так?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452733/#32107652",
+      "archive": ""
+    }
+  ]
+}

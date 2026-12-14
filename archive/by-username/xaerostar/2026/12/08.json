@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-12-08",
+      "time": "11:46",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], они не предполагают, что им самим придется воевать, а на остальных им насрать. Война до последнего х***а, если последним х****м будет он сам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2607971/#32958449",
+      "archive": "https://web.archive.org/web/20261214010712/https://mp.d3.ru/ttsk-ne-sdavaites-2607971/#32958449"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "23:49",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Моменты СВО\nЖители одного из регионов Украины засняли момент пролёта дрона–камикадзе «Герань–2» в нескольких метрах над головами.\n\nХ****м нравятся Герани, вызывают у них восторг. Надо чаще их радовать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2608203/",
+      "archive": "https://web.archive.org/web/20261214005232/https://mp.d3.ru/momenty-svo-2608203/"
+    }
+  ]
+}

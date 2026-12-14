@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-09",
+      "time": "10:44",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Пф–ф. Децл какой–то поверхности прикупили, чтобы фоточку сделать и по интернету раскидать.\n\nКибернетический х**********з прямую трансляцию парада засрал своими комментами — вот это перемога!\nПока поваров и писарей на Донбассе выпиливают бригадами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2283450/#30768429",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-09",
+      "time": "13:10",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Мне нравится позитив и целеустремленность х****в. Пока калибры и искандеры перемалывают их инфраструктуру и захистников, рагули радуются, что потроллили россияне в интернете. Так победите!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2283503/#30768599",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-09",
+      "time": "17:30",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы — невероятные. Краской плеснули они, а отвечать полякам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2283570/#30769021",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-31",
+      "time": "01:49",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ну как всегда — х*******и без всяких пруфов!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108604/#28710646",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-31",
+      "time": "22:09",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], всё х*******и тебя мучают? Ну, помечтай, помечтай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2109048/#28715069",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-31",
+      "time": "23:49",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нет, нет, это ты продолжаешь отрицать реальность. Для х***а это нормально, это прям отличительная черта х********а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108840/#28715840",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-31",
+      "time": "23:59",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да, да, стеснятся своего происхождения и своей страны тоже отличительная черта х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108840/#28715922",
+      "archive": ""
+    }
+  ]
+}

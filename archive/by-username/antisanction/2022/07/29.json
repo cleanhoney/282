@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-29",
+      "time": "12:21",
+      "account": "antisanction",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну тогда проще, русские подкупили экипаж хаймарса и те удариил по военнопленным.\nну а какой х***л откажется от взятки, оправданы )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2300513/#30920569",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-29",
+      "time": "14:08",
+      "account": "antisanction",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в смысле накуй? ты че х***л подарками разбрасываться?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2300548/#30920821",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-05",
+      "time": "20:46",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот да, кому оно на руку кроме х****в — категорически непонятно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335312/#31230434",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-05",
+      "time": "21:40",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ой да ладно, для кого всех. Наши западные непартнеры как считали нас третьесортным говном, так и будут. Партнеры в большинстве своем либо муслимы, либо буддисты, им похер на рождество. По итогу х***ы окопаются, местами пойдут в атаку с удвоенным усердием, а мы будем пытаться быть хорошими непонятно зачем и для кого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335312/#31230523",
+      "archive": ""
+    }
+  ]
+}

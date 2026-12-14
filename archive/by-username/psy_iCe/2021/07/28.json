@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-28",
+      "time": "09:56",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Как Фейгин уже который год кормит тупых х****в перемогой\nА на деле–то лайном–с, да [user]?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2179296/",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-28",
+      "time": "20:04",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Вы здесь с 16 года и впервые увидели упоротых х****в вперемешку с либерастами на полке, шапито и политоте?\nМлять, как же я вам завидую..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2179455/#29546422",
+      "archive": ""
+    }
+  ]
+}

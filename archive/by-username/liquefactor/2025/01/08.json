@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-08",
+      "time": "00:03",
+      "account": "liquefactor",
+      "community": "consumer",
+      "kind": "comment",
+      "quote": "orange–virus, а х***ы уже тогда были х*****и...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478518/#32275098",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-08",
+      "time": "00:19",
+      "account": "liquefactor",
+      "community": "consumer",
+      "kind": "comment",
+      "quote": "orange–virus, украинская часть моей семьи \"х****в\" просто ненавидит, считают, что те, кто не русские и остались на украине, это какие–то прямо совсем уж недостойные люди.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478518/#32275122",
+      "archive": ""
+    }
+  ]
+}

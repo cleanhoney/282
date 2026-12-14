@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-20",
+      "time": "17:38",
+      "account": "Ofhumanbondage",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "В нашем безумном мире это вполне мог быть российский журналист, косящий под х***а. И целью всей многоходовочки был бы именно этот твит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2318446/#31084351",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-20",
+      "time": "17:43",
+      "account": "Ofhumanbondage",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "И зачем х****м журналист с 218к читателей из Канады? Это ж меньше чем Мытищи",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2318446/#31084369",
+      "archive": ""
+    }
+  ]
+}

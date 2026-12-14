@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-14",
+      "time": "13:05",
+      "account": "DJGlooM",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], сам исполнишь, сидя в России? Х**************е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2297560/#30894181",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-14",
+      "time": "17:24",
+      "account": "DJGlooM",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а при коммунизме все будет заебись, он наступит скоро надо только подождать. Вот так с мрии на мрию и прыгает х***л по колесу генотьбы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2297556/#30894846",
+      "archive": ""
+    }
+  ]
+}

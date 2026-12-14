@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-17",
+      "time": "21:52",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], ты его посмотрел, тако, смейся над этим, вместе с х*****и, поймавшими блогеров, выложивших видео, и американцами, делающими хорошую мину при плохой игре.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365650/#31485073",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-17",
+      "time": "23:07",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы зеркалят\nЗапад обвиняет соперников в грехах, в которых погряз сам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365742/",
+      "archive": ""
+    }
+  ]
+}

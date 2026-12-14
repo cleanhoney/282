@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-13",
+      "time": "16:17",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Хо–хо–хо, х******и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2330242/",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-13",
+      "time": "17:51",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], так никакого вывода из строя не было. Более того, х****м сразу же прилетело так, как раньше ещё не прилетало. Заметь, хватило обычного вооружения, чтобы заставить х****в какать в пакетик.\n Так что со стороны недалёких х****в это был очень глупый и крайне недальновидный поступок, который был расценен соответствующе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2330254/#31185676",
+      "archive": ""
+    }
+  ]
+}

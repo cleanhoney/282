@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-06",
+      "time": "21:59",
+      "account": "ushkuinik13",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], на 1/4 (по собственному признанию, да и ошибки в русском языке) ты х***л, ещё на 1/4 — задохранитель москвичей — значит точно не челябинец. Надо же тебе, болезному, 13,80 дать комментами заработать, добрый я просто к тебе подобным.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2170814/#29447788",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-06",
+      "time": "23:13",
+      "account": "ushkuinik13",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], охолонись хоть в Увильды, 1/4 х***а, на купание в Тургояке ты ещё не заработал. А в майские +30 там хорошо было на Золотом пляже... К странной народности, коей в тебе 1/4, вообще не отношусь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2170814/#29448198",
+      "archive": ""
+    }
+  ]
+}

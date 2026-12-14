@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-13",
+      "time": "08:48",
+      "account": "Krke",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Да я вник. Абырвалг ты написал, мил человек. Х***ы какие–то... О чем это вообще?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2195850/#29739452",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-13",
+      "time": "16:05",
+      "account": "Krke",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а на кого напали х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2195850/#29741034",
+      "archive": ""
+    }
+  ]
+}

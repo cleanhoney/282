@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-10",
+      "time": "11:38",
+      "account": "ckkpss",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], да к тому же присовокупил слова «сами х***ы» — что как бы тољко подтверждает твой нацистский дискурс. То есть ты будто бы начал оправдываться, но при этом зачем–то стољ мерзко и быстро вертел кулаком, что ударил им себя в нос. Дважды!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2349870/#31358256",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-10",
+      "time": "19:10",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а зачем тебе волосы х***а, ты что — вошь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2349881/#31359227",
+      "archive": ""
+    }
+  ]
+}

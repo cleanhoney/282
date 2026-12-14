@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-14",
+      "time": "22:32",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], В этот раз х********я консерва рванула по полной.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462199/#32174315",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-14",
+      "time": "23:21",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Обидно, что смеются над американским дедушкой, х***л? Верной дорогой идешь. Только не далеко. Афганские рагули, цепляющиеся за шасси американских самолетов не дадут соврать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462458/#32174377",
+      "archive": ""
+    }
+  ]
+}

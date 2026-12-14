@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-01",
+      "time": "09:43",
+      "account": "TurboDIMA",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nИзраиль ожидает, что х***ы поумнеют.\n\n Заявление МИД Израиля:\n\n\"Мы осуждаем продолжающееся прославление нацистских пособников и ожидаем, что украинское правительство безоговорочно осудит все подобные явления и предотвратит их повторение\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2361995/#31455583",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-01",
+      "time": "13:21",
+      "account": "TurboDIMA",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], любопытно. Интересно, Израиль амуницию прям со свастикой поставляет или х***ы потом сами ее \"украшают\". Расскажите подробнее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2361995/#31455889",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-01",
+      "time": "16:06",
+      "account": "TurboDIMA",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], понятия не имею. Скорее всего пиздежь это. Не любят е***и нацистов. И память у них хорошая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2361995/#31456191",
+      "archive": ""
+    }
+  ]
+}

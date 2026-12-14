@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-30",
+      "time": "19:28",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это тебе долбоеб, рассказывают про войну с Россией, а под прилавком торгуют, балуются с транзитом и х***о–гастарбайтеры в России зарабатывают бабла на втором месте после Польши. В Польше 3 млрд в год, в России 1,5. А лохам рассказывают, что война и военный сбор. А что с вами селюками церемониться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191206/#29682960",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-30",
+      "time": "19:36",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], хуй тебе на ебло, нечего тебе сказать селюк, когда свои же щирые х***ы тебя за лоха последнего считают. Хи–хи. А ты плачься в интернетиках, лошара.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191206/#29682997",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-30",
+      "time": "20:16",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], хуй тебе на ебло, тупиздень. Твои щирые х***ы никому войны не объявляли, а с тебя собирают военный сбор. Хи–хи. Во цирк! Страна тупых селюков и кокаиновых клоунов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191206/#29683240",
+      "archive": ""
+    }
+  ]
+}

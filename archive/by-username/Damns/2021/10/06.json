@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-06",
+      "time": "11:31",
+      "account": "Damns",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кого у ватника нет аргументов он начинает кукарекать о х****х. Боже как стыдно должно быть. Это же самый убогий прием.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2204777/#29835959",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-06",
+      "time": "11:33",
+      "account": "Damns",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну как давай смешная бороденка попробуй аргументируй в чем я неправ? Только без нелепых повизгиваний про х****в мамалыгу и русофобию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2204777/#29835965",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-06",
+      "time": "11:35",
+      "account": "Damns",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "По количеству пшеницы на душу населения уступаем канадцам и даже ненавистным х****м. Так я не понял гордиться нам или нет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2204819/#29835980",
+      "archive": ""
+    }
+  ]
+}

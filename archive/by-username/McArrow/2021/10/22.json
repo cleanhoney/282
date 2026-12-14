@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-22",
+      "time": "08:20",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Есть что–то, что х***ы не могут разбадяжить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2210810/#29907518",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-22",
+      "time": "21:43",
+      "account": "McArrow",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], при том самцам. У них теперь клиторы, абы не як у м******в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2211063/#29910665",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-22",
+      "time": "21:46",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], абы не як у м******в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2211051/#29910679",
+      "archive": ""
+    }
+  ]
+}

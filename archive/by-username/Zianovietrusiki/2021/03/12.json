@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-12",
+      "time": "04:27",
+      "account": "Zianovietrusiki",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Мне одному кажется, что х***ы вместо своей жизни всякой хуйней занимаются? Потому видать и барахтаются в лайне уже три десятка лет...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2126721/#28909247",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-12",
+      "time": "06:16",
+      "account": "Zianovietrusiki",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Надо одинаково зарубать политоту на конкурсе развлекательной песни. И грузинов и белорусов и х****в с Джумилой. Вот тогда не будет двойных стандартов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2126758/#28909343",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-12",
+      "time": "13:33",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это х***л решил поделиться содержимым своей кормушки)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2126892/#28910792",
+      "archive": ""
+    }
+  ]
+}

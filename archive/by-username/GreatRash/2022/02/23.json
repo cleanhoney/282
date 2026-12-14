@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-23",
+      "time": "11:53",
+      "account": "GreatRash",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в 2014 хотели, вот майский митинг в поддержку ДНР в Мариуполе:\n\n[image: https://cdn.jpg.wtf/futurico/11/a7/1645606438-11a7cb4da83f4f92b6b71d1990000d70.jpeg]\nТогда писали, что собралось около 5 тыщ человек. Хз много это или мало для Мариуполя. Но потом х***ы таки запугали население.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2259078/#30522785",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-23",
+      "time": "11:56",
+      "account": "GreatRash",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Шахты ближе всего к тому месту, где х***ы якобы нарушили границу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258936/#30522794",
+      "archive": ""
+    }
+  ]
+}

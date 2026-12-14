@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-01",
+      "time": "13:10",
+      "account": "MIv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Какая прекрасная возможность продемонстрировать х****м, как они там 8 лет бурятские танки жгли триллионами на Донбассе. А мы, как раз, посмотрим. А то вечно у них батарейки садились на телефонах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262791/#30563403",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-01",
+      "time": "14:48",
+      "account": "MIv",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], скорее — предатель из партизанского отряда, состоящего из х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262839/#30563937",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-01",
+      "time": "15:17",
+      "account": "MIv",
+      "community": "kaschenko",
+      "kind": "comment",
+      "quote": "[user], ага.. Это ж как эти х***ы переусердствовали в выливании говна, что наших светлоликих либералов заебали окончательно. Снимаю пред ними шляпу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262835/#30564100",
+      "archive": ""
+    }
+  ]
+}

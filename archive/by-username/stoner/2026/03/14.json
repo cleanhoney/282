@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-14",
+      "time": "10:00",
+      "account": "stoner",
+      "community": "usa",
+      "kind": "post",
+      "quote": "По итогу окажутся х***ы\nВ Техасе после взрыва произошёл пожар на НПЗ Bayport Choate — загорелись резервуары с топливом. Точные причины пожара пока неизвестны, но власти рассматривают в том числе версию атаки, за которой может стоять один из наркокартелей Мексики или Венесуэлы, либо КСИР.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2559414/",
+      "archive": ""
+    }
+  ]
+}

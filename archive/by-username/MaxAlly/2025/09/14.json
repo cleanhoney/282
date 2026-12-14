@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-09-14",
+      "time": "16:50",
+      "account": "MaxAlly",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], так он с пидором жил, а, как мы знаем, х***ы — пидарасы. Вот тебе и связь :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2527228/#32521750",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-14",
+      "time": "17:00",
+      "account": "MaxAlly",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "Это они конечно молодцы, не то что во Франции, где церковь 13 века сносят, потому что денежек нету на реставрацию и содержание, 1,5 миллиона евро всего, вроде. Но, зато для х****в есть :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2527217/#32521757",
+      "archive": ""
+    }
+  ]
+}

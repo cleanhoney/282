@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-25",
+      "time": "14:30",
+      "account": "salouronili",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], тем, что эти земли теперь будут Российскими. Это же не мудачье х********е, которое всем своим гражданам юговостока, симпатизирующим России, годами советовали собирать манатки и съебывать из внаукраины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2287143/#30799768",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-25",
+      "time": "18:17",
+      "account": "salouronili",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], мудачье х********е гражданства РФ в 99% не пойдет получать, а свинтит к панам в европушку. А у кого мозги на месте и кто хочет спокойной мирной жизни, те получат гражданство.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2287143/#30800312",
+      "archive": ""
+    }
+  ]
+}

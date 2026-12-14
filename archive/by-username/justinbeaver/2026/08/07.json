@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-08-07",
+      "time": "09:42",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Железной поступью идет за х*****и\nКонцерн Уралвагонзавод переименовал боевую машину поддержки танков (БМПТ) «Терминатор» в «Спиридон» 2 июня 2026 года.\n\nПрежнее название решили сменить из–за ассоциаций с американским киногероем, а также в рамках закона о защите русского языка. Новое имя выбрали по просьбе рабочих предприятия и экипажей машин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2584750/",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-07",
+      "time": "10:49",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user] вам что грантов на любовь к х****м подкинули что ты так засуетился?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2584750/#32840151",
+      "archive": ""
+    }
+  ]
+}

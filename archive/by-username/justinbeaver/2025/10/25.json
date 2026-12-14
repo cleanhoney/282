@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-10-25",
+      "time": "12:08",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Что же вы, х***ы, с кондиционерами так неумело, а?\nК тушению пожара после ночного прилета в Киев привлекли вертолит, вертольот и гэликоптэр.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2534755/",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-25",
+      "time": "19:40",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], это же ч***и, а любовь под хвост это древняя ж*******я традиция. Они всю жизнь ослов ебали, а тут человек беззащитный подвернулся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2534738/#32553588",
+      "archive": ""
+    }
+  ]
+}

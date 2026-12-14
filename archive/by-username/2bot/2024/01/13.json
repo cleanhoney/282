@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-13",
+      "time": "23:12",
+      "account": "2bot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Вот уж блять не думал что до такого доживу\nХ***ы еуропу на бабки ставят..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415835/#31844100",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-13",
+      "time": "23:15",
+      "account": "2bot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Будут эти ваши нацисты за е***я впрягаться",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415564/#31844103",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-05",
+      "time": "14:02",
+      "account": "nevmer",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], какой ты украинец, в самом деле. Ты обычный росиянский шовинист, еще и безграмотный. А вообще, никто м******й не учит как им говорить на своем, т.н. \"русском языке\", просто этот вопрос — великолепный маркер.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2097218/#28549974",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-05",
+      "time": "14:15",
+      "account": "nevmer",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], ну хуево тебя, значит учили \"твоему\" языку. И пятерки, как часто водится в росиянских школах ставились тебе совсем не за знания. С другой стороны, ты еще читать не умеешь, судя по всему, а только писать (в основном бред). Я же написал — никто вас, м******й говорить не учит, вы просто своим этим упрямым \"на\" каждый раз себя показываете. Очень удобно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2097218/#28550064",
+      "archive": ""
+    }
+  ]
+}

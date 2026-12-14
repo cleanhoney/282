@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-02",
+      "time": "06:24",
+      "account": "ripcord",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Магазин газового оборудования\nна Украине, в которой, как известно, никаких нацистов нет, а м*****и все врут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2158010/",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-02",
+      "time": "07:16",
+      "account": "ripcord",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], А расскажи–ка, говно, что у вас за тяга такая странная к нацистскому рейху? Этот магазин вам тоже м*****и подкинули?\n\n[image: https://cdn.jpg.wtf/futurico/a2/db/1622607261-a2dbaf9ccc1a807103c2e776447d00b1.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2158010/#29288452",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-30",
+      "time": "00:25",
+      "account": "xoct",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], конечно читаю. Ведь кто–то должен тыкать вас в ваши же косяки.\nКстати хочу похвалить. Последние посты прям порадовали. Можно переводить вас из х***о–ципсоты в середнячков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2602639/#32950876",
+      "archive": "https://web.archive.org/web/20261214023607/https://mp.d3.ru/momenty-svo-2602639/#32950876"
+    }
+  ]
+}

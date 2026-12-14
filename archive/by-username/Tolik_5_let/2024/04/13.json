@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-13",
+      "time": "08:03",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Козацька поезія\n\"Мені сьогодні плюнули в лице\"\n\nБоевые х***ы о насущном",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2432854/",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-13",
+      "time": "19:06",
+      "account": "Tolik_5_let",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], )))))\nИли а подарок\nЭто уже не британец, получается, а е***и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2432829/#31970697",
+      "archive": ""
+    }
+  ]
+}

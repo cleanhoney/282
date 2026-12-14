@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-05",
+      "time": "13:10",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], русские и украинцы да, а вот русские и х***ы нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2251896/#30425845",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-05",
+      "time": "13:42",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], это в представлении автора статьи. Но во времена ВОВ была линия фронта и не было тактических и стратегических ракет. Сейчас же, уже через минуту после начала боевых действий, есть все шансы, что в окно украинского штаба прилетит Искандер. Безопасного тыла больше нет.\nХ***ы же настолько примитивны, что в их представлениях они бегают в автоматиками и стреляют из просроченных гранатометов в м******й, не более того. Их умственное отставание не позволяет представить себе любой другой формат войны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2251914/#30426021",
+      "archive": ""
+    }
+  ]
+}

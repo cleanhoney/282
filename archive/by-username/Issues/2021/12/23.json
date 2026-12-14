@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-23",
+      "time": "21:17",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "https://politota.d3.ru/press–konferentsiia–2235514/?sorting=rating\nЕбанутые какие–то.\nРеально бог х****в и либерах.\nИ что то пиздят еще про зомбоящик.\n(Сам узнал из этого поста о событии).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235467/#30204904",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-23",
+      "time": "23:53",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы, вы невероятные\nОчереди за разрешениями на сбор грибов занимать будете в субботу или таки возьмете чай и хорошее настроение пораньше?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235578/",
+      "archive": ""
+    }
+  ]
+}

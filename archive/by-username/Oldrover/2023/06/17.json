@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-17",
+      "time": "17:33",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], давайте поможем Хадабру найти логику в его комментарии: ведут националистическую войну русские, а воюют под балкенкройцами, тотенкопфами, эмблемами СС, развешивают флаги Третьего Рейха и бьют себе татушки со свастиками — ни в чём не виноватые х***ы, ты это только что написал, не так ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2372443/#31536894",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-17",
+      "time": "17:43",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], русскоязычных, х*****к, русскоязычного населения Украины, которое х***ы не признают за полноценных людей.\nТы всё ещё хочешь рассказать, какие вы невиновные, тыча в оппонента испачканным в коричневом пальцем?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2372443/#31536902",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-17",
+      "time": "20:19",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "vorchuchelo, вот же ж х***ы! Уже и молдаван подделывают! Небось, как встарь, в Одессе на Малой Арнаутской.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2373553/#31537082",
+      "archive": ""
+    }
+  ]
+}

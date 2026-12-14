@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-10",
+      "time": "16:00",
+      "account": "melee",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], потому что х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2491123/#32348369",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-10",
+      "time": "20:54",
+      "account": "melee",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Удивительно, но я довольно много ездил по Африке.\nЯ знаю тему практически изнутри.\nПросто первое, что приходит в голову — это ж**ы и ж*******й бизнес, не так ли?\nВ Африке, кстати, без ж*******й поддержки вся эта тема давно бы заглохла уже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2490847/#32348695",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-20",
+      "time": "18:21",
+      "account": "Krke",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ты надеялся интересно побеседовать о том, стоит ли \"ебануть по Израилю\" и о \"семитской собачке\"? Иди сам на хуй, фашня ебучая. Это я тебе как человек, выросший в стране победившей Гитлера, говорю. И нет, сам я не е***й, если что, просто с детства впитал иные нравственные ориентиры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311597/#31020441",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-20",
+      "time": "21:25",
+      "account": "Krke",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], чё тут думать, когда с тобой все ясно? Или ты считаешь, что твой пещерный антисемитизм — аттрибут зрелого мужчины, умудренного знанием о строении мира и доле вины ж***в в его несовершенстве?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311597/#31020849",
+      "archive": ""
+    }
+  ]
+}

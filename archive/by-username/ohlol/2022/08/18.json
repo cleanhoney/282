@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-18",
+      "time": "17:26",
+      "account": "ohlol",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], просто скорее всего речь идет о какой–то другой гаубице. Эта — явно в хорошем состоянии + к ней полно снарядов. Бросили х***ы гаубицу и позорно бежали)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304031/#30954986",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-18",
+      "time": "17:27",
+      "account": "ohlol",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Арестович наверняка так и скажет. Что самое смешное — х***ы поверят)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304031/#30954988",
+      "archive": ""
+    }
+  ]
+}

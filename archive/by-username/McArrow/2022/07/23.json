@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-23",
+      "time": "09:46",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нет, они ссылаются всех, кто более смелый, чем х***ы. Из россиян они ссутся и бурят, и чеченцев, и тувинцев.. финно–угорские группы считают оскорблением для россиян. Негры и народы северной Африки, Аравии, средней Азии не в чести. Чистый нацизм. Избирательный. Потому, как грузины крутые!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2299278/#30910311",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-23",
+      "time": "20:51",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и толще, и глубже, меньше, одним словом. Абы не як у м******в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2299327/#30911139",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-05",
+      "time": "19:14",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user],\nХ***ы: ведут репрессии против православной церкви, вызывая недовольство у собственных граждан;\nРусские: предлагают рождественское перемирие и призывают дать православным отметить Рождество.\n\nВпрочем, как известно, информационную войну мы проиграли, полностью проиграли, так что и стараться нечего, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335282/#31230204",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-05",
+      "time": "22:43",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], осталось определиться, к какому лету.\nкстати, ты в курсе, что судя по телеграм–каналам х****в, у нас сегодня началась всеобщая мобилизация и перекрыты границы на выезд?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335339/#31230612",
+      "archive": ""
+    }
+  ]
+}

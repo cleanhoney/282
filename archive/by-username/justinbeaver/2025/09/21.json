@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-09-21",
+      "time": "07:49",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Почему все х***ы гундосят? Это у них так признак крутизны обозначается? Что с ними не так?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2528600/#32526775",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-21",
+      "time": "12:37",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а вот этот гундосый \"х********ь\" не режет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2528600/#32526948",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-21",
+      "time": "12:50",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да вот хуй там, хоть сто раз... даже политкомментаторы–х***ы и те гундосят. Х***ы все гундосят. Это х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2528600/#32526970",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-21",
+      "time": "19:13",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л, епта",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2528600/#32527262",
+      "archive": ""
+    }
+  ]
+}

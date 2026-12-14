@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-05",
+      "time": "09:47",
+      "account": "hott_griff",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user] это недожин с замашками гестаповца и взглядами расиста–националиста. То есть такой типичный х***л–бандеровец, люто ненавидящий все русское, только потому, что сбежав из России на израиловке оказался нахуй никому не нужен и винящий в своих бедах и неудачах именно Россию и русских.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159158/#29302815",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-05",
+      "time": "10:08",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], вы бы видели сколько мусора зохляцкого в Азовском море. Такое впечатление, что х***ы просто и тупо весь мусор выкидывают в море. Буду вавгусте там, сфоткаю горы мусора с зохляцкими этикетками в Темрюке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159073/#29302870",
+      "archive": ""
+    }
+  ]
+}

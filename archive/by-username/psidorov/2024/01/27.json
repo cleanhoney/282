@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-27",
+      "time": "00:46",
+      "account": "psidorov",
+      "community": "theatre",
+      "kind": "comment",
+      "quote": "[user], а третий раз для х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2418314/#31862665",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-27",
+      "time": "16:12",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ааа, то есть, скажем 1 или 2 пакетика кокса на рабрчем месте министра это какбе заебись и нехуй тут крылами бить? Подозреваю, что именно за такую эуропейскую свободу и скакувал х*********н!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2418361/#31863455",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-27",
+      "time": "17:15",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], х****м слова не давали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2418322/#31863563",
+      "archive": ""
+    }
+  ]
+}

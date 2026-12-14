@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-11",
+      "time": "11:25",
+      "account": "MaxAlly",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], https://letmegoogleforyou.com/?q=21 февраля 2022 года\nПотом заходишь на первый в выдаче Интерфакс и читаешь, вместо того, чтоб чисто по–х******и пиздеть про \"Я ничего не знаю и никогда не знал, а Гугл ничего не находит, вы всё врёте!1111\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2467468/#32205710",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-11",
+      "time": "11:40",
+      "account": "MaxAlly",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], я уже обосновал, но ты в своей х************и продолжаешь прикладывать усилия, чтоб этого не замечать :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2467468/#32205728",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-11",
+      "time": "11:49",
+      "account": "MaxAlly",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Дедушка Гитлер, кстати, жалкий плагиатор, а немецкий нацизм — убогое поделие von Scheiße und Stöcken. Есть два тысячелетних, исконных, кристально чистых нацизма — е*******й и цыганский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2467549/#32205737",
+      "archive": ""
+    }
+  ]
+}

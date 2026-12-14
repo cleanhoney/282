@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-11",
+      "time": "16:05",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Надо отдать должное х****м. Черное море они может и не выкопали, но отрицательно повлиять на благосостояние всех европейцев — таки сумели) Как говорится — мал клоп, да вонюч)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2266789/#30608007",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-11",
+      "time": "18:06",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Я не понимаю, чего они кочевряжаться? Ну признали бы нацизм легальной европейской идеологией и все проблемы бы отпали. А, погоди–ка, холокост. Вот черт, опять ж**ы европейцам всё портят))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267055/#30608545",
+      "archive": ""
+    }
+  ]
+}

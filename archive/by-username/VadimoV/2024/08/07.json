@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-07",
+      "time": "19:08",
+      "account": "VadimoV",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], так х***ы зашли на нашу территорию и до сих пор они там?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451611/#32100051",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-07",
+      "time": "19:22",
+      "account": "VadimoV",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а ты знаешь, чего нам стоит то, что на третий год никаких х****в на абрамсах по красной площади не было и нет? Генштаб тебе об этом никогда не расскажет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451611/#32100069",
+      "archive": ""
+    }
+  ]
+}

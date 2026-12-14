@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-02",
+      "time": "00:42",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Что же вы, х***ы, батькивщину  защищать не хотите? А как же батька ваш Бандейра?\nКак же маскаляку на гиляку? Что, все зря было, зря скакали, чи шо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2541676/",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-02",
+      "time": "00:54",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Вот нихуя х****в не жалко. Чем быстрее х***ы самоликвидируются, тем чище станет наша планета!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2541546/#32596972",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-02",
+      "time": "10:34",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Ну что, х***ы, как прошла зачистка?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2541684/",
+      "archive": ""
+    }
+  ]
+}

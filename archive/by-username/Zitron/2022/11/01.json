@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-01",
+      "time": "14:27",
+      "account": "Zitron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nИ русскоязычных (х****в) в соцсетях.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2320992/#31106123",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-01",
+      "time": "18:46",
+      "account": "Zitron",
+      "community": "sprosi_d3",
+      "kind": "comment",
+      "quote": "> И что нам х*****м — так называемым украинацам, с нами делать?\n\nЯ предлагаю на Трамвае им. В. Кличка покататься. Или на Харьковском Метрополитене им. В.Ленина, но там дольше ждать...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2321071/#31106605",
+      "archive": ""
+    }
+  ]
+}

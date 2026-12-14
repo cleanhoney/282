@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-17",
+      "time": "00:15",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], отъебись от д3 х***л, пиздуй на цензор.нет, ты тут нахуй не нужОн.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256116/#30485870",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-17",
+      "time": "07:18",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], конечно–конечно, именно Джо и остановил, как хорошо, что есть Джо, х***ы должны молиться на него.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256116/#30486542",
+      "archive": ""
+    }
+  ]
+}

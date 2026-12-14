@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-14",
+      "time": "19:38",
+      "account": "psy_iCe",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], У вас х******а? Я вам не сочувствую..\n\n[image: https://cdn.jpg.wtf/futurico/69/0f/1613320705-690f76b52cec9f16c03677477992c947.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2115386/#28792360",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-14",
+      "time": "20:25",
+      "account": "psy_iCe",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Россия поставила на вооружение новую ракету — х***а вторя западу подвывают: это угроза Украине (и копают кроличий ров).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2115273/#28792578",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-10",
+      "time": "08:52",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], уймись чубатый долбоёб. Х***ы главные мусороковыряльщики всей европы.\n[image: https://cdn.jpg.wtf/futurico/24/55/1623304349-245521f7d2e7c6cacb81f1153453d6d7.jpeg][image: https://cdn.jpg.wtf/futurico/36/d6/1623304349-36d63b52820c6e15d42c9bb8b6c79cf1.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160897/#29324480",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-10",
+      "time": "13:23",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], всё, что ты написал, полнейшая хуйня, в которую верят только х***ы и долбоёбы. А потом еще удивляются — а что же Навального никто не поддерживает, а что же оппозицию нахуй шлют. Да потому что люди тут живут и видят, где правда, а где байки для х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161072/#29325808",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-10",
+      "time": "14:11",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Самое смешное в том, что большинство статей о том, как ахуительно на Западе жить хостятся на х***********х и наших либерально–опозиционных.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161072/#29326040",
+      "archive": ""
+    }
+  ]
+}

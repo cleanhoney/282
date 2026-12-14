@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-13",
+      "time": "17:09",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х*****к чумазый, тебе так двоемыслие череп сжало?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336980/#31244942",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-13",
+      "time": "17:13",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], запомни этот твит чубатый. Когда рагули окончательно проиграют, когда Х*******я обратно станет Украиной твои европейские друзья под предлогом окончания войны отправят тебя назад, а тут тебя встретят, и не факт, что с хлибом и силью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336980/#31244948",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-17",
+      "time": "12:05",
+      "account": "doublefree",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Стоят на коленях молча х***ы\nи думают русские это рабы:)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453122/#32110626",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-17",
+      "time": "12:13",
+      "account": "doublefree",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], можно х****в нанять. Они любят и умеют воевать с памятниками. Работают они к тому же за гроши",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2453081/#32110629",
+      "archive": ""
+    }
+  ]
+}

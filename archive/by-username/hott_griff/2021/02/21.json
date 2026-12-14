@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-21",
+      "time": "10:20",
+      "account": "hott_griff",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "Х***ы ещё готовят провокацию на 23/02.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119222/#28824866",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-21",
+      "time": "17:49",
+      "account": "hott_griff",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], х*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119359/#28826389",
+      "archive": ""
+    }
+  ]
+}

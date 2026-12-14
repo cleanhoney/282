@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-06",
+      "time": "10:25",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Широко живут в граде на холме!\nА было бы в Америце больше х****в — давно б панували в сторонке!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478210/",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-06",
+      "time": "15:32",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], да штож такое, все против х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478220/#32273305",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-06",
+      "time": "19:38",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], да, тн \"ж****й дым\", отрава еще та.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478271/#32273507",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-06",
+      "time": "20:01",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "История повторяется\nПервый раз как трагедия, второй раз как фарс и потом  еще третий разок для тупых х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478318/",
+      "archive": ""
+    }
+  ]
+}

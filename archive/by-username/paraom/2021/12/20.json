@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-20",
+      "time": "00:31",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Новогодние подарки для непослушных и гадких х******к готовы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2233932/#30185188",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-20",
+      "time": "21:22",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], лучше бы не штоллен х*****и повторяли, а как встарь. Хлiб–сiль. И зигу.\n[image: https://cdn.jpg.wtf/futurico/89/ed/1640024566-89ed9458f65913bdd2ac63dfdb1e6eb7.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2234215/#30189151",
+      "archive": ""
+    }
+  ]
+}

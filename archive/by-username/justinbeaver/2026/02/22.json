@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-22",
+      "time": "12:34",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], ты мне здесь указывать не будешь с чем мне определяться. Сначала не юли жопой. Ты прекрасно знаешь о ком идет речь. И речь не обо мне, а о либеральном ж*****е, которое пыталось учить нас как нам тут жить. И заметь, все это ж*****е выступает за распад РФ.\n\nКак думаешь, почему все эти ж**ы, будучи гражданами РФ, всегда выступают против России?\nСможешь ответить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2555555/#32672309",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-22",
+      "time": "19:18",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Когда спутал людей с х*****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2555671/",
+      "archive": ""
+    }
+  ]
+}

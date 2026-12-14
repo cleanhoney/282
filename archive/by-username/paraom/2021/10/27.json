@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-27",
+      "time": "11:53",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Крым послал нэньку в соответствии с правом на самоопределение. То что это не нравится х****м мы переживём.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212754/#29930574",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-27",
+      "time": "12:26",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], це дух козацкий, м*******у!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212621/#29930764",
+      "archive": ""
+    }
+  ]
+}

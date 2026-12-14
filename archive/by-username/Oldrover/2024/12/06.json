@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-06",
+      "time": "19:40",
+      "account": "Oldrover",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], ты историю города Москвы хорошо знаешь?\n\nКстати, вспоминаю шок западных СМИ, сообщающих как ВКС РФ расхерачили КАБами ледовый дворец в Курской области, где засели х***ы. Мол, эти варвары готовы бомбить свою собственность, лишь бы убить побольше х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472650/#32237854",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-06",
+      "time": "19:48",
+      "account": "Oldrover",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], современная ПВО у х****в — это нынче оксюморон.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472650/#32237872",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-06",
+      "time": "19:48",
+      "account": "Oldrover",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], но х***ы–то сдохнут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472650/#32237874",
+      "archive": ""
+    }
+  ]
+}

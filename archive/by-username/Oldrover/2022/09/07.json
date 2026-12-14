@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-07",
+      "time": "00:54",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], [user], тут, кажется, завёлся поклонник х**********а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2308660/#30992509",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-07",
+      "time": "21:01",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "post",
+      "quote": "Им даже не надо крестов на могилы — сойдут и на танках кресты\nХ***ы наконец–то перешли на приличествующие им опознавательные знаки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2308844/",
+      "archive": ""
+    }
+  ]
+}

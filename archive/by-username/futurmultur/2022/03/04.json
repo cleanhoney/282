@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-04",
+      "time": "09:39",
+      "account": "futurmultur",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user],\n>> И хули они пиздели про DDoS?\n\n — Х***ы,сэр",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2263761/#30580294",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-04",
+      "time": "10:48",
+      "account": "futurmultur",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user],\nда, это оно.\nпересмотрел еще раз. Ну умора,как х***ы развели американца, сообщив,что в ходе ожесточенных боев, всу отбили аэропорт (забыв уточнить,что только *в телеграмм каналах и мриях).\n\nИ так же во всем!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264122/#30580484",
+      "archive": ""
+    }
+  ]
+}

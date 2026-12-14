@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-30",
+      "time": "14:09",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х***ы же пишут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2361840/#31454380",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-30",
+      "time": "16:58",
+      "account": "ripcord",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Многие х***ы и российская либеразь до сих пор не понимает, возмущаясь: \"а их–то за щоо?\". Вот за это самое, о чем командир \"Беркута\" рассказал, зная ситуацию изнутри.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2361851/#31454572",
+      "archive": ""
+    }
+  ]
+}

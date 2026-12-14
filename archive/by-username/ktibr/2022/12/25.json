@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-25",
+      "time": "00:48",
+      "account": "ktibr",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а это не монопенисуально? Семитская группа народов то одна — что арабы, что е***и, так и хрюшки у них, как кошечки у нас должны быть!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2332814/#31209203",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-25",
+      "time": "01:17",
+      "account": "ktibr",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], продолжай. Там, где прошел х***л — ж**у делать неча. Значит х***ы это арабы и сало нельзя!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2332814/#31209232",
+      "archive": ""
+    }
+  ]
+}

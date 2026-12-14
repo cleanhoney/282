@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-23",
+      "time": "13:03",
+      "account": "Butch_ara",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот, х*******й мудак, твой эназе брик ин зе волл",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464133/#32183840",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-23",
+      "time": "13:13",
+      "account": "Butch_ara",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], точно, точно, х*******й мудак.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464133/#32183859",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-23",
+      "time": "13:18",
+      "account": "Butch_ara",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], о, смотри–ка! Куратор ознакомил тебя с советским кинематографом! Ты же, х*******я паскуда, стараешься избавиться от всего советского! Смотри! На передовую пошлют! Там ты и поучишь меня уму–разуму.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464133/#32183871",
+      "archive": ""
+    }
+  ]
+}

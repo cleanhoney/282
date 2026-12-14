@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-08",
+      "time": "00:16",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х*******я неопределенность\nНа Украине до сих пор не могут определиться против кого они в арабо–израильском конфликте, против Израиля, который захватил земли палестинцев, совсем, как \"р***я\" или против палестинцев, которые неожиданно напали на израильские города, совсем, как \"р***я\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397031/",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-08",
+      "time": "11:16",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ненавидишь и жыдов, и жоскалей, и ч***к. Как выбрать кто из них более виновен?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397034/#31703173",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-08",
+      "time": "13:16",
+      "account": "xaerostar",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], бозецки, какой ты грозный! Оказывается ж******и от х*******й ничем не отличаются. Хуй у вас за щекой, а не снаряды и дроны, вас нагнули бармалеи на мопедах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397035/#31703300",
+      "archive": ""
+    }
+  ]
+}

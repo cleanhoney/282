@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-07",
+      "time": "17:44",
+      "account": "2bot",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], идея была бы отличной, если бы дело в х****х было.\nне забывай без евробабок и оружия толку от х****в не было бы никакого",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507938/#32439397",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-07",
+      "time": "17:48",
+      "account": "2bot",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну так че те мешает унистожать х****в, из очереди на яблочково пишешь небось",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507938/#32439402",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-23",
+      "time": "00:02",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дадада, мывсёврёти.\nх***л — особый склад ума. Дебилизм где–то рядом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2199522/#29782407",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-23",
+      "time": "00:30",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], тот комментарий, в котором х***л, житель территорий, когда–то известных как Украина, рассуждает о недоступных ему материях.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2199530/#29782452",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-23",
+      "time": "00:52",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так нет никакого х********о наречия–то. Есть русский язык, исковерканный або ни як у м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2199522/#29782499",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-23",
+      "time": "01:26",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как я и говорил, х***л — это особый склад ума, склонный к пещерному нацизму, что ты и демонстрируешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2199522/#29782574",
+      "archive": ""
+    }
+  ]
+}

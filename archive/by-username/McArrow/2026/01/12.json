@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-12",
+      "time": "17:22",
+      "account": "McArrow",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Зочем х***ы его закопали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548750/#32632651",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-12",
+      "time": "17:44",
+      "account": "McArrow",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], абы не як у м******в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548746/#32632671",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-12",
+      "time": "22:41",
+      "account": "McArrow",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], вот опять вы начинаете! Хотят х****в хоронить — хоронят, не хотят — в помойные ямы сваливают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548765/#32632867",
+      "archive": ""
+    }
+  ]
+}

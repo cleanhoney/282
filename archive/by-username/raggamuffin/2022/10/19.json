@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-19",
+      "time": "22:01",
+      "account": "raggamuffin",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Не мешай х***у.\n[image: https://cdn.jpg.wtf/futurico/5d/87/1649923547-5d8751fa39a95803f4432e30f318e7c4.gif]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2318261/#31082792",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-19",
+      "time": "22:52",
+      "account": "raggamuffin",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], так х***ы и думали все годы.\nЗагугли «Черновол и автомат» и там до 13 года дойдешь при желание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2318234/#31082919",
+      "archive": ""
+    }
+  ]
+}

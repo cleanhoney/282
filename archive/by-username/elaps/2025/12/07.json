@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-07",
+      "time": "14:21",
+      "account": "elaps",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], я вижу глупого, оболваненного пропагандой человека, который радостно называет себя нацистом, а всех кто за пределом его понимания — считает \"х*****и\". Либо сознательного подлеца, который наконец–то свою мразотную нацисткую сущность получил право демонстрировать под аплодисменты \"полезных идиотов\". Вообще стараюсь видеть в людях хорошее, поэтому склоняюсь к первому варианту)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2542621/#32602011",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-07",
+      "time": "18:50",
+      "account": "elaps",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], это у вас тоже механизм защиты — мозг тупенький — может от сложных слов и концепций перегреться, а тут больше трех слов и не про х****в — вообще рокетсайенс для вас. Поэтому и срабатывает предохранитель)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2542621/#32602223",
+      "archive": ""
+    }
+  ]
+}

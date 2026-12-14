@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-17",
+      "time": "00:33",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2498636/#32388916",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-17",
+      "time": "13:34",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], так и есть. Х***ы новые негры запада.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2498622/#32389349",
+      "archive": ""
+    }
+  ]
+}

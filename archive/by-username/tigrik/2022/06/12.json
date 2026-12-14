@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-06-12",
+      "time": "11:02",
+      "account": "tigrik",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], прошло 70 лет и страна, защищающая мир от ж*************в союзников не нашла. Пока убивает и насилует русских. Своих не бросает!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2291082/#30832946",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-12",
+      "time": "21:13",
+      "account": "tigrik",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], это когда прямо перед войной от этого понятия отказываются, но Лавров все таки уверенно чешет про то, что самые жуткие антисемиты — е***и. Путинские фашисты — самые настоящие фашисты. Где не поскреби — вылазит свастика.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2291082/#30833766",
+      "archive": ""
+    }
+  ]
+}

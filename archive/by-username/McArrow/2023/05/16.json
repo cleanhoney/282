@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-16",
+      "time": "20:26",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], сначала х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365351/#31482786",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-16",
+      "time": "21:59",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Это они так сливают х****в? Не понял, а где хлеб/соль, пиво и другие признаки сдачи?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365455/#31482990",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-16",
+      "time": "22:00",
+      "account": "McArrow",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], 200000 х****в страховое погашение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365452/#31482997",
+      "archive": ""
+    }
+  ]
+}

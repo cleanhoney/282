@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-17",
+      "time": "09:03",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Скажи х***л, а какое отношение ты имеешь к нашему президенту, кроме практически круглосуточного надрачивания на его высказывания и предвыборные обещания?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462894/#32177142",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-17",
+      "time": "10:58",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Лохушка, когда В тебя, х***а, Вставили, то ложить НА тебя уже смысл так себе..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462651/#32177278",
+      "archive": ""
+    }
+  ]
+}

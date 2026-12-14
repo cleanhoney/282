@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-15",
+      "time": "21:01",
+      "account": "xaerostar",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], ага, ага, а ещё мы прыгаем на Красной площади с криками \"х*****у на гиляку\", \"х****в на ножи\" и т.д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268376/#30623940",
+      "archive": ""
+    }
+  ]
+}

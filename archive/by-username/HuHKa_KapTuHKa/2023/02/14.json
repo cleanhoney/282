@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-14",
+      "time": "22:33",
+      "account": "HuHKa_KapTuHKa",
+      "community": "z",
+      "kind": "comment",
+      "quote": "А чё он под кавказцев мусульман косит? Ну по еблу ладно — у меня племянник из средней полосы России тоже иной раз х*ч х***м выглядит, но бороду то под исламский манер зачем стричь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2344561/#31313926",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-14",
+      "time": "22:46",
+      "account": "HuHKa_KapTuHKa",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], чё то не успокаивает это 🤷‍♂️... против наших пацанов это всё пойдёт и многих навсегда там в этой гребаной х*******и положит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2344579/#31313952",
+      "archive": ""
+    }
+  ]
+}

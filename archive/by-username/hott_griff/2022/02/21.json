@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-21",
+      "time": "17:27",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тьху на тебе, м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258002/#30512078",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-21",
+      "time": "18:20",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user] е***й? Какой ф посту он е***й? Этот поц, маланец ебаный, х***л сучий,гой.\nОн своё е*******о купил, чтобы съебнуть нахуй из неньки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258209/#30512496",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-21",
+      "time": "22:50",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], они катались по республике. Когда их прижали, рванули в сторону рф, как в Звартноц в 2014, но погранцы таких шуток не поняли и дали пизды, в ответ на «М******в на ножи».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258408/#30514738",
+      "archive": ""
+    }
+  ]
+}

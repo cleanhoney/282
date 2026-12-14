@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-01",
+      "time": "01:17",
+      "account": "Zduba",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну так они пытались раз пять, но е***и всегда их опиздюивали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401581/#31737909",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-01",
+      "time": "07:02",
+      "account": "Zduba",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "G–Host, ничего, я надеюсь Израиль опять даст пиздюлей всей этой исламистской пиздобратии, а Россия х****м, пора уже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401581/#31738037",
+      "archive": ""
+    }
+  ]
+}

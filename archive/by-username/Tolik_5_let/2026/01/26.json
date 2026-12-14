@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-26",
+      "time": "04:44",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Это не нейросеть. Это хуже. Это х***л\nРусские, говорит, настолько циничные, что даже геноцидить х****в не хотят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551005/",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-26",
+      "time": "11:31",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Иллюстрация поговорки: х***л родился — е***й удавился\nВ рестиках и кафешках в чеки добавляют",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551042/",
+      "archive": ""
+    }
+  ]
+}

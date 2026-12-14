@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-21",
+      "time": "11:14",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вашего президента вчера допустили за Бидона подержаться, х*****к. Нашего президента Бидон будет сегодня толковать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346091/#31326053",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-21",
+      "time": "11:57",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вы будете денацифицированы, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346091/#31326147",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-21",
+      "time": "21:49",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да вы–то понятно что сдохнете, х*****к. У вас плана Б нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346091/#31327417",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-21",
+      "time": "22:47",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я написал выше.\nВпрочем, я ошибся, у х****в нет ни плана Б, ни плана А. Никакого плана у х****в нет. Всё решат за них.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2346091/#31327525",
+      "archive": ""
+    }
+  ]
+}

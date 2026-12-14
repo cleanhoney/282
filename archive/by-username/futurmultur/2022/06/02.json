@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-06-02",
+      "time": "10:45",
+      "account": "futurmultur",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "А можно и не ездить, а перестать жрать х******о–западные \"новости\" и открыть любой ТГ, сайт ЛДНР — там о детях с 2014 вопиют! О двух погибших на днях беременных, детях, стариков,учителей... И такое там 8 лет подряд, не 90 дней, а 3000 дней!. Не по войскам бьют в 80% случаев — а просто по мирным.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2288904/#30813561",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-02",
+      "time": "12:29",
+      "account": "futurmultur",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user],\nв новости написано \" на военнослужащего ЛДНР \". Или и их в м*****и/мокши (хорошая нация — Чапаев из них, а главное — они с нами ))) ) тоже записали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2288915/#30813765",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-02",
+      "time": "16:58",
+      "account": "futurmultur",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\nинтересно,что скажет на это исследование на месте, пожиратель х********о говна [user]?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2288904/#30814312",
+      "archive": ""
+    }
+  ]
+}

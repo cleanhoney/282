@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-09",
+      "time": "00:53",
+      "account": "melee",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "идея спизжена у Нагибина\n\nвечный ж*д улетел на марс, встретил там сородичей и наконец то умер от счастья",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2508284/#32440730",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-09",
+      "time": "02:07",
+      "account": "melee",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], анекдот, конечно бородатый, но рассказу про вечного ж**а –лет сорок\nДа и проработана тема в нем на славу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2508284/#32440757",
+      "archive": ""
+    }
+  ]
+}

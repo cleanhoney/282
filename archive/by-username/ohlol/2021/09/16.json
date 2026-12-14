@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-16",
+      "time": "16:06",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], у х****в развал только начался. Там вся швейцария впереди еще.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2197095/#29754463",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-16",
+      "time": "23:34",
+      "account": "ohlol",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "х***ы исполнили приказ первыми!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2197265/#29756186",
+      "archive": ""
+    }
+  ]
+}

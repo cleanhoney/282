@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-29",
+      "time": "11:54",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Как же это в его стиле! Гавнюк сбежал в Турцию от следователей, и подначивает оттуда: \"Х***ы, не ссыте, идите воюйте, Путин не страшный!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2237597/#30230911",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аллея «славы» · Доказательства нарушений по статье 282 УК РФ на сайте d3.ru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
+<link rel="stylesheet" href="style.css?v=badf7a7d-49e2-4c3d-86b1-7f2392507147">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html" aria-label="Доказательства нарушений"><img src="logo.png" alt=""><span>282</span></a>
+  <div>
+    <h1>Доказательства нарушений по <a href="https://base.garant.ru/10108000/34cf1a95f263311c1d1e79d6d700631d/">статье 282 УК РФ</a> на сайте <a href="https://d3.ru/">d3.ru</a></h1>
+    <p class="why">На d3.ru вольготно чувствуют себя неонацисты: безнаказанно, методично и уверенно они продвигают свою повестку. Администрация делает вид, что ничего не замечает: на жалобы пользователей советует «игнорировать» таких авторов — по сути, по-страусиному спрятать голову в песок, — а самых настойчивых и неугодных «выпиливает» с сайта. Говорить о 282-й статье на d3.ru не принято, поэтому доказательства возбуждения ненависти по национальному признаку собираются здесь — до лучших времён.</p>
+  </div>
+</header>
+<nav class="nav">
+  <a href="index.html">Журнал</a>
+  <a href="offenders.html" class="active">Аллея «славы»</a>
+  <a href="communities.html">Сообщества</a>
+  <a href="stats.html">Бесполезная статистика</a>
+  <a href="about.html">Что вот это вот все такое?</a>
+</nav>
+
+<main class="page">
+  <div class="head-row">
+    <div>
+      <h2>Аллея «славы». Список разносчиков нацизма на d3.ru</h2>
+      <p class="summary" id="summary">&nbsp;</p>
+    </div>
+    <div class="user-filter">
+      <input id="userFilter" list="userOptions" type="search" placeholder="Поиск по username"
+             autocomplete="off" aria-label="Найти нарушителя" disabled>
+      <datalist id="userOptions"></datalist>
+    </div>
+  </div>
+  <div class="list-panel">
+    <ol class="offenders" id="offenders"><li class="loading"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></li></ol>
+    <p class="list-note" id="listNote" hidden></p>
+    <img class="page-pic" src="proofs.jpg" alt="«Где пруфы, Билли? Нам нужны пруфы!»" width="600" height="452" loading="lazy">
+  </div>
+</main>
+
+<footer>
+  <p class="footer-note" id="footerNote">Записи собираются автоматически, а ошибки случаются.
+  Если <a href="offenders.html">Вы оказались в списке</a> по ошибке, приношу Вам свои извинения, напишите мне<span id="adminContact"></span> —
+  записи будут перепроверены, а ваш username удален с этого сайта.</p>
+  <p>Независимый архив, не связан с администрацией d3.ru.</p>
+</footer>
+
+<script src="common.js?v=badf7a7d-49e2-4c3d-86b1-7f2392507147"></script>
+<script>
+let USERS = null;     // username -> {count, months}
+let RANKED = [];      // [name, count], most records first
+let LISTED = [];      // RANKED with at least MIN records, the ones shown
+let MIN = 1;          // min_number_of_offences_to_enlist from config.json
+const DOZEN = 13;     // the first authors framed as «Чёртова дюжина», the ones with a rank tag
+
+// The author named in the URL, as offenders.html#{name}; null when there is none
+function anchoredName(){
+  if(location.hash.length < 2) return null;
+  try { return decodeURIComponent(location.hash.slice(1)); } catch(e){ return null; }
+}
+
+// This page's link to the author's row
+const anchorLink = name => `${location.href.split("#")[0]}#${encodeURIComponent(name)}`;
+
+// The chain link to the author's row: following it highlights the row, and the click also copies the link
+const CHAIN_ICON = `<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.6-2.6a3 3 0 0 0-4.2-4.2L7.8 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M9.5 6.5a3 3 0 0 0-4.2 0L2.7 9.1a3 3 0 0 0 4.2 4.2L8.2 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`;
+const anchorHtml = name =>
+  `<a class="anchor-link" href="#${esc(encodeURIComponent(name))}" data-name="${esc(name)}" title="Ссылка на автора в списке (копируется по клику)">`
+  + `${CHAIN_ICON}<span class="visually-hidden">ссылка на автора в списке</span></a>`;
+
+
+// The list, or only the authors whose names hold the query (case ignored), each keeping its rank in the full list;
+// the rows of the top DOZEN authors that are shown are framed together as «Чёртова дюжина»
+function renderList(query = ""){
+  const q = query.trim().toLowerCase();
+  const anchored = anchoredName();
+  const rows = LISTED.map((entry, i)=>[...entry, i+1]).filter(([name])=>!q || name.toLowerCase().includes(q));
+  const dozen = rows.filter(([, , rank])=>rank <= DOZEN).map(([, , rank])=>rank);
+  const classes = (name, rank)=>[
+    name === anchored ? "hl" : "",
+    rank === MEDAL_RANK ? "medal-row" : "",
+    rank <= DOZEN ? "dozen" : "",
+    rank === dozen[0] ? "dozen-first" : "",
+    rank === dozen[dozen.length - 1] ? "dozen-last" : "",
+  ].filter(Boolean).join(" ");
+  document.getElementById("offenders").innerHTML = rows.length
+    ? rows.map(([name, n, rank])=>
+        `<li style="counter-set:rank ${rank}" data-name="${esc(name)}" class="${classes(name, rank)}">`
+        + `${offenderTag(name, USERS)}<a href="${esc(userLink(name))}" title="${esc(name)}">${esc(name)}</a>`
+        + anchorHtml(name)
+        + `<a class="n" href="${esc(offencesLink(name))}" title="Все нарушения">${n}</a></li>`).join("")
+    : `<li class="empty-msg">${LISTED.length ? "Никого не найдено." : "Нарушителей пока нет."}</li>`;
+}
+
+// Highlight the author named in the URL and scroll to that row, showing the full list again if a search hides it;
+// nothing when the author is not listed
+function showAnchored(){
+  const name = anchoredName();
+  if(name === null || !LISTED.some(([n])=>n === name)) return;
+  const input = document.getElementById("userFilter");
+  if(input.value){ input.value = ""; input.classList.remove("invalid"); }
+  renderList();
+  const row = [...document.querySelectorAll("#offenders li[data-name]")].find(li=>li.dataset.name === name);
+  if(row) row.scrollIntoView({block: "center"});
+}
+
+window.addEventListener("hashchange", showAnchored);
+
+// A chain link copies the row's link and, through the hash it opens, highlights the row; clicked again on the same
+// author the hash doesn't change, so the row is shown here
+document.getElementById("offenders").addEventListener("click", e=>{
+  const link = e.target.closest(".anchor-link");
+  if(!link) return;
+  const name = link.dataset.name;
+  copyText(anchorLink(name))
+    .then(()=>{ link.classList.add("done"); setTimeout(()=>link.classList.remove("done"), 1500); })
+    .catch(()=>{});
+  if(anchoredName() === name){ e.preventDefault(); showAnchored(); }
+});
+
+function renderOffenders(usernames){
+  USERS = usernames;
+  RANKED = rankOffenders(usernames);
+  LISTED = enlisted(RANKED, MIN);
+  const note = document.getElementById("listNote");
+  note.innerHTML = `Скромные авторы, не дотянувшие до ${MIN} ${pluralForm(MIN, ["нарушения","нарушений","нарушений"])}, в список пока не попали — им ещё есть к чему стремиться.<br>`
+    + `Показаны ${LISTED.length.toLocaleString("ru-RU")} из ${RANKED.length.toLocaleString("ru-RU")} ${pluralForm(RANKED.length, ["нарушителя","нарушителей","нарушителей"])}, в надежде на то, что они не обижены.`;
+  note.hidden = MIN <= 1;
+  const total = RANKED.reduce((sum, [, n])=>sum+n, 0);
+  document.getElementById("summary").textContent =
+    `Всего разносчиков: ${RANKED.length.toLocaleString("ru-RU")} · их выявленных публикаций: ${total.toLocaleString("ru-RU")}`;
+  document.getElementById("userOptions").innerHTML = offenderOptions(LISTED);
+  document.getElementById("userFilter").disabled = !LISTED.length;
+  renderList();
+  showAnchored();
+}
+
+// Typing narrows the list; a picked suggestion or Enter on a known name opens that author's offences
+(()=>{
+  const input = document.getElementById("userFilter");
+  const apply = ()=>{
+    const user = offenderFromField(input.value, USERS);
+    if(user !== null){ input.value = user; location.href = offencesLink(user); return; }
+    renderList(input.value);
+  };
+  input.addEventListener("input", e=>{
+    input.classList.remove("invalid");
+    if(!e.inputType || e.inputType === "insertReplacementText") apply(); else renderList(input.value);
+  });
+  input.addEventListener("change", ()=>{
+    apply();
+    input.classList.toggle("invalid", !!input.value.trim() && !LISTED.some(([name])=>name.toLowerCase().includes(input.value.trim().toLowerCase())));
+  });
+  input.addEventListener("keydown", e=>{
+    if(e.key === "Escape"){ input.value = ""; input.classList.remove("invalid"); renderList(); }
+  });
+})();
+
+function showError(err){
+  document.getElementById("summary").textContent = "Не удалось загрузить список";
+  document.getElementById("offenders").outerHTML = errorHtml(err);
+}
+
+Promise.all([
+  fetchJson("config.json").catch(()=>({})),
+  fetchJson(USERNAMES_URL),
+])
+  .then(([config, data])=>{
+    MIN = minOffences(config);
+    if(!data || typeof data.usernames !== "object" || data.usernames === null) throw new Error("неверный формат");
+    renderOffenders(data.usernames);
+  })
+  .catch(showError);
+</script>
+</body>
+</html>

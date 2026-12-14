@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-10",
+      "time": "10:15",
+      "account": "herder",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], сам придумал — сам доказывай, тут и меня в х***ы уже записывали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096061/#28578821",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-10",
+      "time": "12:44",
+      "account": "herder",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], у тебя говно в голове. И ты сразу переходишь на личности, а чуть что — \"а вы случаем не х***л?\"\nИди водки выпей, может перезагрузишься?\nИли еще не заработал 200 рублей на чекушку за комментарии со мной? Могу помочь. Почем у вас там ща 1 сообщение? Мне не жалко, отпуск–каникулы, а тебе хоть на хлебушек или пивасик.\nПонимаю — \"работа такая\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2096061/#28579428",
+      "archive": ""
+    }
+  ]
+}

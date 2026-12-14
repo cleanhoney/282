@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-04",
+      "time": "19:44",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], таким образом правильных выводов не сделать. Х****м дали десять дополнительных железок в стремлении хоть немного замедлить неумолимую машину. Это такая же смазка для наших жерновов, как и мобилизованные х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451221/#32097099",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-04",
+      "time": "20:55",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "post",
+      "quote": "Х****м подарили первые F–16",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451233/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-02",
+      "time": "10:18",
+      "account": "rood",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], какой в пизду прецедент? Людей и за бутылку водки убивают. И просто так с нихуя убивают. Этот убил за то, что типичные х***ы. Десятку свою получит и всё. Ничего особенного.\nЯ бы если в центре Киева начал кричать, что х***ы пидарасы и что правильно их всрф ебёт, как думаешь что случилось бы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2395984/#31694402",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-02",
+      "time": "16:59",
+      "account": "rood",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "А бабахнут С–200. И не по европейцам, а по бабкам на рынке. И не русские, а х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2396045/#31695111",
+      "archive": ""
+    }
+  ]
+}

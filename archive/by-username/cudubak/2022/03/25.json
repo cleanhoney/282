@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-25",
+      "time": "16:38",
+      "account": "cudubak",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "ace–ventura, https://ria.ru/20180614/1522668391.html\nой, удивил. Идем громить е****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271526/#30658589",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-25",
+      "time": "20:21",
+      "account": "cudubak",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], еще один е***й про возвращение исконно каких то земель заговорил 4) Вы там на якобы своих землях вообще с позволения братяна старшего — сидите молча уже )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271578/#30659504",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-27",
+      "time": "15:07",
+      "account": "forcaalcanut",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "[user], а мне кажется, что ты — х***л, и у тебя жизнь не наладится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2560975/#32708592",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-27",
+      "time": "19:49",
+      "account": "forcaalcanut",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "[user], ПНХ, х***л–алкоголефоб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2560975/#32708891",
+      "archive": ""
+    }
+  ]
+}

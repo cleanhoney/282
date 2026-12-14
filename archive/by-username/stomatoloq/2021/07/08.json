@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-08",
+      "time": "08:12",
+      "account": "stomatoloq",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], И ты не кашляй. Сам тоже х***м даёшь или только мамка твоя?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2171284/#29454284",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-08",
+      "time": "08:16",
+      "account": "stomatoloq",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ах ты куколд мамочкин. Фу. Даже обсирать тебя расхотелось.\nНу а кто ещё может х***й защищать? Только мрязь выставляющая свою мать блядью спидозной. Т.е. ты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2171284/#29454295",
+      "archive": ""
+    }
+  ]
+}

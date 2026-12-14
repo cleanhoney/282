@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-05",
+      "time": "11:20",
+      "account": "2bot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты не забывай чехам дань платить, однобитный ты наш\n\nсказки твои наверно с интересом почитают в окопах с обоих сторон, а я со стороны посмотрю как вы в своем говне барахтаетесь\n\nесли ты думаешь что вмире люди делятся только на х****в и русских, то расстраивать тебя не буду",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2342049/#31292309",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-05",
+      "time": "12:08",
+      "account": "2bot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], если ты еще не понял однобитный, мне с лазурного берега как то пофиг на украину, да и на россию пофиг.\nи ты и х***ы долго и упорно наполняли чан говном, чтож теперь нырнули\n\nhttps://youtu.be/ycxH8V3i5RY",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2342049/#31292387",
+      "archive": ""
+    }
+  ]
+}

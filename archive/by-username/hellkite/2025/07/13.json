@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-13",
+      "time": "03:18",
+      "account": "hellkite",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], Х***а ебут нон–стоп, но кого это заботит",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2514715/#32469091",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-13",
+      "time": "14:10",
+      "account": "hellkite",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], а если быть точнее, это премия, как и Оскар, курируется ж****и и выдаётся ж***м.\n\nОткрываем Вики–страничку Мюррея Гелл–Манна:\nБиография\nРодился в семье е****в–иммигрантов...\n\nНо так это частная премия на деньги частных вкладчиков, как грицца, кто девушку ужинает, тому она утром кофе варит",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2515059/#32469325",
+      "archive": ""
+    }
+  ]
+}

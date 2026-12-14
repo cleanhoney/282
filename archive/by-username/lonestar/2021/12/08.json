@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-08",
+      "time": "11:25",
+      "account": "lonestar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А вообще забавно как х***ы оперативно продали историю многовековых отношений за банку кока–колы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229398/#30131150",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-08",
+      "time": "12:31",
+      "account": "lonestar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да все было нормально, не лучше и не хуже чем у всех. пока на майдане нацики не начали разжигать квазипатриотическую тему, которая испокон веков у них была — клятi м*****i мешают жить. хотя на момент выхода из ссср украина имела столько барахла, что могла бы стать второй швейцарией, если бы не разворовали все.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229398/#30131545",
+      "archive": ""
+    }
+  ]
+}

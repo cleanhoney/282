@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-29",
+      "time": "11:44",
+      "account": "immutatus",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "В Х*******и всё заморозилось на уровне 90–х годов. Жизнь идёт дальше, а они там в своём старом говне варятся и ещё экспортируют его.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2288000/#30806882",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-29",
+      "time": "20:54",
+      "account": "immutatus",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Руку потерял — это, конечно, неприятно. С другой стороны, м******й же пошёл бить, а не на шашлыки. Союзники–американцы в таких случаях, кажется, говорят \"go fuck around and find out\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2288123/#30807605",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-24",
+      "time": "14:08",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Дуршлаг сам себя на х***л не наденет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2223622/#30064698",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-24",
+      "time": "20:53",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Только после того как ты расскажешь почему в загнивающем х********е уровень зарплат как в Тольятти?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2223540/#30066963",
+      "archive": ""
+    }
+  ]
+}

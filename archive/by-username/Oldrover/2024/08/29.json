@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-29",
+      "time": "08:49",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], х***ы не должны были обрезать видео там, где они их обрезали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2454892/#32123270",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-29",
+      "time": "18:10",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Судя по заголовку, как и подозревалось, жадные х***ы за обещанные деньжищи решили расхреначить винищувач–перехоплювач сами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2455033/#32123898",
+      "archive": ""
+    }
+  ]
+}

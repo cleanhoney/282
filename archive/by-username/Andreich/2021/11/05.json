@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-05",
+      "time": "10:06",
+      "account": "Andreich",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это вы на картинке? Не переживайте, все будет хорошо. Или плохо. Придется принять и то, что газ где–то надо брать по новым ценам, т.к. с соседом разосрались и что, кроме как \"х***ы\", вас никто называть не будет, чтобы отличить от Украинцев. А Майданом теперь всегда будут пугать юных геополитиков со словами, \"как можно развалить страну, устроить вооруженный переворот и гражданскую войну, скача на майдане и ничего за это не получить\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216275/#29970135",
+      "archive": ""
+    }
+  ]
+}

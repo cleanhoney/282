@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-01",
+      "time": "07:07",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Его единственный сын Эннис был убит в 1997 году в возрасте 27 лет. Убийцей был 18–летний иммигрант из Украины Михаил Мархасев (Mikhail Markhasev). И тут х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2169100/#29420786",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-01",
+      "time": "20:24",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Давно Дефендер стал х*******м? Или это такие новые х*******и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2169431/#29424515",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-01",
+      "time": "21:09",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ты ничего не путаешь? Это х***ы же восьмой год воюют. А Россия так и не пришла. А Зеля такой орёт каждый месяц из–за угла: \"Ну давайте, поговорим... Хнык–хнык...\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2169431/#29424820",
+      "archive": ""
+    }
+  ]
+}

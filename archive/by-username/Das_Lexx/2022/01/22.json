@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-22",
+      "time": "18:05",
+      "account": "Das_Lexx",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Да, да если испанской инквизиции можно было.\nТо х****м — трохи тоже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2246342/#30348615",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-22",
+      "time": "19:21",
+      "account": "Das_Lexx",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Вот чому–то кляты м*****и не заморачиваются доказательствами своей 100000 летней истории и не меняют клятые латинские, английские, немецкие и т.д. заимствованые слова — шоб их недай — Б–г поняли предки Шумеров — копатели чОрного моря и насыпатели Кавказкого хребта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2246342/#30349009",
+      "archive": ""
+    }
+  ]
+}

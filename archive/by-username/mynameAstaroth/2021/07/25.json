@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-25",
+      "time": "21:54",
+      "account": "mynameAstaroth",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Простым делением 750 000 000 на 43 220 000 получаем среднюю стоимость х***а в год\nПолучается 17 баксов. Я тоже думаю, что кляты м*****и на Ленинградке сильно переплачивают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2178456/#29533738",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-25",
+      "time": "21:59",
+      "account": "mynameAstaroth",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в год? Стало быть кляты м*****и очень сильно переплачивают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2178456/#29533775",
+      "archive": ""
+    }
+  ]
+}

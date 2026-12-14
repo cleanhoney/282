@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-17",
+      "time": "11:42",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "Чем дальше продвигается денацификация Украины, тем громче визжат наши местные х******и. По тональности и децибелам можно прям прогресс отслеживать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268871/#30629182",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-17",
+      "time": "14:23",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], осталось лишь немного потерпеть. Опять этот девиз х***а, этот неопределённый кукарек.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268871/#30629693",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-17",
+      "time": "23:10",
+      "account": "Oldrover",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], не пизди, х*****к, а как же мобильные крематории?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268902/#30631486",
+      "archive": ""
+    }
+  ]
+}

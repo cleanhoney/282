@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-21",
+      "time": "16:08",
+      "account": "maskoni",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Дело же не в «русофобии», которой там и в помине нет, и не в политике или высказывании мнения, дело тупо во фразах типа «х***ы тупые». Такие выражения неприемлемы в нормальном обществе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2258256/#30511475",
+      "archive": ""
+    }
+  ]
+}

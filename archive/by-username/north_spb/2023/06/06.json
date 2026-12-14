@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-06",
+      "time": "12:21",
+      "account": "north_spb",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], х*****у такая непостоянная\n[image: https://cdn.jpg.wtf/futurico/e1/24/1686043286-e124d2072830fd5d726d8e848efff96c.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370770/#31518215",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-06",
+      "time": "19:13",
+      "account": "north_spb",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], ну да, х***ы открыли плотины, которые выше, хотят окончательно добить Каховскую ГЭС",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370770/#31519135",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-30",
+      "time": "11:25",
+      "account": "futurmultur",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "у меня друг под крынками был..могу спросить, куда они х****в девали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2512848/#32458046",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-30",
+      "time": "13:22",
+      "account": "futurmultur",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "вся \"стародавняя история украины\" это лишь период 1991 год до 2025 года.\nв шалаши и с копьями на охоту во львовском заповеднике х****в — это их будущее",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2512914/#32458144",
+      "archive": ""
+    }
+  ]
+}

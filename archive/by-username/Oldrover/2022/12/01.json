@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-01",
+      "time": "13:56",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], этот х*****к порвался, несите следующего!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2327145/#31161825",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-01",
+      "time": "14:09",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], потому что ты плохо просишь, х***л. Попробуй встать на колени, как у вас принято.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2327145/#31161859",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-01",
+      "time": "15:09",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], это у вас, х****в, новая фишка такая, неньку обсирать? Не в первый раз замечаю, видимо, это такие попытки мимикрировать под своих.\n Вы, идиоты, на другом палитесь, вас за версту видно, недотыкомок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2327145/#31162009",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-01",
+      "time": "20:35",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], какой ты смешной, х*****к! Ну поскачи ещё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2327145/#31162827",
+      "archive": ""
+    }
+  ]
+}

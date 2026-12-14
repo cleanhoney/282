@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-11",
+      "time": "00:32",
+      "account": "Tolik_5_let",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], если бы поехали, я бы знал. Я 15 тг бешенных х****в мониторю, а там бы это не упустили",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336452/#31239775",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-11",
+      "time": "09:22",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Всю весну и лето запевали х***ы про ленд лиз осенью. Уже середина зимы, а тема ленд лиза больше не появлялась",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336484/#31240120",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-11",
+      "time": "13:40",
+      "account": "Tolik_5_let",
+      "community": "z",
+      "kind": "comment",
+      "quote": "\"Моя страница в ФБ похожа на некролог\"\nНадо её срочно гражданства лишить (новый тренд в х******е), расстрелять, сжечь, пепел съесть и никому не говорить куда в туалет сходил, чтоб не повторяла российские нарративы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336566/#31240675",
+      "archive": ""
+    }
+  ]
+}

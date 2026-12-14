@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-14",
+      "time": "10:16",
+      "account": "shadowgraf",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], кастрюля, что ты можешь знать о мозгах, ты же х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302763/#30946381",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-14",
+      "time": "10:24",
+      "account": "shadowgraf",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], вы сами себя расчеловечили в наших глазах когда орали про м*******у и гиляку. После этого вы для меня больше не люди, а животные. Самки, самцы и детеныши животных. Понятно, не все население х********а, а те кто разделяет идеи украинства и является патриотами этой недостраны.\nИ вас, вот таких вот, нужно просто уничтожить из чувства самосохранения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2302763/#30946390",
+      "archive": ""
+    }
+  ]
+}

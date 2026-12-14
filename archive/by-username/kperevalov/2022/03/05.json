@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-05",
+      "time": "06:18",
+      "account": "kperevalov",
+      "community": "rightmusicvideo",
+      "kind": "comment",
+      "quote": "[user], Да–да, х*****к. Все так, ты не переживай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264523/#30584246",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-05",
+      "time": "08:11",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], конечно нет, у нас и кинотеатров–то нет. Как давно ты был в Екате, х*****к? А нормальные колонки с телеком в метр дает ощущения намного охуеннее, как по мне. Потому что нет долбоебов вокруг пиздящих по телефону и жрущих этот ебаный попкорн. Но вот типа тебя. Как тебя еще не выпилили–то, родной отсюда? Еще не пизданул что рашка–парашка и колорады? Как ты аккуратно тут стал обитать. Что случилось? Терпет стал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264330/#30584362",
+      "archive": ""
+    }
+  ]
+}

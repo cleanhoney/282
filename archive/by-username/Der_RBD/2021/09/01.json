@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-01",
+      "time": "12:08",
+      "account": "Der_RBD",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Конечно присоединятся. 99% страны (не исключаю, что с людьми в рабство) х***ы, визжащие о своей незалежности, продадут, и американцы присоединятся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191831/#29690867",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-01",
+      "time": "19:18",
+      "account": "Der_RBD",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], только таких у вас в Х*******и — через один. А на политоте с полкой и проч. — все 99,9%.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191654/#29692931",
+      "archive": ""
+    }
+  ]
+}

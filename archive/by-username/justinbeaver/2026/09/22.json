@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-09-22",
+      "time": "07:57",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], ну что же вы, батенька, такой наивный, а? Это х***ы устроили революцию во Франции...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2593034/#32888622",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-22",
+      "time": "08:58",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Простые х******и Федына и Зверобий запросто общаются со своим потужным  президентом",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2593229/",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-22",
+      "time": "11:05",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "post",
+      "quote": "Всем, проголосовавшим за тиранию выдают трофейные стиралки\nПростите нас, х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2593245/",
+      "archive": ""
+    }
+  ]
+}

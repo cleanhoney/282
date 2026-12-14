@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-22",
+      "time": "11:24",
+      "account": "forcaalcanut",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], какой–то х********й жадностью веет от вашего комментария.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2493490/#32363021",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-22",
+      "time": "11:26",
+      "account": "forcaalcanut",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], только после Екатеринбурга, Самары, Новосибирска и прочих русских городов. Нечего опять х****м делать лучше чем в России!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2493490/#32363022",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-22",
+      "time": "16:36",
+      "account": "forcaalcanut",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "ж**ы и тут рот затыкают, минусуют, не дают правду сказать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2493465/#32363303",
+      "archive": ""
+    }
+  ]
+}

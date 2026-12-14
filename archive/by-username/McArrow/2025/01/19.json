@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-19",
+      "time": "00:01",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в х**********и не большой, явно уступает твоему. Не думаю, что тебе стоит этим гордиться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2480625/#32287721",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-19",
+      "time": "11:41",
+      "account": "McArrow",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Одна из целей сво — отомстить х****м за гусинского?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2480752/#32288073",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-19",
+      "time": "21:55",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Жизнь бюргеров не бессмысленна. Теперь они существуют чтоб поддерживать истребление х****в и прочих нацистов. Логично.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2480803/#32288610",
+      "archive": ""
+    }
+  ]
+}

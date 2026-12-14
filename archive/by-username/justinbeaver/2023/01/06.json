@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-06",
+      "time": "17:16",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], попытку х*************я вижу я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335478/#31231676",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-06",
+      "time": "17:27",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], поскольку в слове \"фотошоп\" буква \"о\" заменена мной на х******ю \"i\", прошу видеть в этом отдельную иронию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335478/#31231699",
+      "archive": ""
+    }
+  ]
+}

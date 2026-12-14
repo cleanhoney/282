@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-26",
+      "time": "20:57",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Аберрация сознания\nЯ в некотором изумлении, друзья.\nПолюбуйтесь: х***л, злорадствующий от того, что среди эвакуированных самолётами ВКС РФ из Кабула людей не оказалось его соотечественников.\n\n[user], что ты такое?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2189763/",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-26",
+      "time": "21:44",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как известно, х***л это не национальность, а особый склад ума. До х***а могут деградировать и мои соотечественники, что ты и демонстрируешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2189763/#29667986",
+      "archive": ""
+    }
+  ]
+}

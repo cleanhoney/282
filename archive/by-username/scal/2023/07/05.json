@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-05",
+      "time": "17:36",
+      "account": "scal",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], тююю! весь мир от х****в произошёл! и иисус бул чубатым, и чингизхан и пирамиды х***ы построили. и даже клеопатру люськой звали, а цезаря — тарасом!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2377602/#31566551",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-05",
+      "time": "21:41",
+      "account": "scal",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], так себе ссылка, конечно.\nно в непроходимую тупость и упоротость х****в я верю больше, чем в бога.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2377602/#31566890",
+      "archive": ""
+    }
+  ]
+}

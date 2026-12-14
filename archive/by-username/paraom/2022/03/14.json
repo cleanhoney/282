@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-14",
+      "time": "18:20",
+      "account": "paraom",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user], да все понятно... Жирномордый змагар и наёмник пошёл до Бандеры. Основная ошибка змагар — не стоит резать р***ю. Откалибруем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267820/#30619238",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-14",
+      "time": "18:26",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ну и много ли к вам беглых х****в прибыло? Как себя ведут? Молдаване, например, вжэ воют от рагулей, засравших Кишинёв.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267999/#30619262",
+      "archive": ""
+    }
+  ]
+}

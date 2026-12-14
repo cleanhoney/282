@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-10",
+      "time": "10:53",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А могли бы х****в на них поддерживать дальше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161083/#29324945",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-10",
+      "time": "11:10",
+      "account": "Nic",
+      "community": "however",
+      "kind": "comment",
+      "quote": "[user], Х***ы они такие. Тупые с рождения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161046/#29325018",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-10",
+      "time": "12:45",
+      "account": "Nic",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Бля... А куда теперь х****м бежать и жаловаться? Что значит \"идите работайте\"? Вы что там все, сумасшедшие, что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160967/#29325594",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-10",
+      "time": "14:30",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Народ Украины жалко. Им приходится страдать от полоумных х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161180/#29326121",
+      "archive": ""
+    }
+  ]
+}

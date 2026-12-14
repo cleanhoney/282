@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-31",
+      "time": "12:31",
+      "account": "McArrow",
+      "community": "foodporn",
+      "kind": "comment",
+      "quote": "[user], Лазарсон — единственный е***й, не способный приготовить форшмак. Мы не должны над ним глумится, он болен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2419006/#31868555",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-31",
+      "time": "19:08",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А чем, как не войной с пшеками, пугать трусливых х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2419262/#31869067",
+      "archive": ""
+    }
+  ]
+}

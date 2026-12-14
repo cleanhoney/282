@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-22",
+      "time": "11:37",
+      "account": "Zitron",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Наелись муслимов и х****в, а литовцы как–то быстро кончились.\nВот и рыщут то белоруссов им подай, то российских детишек...\nСамому немцу работать западло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2246300/#30346599",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-22",
+      "time": "18:43",
+      "account": "Zitron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "На самом деле Блумберги могли не выдумать, а немного \"изменить акценты\".\nНапример, товарищ Си попросил товарища Ба не заставлять х****в умирать в холодных донецких степях в самое холодное время года.\nОлимпиада всё–таки, да и неправильно как–то это..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2246488/#30348816",
+      "archive": ""
+    }
+  ]
+}

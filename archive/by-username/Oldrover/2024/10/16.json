@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-16",
+      "time": "16:55",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так на проверке х****м и говорят, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462893/#32176451",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-16",
+      "time": "18:33",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], зато х****м — нет, бгг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462893/#32176606",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-16",
+      "time": "18:49",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], со мной или без меня, въехать в Россию х***ы нынче не могут, бгг. И это абсолютно точно к лучшему, бгг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462893/#32176630",
+      "archive": ""
+    }
+  ]
+}

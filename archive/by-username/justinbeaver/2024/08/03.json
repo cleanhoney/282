@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-03",
+      "time": "12:14",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Толя, я сейчас обнаружил, что твоя карма ниже, чем моя. Это что выходит, ты для либерды и х*****ы — более злобная и циничная тварь, чем я? Обидно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2450968/#32095856",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-03",
+      "time": "17:19",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х******и найкращи",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451034/",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-03",
+      "time": "18:06",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Надо больше х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451002/",
+      "archive": ""
+    }
+  ]
+}

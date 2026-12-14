@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-25",
+      "time": "10:17",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты ещё и в бат яме? Точно х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2166876/#29393131",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-25",
+      "time": "11:06",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], таких ж**ы презирают, гнобят на работе и всячески задвигают по службе. Исключение — в армии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2166876/#29393369",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-25",
+      "time": "17:20",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], задумка хорошая. Всё таки советская школа танкостроения и НИОКР. А исполнение х*******е, с использованием канибализма существующих танков. Вот и результат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2167076/#29395142",
+      "archive": ""
+    }
+  ]
+}

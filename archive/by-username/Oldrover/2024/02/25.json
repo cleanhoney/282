@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-25",
+      "time": "21:04",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], да, именно так, военхорьё. Не следящее за своим языком военхорьё. Просто подумай вот о чём: из–за его последних постов, просто буковок в интернете, наша победа в Авдеевке, сложная и кровавая, превратилась в успешную операцию х****в. И х****м под эту перемогу подкидывают баблишка и людей, которые будут убивать бойцов ВС РФ чуть более интенсивно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423718/#31902546",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-25",
+      "time": "23:50",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Der Untergang / Бункер\nСырский: мне нужно сделать фото с передовой с совещанием из блиндажа! Сделайте мне блиндаж в кабинете!\nХ***ы: яволь, пан генерал!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2424147/",
+      "archive": ""
+    }
+  ]
+}

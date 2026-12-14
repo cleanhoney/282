@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-29",
+      "time": "11:23",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Е***й в вышиванке )))\nМельник в гробу бы перевернулся.\nХотя, его же е***и на днях перекантовали ))))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2572601/#32771011",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-29",
+      "time": "14:28",
+      "account": "Tolik_5_let",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Мне, похоже, одному не повезло с е*******й родней )))) одни олени.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2572632/#32771180",
+      "archive": ""
+    }
+  ]
+}

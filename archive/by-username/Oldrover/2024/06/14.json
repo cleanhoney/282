@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-14",
+      "time": "19:30",
+      "account": "Oldrover",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Min–Net, нахуй пошёл, х***л, ты всех заебал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2443133/#32047280",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-14",
+      "time": "19:30",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Min–Net, на самом деле их просто покусали х***ы и началась необратимая деградация.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2443270/#32047278",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-14",
+      "time": "20:56",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы сняли очередной мотивационный ролик\nИли не х***ы. Хороший ролик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2443518/",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-14",
+      "time": "21:11",
+      "account": "Oldrover",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], нет, ведь х***ы не знают, что такое agent provocateur.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2443510/#32047385",
+      "archive": ""
+    }
+  ]
+}

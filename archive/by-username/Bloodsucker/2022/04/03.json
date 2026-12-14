@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-03",
+      "time": "21:39",
+      "account": "Bloodsucker",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну тут такое. По фосфорным боеприпасам, они до сих пор применяются, последнее в Карабахе Арменией и Азербайджаном в 2020, а светочи \"демократии\" применяли его в последний раз в 2016 году.\nКасаемо кассетных, то тут конвенцию не подписывали с десяток государств.\nТак что вы в этом случае хотите от х****в? Особо в свете последних событий с пленными.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274304/#30688714",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-03",
+      "time": "23:04",
+      "account": "Bloodsucker",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], В некоторых версиях Он негр, в некоторых — х***л!\nА.. так вот в чем дело то!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274319/#30689021",
+      "archive": ""
+    }
+  ]
+}

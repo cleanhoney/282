@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-03",
+      "time": "01:29",
+      "account": "kperevalov",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Х*****к, ты чего ебнулся?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134744/#29015088",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-03",
+      "time": "19:17",
+      "account": "kperevalov",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Ну попробуй х*****к, гопота имеет обыкновение долбоебам пиздов панамку насыпать. Ну вот как тебе сейчас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134744/#29017826",
+      "archive": ""
+    }
+  ]
+}

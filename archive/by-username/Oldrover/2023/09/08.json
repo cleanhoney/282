@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-08",
+      "time": "16:55",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], вообще, думаю, в этом есть своя польза. пусть курлычут, вводят х***а в заблуждение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2391451/#31660942",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-08",
+      "time": "17:45",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х***ы постепенно переходят на НАТОвское стрелковое оружие и легализуют гей–браки. Всё сходится!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2391464/#31661035",
+      "archive": ""
+    }
+  ]
+}

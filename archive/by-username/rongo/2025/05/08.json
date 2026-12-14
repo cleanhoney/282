@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-08",
+      "time": "19:38",
+      "account": "rongo",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user], как–то ж******о ты обосрался, торчок, нет запала, видать Курочка тебя плохо сегодня обработала. Кстати, а у тебя жена есть? Только не ври, что женился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2502520/#32410648",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-08",
+      "time": "19:40",
+      "account": "rongo",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user], да какой я власовец, лавочник ты пархатый, я Гитлер.\n\nНу и следствие закона Годвина работает. Звучит оно так: стоит тупого е***я назвать тупым е****м, как становишься нацистом, власовцем и т.д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2502520/#32410651",
+      "archive": ""
+    }
+  ]
+}

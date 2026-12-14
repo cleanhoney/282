@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-22",
+      "time": "22:35",
+      "account": "Vaultboy",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], ну, раз больше нет, значит, галоперидол помогает. Если снова х***а видеть начнёте — зовите медсестру за новой дозой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2458666/#32150029",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-22",
+      "time": "23:22",
+      "account": "Vaultboy",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], эти х**********ы сейчас с тобой в одной комнате?\nПС. ВС РФ пока можно благодарить только за то, что своими мясными штурмами сильно улучшило генофонд человечества потеряв по консервативным оценкам 200.000 убитыми и 400.000 ранеными",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2458666/#32150122",
+      "archive": ""
+    }
+  ]
+}

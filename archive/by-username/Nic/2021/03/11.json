@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-11",
+      "time": "10:16",
+      "account": "Nic",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user], Будем посмотреть. Но что–то мне подсказывает, что если х***ы реально сунутся в Донбасс, тот будет присоединен к России. И оружие будет испытываться на остатках Украины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2126068/#28905061",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-11",
+      "time": "15:45",
+      "account": "Nic",
+      "community": "ukropetit",
+      "kind": "post",
+      "quote": "Княгиня Ольга была х*******й!!1",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2126605/",
+      "archive": ""
+    }
+  ]
+}

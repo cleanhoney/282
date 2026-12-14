@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-26",
+      "time": "13:00",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "post",
+      "quote": "Целебные пилюли\nА как же \"м*******у на гиляку\", \"бей р***ю, складайте трупы\", \"гнать р***ю за Урал\"?\n\nТак х***ы говорили до тех пор, пока не получили пиzды.\nА потом они сразу за мир стали!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2353729/",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-26",
+      "time": "20:03",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Рубрика \"Минутка юмора\"\n\"Здесь я решаю, кто демократ, а кто нет\" (с) Байден (почти Геринг — «Здесь я решаю, кто е***й, а кто нет»)\nБайден решил не приглашать Эрдогана и Орбана на \"Саммит демократий\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2353810/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-05",
+      "time": "12:26",
+      "account": "M-1-11",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user], Кунашир — спорные территории? Ну ты загнул. У армянцев с е*******и прав на острова столько же, как и у японцев голожопых. Ну и хладная весть, о косоглазых и вездессущихся нинзях, вне всякой критики. С ихним уровнем ПВО и РЭР, в те годы, они корейскую ракету от баклана с сайрой в клюве, отличить не смогли бы.\n Кстати. Менделеева от Буревестника отличаю, а Горячий пляж, до сих пор пишу с большой буквы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2321927/#31112934",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-05",
+      "time": "13:16",
+      "account": "M-1-11",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], В смысле? Х***ы потеряют только 30% территории? Нет, дезинфицировать полностью!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2321880/#31113017",
+      "archive": ""
+    }
+  ]
+}

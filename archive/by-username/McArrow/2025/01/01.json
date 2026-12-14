@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-01",
+      "time": "21:28",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тебя точно х***ы покусали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2477542/#32268590",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-01",
+      "time": "22:47",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так куча–то у тебя навалена, а ты огрызаешься, типа \"не докажешь, вата\", \"европейские ценности\", и так далее... Точно х******а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2477542/#32268676",
+      "archive": ""
+    }
+  ]
+}

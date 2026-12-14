@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-19",
+      "time": "11:27",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ржака, когда х***л войска НАТО называет \"наши войска\". И ещё рассказывает как х***ы там очень важны: \"Мы им сказали, не надо выводить наши войска (это про войска НАТО) из Ирака. Они не послушались, и вывели\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187003/#29638261",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-19",
+      "time": "13:56",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Без х****в Крым теряет природную привлекательность",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2187081/",
+      "archive": ""
+    }
+  ]
+}

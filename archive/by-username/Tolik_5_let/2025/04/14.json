@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-14",
+      "time": "13:13",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], но уже с нашей стороны. утечка?\nЗадним числом всех х***л всё знал",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2498117/#32386435",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-14",
+      "time": "14:17",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну, или хотя бы, как израильтяне\nЕ***и за год мирного населения десятками тысяч угашивают, и не жужжат. Видимо, хлопушки не помогают",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2498117/#32386494",
+      "archive": ""
+    }
+  ]
+}

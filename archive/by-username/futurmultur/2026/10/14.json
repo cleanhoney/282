@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-14",
+      "time": "09:11",
+      "account": "futurmultur",
+      "community": "seoded",
+      "kind": "comment",
+      "quote": "[user],\n\nсперва начинаете хамить \"вы удивительно бессвязно разговариваете \", а потом дуетесь, как дитё, задавая вопросы \" чего вы такой агрессивный\"\n\n реально х***л с их \" а нас–то за шо?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2596891/#32909959",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-14",
+      "time": "12:38",
+      "account": "futurmultur",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "ну бывший военный точно не \"мирняк, которому надо спастись от могилизации\".\nпросто месть. разовая мелкая акция\nпо тцк надо геранями лупить и системно, не надеясь,что мстящие х***ы их сами перебьют",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2597306/#32910059",
+      "archive": ""
+    }
+  ]
+}

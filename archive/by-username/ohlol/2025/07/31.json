@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-31",
+      "time": "13:37",
+      "account": "ohlol",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Он открыл существование ж**********в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2518692/#32484251",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-31",
+      "time": "13:51",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], мне кажется, что уже прошло достаточно времени, чтобы каждый мог сделать выбор, он с Россией или за х****в. И выбор этот должен быть сделан не на основе пиара.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2518649/#32484267",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-31",
+      "time": "19:44",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], если кто–то пошел работать на х****в (пусть даже в формате информационных вбросов), то пусть потом не жалуется на недостатки информационной политики. Это человек такой, не политика.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2518649/#32484614",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-18",
+      "time": "01:16",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nпоэтому е***и разбомбили госпиталь и убили тыщи людей, которые там лечились?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397501/#31718413",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-18",
+      "time": "16:52",
+      "account": "uybaan",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "[user],\nНа видео видно как е***и могут убивать людей без воронки от взрыва.\nГлавный аргумент е****в что они не взрывали госпиталь баптистов — это то что нет воронки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399142/#31719323",
+      "archive": ""
+    }
+  ]
+}

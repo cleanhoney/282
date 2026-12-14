@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-30",
+      "time": "14:54",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], он самый. Я, к сожалению, ж*д, но к некоторому оправданию — совестливый и признающий величие русского народа и наш перед ним долг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2313822/#31043173",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-30",
+      "time": "15:04",
+      "account": "mercaptan",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user], ты, сын говна, на иврите пиши. Я всё–таки ж*д.\nСправишься или так, из Винницы понаехал, скот?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2313673/#31043212",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-30",
+      "time": "15:06",
+      "account": "mercaptan",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user], сионизм — разновидность нацизма. Ну это так, для любителей вскукарекнуть, что е***й фашистом быть не может.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2313673/#31043221",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-30",
+      "time": "17:47",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], \"всего пять минут русский — а уже так вас, ж***в, ненавижу\" :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2313822/#31043657",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-09",
+      "time": "15:19",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Очередной просратый х*****и промышленный объект.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241440/#30277045",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-09",
+      "time": "15:43",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Только х***л переводит национальную валюту в баксы, а потом сравнивает. Ибо тупой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241463/#30277120",
+      "archive": ""
+    }
+  ]
+}

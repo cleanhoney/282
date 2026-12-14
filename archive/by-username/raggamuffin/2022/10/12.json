@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-12",
+      "time": "20:55",
+      "account": "raggamuffin",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], по методички х****в ебошишь. А кроме того что он кум Путина что–то о нём знаешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316636/#31069375",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-12",
+      "time": "21:08",
+      "account": "raggamuffin",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], х***ы, сэр!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316636/#31069402",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-12",
+      "time": "22:01",
+      "account": "raggamuffin",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], вот пидоры! Не доложили тебе как х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316636/#31069506",
+      "archive": ""
+    }
+  ]
+}

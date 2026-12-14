@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-25",
+      "time": "12:39",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Просто очередное доказательство того, что озабоченный патриот ничем не отличается от х***а. Недалёкая истеричка, считающая, что чем громче она орёт, тем больше она права.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2517647/#32478941",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-25",
+      "time": "19:29",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], слыхал, у х****в адски бомбит, когда американцев унижают, так им за панов обидно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2517536/#32479358",
+      "archive": ""
+    }
+  ]
+}

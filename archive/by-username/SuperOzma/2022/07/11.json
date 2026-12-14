@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-11",
+      "time": "09:32",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], чтож вы блять х***ы не построили мир полудня на Украине в период с 1990 по 2012? Кто вам мешал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2296811/#30887715",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-11",
+      "time": "15:30",
+      "account": "SuperOzma",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], тебе нравится переписываться с ватниками на ватных подсайтах? Ты смог донести до кого–нибудь свою точку зрения? Может ты кого–то переубедил? Пока что ты выглядишь как жалкий х***л, несущий ахинею, продолжай, ватников это, в принципе, устраивает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2296576/#30888536",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-03",
+      "time": "07:32",
+      "account": "SlafFIG",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Да, х***ы тупые, спору нет...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2192537/#29699134",
+      "archive": ""
+    },
+    {
+      "date": "2021-09-03",
+      "time": "14:52",
+      "account": "SlafFIG",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Аааха, щас тебе х***ы тут расскажут, что это все враньё и машины на российских номерах могут свободно передвигаться по 404...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2192698/#29700813",
+      "archive": ""
+    }
+  ]
+}

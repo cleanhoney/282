@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-19",
+      "time": "21:09",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "post",
+      "quote": "Сгорел, бубновый?\nПоявились сообщения, что над Сумской областью благодаря слаженной командной игре Су–35С и С–400 была сбита вундервафля х****в системы F–16.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2493120/",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-19",
+      "time": "21:53",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], какие х***ы, такое и вундерваффе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2493120/#32360079",
+      "archive": ""
+    }
+  ]
+}

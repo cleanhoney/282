@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-27",
+      "time": "15:11",
+      "account": "torero",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], Может проще тебя нахуй послать, ж********т?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2417788/#31863376",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-27",
+      "time": "16:16",
+      "account": "torero",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], Да вообще–то на стуле сижу, ты обкурился небось. Давай прокоментируй лучше, как такой \"социалист\" может оправдывать геноцид палестинцев и русских руками е****в. А то как по конкретике, так сразу звонить в спортлото собрался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2417788/#31863464",
+      "archive": ""
+    }
+  ]
+}

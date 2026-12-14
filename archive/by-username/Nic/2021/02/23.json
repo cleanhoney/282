@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-23",
+      "time": "10:18",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Как хорошо, что есть возможность посмотреть со стороны, как не надо жить. Без х****в на планете Земля было бы реально скучно. Х***ы, жгите ещё!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2120041/#28833177",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-23",
+      "time": "19:25",
+      "account": "Nic",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Бачу, шо не м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2120201/#28835108",
+      "archive": ""
+    }
+  ]
+}

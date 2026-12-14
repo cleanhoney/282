@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-06",
+      "time": "00:31",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Вот зачем маленького х*******а обидел?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216588/#29973981",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-06",
+      "time": "10:04",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "А что нам сказал бы доктор Фрейд?\nР***я! Швабра! Пидор!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216711/",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-06",
+      "time": "15:59",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Проход в Бандеры защитан. На его защиту ты бросил все имеющиеся у тебя резервы психики. При этом ты отрицаешь, что ты х*****а. Це кiк тiк?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216806/#29975748",
+      "archive": ""
+    }
+  ]
+}

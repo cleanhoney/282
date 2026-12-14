@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-14",
+      "time": "01:02",
+      "account": "PSI",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "пидорестический е*******й батальон",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2509435/#32445836",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-14",
+      "time": "12:17",
+      "account": "PSI",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "правильно понимаю, что все заранее знали об атаке. подготовили свой железный колпак.\nи это результат?\nе****м давно уже надо дать пиздов",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2509502/#32446084",
+      "archive": ""
+    }
+  ]
+}

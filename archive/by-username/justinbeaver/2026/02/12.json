@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-12",
+      "time": "12:04",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Это х***ы, дети, они так играют\nА помните, как х***ы в 2020 году встречали своих же сограждан с Уханя, эвакуированных во время ковида? Они забросали автобус камнями, якобы боясь заразиться. Оказалось, что украинство это болезнь в разы страшнее ковида.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553930/",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-12",
+      "time": "15:14",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***л–момент\nЧем дальше от Х******и, тем наваристей х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553954/",
+      "archive": ""
+    }
+  ]
+}

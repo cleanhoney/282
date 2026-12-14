@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-24",
+      "time": "16:00",
+      "account": "experov",
+      "community": "experov",
+      "kind": "post",
+      "quote": "Анекдот\nЭтот анекдот принёс нам [user] на подсайте trollitota.\n\nВызывает как–то Мюллер к себе Штирлица:\n — Я всегда знал, что вы – русский шпион, Штирлиц, но не мог этого доказать. Но теперь я знаю, как вас проверить. Слава Украине, Штирлиц!\n — Героям слава, группенфюрер. Я тоже для вас приготовил проверочку, Мюллер.\n — Нет, Штирлиц, нет, вы этого не сделаете: я старый, больной человек, у меня подагра.\n — Я это сделаю, группенфюрер. Скачите, Мюллер, скачите: кто не скачет, тот — м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2434860/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-08",
+      "time": "00:08",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], именно, на своей. Население тех земель устало от х*******к и обстрелов. Оно устанет и дальше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315376/#31058551",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-08",
+      "time": "18:47",
+      "account": "politiksonavt",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ну чо, почему тишина? Мост рванули, а х***ы не скачут до сих пор?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315152/#31060338",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-10",
+      "time": "20:38",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Но нацисти все равно х***ы. Не перепутайте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241658/#30283573",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-10",
+      "time": "20:53",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Я так понимаю, что после того как х***ы замерзнут, они уже и масла не смогут намазать, на хлеб. Да и хлеба уже не будет. Газ же.\n\nСтавте колокольчик. Через год отпишусь, как мне жилось без масла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241538/#30283666",
+      "archive": ""
+    }
+  ]
+}

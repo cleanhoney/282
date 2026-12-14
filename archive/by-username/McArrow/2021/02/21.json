@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-21",
+      "time": "09:46",
+      "account": "McArrow",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну я не х******т, поэтому вероятно тебе кажется, что со мной что–то не так. А на самом деле не так с тобой!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119069/#28824750",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-21",
+      "time": "14:37",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а это х*******к, а ты дурак",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119253/#28825721",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-21",
+      "time": "21:32",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты его спугнул! Как я теперь узнаю про х***************й чятик с архивом цитат?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119253/#28827095",
+      "archive": ""
+    }
+  ]
+}

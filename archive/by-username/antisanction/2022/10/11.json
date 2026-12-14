@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-11",
+      "time": "09:56",
+      "account": "antisanction",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вчера весь вечер ржал над новыми методичками на пикабу. И все ссуко такие жалостливые.\nУ х****в реально проблема с осознанием причино следственных связей. Никуя не понимают, что если бы не пытались гадить, то не получали бы по жопке",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316244/#31065817",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-11",
+      "time": "21:54",
+      "account": "antisanction",
+      "community": "oil",
+      "kind": "comment",
+      "quote": "[user], х***ы отчитывались прилетоло 84 ракеты + 23 дрона, половину сбили, но 100 обьектов вопредилось.\nНа самом деле хз сколько отправили и сколько прилетело, засекречено со все стороно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316462/#31067462",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-19",
+      "time": "17:23",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х****в тоже африканцы изобрели!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2404980/#31763023",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-19",
+      "time": "23:33",
+      "account": "ohlol",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а я надеюсь, что х*******н останется (в границах бывш. Польши) и будет тянуть все долги, которые набрал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2405002/#31763413",
+      "archive": ""
+    }
+  ]
+}

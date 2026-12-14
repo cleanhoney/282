@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-12-08",
+      "time": "09:32",
+      "account": "salouronili",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Опрос проводился среди х****в эмигрировавших в европу и америку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2607971/#32958342",
+      "archive": "https://web.archive.org/web/20261214010712/https://mp.d3.ru/ttsk-ne-sdavaites-2607971/#32958342"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "17:10",
+      "account": "salouronili",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], Думаешь в России таки объявят мобилизацию? Или ты обычный х***л, который так нелепо пытается в перефорс?))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2607955/#32958857",
+      "archive": "https://web.archive.org/web/20261214010122/https://woman.d3.ru/zhenshchiny-ne-khotiat-rozhat-2607955/#32958857"
+    }
+  ]
+}

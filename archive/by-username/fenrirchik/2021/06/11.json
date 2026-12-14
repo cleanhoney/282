@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-11",
+      "time": "12:08",
+      "account": "fenrirchik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы считают, что это голимый кацапизм, и даже сочиняют соответствующие прибаутки\n\nНо мы–то знаем",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161298/#29330146",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-11",
+      "time": "22:31",
+      "account": "fenrirchik",
+      "community": "tank",
+      "kind": "comment",
+      "quote": "Нетяжелоподъемных? Очередное х********о?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2161734/#29333318",
+      "archive": ""
+    }
+  ]
+}

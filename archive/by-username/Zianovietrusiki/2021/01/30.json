@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-30",
+      "time": "11:40",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Кому ты чешешь? Это х***л сьебавший, он бесконечно далек от Украины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108125/#28706017",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-30",
+      "time": "20:09",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "piton–vas, Я тоже считаю, что ж****й обсер это отлично))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2108614/#28708797",
+      "archive": ""
+    }
+  ]
+}

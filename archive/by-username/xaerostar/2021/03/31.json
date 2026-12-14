@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-31",
+      "time": "00:09",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], о, опять х*******и. Тебя в гуглкартах забанили? Покажи вырубленную Сибирь? Ну и пустые холодильники покажи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134259/#28998629",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-31",
+      "time": "00:11",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а как быть с другими сайтами, с которых х*****у нахер выперли? Или они нищетаются? Держись крепче, д3 последний оплот х*****ы в рунете!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134259/#28998643",
+      "archive": ""
+    }
+  ]
+}

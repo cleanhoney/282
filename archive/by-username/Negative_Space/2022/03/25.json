@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-25",
+      "time": "00:44",
+      "account": "Negative_Space",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], А ты — типа х********я ДРГ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271340/#30656206",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-25",
+      "time": "13:02",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Похоже х****м читают какой–то курс по комментированию таких видео. Одно и то же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2271264/#30657690",
+      "archive": ""
+    }
+  ]
+}

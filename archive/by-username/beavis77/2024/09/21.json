@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-21",
+      "time": "11:05",
+      "account": "beavis77",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], пиздишь х*****к. ни один не долетел. Все подавили. А падают обломки",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2458565/#32148263",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-21",
+      "time": "12:26",
+      "account": "beavis77",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], мне пох на х****в, у меня IT ипотека 😀.\nА у тебя какие планы, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2458565/#32148399",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-21",
+      "time": "13:42",
+      "account": "beavis77",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], все будет, когда х****в истребят. Сейчас простого очково дачу строить — могут обломки подавленных беспилотников прилететь, а мне ещё ипотеку 25 лет платить...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2458565/#32148544",
+      "archive": ""
+    }
+  ]
+}

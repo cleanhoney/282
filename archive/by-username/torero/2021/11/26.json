@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-26",
+      "time": "16:59",
+      "account": "torero",
+      "community": "clip",
+      "kind": "comment",
+      "quote": "[user], Да в жопу еще себе натолкай, больше счастья будет. Господи, какие же дегенераты. Ты х***л что ли? Просто невозможно тупой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2224836/#30076770",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-26",
+      "time": "17:24",
+      "account": "torero",
+      "community": "clip",
+      "kind": "comment",
+      "quote": "[user], Ну просто есть уже особый сорт людей–шлюх, которые за колбасные объедки готовы все продать. Их называют х*****и.\nP.s. Правда нынешние х***ы пошли еще дальше, они теперь готовы продать все даже не за объедки, а за обещание дать эти объедки. Люди–шлюхи в квадрате. Примерно как большинство в этом посте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2224836/#30076888",
+      "archive": ""
+    }
+  ]
+}

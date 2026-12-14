@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-01",
+      "time": "01:06",
+      "account": "rlaovai",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Тебя х*********о пидора не спросили",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464380/#32193227",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-01",
+      "time": "01:49",
+      "account": "rlaovai",
+      "community": "gov",
+      "kind": "comment",
+      "quote": "Ты х********р, вредишь стране",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2465706/#32193250",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-01",
+      "time": "01:50",
+      "account": "rlaovai",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], пшел вон х********р",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464380/#32193251",
+      "archive": ""
+    }
+  ]
+}

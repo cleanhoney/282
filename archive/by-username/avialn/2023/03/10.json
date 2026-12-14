@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-10",
+      "time": "18:11",
+      "account": "avialn",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Да правда что ли? То есть, запрет оппозиционных партий — это свобода? А может Шарий уже вернулся на Украину и тоже может избираться? Ты на что надеешься, когда такую чушь здесь несешь?\n\nОчень просто все закончится — кончатся х***ы, способные держать в руках оружие. Может и не к лету, но кончатся. Кстати, это их свободный выбор, никто не заставлял.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2350056/#31359082",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-10",
+      "time": "20:45",
+      "account": "avialn",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а вот иди и спроси, зачем х***ы Донецк обстреливают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2350056/#31359438",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-10",
+      "time": "23:04",
+      "account": "avialn",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как это не бомбить? Пока там будет хоть какая–то угроза — будем бомбить. Пока не кончится оружие, х***ы или желание стрелять.\nИ жить Украина будет гораздо хуже прежнего, пока не поймет, что нужно делать, чтобы ее не бомбили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2350056/#31359747",
+      "archive": ""
+    }
+  ]
+}

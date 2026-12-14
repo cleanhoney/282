@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-13",
+      "time": "23:22",
+      "account": "mynameAstaroth",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Прекрасный образец либеральной мысли\nТак что я нисколько не удивлюсь, если однажды мы узнаем, изучая документы позднего путинизма — вся эскалация на Украине в середине февраля 2022 года была просто отвлечением от нового процесса Навального.\n\nХ***ы, вы нахер никому не нужны! Это просто Путин снова боится Навального.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254991/",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-13",
+      "time": "23:40",
+      "account": "mynameAstaroth",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Всё страны посольства отозвали, бесполетную зону над Чёрным морем организовали, х***ы верещат на весь мир про Третью мировую, — а всё почему?\nИз–за Навального, ясенхуй!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254991/#30468130",
+      "archive": ""
+    }
+  ]
+}

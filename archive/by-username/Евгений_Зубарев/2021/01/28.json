@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-28",
+      "time": "21:00",
+      "account": "Евгений_Зубарев",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], х*******ы утомляют.\nПиши уже про золотой батон Януковича, который, кстати, оказался гипсовой крашеной поделкой, подаренной идиотами.\nЗато несколько лет этот батон исправно служил таким как ты основой для пиздежа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2107583/#28696856",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-28",
+      "time": "21:06",
+      "account": "Евгений_Зубарев",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Так на Д3 заправляют х*******ы, поэтому нужно сразу формулировать, как полагается у социологов — из трехсот х********в и десяти россиян указали на Путина 76% опрошенных.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2107309/#28696887",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-28",
+      "time": "21:09",
+      "account": "Евгений_Зубарев",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], х***ы уже оправдывают очевидную цензуру, прикольно.\nИбо большой американский брат не может быть неправ.\nГиены, мерзость, фу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2107345/#28696902",
+      "archive": ""
+    }
+  ]
+}

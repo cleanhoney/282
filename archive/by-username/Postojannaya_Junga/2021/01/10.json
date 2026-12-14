@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-10",
+      "time": "21:36",
+      "account": "Postojannaya_Junga",
+      "community": "hootorok",
+      "kind": "comment",
+      "quote": "[user], просто я — свободный человек. Хочу писать \"Ваняльный\", так и пишу :))\n\nПисали же некоторое время назад х***ы–скакуны про одного хорошего человека \"Хуйло\". И вроде бы всех это устраивало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2099325/#28582585",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-10",
+      "time": "22:04",
+      "account": "Postojannaya_Junga",
+      "community": "hootorok",
+      "kind": "comment",
+      "quote": "[user], а я и не украинцев так называю, а именно х****в, скачущих по Дирти с ведром чёрной краски и всеми стараниями мажущих ею Россию.\nА прочие украинцы — нормальные люди, которым сильно неповезло с правительством.\nНо это уже совсем другая история.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2099325/#28582789",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-10",
+      "time": "22:37",
+      "account": "Postojannaya_Junga",
+      "community": "hootorok",
+      "kind": "comment",
+      "quote": "[user], если бы х***ы его послушались, Украина бы сейчас шиковала, как кот в сметане, а не побиралась по миру, как нищенка, дрожа от холодов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2099325/#28583006",
+      "archive": ""
+    }
+  ]
+}

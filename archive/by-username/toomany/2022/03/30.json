@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-30",
+      "time": "09:07",
+      "account": "toomany",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "В целом, как я понимаю, мы имеем партизанский отряд из трёх х****в.\nТётку жалко.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272921/#30674041",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-30",
+      "time": "16:45",
+      "account": "toomany",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], кто ж виноват, что е***и синагогу так близко к месте таинства поставили.\nВот лежит метеорит,\nА под ним е***й лежит.\nЭто что же за напасть —\nКамню некуда упасть!\n\nНо вообще ремарка [user] вполне логична же. Я, кстати, немедленно полез искать другие фото, но сходу не нашёл, а гуглить глубоко пока нет времени.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2272960/#30675369",
+      "archive": ""
+    }
+  ]
+}

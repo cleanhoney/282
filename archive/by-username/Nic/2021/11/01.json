@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-01",
+      "time": "10:11",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х***ы. Сначала тикают в Россию, а потом в Немеччину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214559/#29953071",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-01",
+      "time": "22:36",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***л не может не украсть",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214909/",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-01",
+      "time": "23:17",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это ваш х******й конфликт. Каким боком там Россия?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214817/#29956346",
+      "archive": ""
+    }
+  ]
+}

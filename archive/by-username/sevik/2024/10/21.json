@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-21",
+      "time": "12:20",
+      "account": "sevik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и что у х***а не так? И при чём тут вообще твой х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463818/#32181451",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-21",
+      "time": "18:38",
+      "account": "sevik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это проход в х***ы или мне показалось?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463877/#32181773",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-21",
+      "time": "18:54",
+      "account": "sevik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а, так это россияне по европам побираются., считаешь россиян побирушками Понял.\nЯ то было подумал, что ты про х****в пишешь.\nБыл неправ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2463877/#32181786",
+      "archive": ""
+    }
+  ]
+}

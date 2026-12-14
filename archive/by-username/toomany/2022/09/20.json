@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-20",
+      "time": "10:19",
+      "account": "toomany",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы и украинцы — это как пидорасы и геи: совершенно разные понятия, но их часто путают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311538/#31019183",
+      "archive": ""
+    },
+    {
+      "date": "2022-09-20",
+      "time": "18:33",
+      "account": "toomany",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], это другое. Впрочем, за негров не очень–то банят, да и за ж***в тоже. Вот за х*****у или х*******о питоху́ — бывало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311350/#31020465",
+      "archive": ""
+    }
+  ]
+}

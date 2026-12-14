@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-01",
+      "time": "19:33",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ж****й фашист глупо дрожит и трусливо убегает",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214817/#29955356",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-01",
+      "time": "19:45",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ж****й здесь только ты",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214817/#29955411",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-01",
+      "time": "23:57",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], «русские с х*****и не воюют», написал:\n[image: https://cdn.jpg.wtf/futurico/97/52/1635799543-97526ef9cafa3711f9912b5d0aae2d98.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2214909/#29956487",
+      "archive": ""
+    }
+  ]
+}

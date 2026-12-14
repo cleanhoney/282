@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-20",
+      "time": "00:20",
+      "account": "xaerostar",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], ты реально смешной, как все мрийные х**************и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269754/#30637596",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-20",
+      "time": "13:23",
+      "account": "xaerostar",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], а ты смешной, реально смешной. Х***л что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269754/#30638582",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-20",
+      "time": "17:43",
+      "account": "xaerostar",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], серьезно?? Мариуполь хуярит м******й? А как м*****и в Мариуполе то оказались? И почему Азов так жалостливо просит спасти их?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269914/#30639342",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-20",
+      "time": "18:07",
+      "account": "xaerostar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ой, а расскажи нам как х***ы погибают за обещания западных партнеров. Это настоящая незалежность, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269785/#30639417",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-20",
+      "time": "18:08",
+      "account": "xaerostar",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], ого, х****************к в чатике!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269899/#30639421",
+      "archive": ""
+    }
+  ]
+}

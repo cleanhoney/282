@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-23",
+      "time": "17:36",
+      "account": "mynameAstaroth",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Когда х****в бомбит, они вырабатывают больше газа! Profit!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2177665/#29524925",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-23",
+      "time": "17:39",
+      "account": "mynameAstaroth",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Там самый прикол в том, что ГТС просто так нельзя заставить качать газ \"взад\". Все компрессорные станции (а их больше 70) могут качать только в одном направлении — с востока на запад и накак иначе. И \"реверс\" по щелчку рубильника не включить — для этого надо перестраивать всю ГТС. Для х****в эта задача равносильна полёту на Альфу Центавра.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2177665/#29524943",
+      "archive": ""
+    }
+  ]
+}

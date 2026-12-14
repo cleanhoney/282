@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-11-29",
+      "time": "00:51",
+      "account": "nazi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Лурье всю жизнь копила 110 миллионов на квартирку как кум Тыква не доедала, а подлые е***и с х*****и отняли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2541109/#32594413",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-29",
+      "time": "18:37",
+      "account": "nazi",
+      "community": "imperium",
+      "kind": "post",
+      "quote": "Х***ы хвалятся что взорвали два танкера \"теневого флота\" KAIRO и VIRAT морскими дронами в Черном море\nПо сути это нападение на гражданские суда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2541223/",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-29",
+      "time": "18:53",
+      "account": "nazi",
+      "community": "imperium",
+      "kind": "comment",
+      "quote": "[user], видимо все те у кого есть гражданский морской флот. Хотя х****м действительно похуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2541223/#32594895",
+      "archive": ""
+    }
+  ]
+}

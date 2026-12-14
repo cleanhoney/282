@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-17",
+      "time": "12:53",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Не зря в фашисты х****в набирали в охранники лагерей. Ответственные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2393090/#31672623",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-17",
+      "time": "23:43",
+      "account": "Negative_Space",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Сами орали \"М*******у на гиляку!\", а потом \"А нас–то за що?\". Долбоебы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2392884/#31673244",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-28",
+      "time": "18:54",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], но это же ты первый вопрос задал, я ведь ничего не перепутал? А раз ты спросил, значит тебя это, как минимум, интересует, а, как максимум, беспокоит. Никто ведь не спрашивает про то, что ему безразлично. Так что это тебе надо решить, что тебе больше нравится: Насри — или Насралла?\n\nЭто раз. И два, а что скажешь о е****х, если они, по–сути, те же ч***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2546432/#32620185",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-28",
+      "time": "23:00",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], одни пиндосы и ж*****е!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2546565/#32620337",
+      "archive": ""
+    }
+  ]
+}

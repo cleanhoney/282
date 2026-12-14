@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-04",
+      "time": "12:24",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], по поводу его отношения к русскому языку я действительно ошибся, признаю, перепутал его с другим вашим персонажем. В остальном все точно, типичный х*********т, в 2015 призывал отстреливать российских журналистов:  «ВСУ должны избирательно и тщательно уничтожать российских журналистов, которые освещают ситуацию в Донбассе. Нужно дать указание снайперам ВСУ, что люди в касках с надписью Press являются приоритетом на уничтожение».\n\nПо поводу изложенного в его статье, так понимаю, контраргументов нет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2239620/#30252945",
+      "archive": ""
+    }
+  ]
+}

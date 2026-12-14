@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-21",
+      "time": "09:41",
+      "account": "Zitron",
+      "community": "shestakov",
+      "kind": "comment",
+      "quote": "[user],\nДай–ка подумать, кто бы это на слово \"е***й\" обижается...\nТут просто такое дело, остаётся синоним — ж*д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269947/#30641118",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-21",
+      "time": "09:49",
+      "account": "Zitron",
+      "community": "shestakov",
+      "kind": "comment",
+      "quote": "[user],\nУймись, е***й. Валерьяночки выпей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2269947/#30641148",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-21",
+      "time": "16:20",
+      "account": "Zitron",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user],\nОх уж эти х**********и после контузии.\nДержись за контакт с реальностью, Арестович плохому не научит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270188/#30642395",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-21",
+      "time": "21:58",
+      "account": "Zitron",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user],\nСлабо ебут, х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270188/#30643248",
+      "archive": ""
+    }
+  ]
+}

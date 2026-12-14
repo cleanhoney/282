@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-24",
+      "time": "11:20",
+      "account": "ponchik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Пришел татарин, х***л с е****м обнявшись плакали )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2374915/#31547168",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-24",
+      "time": "20:20",
+      "account": "ponchik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Дёти вымер, но читатель дёти не мамонт, не вымрет.\nЯ начал читать d3 где–то в 2006–2007 годах, когда дали зарегаться в 2013, сразу исполнил.\nК, сожалению не успел к расцвету, пошли х***********и,а я бандеровцев и западенцэв на дух не выношу.\nПогряз в минусах и ушел в музыку.\nТак возненавидел дертичан политиков, сейчас я уже совсем старый, спокойней отношусь.\nНо и интересного на d3 мало совсем, одна копипаста с Пикабу осталась.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2375126/#31548379",
+      "archive": ""
+    }
+  ]
+}

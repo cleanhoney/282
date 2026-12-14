@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-08-09",
+      "time": "09:59",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], походу там одни клоуны... х*****и тоже клоун рулит!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2585187/#32842049",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-09",
+      "time": "11:40",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы ответят за все!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2585210/",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-09",
+      "time": "18:56",
+      "account": "justinbeaver",
+      "community": "almazami",
+      "kind": "comment",
+      "quote": "[user] Уезжай к х****м, хули ты тут мучаешься, дурилка чесотошная?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2585281/#32842649",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-09",
+      "time": "21:33",
+      "account": "justinbeaver",
+      "community": "almazami",
+      "kind": "comment",
+      "quote": "[user], кому вы это говорите, этот иблан ТС кроме как бухать и ныть ни на что более не способен. Путен лично ему всю жизно обосрал, но и к свободным европейским х****м ехать не хочет, ссыкотно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2585287/#32842859",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-05",
+      "time": "09:28",
+      "account": "Damns",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты снова нажрался бояры чучело и перепутал меня со своей мамашей. И почему когда лахтодырке нечего кукарекнуть она приплетает х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216221/#29970043",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-05",
+      "time": "11:32",
+      "account": "Damns",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/7f/9c/1575750812-7f9c50609905400cddd4d23a14c28104.jpeg][user], кто о чем а ватопетушня все о х****х.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216221/#29970432",
+      "archive": ""
+    }
+  ]
+}

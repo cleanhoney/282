@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-12",
+      "time": "23:24",
+      "account": "NickJr",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я видел своими глазами. И ты себя ведёшь точно так же, как они. Только почему–то здесь стесняешься зиговать открыто и рассказывать о своём расовом превосходстве над р****й. Те нацики, которые приходили кошмарить коммерсов на борщаге, не были такими ссыкливыми и честно зигахайлили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323558/#31126967",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-12",
+      "time": "23:30",
+      "account": "NickJr",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так то батьки Бандеры заслатый казачок. Вин — х***л миж клятих м******в. В тылу врага он, сеет панику как умеет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323558/#31126993",
+      "archive": ""
+    }
+  ]
+}

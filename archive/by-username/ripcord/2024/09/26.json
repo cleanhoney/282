@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-26",
+      "time": "13:26",
+      "account": "ripcord",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], в пакетировании х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2459437/#32154812",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-26",
+      "time": "19:40",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Тоска в гостях у Троллитоты\nСписок тех, кто не сдал деньги на генератор.\nЭтих учеников в кабинет информатики не пускать!\n\nЗЫ. Обратите внимание, не сдали только х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2459503/",
+      "archive": ""
+    }
+  ]
+}

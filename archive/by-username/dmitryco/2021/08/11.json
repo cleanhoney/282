@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-11",
+      "time": "20:27",
+      "account": "dmitryco",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: давай я тебе попроще объясню.\n\nХ***у в автосалоне дали подержаться за руль автомобиля, а он подумал, что теперь можно бесплатно ехать. Вцепился за руль и орёт администратору автосалона: \"Памятай чужинец, здесь господарь украинец!\". Итог — приехали санитары и забрали х***а на лечение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2184176/#29605649",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-11",
+      "time": "20:39",
+      "account": "dmitryco",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: на тебе анекдот жизненный, чтоб тебе настроение поднять:\n\nХ***у в автосалоне дали подержаться за руль автомобиля, а он подумал, что теперь можно бесплатно ехать. Вцепился за руль и орёт администратору автосалона: \"Памятай чужинец, здесь господарь украинец!\". Итог — приехали санитары и забрали х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2184279/#29605691",
+      "archive": ""
+    }
+  ]
+}

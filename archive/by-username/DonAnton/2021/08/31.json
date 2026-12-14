@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-31",
+      "time": "14:43",
+      "account": "DonAnton",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Уже обсудили инвалида \"патриота\"?\nСтранно, а что за месяц изменилось? Вот его фото с двумя россиянами месяц назад.\nЯ так понимаю х*******Д провели разъяснительную работу со всеми инвалидами на параолимпиаде?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191503/",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-31",
+      "time": "20:58",
+      "account": "DonAnton",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Меморандум не договор. Да и без предоплаты никто ничего для х****в делать не будет.\nА 30 млрд это занебесная сумма для нищих х****в, они 2.7 лярда получили на халяву и уже знают, как потратят и все равно останутся в долгах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191629/#29688133",
+      "archive": ""
+    }
+  ]
+}

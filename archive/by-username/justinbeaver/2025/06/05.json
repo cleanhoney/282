@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-05",
+      "time": "02:14",
+      "account": "justinbeaver",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], соси хуй, масть козлячья, вы же недолюди, единственное положительное в вас, х****х, в том, что чем больше вас убьют, тем чище будет мир.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507263/#32436780",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-05",
+      "time": "09:30",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], это х***ы, они так играют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507502/#32436933",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-05",
+      "time": "09:41",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], это понятно. Под словом \"х***ы\" я имею в виду оба пола. Это когда говорят \"господа\" вместо \"дамы и господа\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507502/#32436941",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-05",
+      "time": "14:22",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Чем меньше х****в, тем чище планета",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507545/",
+      "archive": ""
+    }
+  ]
+}

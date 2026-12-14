@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-02",
+      "time": "16:27",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кляты м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250755/#30407409",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-02",
+      "time": "16:30",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Кляты м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250769/#30407427",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-02",
+      "time": "17:20",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], сегодня тут аншлаг! чёрное море потеплело градусов на 5 от того, как в нем х***ы пердаки тушат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250739/#30407748",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-02",
+      "time": "21:46",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], блин, но как отказаться от х******к?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2250849/#30409596",
+      "archive": ""
+    }
+  ]
+}

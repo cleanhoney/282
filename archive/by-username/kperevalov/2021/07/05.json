@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-05",
+      "time": "00:22",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нихуя, может быть с хэрой как–то и договоришься, но уж точно не прилюдно. Мы — не договорились. А байки ты рассказываешь приблизительно когда? Всегда? Ах точно приблизительно всегда, блять х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2170481/#29439202",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-05",
+      "time": "14:48",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Меня зовут Кирилл, я вашу хуйню не пью и не собираюсь. Мы в России не так обнищали еще как вы, х******и. Но на водку тебе не подкину, по понедельникам не подаю — бухать завязывай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2170467/#29441235",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-05",
+      "time": "14:58",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Свои — это х******и? Свои у Британии — это деньги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2170602/#29441263",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-05",
+      "time": "14:59",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это не украинская баба — это шлюшендра какая–то. Ты украинок хоть видел, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2170459/#29441268",
+      "archive": ""
+    }
+  ]
+}

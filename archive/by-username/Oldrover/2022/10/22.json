@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-22",
+      "time": "23:20",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Магическое мышление\nХ***ы покусали американцев, отчего их коллективный разум отправился в палеолит. Там они пытаются побороть верховного шамана племени московитов.\nНичем иным объяснить факт наложения США санкций на Евгения Вагановича Петросяна объяснить невозможно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2319019/",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-22",
+      "time": "23:45",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], боже мой, это что, красная рыба? Настоящая красная рыба? С авокадо? Не может быть!\nОх, лолище! Очередной х***л шлёт нам фото деликатесов, бгг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2319003/#31089116",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-22",
+      "time": "23:54",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], душа моя, я всего лишь дичайше угораю. Видишь ли, это уже мем: х***л пытается поразить своей зажиточностью путём демонстрации кусочка солёного лосося.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2319003/#31089131",
+      "archive": ""
+    }
+  ]
+}

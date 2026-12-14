@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-18",
+      "time": "04:14",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х***ы тут вот причем:\n[image: https://cdn.jpg.wtf/futurico/c0/3d/1634519673-c03d035043014fe9a561f3036b007834.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2209122/#29887018",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-18",
+      "time": "04:29",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Над х*****и же, которые будут лукавы и нерадивы, Великий Путен совершит великое мщение наказаниями яростными, дабы познали, что он — господь х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2209162/#29887028",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-18",
+      "time": "07:22",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Кацапская? Ой, не смеши) Кацапам у х****в этому еще учиться и учиться. Фольклорные прапорщики свои фамилии не даром носят)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2209198/#29887171",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-28",
+      "time": "12:56",
+      "account": "psidorov",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "А у х****в пердаки палают!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2440531/#32028690",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-28",
+      "time": "16:17",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], либераст и х******б",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2440669/#32029041",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-28",
+      "time": "17:49",
+      "account": "psidorov",
+      "community": "vanga-way",
+      "kind": "post",
+      "quote": "Ходорковский — Украина уже проиграла\nУберите х****в от мониторов!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2440714/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-15",
+      "time": "12:53",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Выходцы из Свинарника с российскими паспортами\nрепер Апачев и блогерша Монтян наверняка с таким же удовольствием вместо \"охранота\" написали бы \"м*****и\" или \"русский военный корабль\", но не осмеливаются пока.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2486217/",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-15",
+      "time": "15:40",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Тебе я верю, и допускаю, что ты можешь ошибаться на ее счет, а Монтян не верю абсолютно. Скользкая и хитрая х*****а, у которой не раз прилюдно рвалось днище от действий России (прямо с начала 2014), у которой есть доступ за ленту и один из сыновей которой собирает донаты на дроны, летящие в тебя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2486217/#32320404",
+      "archive": ""
+    }
+  ]
+}

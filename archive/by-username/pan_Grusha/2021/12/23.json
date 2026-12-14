@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-23",
+      "time": "10:34",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Расстроился, х*****ь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235260/#30201412",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-23",
+      "time": "10:54",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], мне нравятся когда х***ы так плачут бггг Зайди под другим акк–ом поддержи себя. Этот унижен",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235260/#30201540",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-23",
+      "time": "11:11",
+      "account": "pan_Grusha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я тебя понимаю, ты у себя в х*******и привык, чтобы говна на тебя валилось больше. Да, х*****ь? Расскажи как ты завел этот бот — типа \"усраину даже омерике поддерживают\". Какой же ты тупой, умора бгг",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235260/#30201633",
+      "archive": ""
+    }
+  ]
+}

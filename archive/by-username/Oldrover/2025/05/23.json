@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-23",
+      "time": "14:51",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], х***ы — единственная человеческая группа, которая стыдится самоназвания, аххах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2504809/#32424999",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-23",
+      "time": "16:28",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну он таки х****м заявил, что если те не уйдут из четырёх областей сейчас, потом придётся уходить из пяти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2505242/#32425090",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-30",
+      "time": "04:32",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Штош,  в Чехии х****в уже бьют  за сам факт их х******а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2501082/",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-30",
+      "time": "09:13",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], скажите, почему вы тупой? Нахуй вы сюда пишете демагогию? Зачем игнорируете предупреждение перед написанием камента? Пост не о правительстве. На видео простые чехи пиздят х****в, которые заебали своим паразитизмом, в посте не идет речь о пидорском правительстве Чехии.\n\nВаш камент будет подвергнут унизительному удалению, а в следующий раз вас забанят за вашу тупость.\nТак вам понятней?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2501082/#32402129",
+      "archive": ""
+    }
+  ]
+}

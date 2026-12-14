@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-23",
+      "time": "02:53",
+      "account": "hellkite",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], если житель Украины задаётся вопросом, а от кого это русские их освобождают, то вот как раз от таких как он.\n\nМёртвые не знают, что они мёртвые, тупые — что они тупые. А такие как ты — что они х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2487380/#32329453",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-23",
+      "time": "03:30",
+      "account": "hellkite",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], заходят в бар русский, американец и х***л.\n— Что будете пить, — спрашивает бармен.\n— Налей мне водочки, мальчик, — говорит русский.\n— А вы, — поворачивается к мистеру бармен.\n— Мне виски на два пальца, — говорит американец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2487831/#32329465",
+      "archive": ""
+    }
+  ]
+}

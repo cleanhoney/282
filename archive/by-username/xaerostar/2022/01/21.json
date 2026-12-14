@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-21",
+      "time": "18:31",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "G–Host, да мне насрать что там в России, я в Украине живу, мне важно как здесь. А что там у м******й меня не волнует.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2245974/#30343444",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-21",
+      "time": "22:58",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****в подначивать, чем же ещё. Их план остался неизменным — война до последнего украинца.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2246201/#30344783",
+      "archive": ""
+    }
+  ]
+}

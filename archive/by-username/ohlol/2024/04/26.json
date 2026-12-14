@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-26",
+      "time": "01:39",
+      "account": "ohlol",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], х***ы часть русского народа? Ох, лол.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2434558/#31988187",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-26",
+      "time": "18:28",
+      "account": "ohlol",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], тебе идет гораздо больше. Ты бы самих х****в спросил, что ли, частью какого народа они являются)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2434558/#31989046",
+      "archive": ""
+    }
+  ]
+}

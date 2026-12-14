@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-04",
+      "time": "10:08",
+      "account": "Zaloginen",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ты точно русский нацик? А то больше похоже, что польский или е*******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2251349/#30418795",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-04",
+      "time": "19:44",
+      "account": "Zaloginen",
+      "community": "informburo",
+      "kind": "post",
+      "quote": "Угандийский молочник\nПока русские жалуются на Путина, е***и наживаются на угандийцах.\n\nА украинские русские продают угандийкам AVON.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2251645/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-10",
+      "time": "09:55",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л здес ты лиш\n\n[image: https://cdn.jpg.wtf/futurico/b3/9c/1641675646-b39cc2bb89bbf3715eee20815ec6ef81.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241273/#30280474",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-10",
+      "time": "09:59",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л здесь обосравшийся ты лиш",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241273/#30280494",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-10",
+      "time": "10:04",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], безграмотный здес ты лиш только, х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241273/#30280518",
+      "archive": ""
+    }
+  ]
+}

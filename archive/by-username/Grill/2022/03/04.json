@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-04",
+      "time": "03:21",
+      "account": "Grill",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Стыдно быть х****м...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264003/#30579694",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-04",
+      "time": "15:17",
+      "account": "Grill",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], ни кто их х****в не предполагал, что ответка за Донбас может и под самый Куёв прилететь. Но нет😏",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264208/#30581592",
+      "archive": ""
+    }
+  ]
+}

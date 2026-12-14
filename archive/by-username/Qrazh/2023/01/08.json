@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-08",
+      "time": "12:59",
+      "account": "Qrazh",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Я не ищу себе аудиторию, это ты решил ж******о тут набросить. Как котенка потыкал мордой, в ответ какое–то мычание и сползание с темы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335783/#31234747",
+      "archive": ""
+    }
+  ]
+}

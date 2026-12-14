@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-11",
+      "time": "09:28",
+      "account": "tigrik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Где–то в США обосралась кучка пидарасов, а пиздоглазые кремляди, почесав свастику, хуячат пост про то, что е***и какбэ сами виноваты. Яволь майне геррен!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2173048/#29467452",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-11",
+      "time": "10:45",
+      "account": "tigrik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], совдеп, пидарасы, х***ы, ж**ы, чего его для щастья? Выкладывай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2173048/#29467668",
+      "archive": ""
+    }
+  ]
+}

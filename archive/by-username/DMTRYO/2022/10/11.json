@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-11",
+      "time": "07:19",
+      "account": "DMTRYO",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у кого? У тараканов в твоей голове? Ну, в лужу же пернул со \"скорыми\". Или х***ы такую дурь придумали, чтобы нервы свои успокоить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316187/#31065580",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-11",
+      "time": "08:33",
+      "account": "DMTRYO",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], никто не умирал на Украине (разве что от старости, болезней, криминала, наркоты, да несчастных случаев) пока х***ы не устроили майдан в 2014",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316075/#31065678",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-11",
+      "time": "21:05",
+      "account": "DMTRYO",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], радость у х****в — сельскую подстанцию взорвали. Отомстили за 15% выбывшей своей генерации.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316411/#31067381",
+      "archive": ""
+    }
+  ]
+}

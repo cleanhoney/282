@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-13",
+      "time": "15:06",
+      "account": "sasha-siniy",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user], Ну это, видимо, е***и не давали советским детям поступать в ВУЗы из–за слишком русских фамилий, и видимо, компания по борьбе с \"безродными космополитами\" была организована е*****и против советских людей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403722/#31754773",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-13",
+      "time": "15:09",
+      "account": "sasha-siniy",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user], Е***и уезжали из Союза с одним чемоданом, больше было нельзя. И сотавляли родному правительству все, что было. Сколько человек выехали за счет Союза? 5? Да–да, жили за счет США, ага, поэтому бежали работать сразу по приезду. Вы отлично знаете историю своей страны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403722/#31754781",
+      "archive": ""
+    }
+  ]
+}

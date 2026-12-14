@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-10",
+      "time": "21:40",
+      "account": "stavanger",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не е***й и не м*****ь. ты просто–нихуя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2172822/#29466096",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-10",
+      "time": "21:56",
+      "account": "stavanger",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так прошли, м*****и сопли пожевали. в след. раз повторят, вв опять утретесь\n\nа бомбы на воронеж скинете",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2172822/#29466190",
+      "archive": ""
+    }
+  ]
+}

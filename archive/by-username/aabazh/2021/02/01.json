@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-01",
+      "time": "23:10",
+      "account": "aabazh",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Текст на русском про Россию, русских и руских явреев. Почему, блять, е*******й вопрос, а не русский? И здесь ж**ы перехватывают поветку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2109779/#28722208",
+      "archive": ""
+    }
+  ]
+}

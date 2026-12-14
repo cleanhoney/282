@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-24",
+      "time": "23:03",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Я помню искрометные шутки х****в про семечки в карманах наших бойцов. А вон, как вышло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2381843/#31597578",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-24",
+      "time": "23:16",
+      "account": "Negative_Space",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Что значит \"дерзко\"? Целых триста метров до НАТО.\nПросто у нас в ракетных войсках бильярдисты служат. Бывают киксы, но, исключительно из–за того, что х***ы под руку толкают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2381926/#31597597",
+      "archive": ""
+    }
+  ]
+}

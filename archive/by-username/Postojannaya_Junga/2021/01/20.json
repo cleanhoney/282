@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-20",
+      "time": "01:13",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], по–фашистски тоже краваттен. Но звучит глупо. Вроде бы по–х******и и запятая ещё — кома, что вообще просто уморительно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103259/#28639526",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-20",
+      "time": "08:18",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], на ж*******м: \"поцелуй меня в жопу и будь здоров\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2103259/#28640260",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-17",
+      "time": "14:26",
+      "account": "Лесничий",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], я вообще не понимаю, зачем ограничивать себя искандерами. Для х****в давндавно пора дюжину–другую не очень новых МБР, набитых взрывчаткой организовать. Братский народ ведь, как–никак.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2380278/#31585860",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-17",
+      "time": "15:06",
+      "account": "Лесничий",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Не хрен было открывать этот коридор год назад. Х***ы кучу денег заработали на нашем идиотизме. И опять в нас никого за это не накажут...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2380371/#31585937",
+      "archive": ""
+    }
+  ]
+}

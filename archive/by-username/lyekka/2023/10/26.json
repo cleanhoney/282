@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-26",
+      "time": "08:09",
+      "account": "lyekka",
+      "community": "gov",
+      "kind": "comment",
+      "quote": "[user], х***а видно из далека.\nВ России нет(либо их количество минимально) зарплат в конвертах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2400439/#31729456",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-26",
+      "time": "10:04",
+      "account": "lyekka",
+      "community": "gov",
+      "kind": "comment",
+      "quote": "[user], тогда так и пишите: в СКФО, в г. Таком–то, по такому–то адресу, на таком–то предприятии дешманские официальные зп коррелируется, но есть ещё и то что в конвертах.\n\nА так вы выглядите как пиздаболы и/или х***ы.\n\n По данным ВЦИОМ, подавляющее большинство работающих россиян (83%) получают всю свою зарплату официально, среди респондентов 25–34 лет эта доля составляет 90%.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2400439/#31729611",
+      "archive": ""
+    }
+  ]
+}

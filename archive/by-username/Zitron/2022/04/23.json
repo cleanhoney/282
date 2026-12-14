@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-23",
+      "time": "10:50",
+      "account": "Zitron",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Многовато комбинезонов, видимо, чтобы никто не посмел усомниться.\nИ для двухмесячного сидения на ж... в подземелье под обстрелами подозрительно все бодрые и чистые.\nМожно сравнить с роликами реальных мариупольцев из подвалов.\n\nХ****м веры нет ни на грош. Однако для очистки совести можно туда запустить каких–нибудь ходоков по церковной линии или ООН.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2279838/#30740079",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-23",
+      "time": "11:14",
+      "account": "Zitron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nВся суть х****в. Реально же там 90% UA с соответствующими историями из жизни тербатов и ВСУ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2279813/#30740130",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-23",
+      "time": "23:35",
+      "account": "Zitron",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Единственное объяснение, почему х***ы не впадают в массовую панику, видя такого главнокомандующего, — мало кто верит, что он реально кем–то командует кроме жены, да и это не точно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2280007/#30741410",
+      "archive": ""
+    }
+  ]
+}

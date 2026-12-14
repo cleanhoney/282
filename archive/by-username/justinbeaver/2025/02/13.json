@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-13",
+      "time": "13:03",
+      "account": "justinbeaver",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Апофеоз х******а\nПеремоха буде у травни, х***ы наступают, только надо еще трохи зброи  дать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485770/",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-13",
+      "time": "13:54",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Пионтковсий учит пиндосов любить х****в\nЭто пестня, друзья!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485780/",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-13",
+      "time": "19:15",
+      "account": "justinbeaver",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], это х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485770/#32318620",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-13",
+      "time": "22:59",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Какое там место у х****в по IQ, говорите?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485893/",
+      "archive": ""
+    }
+  ]
+}

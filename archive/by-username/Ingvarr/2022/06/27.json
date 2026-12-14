@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-06-27",
+      "time": "21:57",
+      "account": "Ingvarr",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Не пей, х*********м станешь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2294389/#30863896",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-27",
+      "time": "22:24",
+      "account": "Ingvarr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], вот эти немцы и должны были рассказать о этих причудах данных детей. Но они умолчали. А это важно. Опять русские звери, а украинские дети, просто украинские дети. Как и раньше, русские мрази, а про м*******у на гиляку рассказывать не станем. Языка не знаем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2294358/#30863935",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-16",
+      "time": "03:09",
+      "account": "Mayonezus",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], что–то ты хуево гуглил, вот в википедии черным по белому написано \"Её родители студенты–архитекторы Ферештех и Кари Могбели, родом из города Мехабад на северо–западе Ирана (в Иранском Курдистане), эмигрировали после Исламской революции 1979 года, и до 1983 года жили в Германии, а затем эмигрировали в Соединённые Штаты Америки.\"\nНадо ж так офакапиться на весь интернет — спутать персовидную с ж********й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403863/#31758625",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-16",
+      "time": "17:49",
+      "account": "Mayonezus",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], мне кажется таких тупых ж********х не бывает )))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403863/#31759374",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-16",
+      "time": "17:52",
+      "account": "Mayonezus",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], и назвались для конспирации персидскими именами? Умно! Точно е***и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403863/#31759380",
+      "archive": ""
+    }
+  ]
+}

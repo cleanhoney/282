@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-13",
+      "time": "10:59",
+      "account": "boomzin",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], яркая иллюстрация почему х***ы путина хуйлом называют\nдети не будьте таким как путин",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2173777/#29476502",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-13",
+      "time": "11:08",
+      "account": "boomzin",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], запоздалый проход в х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2173777/#29476546",
+      "archive": ""
+    }
+  ]
+}

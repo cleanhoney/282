@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-21",
+      "time": "01:12",
+      "account": "dmitryab",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], извиняюсь за фотопик, просто хочу напомнить, что юзер [user] проживает в такой сраке, по сравнению с которою любая \"х*******я\" провинция это нью–йорк.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119139/#28823923",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-21",
+      "time": "01:49",
+      "account": "dmitryab",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "В молоко шмаляешь, вата. Я не украинец. Но проход в х***ы засчитываю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119139/#28824096",
+      "archive": ""
+    }
+  ]
+}

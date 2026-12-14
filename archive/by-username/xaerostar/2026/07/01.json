@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-07-01",
+      "time": "01:22",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Х***ы\nВ Монако впервые за всю историю княжества произошел теракт. Действующие лица — х***ы. Подорвали скандального украинского бизнесмена из Днепра Вадима Ермолаева, который вместе со своим сыном организовал сеть мошеннических колл–центров. Ходят слухи, что всё работало под крышей СБУ, но в 2023 году Ермолаев почему–то пал в немилость Зеленского и против него ввели санкции. Украина превносит в Европу всё больше нестабильности.\n\nThe Guardian (https://www.theguardian.com/world/2026/jun/30/monaco–parcel–bomb–blast–ukrainian–oligarch)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2578238/",
+      "archive": ""
+    },
+    {
+      "date": "2026-07-01",
+      "time": "16:32",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], то есть, не один Путин у тебя х***л, либерашка и натовский засланец, Михалков тоже х***л? Ну, Стиллавин само собой, люди в очередях за бензином х***ы и многие другие. А кто же тогда остается, кто истинный патриот? Ну, Шаман, Мизулина и кто ещё?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2578239/#32805067",
+      "archive": ""
+    }
+  ]
+}

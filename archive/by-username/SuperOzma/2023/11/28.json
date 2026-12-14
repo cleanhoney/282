@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-28",
+      "time": "00:04",
+      "account": "SuperOzma",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], охренеть! Военный иксперд в чатике, вот это ты отмочил про планирование. По твоим комментариям сразу можно понять, что в Х*******и нет Генштаба, зато есть Гейштаб и ты в нем главный генерал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2406259/#31774107",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-28",
+      "time": "19:17",
+      "account": "SuperOzma",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], так рашатудей для вас тупорылых х****в вешает, я ни разу не смотрел.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2406259/#31775405",
+      "archive": ""
+    }
+  ]
+}

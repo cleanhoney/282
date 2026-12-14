@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-03",
+      "time": "14:37",
+      "account": "Alexy",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Воздухом дышали, воду пили, картошку ели. Нужно как е****м в СССР, уезжающим в Израиль заставлять вернуть все на них потраченное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2181472/#29571226",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-03",
+      "time": "15:02",
+      "account": "Alexy",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Отвечаешь за слова? За нациков? У нас призидент е***й. Дурак правда, но чтож сами выбрали. А у вас хуйло. И вы его не выбирали.\n\" Срочный контракт: отработал затраченное — свободен.\" — кто считать будет? ты? Предположим — литр воды с родины бесценен. Картошка на вес золота. За 1000 лет не факт что расчитаешься.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2181472/#29571372",
+      "archive": ""
+    }
+  ]
+}

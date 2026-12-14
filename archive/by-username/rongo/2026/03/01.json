@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-01",
+      "time": "10:36",
+      "account": "rongo",
+      "community": "wtf",
+      "kind": "comment",
+      "quote": "[user], мы ещё не приехали, осталась пара шагов.\nОтветь на вопрос: изменилось бы решение суда, если бы в ругательствах в адрес потерпевшего вместо сова \"х***ы\" было бы слово \"украинцы\"? Да или нет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556383/#32679903",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-01",
+      "time": "11:21",
+      "account": "rongo",
+      "community": "wtf",
+      "kind": "comment",
+      "quote": "[user], замечательно. Ну и финальный вопрос: а состоялся ли суд вообще, если бы не было самого конфликта между сторонами, инспирированного нам неизвестной причиной? Просто из–за выражений в домовом чатике с использованием слова \"х***ы\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556383/#32679938",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-11",
+      "time": "11:13",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], очередная невероятная аналитика от х****в.\nЗнаки повсюду: в облаках, в шёпоте ветра, в коровьих лепёхах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2173017/#29467756",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-11",
+      "time": "16:17",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], аналитика уровня «х***л» же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2173017/#29468931",
+      "archive": ""
+    }
+  ]
+}

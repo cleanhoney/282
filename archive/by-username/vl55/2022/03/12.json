@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-12",
+      "time": "08:36",
+      "account": "vl55",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ну так себе пропаганда, но х****м пойдет, они и не такое уплетают за обе щеки. То что это чистой воды фейк я ничего плохого не вижу, врага нужно бить его же оружием. Ну вы реально думаете что мужик с оружием не справится с этой цепочкой и замочком?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267209/#30610435",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-12",
+      "time": "14:37",
+      "account": "vl55",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], 4–5 млн.. И да, я в х****в верю! Эти могут что угодно превратить в говно. Сами сработают лучше роспропаганды.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267178/#30611452",
+      "archive": ""
+    }
+  ]
+}

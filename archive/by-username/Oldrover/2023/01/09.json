@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-09",
+      "time": "16:44",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Хм, судя по моментально начавшейся волне «да никуда–то вы и не попали, бебебе», х****м таки сделали больно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336053/#31237162",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-09",
+      "time": "17:30",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Калибры с Гераньками летают? Х***ы переходят на паровозы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336053/#31237245",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-09",
+      "time": "18:05",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Забавно, что пост родился из двух событий:\n1) заявления МО РФ, выпущенного не просто так, а на основании результатов объективного контроля результатов удара(МО всегда так делает)\n2) заявлений х****в, предоставивших фото/видео последствий двух попаданий из восьми (х***ы всегда так делают).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336053/#31237319",
+      "archive": ""
+    }
+  ]
+}

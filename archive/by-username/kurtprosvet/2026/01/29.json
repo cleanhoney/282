@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-29",
+      "time": "10:33",
+      "account": "kurtprosvet",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так говоришь, как будто у х****в что есть эмпатия к х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551518/#32647359",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-29",
+      "time": "22:52",
+      "account": "kurtprosvet",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], схера ли никакой? Камеры дают любой обзор, хоть с коптера трансляцию веди. Ездит как обычный танк, туда–сюда, обратно, х***а ебёт приятно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551620/#32648295",
+      "archive": ""
+    }
+  ]
+}

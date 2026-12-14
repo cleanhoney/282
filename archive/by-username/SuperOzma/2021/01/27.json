@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-27",
+      "time": "00:01",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да наших в вашей х*******и меньше чем вас протоукров на д3.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2106562/#28685034",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-27",
+      "time": "13:02",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], пидора–х***а видать из далека.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2106965/#28687504",
+      "archive": ""
+    }
+  ]
+}

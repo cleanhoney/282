@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-16",
+      "time": "02:34",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы ебучие(тм) вообще в курсе что такое выкатка?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2232345/#30167552",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-16",
+      "time": "16:08",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "КДПВ х********и хороша, но бессмертный оригинал мощнее считаю.\n\n[image: https://cdn.jpg.wtf/futurico/d1/eb/1639660111-d1eb87b8f0f84f376fe31a3b7d126f98.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2232583/#30169852",
+      "archive": ""
+    }
+  ]
+}

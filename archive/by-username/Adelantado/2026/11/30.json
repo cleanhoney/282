@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-11-30",
+      "time": "12:04",
+      "account": "Adelantado",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Как это некультурно: путать х***й с ч*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2606383/#32951160",
+      "archive": "https://web.archive.org/web/20261214023302/https://serious.d3.ru/ranshe-bylo-ludshe-2606383/#32951160"
+    }
+  ]
+}

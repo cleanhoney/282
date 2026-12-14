@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-19",
+      "time": "10:59",
+      "account": "C-Real",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Антиконституционный переворот? Такого про Януковоща еще не слышал.\nРазъясните, кто разбирается в х********х, что это за конструкт?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2410768/#31805898",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-19",
+      "time": "16:51",
+      "account": "C-Real",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Слева х******а (предположительно).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2410842/#31806520",
+      "archive": ""
+    }
+  ]
+}

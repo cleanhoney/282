@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-22",
+      "time": "01:15",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], была б Русь твоя, хуй бы ты уехал. А так ты родину на пайку сменял, ч***а ты нерусская, кто тебя уважать там будет, если ты сам себя не уважаешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2352573/#31381924",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-22",
+      "time": "11:03",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], надо пояснить. мы смеемся над тупыми кастрюлями, над теми, кто кричал \"м*******у на гиляку\" и радовался смертям женщин и детей в Донецке и Луганске. Пришел их черед прятаться. Весело же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2352616/#31382421",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-22",
+      "time": "11:05",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user] а давай устроим конкурс на самую позорную х********ю?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2352664/#31382427",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-22",
+      "time": "13:13",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], странно ждать от х****в, что они мелодию не спиздят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2352664/#31382757",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-31",
+      "time": "12:06",
+      "account": "Rinoa",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\n> Это какая то турецкая игра, х****м одно говорить а русским другое.\n\nСтаринная турецкая забава под названием \"есть, значит, два стула\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2340857/#31280993",
+      "archive": ""
+    }
+  ]
+}

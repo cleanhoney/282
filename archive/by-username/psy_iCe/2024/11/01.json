@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-01",
+      "time": "08:28",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Твой пост? Ты блядь что за тупорылая вахтёрская залупа? Вроде свой, а как весна с осенью то перекрывает тебя как х****************й.\nНе можешь внятно ответить — так сиди и молчи, и правда может за умного сойдёшь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2465694/#32193382",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-01",
+      "time": "10:05",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Тупые (и х***ы) ДОЛЖНЫ страдать. По–другому в их кастрюлях ничего не изменится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2465876/#32193487",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-01",
+      "time": "10:16",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Странно искать \"магию\" в межушном ганглии х***а, желающего выдать хуйню за реальность. А если в соседнем магазине не завезут конфет или шоколадок, то всё, пизда рулю, ВСЯ РОССИЯ осталась без сладкого?\nТупорылые х********е ебланЫ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2465876/#32193501",
+      "archive": ""
+    }
+  ]
+}

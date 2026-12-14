@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-14",
+      "time": "19:06",
+      "account": "iouri",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], меня кацапом называли в Одессе. Это 1986 год был, почему и запомнил, я того, кто меня так назвал, в ответ назвал \"лантщетом\". Тогда Кин–дза–дза фильм вышел. Впервые смотрел его в одесском же кинотеатре \"Москва\", и я подумал, что это он так переиначил слово \"пацак\". Такая вот забавная история. А потом довелось 88–89 год провести во Львове. Там уже насмотрелся и наслушался всякого. Например, моей тете регулярно говорили, хорошая ты баба, жалко, что муж у тебя ж*д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379279/#31581939",
+      "archive": ""
+    }
+  ]
+}

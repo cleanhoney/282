@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-01",
+      "time": "08:29",
+      "account": "gambler",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А причем тут это, мне как не россиянину интересно посмотреть другое мнение от х*********о — я приехал на запад от м******й, тут усе за дармо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2226564/#30098393",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-01",
+      "time": "14:52",
+      "account": "gambler",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/55/35/1638359519-5535720f26bce8aca771ba0c73c1ce87.jpeg]Х****м выдали туристические визы. Я думаю это была ошибка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2226407/#30100103",
+      "archive": ""
+    }
+  ]
+}

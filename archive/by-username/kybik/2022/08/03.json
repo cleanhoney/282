@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-03",
+      "time": "01:26",
+      "account": "kybik",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], во первых, история, то м********а наука, во вторых, как еще назвать как не в честь предателя",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2301350/#30927857",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-03",
+      "time": "03:58",
+      "account": "kybik",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], ля вы х***ы ленивые, даже в гугл залезть вам лень",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2301350/#30927911",
+      "archive": ""
+    }
+  ]
+}

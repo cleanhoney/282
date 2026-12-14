@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-25",
+      "time": "20:19",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ну, я на месте украинцев так бы и попросил российских спасателей \"вы короче скажите, что мы не летели на вашем самолёте, мы сойдём в Узбекистане и сами доберёмся до Украины, а то нам за вашу помощь будет потом очень хуёво дома\". Для х****в специально, самолёты летели с посадками в Узбекистане, Таджикистане и Киргизии, чтобы высадить там граждан этих стран.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2189410/#29663455",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-25",
+      "time": "20:29",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тоже вариант, но потом начнутся вопросы при пересечении х**********ы к эвакуированным \"а как вы в России оказались?\", а так если из Узбекистана будут выбираться, скажут \"на ишаках сваливали, чудом спаслись, с россиянами не летели\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2189410/#29663505",
+      "archive": ""
+    }
+  ]
+}

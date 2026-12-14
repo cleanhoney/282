@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-11",
+      "time": "21:02",
+      "account": "s083r",
+      "community": "rukojop",
+      "kind": "comment",
+      "quote": "[user], крысы? витуху? х***ы после обеда протягивали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254185/#30458198",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-11",
+      "time": "21:46",
+      "account": "s083r",
+      "community": "rukojop",
+      "kind": "comment",
+      "quote": "[user], вот не надо тут, у меня куча \"х****в\", которые живут десятилетиями в СПб. Мы так друг друга и зовем: \"Литовец\", \"Латыш\", \"Х***л\", \"Бульбаш\". Это у нас нормально.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254185/#30458487",
+      "archive": ""
+    }
+  ]
+}

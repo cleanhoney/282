@@ -1,0 +1,71 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-23",
+      "time": "10:10",
+      "account": "psidorov",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], больше х****в богу х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2417011/#31857346",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-23",
+      "time": "10:12",
+      "account": "psidorov",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], положительная карма — результат самонадрачивания у х****в и пидарасов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2417011/#31857351",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-23",
+      "time": "11:16",
+      "account": "psidorov",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х****м слова не давали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2417521/#31857415",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-23",
+      "time": "16:07",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], шо, латегман, болит жопа за х****в? Открою тебе секрет, будет еще больнее :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2417572/#31857767",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-23",
+      "time": "16:34",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], неужели за х****в может так жопа болеть? Это же зашквар, латегман!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2417572/#31857807",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-23",
+      "time": "20:16",
+      "account": "psidorov",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], х****м слова не давали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2417629/#31857983",
+      "archive": ""
+    }
+  ]
+}

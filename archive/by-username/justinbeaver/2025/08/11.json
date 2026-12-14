@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-08-11",
+      "time": "09:08",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Бляц, вроде все справедливо, вроде сами туда рвались в европейский рай, но не могу плюсовать, рука не поднимается... хотя понимаю, съездит в клятую Рашку, вылечится и будет рассказвать о коварстве р***и...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2520815/#32493792",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-11",
+      "time": "11:09",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Дэнни Трехо жалуется, что какой–то е***й постоянно дышит ему в спину",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2520888/",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-11",
+      "time": "12:23",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "В Таймс пишут... Такие дела, х***ы, у меня для вас две новости\nПеревод:\nДжей Ди Вэнс призывает Европу \"активизироваться и играть более активную роль\" на Украине.\nВоенная слабость Европы становится очевидной, поскольку США устают финансировать войну, а коалиция добровольцев \"изо всех сил пытается увеличить численность своих войск, чтобы противостоять Путину\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2520925/",
+      "archive": ""
+    }
+  ]
+}

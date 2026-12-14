@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-14",
+      "time": "12:47",
+      "account": "sevik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну да, всё правильно. Вам, х****м, именно так и вещали: народа Крыма нет. А он есть.\nты в очередной раз провалил фильтрацию",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2468143/#32209307",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-14",
+      "time": "15:20",
+      "account": "sevik",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], государство или надгосударство — для е***я разницы нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2468167/#32209638",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-14",
+      "time": "16:48",
+      "account": "sevik",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], сходу проход в х***ы. А историю, стало быть, не знаем. Про Судеты, например. Ну или общемировую.\nОзнакомься",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2468167/#32209784",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-14",
+      "time": "19:25",
+      "account": "sevik",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], то есть, к слову \"ничего\" ты приравниваешь е***я. Да ты, батенька, нацик.\nСтало быть, кто есть ты, уже определили. И теперь сразу становится понятнее, эта твоя позиция по отрицанию народа Крыма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2468167/#32209997",
+      "archive": ""
+    }
+  ]
+}

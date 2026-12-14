@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-01",
+      "time": "12:15",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "post",
+      "quote": "ВСУ обезвредили российскую ДРГ\nВот такие перемоги крутят по украинскому ТВ.\nНо некоторые особо наблюдательные х***ы почему–то начинают сомневаться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2425094/",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-01",
+      "time": "14:00",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], ты что, понимаешь о чем там говорят? Вот ты и спалился, х*******к!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2425094/#31908073",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-01",
+      "time": "16:47",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], чувак, ты хоть одним глазком посмотри украинский телемарафон Єдині новини и тебя любые сомнения на счет качества того, что х****м показывают, исчезнут полностью. Ты в курсе, что вчера два Су–34 х***ы сбили? Вот! И никто не в курсе, а по телемарафону показывают вовсю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2425094/#31908382",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-01",
+      "time": "16:48",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], это скоро гораздо ближе, чем ты думаешь. Х***ы в перспективу не умеют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2425157/#31908383",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-01",
+      "time": "17:23",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], У х****в опять победы в будущем — дурень думкою багатіє.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2425157/#31908448",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-09",
+      "time": "19:48",
+      "account": "yt369",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], у х****в подгорает, вот и требуют от нашего МИДа непотребств.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548306/#32630166",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-09",
+      "time": "19:58",
+      "account": "yt369",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ох, уж эти россияне — вечно придумают х***у осложнения!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2548306/#32630180",
+      "archive": ""
+    }
+  ]
+}

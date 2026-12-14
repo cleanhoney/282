@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-08",
+      "time": "11:50",
+      "account": "goldfinger",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],  это когда тебя грабят, убивают, насилуют?\n\nТебя кто–то ограбил, убил и изнасиловал, х*****к? Покажи пальцем кто это сделал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229398/#30131305",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-08",
+      "time": "13:23",
+      "account": "goldfinger",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\n\nНикогда мы не будем братьями\nНи по родине, ни по матери.\nДуха нет у вас быть свободными,\nНам не стать с вами даже сводными.\n\nНе помню кто написал, м*****ь какой–то наверно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2229398/#30131866",
+      "archive": ""
+    }
+  ]
+}

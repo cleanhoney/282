@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-14",
+      "time": "10:04",
+      "account": "Kolbasevich",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Кац — это уже отдельный мем, причем у всех сторон. Особенно его любят унижать х***ы.\n[image: https://cdn.jpg.wtf/futurico/cc/21/1683372523-cc215ed73532c9b8f1518d430b28e4e8.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2364845/#31477927",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-14",
+      "time": "15:02",
+      "account": "Kolbasevich",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "вообще, Кац — удивительный персонаж. Заслужил презрение, ненависть и смех во всем политическом спектре — у ватников, навальнят, х****в. Зато уважаем весьма специфической прослойкой из тех, кто парит над реальным миром и создаёт свой волшебный маня–мирок с розовожопыми пони на трамваях.\nВозможно, такими и будут политики будущего в психбольницах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2364845/#31478465",
+      "archive": ""
+    }
+  ]
+}

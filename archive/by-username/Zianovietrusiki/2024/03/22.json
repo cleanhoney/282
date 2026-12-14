@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-22",
+      "time": "04:14",
+      "account": "Zianovietrusiki",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Довольно многих ликвидируют х***ы при попытке сдаться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2428852/#31936512",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-22",
+      "time": "08:47",
+      "account": "Zianovietrusiki",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Помогаем х****м избавиться от коммунистического наследия, поскольку сами они не справляются)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2428917/#31936623",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-22",
+      "time": "09:42",
+      "account": "Zianovietrusiki",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], Я так и думаю, что плотину х****м оставили, это по их части.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2428917/#31936675",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-06-24",
+      "time": "13:10",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], я ж неоднократно говорил, что ты банальный дурачок, у которого всюду непознанные перемоги, а Путин х***л и госдеповский засланец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2576889/#32797454",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-24",
+      "time": "14:13",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ты такой дурочок, что не вдупляешь, что все твои комменты остались для истории.\n\nага, я и Путин х***ы и западные засланцы. Я так и написал, [user] — дурачок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2576889/#32797513",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-24",
+      "time": "18:53",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], если тебе надоело, ты всегда можешь перестать изображать клоуна–дурачка, нерусский черт–засеря, который считает Путина х****м и не понимает смысл выражения \"по умолчанию\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2576889/#32797790",
+      "archive": ""
+    }
+  ]
+}

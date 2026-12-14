@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-02",
+      "time": "10:21",
+      "account": "bruzz",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ага, и е*******й президент не может быть нацистом, хотя в Талмуде там такое интересное написано, что даже Алоизычу не снилось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556702/#32680928",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-02",
+      "time": "10:25",
+      "account": "bruzz",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ж*д ж**а не обидит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556877/#32680935",
+      "archive": ""
+    }
+  ]
+}

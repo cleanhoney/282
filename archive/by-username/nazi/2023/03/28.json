@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-28",
+      "time": "20:11",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Надеюсь сейчас россйские портреты дам, заменили на справжних х******к с крынками у тына.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2354324/#31395475",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-28",
+      "time": "20:21",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а что еще в хрущевских коридорах делать? Минимализм, двери с выключателями заподлицо, теневые швы потолка и плоские плинтуса и радиаторы в пол? :)) Х***ы не поймут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2354324/#31395498",
+      "archive": ""
+    }
+  ]
+}

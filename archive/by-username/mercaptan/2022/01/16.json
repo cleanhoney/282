@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-16",
+      "time": "10:35",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у чувака в голове и спустя тридцать лет после перестроечного \"Огонька\" стален съедает миллиарды, к чему слова.\nИ конечно же, математик не может быть шпионом, поэт — заговорщиком, а режиссёр — террористом. Ну а е*******о — это вообще универсальная индульгенция.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243833/#30312355",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-16",
+      "time": "13:49",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а был бой? Бой морд разве что.\nПосидели морпехи в казарме, никто им ничем не помог, даже всякие упоротые корчинские. Потом зашли русские, дали им пару лещей и рассортировали — кто в Киев, кто на службу к панам м******м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2244060/#30313258",
+      "archive": ""
+    }
+  ]
+}

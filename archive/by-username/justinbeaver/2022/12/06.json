@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-06",
+      "time": "16:41",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], про лучше я сам знаю, лучше сразу со своими советами пройди нахуй, щусенок. Это раз. И два. Ты съехал с темы и не ответил на вопрос. С чего это над е*****и шутить нельзя? Внятно объяснить сможешь? Или опять начнешь елозить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328643/#31171609",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-06",
+      "time": "20:08",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], нда, чего у х*****ы не отнять — все как один гнусавые и все довбоеби.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328643/#31172048",
+      "archive": ""
+    }
+  ]
+}

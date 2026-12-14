@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-13",
+      "time": "10:34",
+      "account": "Katerpie",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Да нормально там всё укладывается. Одной песней потроллить и русских и е****в. С русскими и так все понятно, мы и так воюем. А то, что е***и, вдруг возбухнут, так их амеры быстренько заткнут, как уже было, когда Бандере звание героя давали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2303257/#30945034",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-13",
+      "time": "18:37",
+      "account": "Katerpie",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], М–м–м, х***л–консерва...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2303307/#30945654",
+      "archive": ""
+    }
+  ]
+}

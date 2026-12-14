@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-30",
+      "time": "12:38",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и баба не х*****а, х*****ы не подмываются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401150/#31735221",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-30",
+      "time": "13:50",
+      "account": "psidorov",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Скандал с Эрдоганом. Турция поплатится за его слова\nПотужный анализ потужного х***********а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401231/",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-30",
+      "time": "16:59",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], пост о холокосте и о том, что он стал оправданием е*******й агресиию И главное — пусть арабы мочат риптилойдов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401105/#31735597",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-30",
+      "time": "17:13",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а ты все по себе да по себе людей судишь, х*****а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401150/#31735613",
+      "archive": ""
+    }
+  ]
+}

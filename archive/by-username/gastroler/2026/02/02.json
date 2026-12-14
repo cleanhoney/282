@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-02",
+      "time": "17:04",
+      "account": "gastroler",
+      "community": "f1",
+      "kind": "comment",
+      "quote": "заранее прошу прощения за комментарий не относящийся к теме поста и сообщества. мелькнула ваша табличка на главной, я пробегаю имена и думаю — опять какие–то дядьки незнакомые мне в файлах Эпштейна, наверное политики.... начал текст читать — они еще и в команды объединились! Как же достал этот е***й со своими свитками......",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552083/#32651761",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-02",
+      "time": "17:19",
+      "account": "gastroler",
+      "community": "humor",
+      "kind": "comment",
+      "quote": "да все нормально, это Гай Ричи новое кино снимает.... Щас выйдет лондонский е***й с пейсами и всех перестреляет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552178/#32651773",
+      "archive": ""
+    }
+  ]
+}

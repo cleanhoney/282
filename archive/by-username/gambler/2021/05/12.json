@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-12",
+      "time": "13:38",
+      "account": "gambler",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], И что? Я много где в дизни был, для меня картинки из интернета, с коментариями от либерастни и х*****ы не показатель.\nНо вы не ответили на вопрос, почему ваши х***ы выглядят так ужасно и неопрятно.\nПочему вы все время перед кем то преклоняетесь и не имеете своего мнения?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150207/#29194022",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-12",
+      "time": "17:47",
+      "account": "gambler",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "ace–ventura, Я строитель по професи, работаю с 16 лет, первые свои кросовки найк, купил после работы на лесозаготовке.\nСейчас х****в в Голландское рабство сдаю))).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150342/#29195110",
+      "archive": ""
+    }
+  ]
+}

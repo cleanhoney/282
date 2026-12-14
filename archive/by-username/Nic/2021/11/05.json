@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-05",
+      "time": "10:33",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы снова напиздели\nРасходимся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216298/",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-05",
+      "time": "11:06",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ну ты как маленький. Хорошее настроение там. Поржут над м*******и. На сердце станет теплее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216279/#29970335",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-05",
+      "time": "18:50",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], \"Я митрополит\" — порвало. У тебя точно русский язык родной? А ещё только х***ы пишут названия стран с маленькой буквы и избегают написания слова \"Россия\", заменяя её на слова, которые по их мнению, могут её унизить.\nТы чухонец?\n[image: https://cdn.jpg.wtf/futurico/e6/cc/1636127413-e6cc9fa659ad7249a9bf878be9d2e02d.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2216460/#29972316",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-14",
+      "time": "15:42",
+      "account": "cheburidze",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ты сейчас реально льёшь воду на мельницу антисемитизма. Я понял кто ты, ты такой же упорыш как украинские нацики, но у тебя в профиле написано \"Израиль, Хайфа\". У меня тоже в профиле написано \"Алжир, Азаба\". Ты реально украинский нацик или им сочувствующий, а в профиле ты написал \"Израиль\" чтобы заодно поразжигать ненависть к е****м, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267961/#30618645",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-14",
+      "time": "15:56",
+      "account": "cheburidze",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], может ты конечно и в Израиле, эмигрировал с бывшей Украины скрываясь от призыва? Я не знаю. Если ты реально находишься в Израиле, то тебя надо сдать моссаду потому что ты враг Израиля.\n\nЕ***й бы не написал то, что ты пишешь. Е***и знают кто такие нацисты и что такое массовые убийства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267961/#30618710",
+      "archive": ""
+    }
+  ]
+}

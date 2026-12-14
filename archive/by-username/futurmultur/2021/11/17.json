@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-17",
+      "time": "12:26",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "starush,\nда тот х***л даже и подписал что–то там на собачей мове про СС. чтоб у ебантов типа [user] разночтений не было — и чтоб текст про дивизию сс и с ее эмблемой в \"Швецию\" у [user] не сложился.\nНо тот все–равно — смог! сложил!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2221060/#30027589",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-17",
+      "time": "12:42",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nа что видишь ты — в подписи к гербу швеции того х***а про дiвiзийню сс?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2221060/#30027675",
+      "archive": ""
+    }
+  ]
+}

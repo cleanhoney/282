@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-06",
+      "time": "12:14",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], м*****и ненавидят Украину потому что завидуют! — такое вот распространенное мнение бытует на Украине.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252231/#30430117",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-06",
+      "time": "19:55",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это х******а!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252344/#30432318",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-06",
+      "time": "20:56",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****м этого не понять...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252412/#30432662",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-06",
+      "time": "21:23",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а х***ы не понимают)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2252412/#30432862",
+      "archive": ""
+    }
+  ]
+}

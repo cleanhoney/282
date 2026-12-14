@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-06",
+      "time": "01:04",
+      "account": "justinbeaver",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user], слышь, чесотошный, а ты чего патриот? Какой страны? За кого ты вообще, за х****в или за пидоров, определись!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552659/#32655489",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-06",
+      "time": "12:09",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Это х***ы, дети. Они так играют",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552907/",
+      "archive": ""
+    }
+  ]
+}

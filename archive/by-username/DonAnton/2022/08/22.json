@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-22",
+      "time": "08:11",
+      "account": "DonAnton",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], приезжай долбоеб ко мне в Донецк поживи \"с водой\". Я очень желаю, что бы ты и все твои близкие пережили то, что переживают жители моего города последние месяца. Ну и добавлю я тебе в компанию таких же долбоебов. Это ж надо ж я ни одного упоротого х***а не добавил в игнор, а вас прям пачками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2304972/#30961824",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-22",
+      "time": "15:55",
+      "account": "DonAnton",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], я сомневаюсь, что это х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2305168/#30962712",
+      "archive": ""
+    }
+  ]
+}

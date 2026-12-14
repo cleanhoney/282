@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-23",
+      "time": "11:50",
+      "account": "ubic",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "[user], что Вы называете ж****м динамитом (без кавычек)? расплавленный что ли? или это что то типа мяса пельменей?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399836/#31725521",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-23",
+      "time": "18:30",
+      "account": "ubic",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "[user], да блядь, откуда мне знать что там у тебя в голове за голоса и что они тебе обозначают? 7––6–3 что обозначает? а 1488? а 3.62?\nЗнаешь сколько томов в Брокгауза и Эфрона? молодец! Ты это хотел всем донести, какой ты начитаный штоле? Да поебать в общем то... ж****й динамит, блядь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399836/#31725951",
+      "archive": ""
+    }
+  ]
+}

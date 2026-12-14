@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-24",
+      "time": "00:10",
+      "account": "justinbeaver",
+      "community": "bar3",
+      "kind": "comment",
+      "quote": "[user], во–первых, украинского языка нет, есть архаичный и маргинальный диалект русского языка, свойственный малограмотному селу южной окраины.\n\nВо–вторых, на всех кастрюль гробов хватит.\n\nВ–третьих, что ты тут делаешь, кастрюля, пиздуй к своим в тепло наперженный х*********к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2339261/#31265418",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-24",
+      "time": "10:26",
+      "account": "justinbeaver",
+      "community": "bar3",
+      "kind": "comment",
+      "quote": "[user], твою пидорскую психологическую проекцию вижу я. Иди к х****м, там все твои, зачем тут время тратишь?\n\nНа вопрос так и не ответил — хуй сосешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2339261/#31265948",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-24",
+      "time": "11:27",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], просто бриты очень любят детей. Сильнее, чем х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2339357/#31266045",
+      "archive": ""
+    }
+  ]
+}

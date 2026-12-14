@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-11",
+      "time": "01:56",
+      "account": "HuHKa_KapTuHKa",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], что блять? тема — мыши на видио. комент про мыши и видео. в парадийно юмористическом стиле. хуле тебе ещё надо? талмуд перечитал? скажи антисемитизму да и убей в себе ж**а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553592/#32661020",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-11",
+      "time": "10:20",
+      "account": "HuHKa_KapTuHKa",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], я то со своим ж***м разбираюсь, не беспокойся. твой вот наружу рвётся, а ты хуй забил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2553592/#32661160",
+      "archive": ""
+    }
+  ]
+}

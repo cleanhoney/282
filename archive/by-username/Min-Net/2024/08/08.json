@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-08",
+      "time": "13:57",
+      "account": "Min-Net",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты своих родственников, должник, тоже ж****и в глаза называешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451581/#32101007",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-08",
+      "time": "14:21",
+      "account": "Min-Net",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так и не понял, какое это отношение к России имеет, где ж*д выражение не уважительное, мягко говоря.\nПредлагаю подождать ответа Толика, он, полагаю, в теме.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451581/#32101055",
+      "archive": ""
+    }
+  ]
+}

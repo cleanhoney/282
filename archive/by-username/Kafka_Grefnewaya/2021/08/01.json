@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-01",
+      "time": "21:24",
+      "account": "Kafka_Grefnewaya",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у х***а не может быть высокого дохода — слишком нищее государство, да и народ пьян и укурен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180851/#29563500",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-01",
+      "time": "21:51",
+      "account": "Kafka_Grefnewaya",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], сыто–пьяно — главная гордость х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180851/#29563628",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-01",
+      "time": "23:28",
+      "account": "Kafka_Grefnewaya",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и свою ловим и производим и закупаем, ибо это одна из основ нашей кухни, и горбуша у нас стоит дешевле свинины, а самая яркая и вкусная нерка, примерно как говядина, в зависимости от успешности промысла. Это наша повседневная еда, дурик. Поэтому и ржем с гордящихся красной рыбой х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2180851/#29564049",
+      "archive": ""
+    }
+  ]
+}

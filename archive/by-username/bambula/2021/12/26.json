@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-26",
+      "time": "18:29",
+      "account": "bambula",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Да ладно! А так за х****в переживаете... По сути — я не верховный главнокомандующий и планов не знаю. Но поскольку на Украине много родни — имею мнение. Сейчас Киев никому не нужен. В перспективе, когда украинцы устанут от обещаний и мрий — мы заберем всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2236302/#30218232",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-26",
+      "time": "19:41",
+      "account": "bambula",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "summer–frvr, но вот объяснить х****м происхождение их языка решительно невозможно. При том, что ещё 200 лет назад его не существовало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2236302/#30218571",
+      "archive": ""
+    }
+  ]
+}

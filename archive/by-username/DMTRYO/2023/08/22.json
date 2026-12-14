@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-08-22",
+      "time": "07:59",
+      "account": "DMTRYO",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Это только начало — а х***ы уже заканчиваются. Як так...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2387895/#31636040",
+      "archive": ""
+    },
+    {
+      "date": "2023-08-22",
+      "time": "13:18",
+      "account": "DMTRYO",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну так у х****в мрии были, что к Су–24 нужно шторм силком прикручивать, а на F–16 (как на западной технике) он по умолчанию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2387895/#31636557",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-11-04",
+      "time": "17:20",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у нас обменный фонд уже тогда превышал в разы х********й. Надо было пристрелить при сдаче, он же ебалом где только не светил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2536498/#32562229",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-04",
+      "time": "18:21",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Суворов и Екатерина II при которых и благодаря которым Крым и будущая одесская область перестала быть за османами. Только х***ы здесь причем. Х****м дали эти земли, но не навсегда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2536507/#32562308",
+      "archive": ""
+    }
+  ]
+}

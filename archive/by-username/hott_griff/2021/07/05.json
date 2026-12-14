@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-05",
+      "time": "09:11",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], он уже в 2015 был втаком состоянии. Ты мне не рассказывай это. Я его в 2015 именно таким и видел. Где старики таскали на себе уголь, потому что последнюю кочегарку Вывели из эксплуатации в 2007. Х***ы вывели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2170414/#29439924",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-05",
+      "time": "15:37",
+      "account": "hott_griff",
+      "community": "aeraspace",
+      "kind": "comment",
+      "quote": "Потужни выбухи понад Днипром.\n\nА ведь буль х***л поумнее, мог бы гордится запуском сего агрегата при помощи ступени или ракеты, собранной на «Южмаш». А где теперь Южмаш, какие канистры и буржуйки выпускает? Э–эх.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2170727/#29441433",
+      "archive": ""
+    }
+  ]
+}

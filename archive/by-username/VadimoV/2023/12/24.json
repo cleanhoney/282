@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-24",
+      "time": "17:56",
+      "account": "VadimoV",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], это тебе пока заебись, пока такие ватники, как я, заняты в окопах х*****и. Но я же вернусь с х*****и разобравшись и тогда тебе и таким же, как ты мразям либероидным лучше не появляться в России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2411732/#31813698",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-24",
+      "time": "23:20",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "И? Это кстати не за контрнаступ с 4 июня 2023 года, а с октября 2022 года можно считать, то есть х***ы фактически отбили у нас больше, а если учесть то, что мы в феврале 2022 года стояли в семи км от Киева, ну выводы сами собой делаются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2411919/#31814119",
+      "archive": ""
+    }
+  ]
+}

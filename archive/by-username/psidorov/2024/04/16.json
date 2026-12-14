@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-16",
+      "time": "01:55",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****в не жалко. Ходлам в землю самое оно. Надо же этот сброд как–то утилизировать, а то, не дай бох, еще расплодятся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2433371/#31973817",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-16",
+      "time": "11:55",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], сам нахуй иди, пидор–х******б. Что, жопка горит? Это хорошо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2433371/#31974231",
+      "archive": ""
+    }
+  ]
+}

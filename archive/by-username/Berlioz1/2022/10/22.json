@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-22",
+      "time": "18:22",
+      "account": "Berlioz1",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], важнее отрезать х****в от моря и забрать Харьков как серьёзный логистический хаб",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2318903/#31088428",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-22",
+      "time": "18:25",
+      "account": "Berlioz1",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], почему, мы пришли. И действительно все построим. Только не для х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2318923/#31088433",
+      "archive": ""
+    }
+  ]
+}

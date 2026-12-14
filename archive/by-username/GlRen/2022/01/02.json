@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-02",
+      "time": "14:49",
+      "account": "GlRen",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Опять у х****в упал. Або не як у м******в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2239032/#30246998",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-02",
+      "time": "15:27",
+      "account": "GlRen",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х*****т в своих хатах с краю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2239089/#30247109",
+      "archive": ""
+    }
+  ]
+}

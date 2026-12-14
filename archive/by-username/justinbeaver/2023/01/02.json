@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-02",
+      "time": "10:36",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], что–то мне подсказывает, что эта х*****а ждет патрубка з вийны, поэтому и полуобнаженка в цветах прапора и духоподъемная американская пистня. Но, возможно, скоро в репертуаре появится \"плыне кача\" и визг \"тазащо\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2334540/#31224215",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-02",
+      "time": "11:47",
+      "account": "justinbeaver",
+      "community": "musyt",
+      "kind": "comment",
+      "quote": "[user], Иди к своим, кастрюля, нахуй ты тут всралась, пизда тупая. Х****м тут не рады.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2334628/#31224312",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-02",
+      "time": "16:25",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], какой там гараж, обычная х******я мазанка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2334540/#31224735",
+      "archive": ""
+    }
+  ]
+}

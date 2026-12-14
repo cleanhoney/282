@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-25",
+      "time": "13:48",
+      "account": "xaerostar",
+      "community": "z",
+      "kind": "post",
+      "quote": "Потери ВСУ: ж************ы\nПодборка ликвидированных  израильских наёмников, воевавших на стороне ВСУ, чья смерть была обнародована.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2360867/",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-25",
+      "time": "20:03",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Гремят кастрюлями и бьют чучело палками\nГренобль, Франция.\n\nХ***ы же, ой, простите, французы (их уже хрен отличишь, разве что вторые еще не плясали в окровавленных трусах) пиздят палками и сжигают чучело Макрона.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2360933/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-07",
+      "time": "00:44",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], походу ж***я получил работу учителем младших классов, на старшие умом не вытягивает, а подчиненные это учащиеся, чтобы никто ничего не заподозрил",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2240553/#30266106",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-07",
+      "time": "04:30",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот чтобы произошло в в Белоруссии с вашей революцией, вот такие убоища как ж***я вылезли бы на поверхность, бинарыне дебилы с хлебушком в голове",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2240553/#30266864",
+      "archive": ""
+    }
+  ]
+}

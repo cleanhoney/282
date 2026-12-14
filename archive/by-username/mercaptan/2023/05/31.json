@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-31",
+      "time": "10:51",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у тебя Гондурас чешется, как я понимаю.\nТак вот пойди и напиши пост, в котором будет перечислено всё враньё на свете.\nМеня же энтомологически интересует вот такое вот незамутнённо тупо–наглое, т.е. х******е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2369192/#31507325",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-31",
+      "time": "10:58",
+      "account": "mercaptan",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], с х*******й–то твердолобостью?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2369191/#31507336",
+      "archive": ""
+    }
+  ]
+}

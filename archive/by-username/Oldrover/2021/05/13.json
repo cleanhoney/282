@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-13",
+      "time": "12:12",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], потому что х***ы даны нам на потеху и в назидание, мармеладка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150666/#29198102",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-13",
+      "time": "12:23",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], конечно, международное, мармеладка! Вот смотри, что сами х***ы пишут:\nОни получают предупреждения о недопустимости провокаций и знают о том, что российские военные готовы применить вооружение при возникновении малейшей угрозы.\nНу, то есть российские корабли просто следят, чтобы украинские адмиралы\n[image: https://cdn.jpg.wtf/futurico/05/ce/1620897775-05cef7fce088c290fba8a6bf545cd058.jpeg]не учудили чего, или не дай бог не потопли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150666/#29198174",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-31",
+      "time": "20:12",
+      "account": "anticat",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Вот ты знаешь, а официальные лица в ЕС: не знают. И байки показывают про пассажирские поезда у линии фронта.\nА российским новостным агентствам надо было рассказать, что это отопительный бак в вагоне самовзорвался, а в ресторанах Москвы и Ростова срочно обновить меню: \"Х***о–поросенок в титане и сметане\" и всем жителям яростно приветствовать это.\nНахуй небратьев!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551940/#32650112",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-31",
+      "time": "20:41",
+      "account": "anticat",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Х***л, ты хоть прочитал и вник в то, что тебе написано было? Нет?\nПошел нахуй!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2551940/#32650151",
+      "archive": ""
+    }
+  ]
+}

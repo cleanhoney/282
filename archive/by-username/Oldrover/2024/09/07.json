@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-07",
+      "time": "15:49",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тут самое важное, что моделька — х********о танка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2456358/#32133965",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-07",
+      "time": "21:47",
+      "account": "Oldrover",
+      "community": "rightmusicvideo",
+      "kind": "comment",
+      "quote": "[user], привет, х*****к! Есть песня про чуб?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2456519/#32134359",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-07",
+      "time": "23:03",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы — нацисты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2456358/#32134438",
+      "archive": ""
+    }
+  ]
+}

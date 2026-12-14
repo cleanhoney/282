@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-05",
+      "time": "04:30",
+      "account": "Searcher_Sam",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "На войне, конечно, все средства хороши.\n Вот х***ы и выворачиваются с отборной площадной бранью — думают, что так и надо.\nНо не знают, рагули, что воспитание и манеры могут сильно скрашивать жизнь.\nИ во время войны тоже...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2441874/#32037108",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-05",
+      "time": "21:42",
+      "account": "Searcher_Sam",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "У х****в, подозреваю, все еще только начинается... Их только что вбомили в 1950–е. Но не за горами 16 век, руина и война всех против всех.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2442006/#32037952",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-29",
+      "time": "21:28",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я уже у какого–то х***а спрашивал, почему \"на окраине\" переводится \"на околиці\", а не \"в околиці\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2145830/#29139860",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-29",
+      "time": "22:47",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], и написал при этом \"с росией\". Т.е. ты, тупой мудак, отождествляешь себя противником именно России, а не Путина, ваты и т.п. \"А нас за що?\" от очередного тупого х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2145880/#29140353",
+      "archive": ""
+    }
+  ]
+}

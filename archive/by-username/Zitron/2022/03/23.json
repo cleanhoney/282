@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-23",
+      "time": "15:59",
+      "account": "Zitron",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user],\nЯ уже вопли одного ебанутого х***а (на заправке с болгарином) прослушал.\nНа сегодня вполне достаточно.\nНайди и узнай, что про вас думают нормальные, необдолбанные пропагандой люди со стороны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270808/#30649750",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-23",
+      "time": "16:25",
+      "account": "Zitron",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user],\nДа брось, дружище. Попей валерьяночки.\nСегодня весь прогрессивный мир немножечко х***ы, а ты и подавно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270808/#30649934",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-23",
+      "time": "21:58",
+      "account": "Zitron",
+      "community": "not_img",
+      "kind": "comment",
+      "quote": "[user],\nЕсли б не знал, что с х****м беседую, подумал бы что за придурок...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270919/#30651473",
+      "archive": ""
+    }
+  ]
+}

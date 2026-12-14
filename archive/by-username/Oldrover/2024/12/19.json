@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-19",
+      "time": "06:55",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], он сразу начал что–то хотеть и требовать. Х***л, наверное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474864/#32252505",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-19",
+      "time": "15:02",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Путин позвонил Трампу и попросил того срочно дать х****м дополнительные комплексы ПВО, «а то старые кончились, а у нас сроки испытаний горят».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474992/#32253017",
+      "archive": ""
+    }
+  ]
+}

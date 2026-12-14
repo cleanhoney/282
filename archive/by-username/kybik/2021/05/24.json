@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-24",
+      "time": "10:07",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну и чудненько, рано поздно е***и до тебя доберутся.\nзаводи конечно, вот прямо из палаты позвони самому главному судье и заведи",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2154428/#29246974",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-24",
+      "time": "10:24",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да лан, выключай уже юриста, включай продавца недвижимости, будем собирать средства на побег белорусских родствеников в дойчлэнд с заселением их в кондо подальше от е****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2154428/#29247029",
+      "archive": ""
+    }
+  ]
+}

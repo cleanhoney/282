@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-02",
+      "time": "10:01",
+      "account": "DJGlooM",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], надо бы кстати какое–то короткое название сохранить, да. Это пресловутое \"каждый думает в меру своей испорченности\". Что люди считают роскошью — тем и хвалятся (у х****в это нутелла, кока–кола и унитаз), и так же со \"злочинами\" — что могут придумать то и врут или делают сами, а потом врут, что сделали другие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2348146/#31342632",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-02",
+      "time": "10:55",
+      "account": "DJGlooM",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], мертвый враг уже не враг, а они хоть и уебки, но все же христиане, нормальные люди не поймут если мы себя как х***ы вести будем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2348155/#31342758",
+      "archive": ""
+    }
+  ]
+}

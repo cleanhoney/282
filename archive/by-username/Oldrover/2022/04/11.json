@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-11",
+      "time": "11:09",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Словакам небось пообещали какой–нибудь Пэтриот взамен; американская оборонная промышленность получила новый заказ; Россия потренировала разведку и сделала ещё одну рекламу Калибру; и только у х****в ни С–300, ни 25 человек.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2276477/#30710610",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-11",
+      "time": "11:10",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], надо просто немного подождать, любимая присказка х***а, дада, я в курсе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2276449/#30710612",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-11",
+      "time": "14:21",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], х***ы просто не хотят, яснопонятно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2276449/#30711090",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-11",
+      "time": "14:22",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], это х***ы спецы по войне с гражданскими и детишками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2276449/#30711092",
+      "archive": ""
+    }
+  ]
+}

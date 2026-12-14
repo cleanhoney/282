@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-17",
+      "time": "02:34",
+      "account": "cardeur",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "[user], Ты такой дурачок, наверное хочется самому стать е****м, примкнуть к вымышленным эльфам? Видел таких канадцев тут из вновьпонаехавших, более патриотичные чем самые махровые патриоты местные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398350/#31716705",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-17",
+      "time": "02:40",
+      "account": "cardeur",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "[user], На такую предъяву у е******в есть железный аргумент который кроет что угодно — \"Холокост\".\nА если после такого настаиваешь на убитых мирных то ты просто отрицаешь \"h\"–word.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2398350/#31716708",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-09-25",
+      "time": "12:20",
+      "account": "raggamuffin",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], когда х****в судить там будут?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2394223/#31684703",
+      "archive": ""
+    },
+    {
+      "date": "2023-09-25",
+      "time": "17:46",
+      "account": "raggamuffin",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], так х***ы особо не отрицают https://tsn.ua/ru/svit/mestnye–slyshali–gromkiy–zvuk–i–videli–yarkuyu–vspyshku–v–peterburge–propalo–elektrichestvo–2416504.html",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2394055/#31685069",
+      "archive": ""
+    }
+  ]
+}

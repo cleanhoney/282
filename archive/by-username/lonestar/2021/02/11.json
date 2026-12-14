@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-11",
+      "time": "14:16",
+      "account": "lonestar",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ага, опять клятi м*****i в шаровары нагадили",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2114892/#28776970",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-11",
+      "time": "16:17",
+      "account": "lonestar",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], кто бы сомневался — вот перережем всех м******й и наступит светлое будущее. Где–то это уже было..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2114892/#28777710",
+      "archive": ""
+    }
+  ]
+}

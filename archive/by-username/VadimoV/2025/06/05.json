@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-05",
+      "time": "14:50",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ой блин, да тут каждого второго х******а глючит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507531/#32437183",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-05",
+      "time": "15:08",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты уже откликнулся на вакансию?\n\nЯ имел в виду то, что у каждого второго, чуть кто отклонится от курса партии, моментально становится х****м и ципсотой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2507531/#32437203",
+      "archive": ""
+    }
+  ]
+}

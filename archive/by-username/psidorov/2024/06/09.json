@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-09",
+      "time": "09:36",
+      "account": "psidorov",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], слушай внимательно, больше повторять не буду. Не тебе решать кому, где и как шутить. Цитируя Германа Геринга — Я сам буду решать, кто в Люфтваффе е***й, а кто нет.\n\nВопросы есть? Вопросов нет. Свободен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2442265/#32041500",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-09",
+      "time": "20:57",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], за х****в пердачок горит? А скажи, жопошник, тебя кто сюда пустил?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2442583/#32042182",
+      "archive": ""
+    }
+  ]
+}

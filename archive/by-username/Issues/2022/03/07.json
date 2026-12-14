@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-07",
+      "time": "16:32",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Sher–Khan, по батька наш бандера, по м*******у на гиляку.\nВы хотя бы дайте возможность выпустить, люди решат. Нет, вы, ты за них решил, что они (мирняк) должны умирать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264572/#30593377",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-07",
+      "time": "22:09",
+      "account": "Issues",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], а в х*******и это, в кепке посол.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2265672/#30594425",
+      "archive": ""
+    }
+  ]
+}

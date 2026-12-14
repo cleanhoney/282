@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-06",
+      "time": "22:22",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Новости Украины: «Майдан вдов»\nСегодня во Львiве прошел «Майдан вдов».\nНо при этом нужно помнить — всюды пэрэмога, втрат нэма, м*****и дрожат и бежат.\n\nРодственники боевиков из формирования 24 омбр ЗСУ вышли на улицы с требованием к властям страны решить судьбы их плененных и пропавших без вести родных и близких.\n\nНо они не понимают, что Киевским наркоманам абсолютно пофигу на «пропавших без вести», которые лежат зловонными кучками на Донбассе и под Херсоном.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2322248/",
+      "archive": ""
+    }
+  ]
+}

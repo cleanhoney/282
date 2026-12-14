@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-22",
+      "time": "00:16",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Дмитрий Маск, делов.\nОба ж**ы, в кольце кольцов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2481252/#32290918",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-22",
+      "time": "00:25",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дядька, ты же который год средь фашистов.\nНу и как считаешь — могли бы русские с фашистами объединиться?\nМы, ж**ы, где–нибудь рядышком прикроемся.\nПричём лично я буду выписывать шикарной пизды визжащим за холокост.\nМы, ж**ы, должны в ноги целовать русских людей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2481252/#32290932",
+      "archive": ""
+    }
+  ]
+}

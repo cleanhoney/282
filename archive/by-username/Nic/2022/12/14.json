@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-14",
+      "time": "11:40",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы затирают следы\nПомните видео с \"аж сигарета выпала с рота\"? Нету больше этого видео нигде. Х***ы потерли все эти видео по всему интернету.\nИнтересно, зачем?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2330427/",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-14",
+      "time": "18:56",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "И шо не так?\nДык, мова так и создавалась: або як, або не по–м********и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2330518/",
+      "archive": ""
+    }
+  ]
+}

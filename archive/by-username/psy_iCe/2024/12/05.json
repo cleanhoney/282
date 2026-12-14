@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-05",
+      "time": "11:35",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Пока х****м достаются маломерки рядом со своими сёлами–и этого достаточно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472388/#32236225",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-05",
+      "time": "13:27",
+      "account": "psy_iCe",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], Потому что не все украинцы–х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472275/#32236398",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-05",
+      "time": "15:44",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Корёжит тебя так, что ты думаешь что это нас, но нет, тупорылый х***л, это потому что ты в зенки свои лупишься.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2472176/#32236592",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-21",
+      "time": "03:01",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "C–Real,\nОн считает, что только х****м можно убивать русских. А наоборот — это агрессия и террор.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2411004/#31808935",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-21",
+      "time": "15:12",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nВидео не доступно.\nИ где видео с площади в России, где все орут — убить х***а!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2411004/#31809592",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-21",
+      "time": "15:34",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nЧего чай?\nА по поводу видео с нацистами в х*******и нет вопросов? Все по факту?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2411004/#31809641",
+      "archive": ""
+    }
+  ]
+}

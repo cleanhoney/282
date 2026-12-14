@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-22",
+      "time": "09:15",
+      "account": "psy_iCe",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user], Ну, когда мне, дошкольнику, рождённому в ПГТ возле Южного Буга, такие–же дошкольники предъявляли за то, что ты: \"кацап м*********й\", то про уровень рагулизма можешь дальше не уточнять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2492621/#32362941",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-22",
+      "time": "15:05",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Канадский х***л. Хотя нет, Канадский рагуль. Чтоб его там бобры выебали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2493593/#32363216",
+      "archive": ""
+    }
+  ]
+}

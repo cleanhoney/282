@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-04",
+      "time": "22:52",
+      "account": "cyberstranger",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], Это по \"вашему\", скорей х*****к.\n\n А давайте заключим пари на более менее значимую сумму денег, скажем на пару тысяч евро, что я не имею никакого отношение к Украине, и гражданство у меня российское? Ну и посмотрим кто тут пистабол, мидл, джун, идиот и так далее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134723/#29022357",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-04",
+      "time": "23:52",
+      "account": "cyberstranger",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], что то вы сливаться начали, я вроде ясно выразился, вы назвали меня х*****к, вот я предлагаю вам пари, что я ни какого отношения к Украине не имею и гражданство у меня российской.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2134723/#29022598",
+      "archive": ""
+    }
+  ]
+}

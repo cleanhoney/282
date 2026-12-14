@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-23",
+      "time": "09:13",
+      "account": "322223",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], То есть меня одного поразило, что этот тупень заверещал про \"проход в х****в\" в посте про х****в?\n\n Судя по всему, текст он так и не осилил, т.к. сразу же триггернулся на КПДВ и начал нас \"фашизмом\" стращать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2164001/#29382096",
+      "archive": ""
+    }
+  ]
+}

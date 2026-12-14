@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-09-13",
+      "time": "08:03",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы... а у вас такое есть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2527302/",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-13",
+      "time": "13:28",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Вам, х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2527358/",
+      "archive": ""
+    }
+  ]
+}

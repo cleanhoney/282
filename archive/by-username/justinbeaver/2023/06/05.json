@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-05",
+      "time": "08:19",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы такие х***ы\nЧто блять у них вместо мозгов что блять?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370507/",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-05",
+      "time": "09:48",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], х****м та консирвам заборонено!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370512/#31515767",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-05",
+      "time": "11:25",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], а х****м нравится говно, как иначе они Зелю выбрали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370507/#31515920",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-05",
+      "time": "14:50",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Вы заметили?\nДавненько х***ы про батьку ихнего не пели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370602/",
+      "archive": ""
+    }
+  ]
+}

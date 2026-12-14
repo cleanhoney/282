@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-03",
+      "time": "14:13",
+      "account": "Biglibom2",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Вопрос можно и по другому задать. Запрещали бы х***ы русский язык, если бы русские не отжали у них Крым и Донбасс?\n Глупо ставить так вопрос.\n В ютубы не умеешь? пошукай повестку \"майдаунов\" еще до ухода Крыма. Ютубы, между прочим, помнят с датами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328039/#31165727",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-03",
+      "time": "19:03",
+      "account": "Biglibom2",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user],\n (хотя кто это \"вы\", если я вообще не из Украины у нас после частичной мобилизации куча \"грузин\" нарисовалась. х******и сунуть некуда и все против войны\n А я в свое время в Чечню сходил",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2328069/#31166272",
+      "archive": ""
+    }
+  ]
+}

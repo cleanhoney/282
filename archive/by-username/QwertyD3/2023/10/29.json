@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-29",
+      "time": "22:21",
+      "account": "QwertyD3",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], разное пишут. Видел пока две версии, обе красивые:\n1) Беглый депутат Илья Пономарёв лично разжег межнациональную рознь своим ТГ–каналом «Утро Дагестана»\n2) Спецоперация ЦИПСО: е***й Зеленский натравил дагестанцев на е****в в самолёте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401091/#31734449",
+      "archive": ""
+    }
+  ]
+}

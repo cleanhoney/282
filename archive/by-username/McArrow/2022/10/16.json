@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-16",
+      "time": "13:16",
+      "account": "McArrow",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х*****м заразен",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2317408/#31076363",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-16",
+      "time": "23:09",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Они с Поддубным и Пеговым могут труса, балбеса и бывалого коссплеить, только я никак не решу кто кем будет)\n\nХ***л неистово ссытся людей, говорящих и показывающих правду. Правда для х***а смертельна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2317562/#31077155",
+      "archive": ""
+    }
+  ]
+}

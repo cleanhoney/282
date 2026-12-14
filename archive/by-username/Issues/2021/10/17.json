@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-17",
+      "time": "19:49",
+      "account": "Issues",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Обиженки сраные. Хотя что от х****в еще ждать?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2207523/#29885254",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-17",
+      "time": "21:28",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты какого хуя вообще за х*******ю впрягаешься?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2209120/#29885788",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-17",
+      "time": "23:44",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я там Крым не увидел, а что вы, проститутки бегаете от литовцев до м******й и так понятно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2209122/#29886453",
+      "archive": ""
+    }
+  ]
+}

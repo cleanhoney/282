@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-09",
+      "time": "20:46",
+      "account": "pauls",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Х***ы, кто еще. Стрелочки? Стрелочки это усилия, прилагаемые в конкретный момент. Продвижения определяются в процентах от территории за наблюдаемый период.\nПоловина херсонской области, часть харьковской, изюм, купянск, балаклея, красный лиман — все в минусах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343258/#31302200",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-09",
+      "time": "21:35",
+      "account": "pauls",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], с осени общий баланс сильно в пользу х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2343258/#31302317",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-26",
+      "time": "22:17",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "***\nРусские: Мы Русские! С нами Бог!\nХ***ы: А с нами?!\nРусские: С вами Борис Джонсон ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556470/",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-26",
+      "time": "22:51",
+      "account": "Tolik_5_let",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Min–Net, вы создаёте образ хамоватого х***а.\nРусский что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556470/#32677468",
+      "archive": ""
+    }
+  ]
+}

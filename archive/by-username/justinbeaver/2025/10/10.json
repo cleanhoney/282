@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-10-10",
+      "time": "08:33",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы... учите немецкий: niemals (нем.) — никогда\n\"Наши дети, наши сыновья, наши солдаты никогда не будут умирать за Украину\"\nAlice Weidel*\n______________________________________________________________________\n*Алиса Элизабет Вайдель — немецкий политик и консультант в области управления. Сопредседатель партии «Альтернатива для Германии» с 2022 года вместе с Тино Хрупаллой (с 2023 года из–за угроз находится под персональной охраной федерального управления уголовной полиции).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2532030/",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-10",
+      "time": "11:19",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], да срать на исламистов, как это демотивирует нормальных людей видеть, что страну подмяло и разрушает алчное ж*****е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2531995/#32542127",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-10",
+      "time": "13:46",
+      "account": "justinbeaver",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], нэ вирю тоби, м*****ь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2532065/#32542279",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-05",
+      "time": "20:43",
+      "account": "raggamuffin",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А ты как к этому твиту х****в притянул?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2513882/#32462971",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-05",
+      "time": "21:12",
+      "account": "raggamuffin",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну, круто. У тебя внутри страны качели, а ты: «Х***ы ответят за все».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2513882/#32462999",
+      "archive": ""
+    }
+  ]
+}

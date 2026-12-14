@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-09-04",
+      "time": "05:30",
+      "account": "MaxAlly",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], спешите видеть, ты только что ж***о пёрнул в лужу :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2525630/#32514005",
+      "archive": ""
+    },
+    {
+      "date": "2025-09-04",
+      "time": "05:31",
+      "account": "MaxAlly",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], \" Вывод: вот ты и есть полукровка–метис отбросный, сам спалился, когда написал «польско–турецко–е******о–цыганских кровей».\"\nВывод: не пытайся делать выводы мозоком с IQ 78, получится полная хуйня. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2525630/#32514006",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-08",
+      "time": "11:16",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], потому как проблемы х****в в х****х, а не в ком–то ещё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160232/#29314932",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-08",
+      "time": "11:19",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], абы не як у м******в, же!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2160270/#29314939",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-08",
+      "time": "17:20",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я смотрел видео с майдана, документальное. Тупо судить по документальным видеосъёмкам?\n\nТак и скажи, что и себе не можешь объяснить нахуя вы дебилы это сотворили, но теперь признать себя тупым ни один х***л не может. Гордость селюковая?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2159716/#29316319",
+      "archive": ""
+    }
+  ]
+}

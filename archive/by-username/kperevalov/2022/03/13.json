@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-13",
+      "time": "17:17",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Нихуя. Там нету никого ться. Там именно ця. Ц не ТС и буква Я. Ты же блять ципсошник забываешь что я х***л на четверть и учил украинский в 3 классе, когда учился у бабушки в Киеве? Тебе не заебалось еще это терпеть? Ты же не в зуб ногой за мову.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267651/#30615150",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-13",
+      "time": "17:28",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну говноеды, у которых получиться — это прикольно, но излишне самокритично. Но тут другое, малой — ться и тся произносится одинаково, в отличии от ця. Ты реально споришь вообще о том что даже не слышал в живую, верно? Позови х********в друзей — они хоть поржут с тебя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2267651/#30615206",
+      "archive": ""
+    }
+  ]
+}

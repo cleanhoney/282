@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-03",
+      "time": "08:48",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], угадал с первой попытки, кто плюсанул.\nКое–кто из знакомых, говорят, на СВО подался? От скуки, наверное — утомился икру из зубов выковыривать. Или от сугубой ненависти к х****м.\nВ настоящее время каждый имеет право. И свободы маневра больше, и передвижение более простое и зажатостей меньше и вранья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2376881/#31562854",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-03",
+      "time": "08:52",
+      "account": "mercaptan",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], бгг.\nСоюзники Гитлера Чехословакию ему сдали и Польшу.\nА вот Сталин половину польских е****в в Ташкент пустил на свою голову. Воняете теперь...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2376697/#31562860",
+      "archive": ""
+    }
+  ]
+}

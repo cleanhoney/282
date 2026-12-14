@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-07",
+      "time": "10:24",
+      "account": "Wisemant",
+      "community": "dorogi",
+      "kind": "comment",
+      "quote": "[user], какого х***а? я хз кто–то кто, делать больше нечего, следить :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2137117/#29033322",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-07",
+      "time": "12:30",
+      "account": "Wisemant",
+      "community": "dorogi",
+      "kind": "comment",
+      "quote": "[user], зачем? я и сам на какую–то долю х***л, и с украинцами многими прекрасно общаюсь. Хотя эт конечно не отменяет существования упоротых в край х********в, но не все ж такие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2137117/#29034099",
+      "archive": ""
+    }
+  ]
+}

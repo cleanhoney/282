@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-05",
+      "time": "16:08",
+      "account": "Searcher_Sam",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Х***ы живут в гостях у сказки. И чем дальше — тем страшнее сказка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2502134/#32407444",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-05",
+      "time": "17:51",
+      "account": "Searcher_Sam",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], нынешние похождения х****в ждут своего Гоголя или Булгакова",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2502134/#32407529",
+      "archive": ""
+    }
+  ]
+}

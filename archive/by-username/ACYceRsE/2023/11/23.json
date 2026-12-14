@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-23",
+      "time": "10:10",
+      "account": "ACYceRsE",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Почему у х****в такие мерзкие ебальники? Даже при помеси, как в случае с Кошевым? Х***ы же себя ассоциируют с эльфами, а выглядят как орки. 🤔",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2405671/#31767881",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-23",
+      "time": "13:58",
+      "account": "ACYceRsE",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], хочешь знать что такое благородство — иди посмотри фото из Газы, а затем посмотри на фотографии городков вроде Киева или Одессы, где жители спокойно клубятся по ночам. Думаешь Россия не могла бы сделать то же, что сделали е***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2405544/#31768180",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-23",
+      "time": "15:20",
+      "account": "ACYceRsE",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], естественно. Почему коллективная ответственность для граждан РФ — это нормально, а коллективная ответственность за действия элитки у х****в это не норм? Пусть страдают коллективно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2405544/#31768286",
+      "archive": ""
+    }
+  ]
+}

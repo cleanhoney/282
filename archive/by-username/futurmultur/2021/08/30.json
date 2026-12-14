@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-30",
+      "time": "09:19",
+      "account": "futurmultur",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user],\n\nкакой ураган забросил свидомого х***а из Хуева в данный мой топик про русскую тетку в России?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2189906/#29680513",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-30",
+      "time": "10:13",
+      "account": "futurmultur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nну от Люберец до Москвы еще 2 остановки электрички еще, и до мкада пара тройка км.\nПодмосковье же! Совхоз \"белая дача\" грудинина в том районе. Интересно, он тоже х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2191029/#29680700",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-25",
+      "time": "07:07",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Это х***ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556058/#32675091",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-25",
+      "time": "09:00",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Ну что, х***ы, выбрали клоуна — повеселились?\nКривой Рог, родные пенаты махрового. Говорят, ТЦК застрелили человека.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556075/",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-25",
+      "time": "11:11",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], а почему нет? И зачем эта демагогия типа миллиарды мух не могут ошибаться — говно вкусно и полезно... Практика — критерий истины, не так ли? А практика не в пользу х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556075/#32675310",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-25",
+      "time": "11:36",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "А сейчас, дети, вы услышите как х***********ь Залу..ный полторы минуты  розмовляет по–английски\nЮтуб\nХ***ы — молодцы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556104/",
+      "archive": ""
+    }
+  ]
+}

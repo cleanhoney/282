@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-29",
+      "time": "18:03",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], о е–балах х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476916/#32265218",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-29",
+      "time": "18:07",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476967/",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-29",
+      "time": "19:51",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Быть х****м\nЭта процедура совершается сразу после того, как бигмак в гроб с хэроем уложили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476983/",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-29",
+      "time": "21:57",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], они не больные и не ублюдки, это хуже, они х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2476983/#32265414",
+      "archive": ""
+    }
+  ]
+}

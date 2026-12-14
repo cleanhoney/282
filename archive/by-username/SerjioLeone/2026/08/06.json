@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-08-06",
+      "time": "09:48",
+      "account": "SerjioLeone",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], а знаешь, ты прав, вот только я не х***л. желаю тебе лично ловить деньги которыми швыряются х***ы, может тогда ты прозреешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2584535/#32839121",
+      "archive": ""
+    },
+    {
+      "date": "2026-08-06",
+      "time": "11:03",
+      "account": "SerjioLeone",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], тебе виднее, по себе небось про х****в и куколдов судишь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2584535/#32839197",
+      "archive": ""
+    }
+  ]
+}

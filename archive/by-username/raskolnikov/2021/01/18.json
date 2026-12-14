@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-18",
+      "time": "17:04",
+      "account": "raskolnikov",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Эта метка означала что–то плохое или хорошее?\n — Мойша, оштрафуй того поца, что встал на стоянке для инвалидов!\n — Да я уже права проверил, он таки е***й, что с него возьмёшь...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2102674/#28629706",
+      "archive": ""
+    }
+  ]
+}

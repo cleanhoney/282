@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-16",
+      "time": "14:05",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], санкции в России, а х***ы до сих пор не смогли сделать свою дётичку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268597/#30626071",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-16",
+      "time": "16:17",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], из жопы, как и всё остальное.\nПока свитые херои с жавелинами дохнут в окопах, другие х***ы сидят на дётичке у агрессора и постят смайлики. Война же, а им смешно.\nТак что, херой, помни — родина тебя всегда предаст, а сородич обоссыт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268597/#30626511",
+      "archive": ""
+    }
+  ]
+}

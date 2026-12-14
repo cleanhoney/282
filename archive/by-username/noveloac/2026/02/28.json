@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-28",
+      "time": "13:54",
+      "account": "noveloac",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], цели ставят по smart. А тут не цели, а лозунги. Х***ы отлавливают украинцев и отправляют на убой. А мы даём гарантии неприкосновенности главным х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556639/#32678992",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-28",
+      "time": "16:07",
+      "account": "noveloac",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Х***ы сидят в тылу и бусифицируют украинцев. Если ты это не видишь, ты идиот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2556639/#32679106",
+      "archive": ""
+    }
+  ]
+}

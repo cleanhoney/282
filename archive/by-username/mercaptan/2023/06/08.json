@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-08",
+      "time": "01:09",
+      "account": "mercaptan",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user], Карцев взялся из мамки, безродный космополит.\nКак там, ничего по е********у пеплу ногами ходить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2371152/#31522312",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-08",
+      "time": "01:10",
+      "account": "mercaptan",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user], ага. Не будем.\nПо флажку ты фриц, а по содержанию — бывший ж*д, а нынче — безродный космополит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2371152/#31522319",
+      "archive": ""
+    }
+  ]
+}

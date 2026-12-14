@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-20",
+      "time": "09:55",
+      "account": "McArrow",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], те Рюриковичи тоже х***ы были, на чуток, все конунги этнические х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338454/#31257774",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-20",
+      "time": "09:57",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Никогда такого не было. Может рассказать об этом европейскому е********у чемутотам?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338467/#31257780",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-20",
+      "time": "21:45",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х****м если сказать слово \"репарации\", то они ничего не ответят, бо слюной захлебнуться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2338592/#31259035",
+      "archive": ""
+    }
+  ]
+}

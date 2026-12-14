@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-07-14",
+      "time": "01:07",
+      "account": "Almostdivine",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], там в голове все еще забавнее, вещает про верхний Ларс клоун, который воюет с х*****и с дивана из США. Из тут немало, то же кипрское чучело. Можно, наверное, целую труппу собрать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379384/#31580850",
+      "archive": ""
+    },
+    {
+      "date": "2023-07-14",
+      "time": "11:05",
+      "account": "Almostdivine",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну, могли бы после х******и, убившей Дугину, которая мелькала в хакерских сливах сделать какие–то выводы и заливать подобное в базу лиц, но, всем похуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2379384/#31581169",
+      "archive": ""
+    }
+  ]
+}

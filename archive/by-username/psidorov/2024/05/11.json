@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-11",
+      "time": "12:54",
+      "account": "psidorov",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], х****м пизда",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437635/#32008442",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-11",
+      "time": "14:03",
+      "account": "psidorov",
+      "community": "vanga-way",
+      "kind": "comment",
+      "quote": "[user], а х**********ы недавно его м*********м агентом назвали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437648/#32008557",
+      "archive": ""
+    }
+  ]
+}

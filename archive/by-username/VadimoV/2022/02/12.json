@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-12",
+      "time": "11:47",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Аби не як у м******в!!! Дякуют тебе, Боже, харкiвчани, за всэ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254389/#30461020",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-12",
+      "time": "16:02",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да ты ёбнулся уже на этой теме, Китай тут при чём вообще, ты дебил совсем? Никто нападать никуда не собирается, х***ы сами попрут на Донбасс и тогда похуй будет и на китайцев и на Байдена и на тебя тем более, дебила.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2254439/#30461828",
+      "archive": ""
+    }
+  ]
+}

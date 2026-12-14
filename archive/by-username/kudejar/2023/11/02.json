@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-02",
+      "time": "19:56",
+      "account": "kudejar",
+      "community": "facts",
+      "kind": "comment",
+      "quote": "[user], Ты путаешь понятия, причем сразу все, палестинцы сами понаехавшие ещё во времена Трои \"понаехавшие\", е***и же съебали когда стало выгодно жить и торговать в том же Египте и после в ЕС, так что да, раньше было лучше",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401871/#31740465",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-02",
+      "time": "23:14",
+      "account": "kudejar",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "[user], пиздатая х******а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2401885/#31740938",
+      "archive": ""
+    }
+  ]
+}

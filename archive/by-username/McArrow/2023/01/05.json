@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-05",
+      "time": "20:07",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Отлично же, мы миролюбцы, х***ы — неблагодарные ублюдки. Чтд.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335312/#31230336",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-05",
+      "time": "20:51",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], для всех. Мы миролюбивые, а х***ы — неблагодарные ублюдки. Все ж просто.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335312/#31230438",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-05",
+      "time": "22:05",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], потому как х***ы — неблагодарные ублюдки. Чтд.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335312/#31230564",
+      "archive": ""
+    }
+  ]
+}

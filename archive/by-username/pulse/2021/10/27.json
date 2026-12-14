@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-27",
+      "time": "17:16",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Не доказан — не м*****ь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212830/#29932375",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-27",
+      "time": "17:51",
+      "account": "pulse",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/e4/ee/1635346201-e4eeab5b3874893a201e6935f6c0d055.jpeg]\nТяжелое наследие оккупации х****в, конечно же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212754/#29932539",
+      "archive": ""
+    }
+  ]
+}

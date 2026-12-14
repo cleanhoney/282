@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-02",
+      "time": "20:44",
+      "account": "beavis77",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Я в Сибири жил в городе не самом крупном, без метро и даже не областной центр в микрорайоне на отшибе на 70 тысяч человек и считал этот город (около 600 тысяч человек) большой деревней, где все друг друга знают. А тут у х****в ключевой ГОРОД 14 тыс. Смех да и только....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460634/#32162336",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-02",
+      "time": "23:47",
+      "account": "beavis77",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], там вся х*******я сплошные бабкосёла которые годами штурмуют",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2460634/#32162559",
+      "archive": ""
+    }
+  ]
+}

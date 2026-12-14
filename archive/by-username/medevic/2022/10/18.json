@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-18",
+      "time": "09:57",
+      "account": "medevic",
+      "community": "ukraine",
+      "kind": "comment",
+      "quote": "[user], А про маленькие буквы — так это следствие летящих ракет по гражданской инфраструктуре. Рука не подымается писать с большой буквы.\nНет, х*****к. Ракеты запускают люди, а не страна. Это просто у вас комплексы неполноценности. Сначала \"в Украине\", что с окраиной поменьше ассоциаций было. Теперь Россия с маленькой буквы. Убогие вы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2317841/#31079161",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-18",
+      "time": "11:38",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Или думаешь сидя в темноте и без воды украинцы будут сильнее в Россию хотеть?\nА с чего им хотеть? Х***ы с 1992 года стремились в НАТО, а не в Россию. Против кого НАТО существует, вроде бы, не секрет. И вот х***ы в НАТО, поздравляю их. А то, что реальность \"слегка\" не соответствует ожиданием х****в — это уже нюансы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2317852/#31079410",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-18",
+      "time": "13:01",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ой, порвался х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2317852/#31079608",
+      "archive": ""
+    }
+  ]
+}

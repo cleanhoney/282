@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-09-30",
+      "time": "08:23",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], а как, по–вашему, х***ы так быстро море выкопали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2594553/#32896520",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-30",
+      "time": "09:37",
+      "account": "justinbeaver",
+      "community": "hohol",
+      "kind": "comment",
+      "quote": "[user], этот Петров ведет на Ютубе канал \"Исландия\". Почему Исландия, а не Крыжополь я хз, у х****в вечно тяга представлять себя кеми–то другими.\n\nТам полнейший пиздец творится. Посмотрите, если не лень. Много не сможете, но минут 15–и хватит, чтобы впечатление составить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2594553/#32896584",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-30",
+      "time": "23:17",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы — молодцы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2594795/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-05",
+      "time": "09:33",
+      "account": "gambler",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Пиздец какие вы тупые х***ы. Кстати почему вас никогда нету на куррортах? Потому что тупые и нищие?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2147061/#29161615",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-05",
+      "time": "09:39",
+      "account": "gambler",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Ты дурак? Славяне и восточная европа должны быть объеденены и вместе выгнать англосаксов и нахуй разбомбить манхетен. Но к сожелению на Украине очень много х****в — предателей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2147314/#29161625",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-05",
+      "time": "10:25",
+      "account": "gambler",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Ну вопервых ты х***л — это 100%. Удивительно насколько вы продажные и безпринципные. Фу бля...\nТролить меня нету смысла, америка и англия должны быть разрушены и уничтожены, это главные враги всего человечества.\nТы дурак, я гражданин ЮК и вообще не русский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2147314/#29161777",
+      "archive": ""
+    }
+  ]
+}

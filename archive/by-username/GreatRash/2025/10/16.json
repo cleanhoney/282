@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-10-16",
+      "time": "13:40",
+      "account": "GreatRash",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Сказ о том как хлопец тикал с неньки\nОказывается это довольно популярный нынче жанр видосиков на Ютубе. Х***л, бери на заметку!\n\nЕжели у тебя, %username%, не работает Ютуб, то можешь попробовать посмотреть через прокси.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2533136/",
+      "archive": ""
+    },
+    {
+      "date": "2025-10-16",
+      "time": "19:24",
+      "account": "GreatRash",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], от х****в всего можно ожидать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2533136/#32547114",
+      "archive": ""
+    }
+  ]
+}

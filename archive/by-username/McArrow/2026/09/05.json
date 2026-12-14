@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-09-05",
+      "time": "11:55",
+      "account": "McArrow",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "А откуда такое в Донецке? А надо ли оно там? Давайте х****м сдадим в обмен на человека какого?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2589955/#32870424",
+      "archive": ""
+    },
+    {
+      "date": "2026-09-05",
+      "time": "15:22",
+      "account": "McArrow",
+      "community": "woman",
+      "kind": "comment",
+      "quote": "[user], х*****ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2589955/#32870620",
+      "archive": ""
+    }
+  ]
+}

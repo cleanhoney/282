@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-02",
+      "time": "07:22",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот так и переписывается история. Я не хлопну потому, что я знаю что это было, как это было и почему так получилось не из инторнэтиков и не от великих военных экспертов Рунета. Но вы верьте в \"четко спланированную операцию\".\nКстати, слышал уже, что х***ы уебали четырьмя хаймарсами по интернету в Судже, где держали в плену гражданских и все они погибли? Их там было много. Вот когда ты реально оценишь события, мне станет жалко твой лоб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2483229/#32304731",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-02",
+      "time": "07:31",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], с СВО всё нормально, гнётся враг, бежит х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2483229/#32304737",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-02",
+      "time": "12:14",
+      "account": "VadimoV",
+      "community": "consumer",
+      "kind": "comment",
+      "quote": "Так они считают, как и некоторые наши местные турбо–патриоты, что это \"сопутствующие потери во время боевых действий и зачем об этом вообще писать, так и должно быть, война же\". Наконец–то сошлись во мнениях х*****а, либерда и турбированные наши, в ногу идут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2483580/#32304907",
+      "archive": ""
+    }
+  ]
+}

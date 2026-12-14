@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-04-13",
+      "time": "13:03",
+      "account": "melee",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], что значит \"дали насрать в бошки\"? Да то и значит, что покрысили все средства, и просаботировали работу по предотвращению засирания х*******х бестолковок. Никто ответственности не понёс.\n\"Нас вынудили!\" — а хули ВЫ, ебанько бессильное, ИХ не вынудили? Вы что, мало сожрали? Мало просрали? Вам больше надо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2358058/#31424011",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-13",
+      "time": "13:06",
+      "account": "melee",
+      "community": "z",
+      "kind": "comment",
+      "quote": "глумиться над убитыми х*****и — дно днищенское.\nнад вами также поглумятся за это.\nнеужели вы так уже расчеловечились?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2358058/#31424019",
+      "archive": ""
+    },
+    {
+      "date": "2023-04-13",
+      "time": "14:25",
+      "account": "melee",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], именно так. А кто то, вместо того чтобы исполнять свой долг, предотвращая войну, деньги покрысил, а теперь зовёт остальных х****в убивать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2358058/#31424231",
+      "archive": ""
+    }
+  ]
+}

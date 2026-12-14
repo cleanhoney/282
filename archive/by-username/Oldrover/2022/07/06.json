@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-07-06",
+      "time": "12:05",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Купи у мiне гармату!\nФранцузские и украинские источники клевещут, что две 155–мм артиллерийские установки CAESAR были проданы х*****и русским.\nРечь идёт об установках, за которые ещё в середине июня Уралвагонзавод благодарил Макрона в Телеграм.\nСчиталось, что они были захвачены российскими военными, но позже появилась информация, что имел место факт купли–продажи, с участием посредника, причём установки были оценены в 120 тысяч долларов за штуку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2296052/",
+      "archive": ""
+    },
+    {
+      "date": "2022-07-06",
+      "time": "14:39",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], забавный факт: продавая русским своё вооружение, х***ы сохраняют накопительную часть русских пенсий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2296052/#30880114",
+      "archive": ""
+    }
+  ]
+}

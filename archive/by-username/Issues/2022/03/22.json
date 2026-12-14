@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-22",
+      "time": "16:59",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как уже?\nА я все жду в ленте вой политоты, а х****м там на него настолько даже похуй, что и поста не достоин, небутерброд он сраный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270539/#30645908",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-22",
+      "time": "22:41",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], там еще и бутылку водки в сюжете показали, не помню Мягков или что то подобное, прям сюжет для селюков отменный. Бинго х*************ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2270649/#30647259",
+      "archive": ""
+    }
+  ]
+}

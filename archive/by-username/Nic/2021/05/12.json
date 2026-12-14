@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-12",
+      "time": "13:32",
+      "account": "Nic",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Как это ролик помогает х****м зарабатывать в России?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150290/#29193992",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-12",
+      "time": "13:38",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ты был, небось, когда х***ы всё разваливали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150303/#29194021",
+      "archive": ""
+    }
+  ]
+}

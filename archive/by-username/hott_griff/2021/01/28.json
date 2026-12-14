@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-28",
+      "time": "00:43",
+      "account": "hott_griff",
+      "community": "informburo",
+      "kind": "comment",
+      "quote": "[user], ой, я таки радой за тебя, гоя, который со своим липовым е********м, как леон1956 и забойца, бежит супротив злой рашки, с обрезанием наперевес. Ты ещё расскажи, как ж***м типо меня, хуево в России.\nАгой а хозар, бен зона.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2106992/#28691656",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-28",
+      "time": "09:28",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], мы не х***ы, х***ы немы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2107387/#28692622",
+      "archive": ""
+    }
+  ]
+}

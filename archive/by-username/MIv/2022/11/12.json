@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-12",
+      "time": "20:32",
+      "account": "MIv",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ага, заметь, ракеты химарсов, а не х********о производства. У вас вообще ничего своего нету. Вы — голодранцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323558/#31126423",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-12",
+      "time": "22:10",
+      "account": "MIv",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а видосы х*******х кладбищ во жовтно–блакитных прапорах до горизонта на Мосфильме сняли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323558/#31126708",
+      "archive": ""
+    }
+  ]
+}

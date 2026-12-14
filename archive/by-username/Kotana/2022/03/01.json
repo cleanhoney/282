@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-01",
+      "time": "11:58",
+      "account": "Kotana",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Не случайно русские атаковали на старой технике — она была больше похожа на украинскую (советских запасов хватило).\n\nЭто что ещё за бред? Найди БРДМ, БТР и ГАЗ–66 в колоннах. Сплошняком Тигры и Камазы.\n\nИ разгадывать на фото вообще нефиг — белорусы, МАЗ на заднем плане и флаги. У х****в камуфляж на технике — цифра.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262703/#30562964",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-01",
+      "time": "21:31",
+      "account": "Kotana",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Всем х****м слушать и запоминать дословно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2263001/#30566289",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-01",
+      "time": "22:17",
+      "account": "Kotana",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Да, да, да. Халва, халва.\nСладко тебе, х*****к? Ну пожуй ещё эту сладенькую методическую чепуху, идиот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2262181/#30566714",
+      "archive": ""
+    }
+  ]
+}

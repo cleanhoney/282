@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-08",
+      "time": "07:43",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Киев затопило говной\nВ Киеве сейчас по улицам течёт то, что обычно плещется в башке у каждого х***а.\nСбываются предсказания старцев Киево–Печорской лавры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2414767/",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-08",
+      "time": "07:50",
+      "account": "Nic",
+      "community": "z",
+      "kind": "comment",
+      "quote": "Что не новость от х***а, все про жопу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2414748/#31835641",
+      "archive": ""
+    }
+  ]
+}

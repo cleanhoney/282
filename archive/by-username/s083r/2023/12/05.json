@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-05",
+      "time": "11:58",
+      "account": "s083r",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], согласен, да, но упоротых х****в не встречал. У них есть \"изюминка\", на х***а нужно брать расчет, но не нацизм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2408001/#31785008",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-05",
+      "time": "12:44",
+      "account": "s083r",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user], пиздуйте к е****м под амфом в жопу долбиться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2408057/#31785088",
+      "archive": ""
+    }
+  ]
+}

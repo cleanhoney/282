@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-07",
+      "time": "17:27",
+      "account": "Arhangell81",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну вот не надо так сразу, данный уважаемый человек уже заявил:\n\n\"Не путай украинцев и свидомых х****в.\" а это явный знак — что есть правельные и не правельные х***ы. Так начните же их уже маркировать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2112560/#28755795",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-07",
+      "time": "18:55",
+      "account": "Arhangell81",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], всё правильно! Я полностью согласен с вами, хороший х***л трудиться в России, на хорошего русского хозяина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2112560/#28756353",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-07",
+      "time": "19:52",
+      "account": "Arhangell81",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], так этим х****м и надо. Не захотели работать на русских, как заявил выше, уважаемый Сталинист. Пусть поглащают труды своих рук — постоянные запреты!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2112560/#28756713",
+      "archive": ""
+    }
+  ]
+}

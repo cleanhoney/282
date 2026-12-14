@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-07",
+      "time": "14:52",
+      "account": "Eternal_Stranger",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], очевидно, потому что у тебя х******а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2097816/#28561948",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-07",
+      "time": "15:00",
+      "account": "Eternal_Stranger",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], от неё и не такое бывает. Ты вот даже не понимаешь что такое государственный долг, и чем он отличается от государственного внешнего долга например. Что такое внутренний займ ты очевидно тоже не знаешь. Но виноваты во всем х***ы, да. Х******а, она такая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2097816/#28561982",
+      "archive": ""
+    }
+  ]
+}

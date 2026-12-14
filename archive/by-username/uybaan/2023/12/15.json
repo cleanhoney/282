@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-12-15",
+      "time": "13:44",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы–с\nЗакарпатский депутат во время заседания местного сельсовета... просто бросил пару гранат.\n26 получили ранения, 6 в тяжёлом состоянии.\n\nВидео по ссылке (обновлено).\n\nUPD. По информации украинских СМИ, теракт во время заседании Керецковского сельского совета совершил депутат от партии Зеленского \"Слуга народа\" Сергей Батрин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2410015/",
+      "archive": ""
+    },
+    {
+      "date": "2023-12-15",
+      "time": "16:13",
+      "account": "uybaan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\nВ европарламент таких х****в бы отправить.\n))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2410015/#31800075",
+      "archive": ""
+    }
+  ]
+}

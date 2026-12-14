@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-25",
+      "time": "22:21",
+      "account": "avialn",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], фейк х********й, где они же раздавили гражданский автомобиль и везде на западе форсят видео и картинки с надписью \"русские\". Ублюдки, что с них взять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2260654/#30538553",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-25",
+      "time": "22:29",
+      "account": "avialn",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], в отличие от ваших пропагандистских каналов, на наших это тоже постят, только в длинной ленте потерь х*********в. А вот на ваших потерь нет, как обычно, смысл их читать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2260654/#30538612",
+      "archive": ""
+    }
+  ]
+}

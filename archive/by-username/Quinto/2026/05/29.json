@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-29",
+      "time": "16:22",
+      "account": "Quinto",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], тупые не тупые, а нашли источник средств — тебя. гой кормит е****в, какие же они валенки",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2572632/#32771286",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-29",
+      "time": "23:17",
+      "account": "Quinto",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты какой–то простодушный или делаешь вид просто душного\nВикинги это собирательное название, типа фрицы или те же х****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2572661/#32771693",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-10",
+      "time": "20:29",
+      "account": "dolphin111",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], ого, а в чем этот склад ума проявляется? Как я могу опознать х***а при встрече?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2283825/#30771099",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-10",
+      "time": "20:43",
+      "account": "dolphin111",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], мне кажется ты — х***л. Я это сразу понял, все как ты и сказал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2283825/#30771141",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-10",
+      "time": "22:22",
+      "account": "dolphin111",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], пиздец х***ы охуевшие. Сбили свой байрактар и таскают его взад–вперед на фотосессии",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2283825/#30771345",
+      "archive": ""
+    }
+  ]
+}

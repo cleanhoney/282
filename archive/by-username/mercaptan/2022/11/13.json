@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-13",
+      "time": "00:04",
+      "account": "mercaptan",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user], да–да, только свидомое говно могло завыть, как его недокормили икрой кляти м*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2322183/#31127111",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-13",
+      "time": "22:47",
+      "account": "mercaptan",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user], ыыыы, лохопедра, да ты не из х****в ли? Поори, поори, поверь в перемогу, мудачок,",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323222/#31129065",
+      "archive": ""
+    }
+  ]
+}

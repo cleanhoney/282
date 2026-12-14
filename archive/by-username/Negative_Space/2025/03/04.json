@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-03-04",
+      "time": "10:50",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Опять х***ы спрашивают \"За що?\". Не \"Во имя!\", они стояли, а \"За що–то\".\nЗа щоку, сука!\nПростите, был взволнован.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2489663/#32340888",
+      "archive": ""
+    },
+    {
+      "date": "2025-03-04",
+      "time": "20:27",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "И опять за х****в кто–то должен всё сделать\nНенавиджу. Проверочное слово — видеть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2489801/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-05-15",
+      "time": "01:59",
+      "account": "korro",
+      "community": "informburo",
+      "kind": "comment",
+      "quote": "[user], у Вас столько вопросов, что у меня возник вопрос — Вы за е****в или за Хамас? Потому что у Вас вопросы для всех ответов, кроме собственного — против е****в болеете, или за террористическую организацию?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150502/#29206482",
+      "archive": ""
+    },
+    {
+      "date": "2021-05-15",
+      "time": "02:25",
+      "account": "korro",
+      "community": "informburo",
+      "kind": "comment",
+      "quote": "[user], о чем тогда разговор?\n\nМне даже интересно стало — почему антисемит интересуется мнением е****в по е********у вопросу?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2150502/#29206523",
+      "archive": ""
+    }
+  ]
+}

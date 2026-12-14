@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-01",
+      "time": "20:18",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а какие такие условия оказались у х****в в 2012–13 годах, что они начали на площади тысячами скакать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482520/#32304302",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-01",
+      "time": "23:34",
+      "account": "SuperOzma",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а какие условия у россиян в 1991 году были? А разве россияне скакали на площадях тысячами и орали х*****у на гиляку?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482520/#32304544",
+      "archive": ""
+    }
+  ]
+}

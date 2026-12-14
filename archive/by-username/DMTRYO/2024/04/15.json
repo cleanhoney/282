@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-04-15",
+      "time": "02:28",
+      "account": "DMTRYO",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дык, речь в посте именно об этой выдуманной биографии. Или х*******я \"биография\" реальна?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2433049/#31972536",
+      "archive": ""
+    },
+    {
+      "date": "2024-04-15",
+      "time": "13:38",
+      "account": "DMTRYO",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Согласно х*******й орфографии \"на щитi\" — на щыти. Как это произносить возможно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2433203/#31972955",
+      "archive": ""
+    }
+  ]
+}

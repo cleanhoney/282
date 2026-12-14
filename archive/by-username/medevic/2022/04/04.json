@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-04",
+      "time": "20:40",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], х*********и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274508/#30691807",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-04",
+      "time": "20:45",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], х*********и. Есть видео, как х***ы едут на танках усмирять Донбасс. И как люди бросались под танки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274508/#30691820",
+      "archive": ""
+    }
+  ]
+}

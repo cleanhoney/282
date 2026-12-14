@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-05-17",
+      "time": "19:20",
+      "account": "Shpimbot",
+      "community": "seoded",
+      "kind": "comment",
+      "quote": "[user], а, сорямба. Позвони ж*********у Силуанову, он порешает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2570544/#32758785",
+      "archive": ""
+    },
+    {
+      "date": "2026-05-17",
+      "time": "19:23",
+      "account": "Shpimbot",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Странно, получается, этот ж*****д не по Торе живет, ведь гадалки запрещены.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2570707/#32758795",
+      "archive": ""
+    }
+  ]
+}

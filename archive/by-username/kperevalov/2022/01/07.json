@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-07",
+      "time": "00:03",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Sher–Khan, А ты вообще в курсе вообще откуда это взялось, порохоботик? И знаешь почему в России не так? Пост переписи х**********ы ты сказал верно. Пока ты — топчик, мой хороший. Но топишь себя как не в себя. Другой вопрос зачем тебе это? У вас прачечных дохуя стало прям на входе к местам обитания, чтобы шаровары–то отстирывать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2240350/#30265956",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-07",
+      "time": "01:41",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Sher–Khan, Блять как вы кучно сливаетесь сегодня, х******и. Держитесь там, чтоли. Я уже беспокоюсь. Но шаровары постирай, будь ласка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2240350/#30266371",
+      "archive": ""
+    }
+  ]
+}

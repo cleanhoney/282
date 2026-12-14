@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-07",
+      "time": "00:36",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], у нас — предупреждения. У наркомана — очередное нытьё, чтобы опять кто–то сделал что–то за х****в. Говорю же, дебил!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315352/#31056352",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-07",
+      "time": "00:49",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], у американцев, в отличие от х****в, есть мозги. Сдохнуть, даже вторыми, они совсем не стремятся. Поэтому х****в мы продолжим денацифицировать, а американцы — утрутся, так же как утёрлись с референдумами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315352/#31056366",
+      "archive": ""
+    }
+  ]
+}

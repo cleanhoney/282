@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-06-20",
+      "time": "22:58",
+      "account": "shadowgraf",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], ты шутишь? Русский с минимальным вкраплением суржика.\nВ х********е на чистой мове почти никто не говорит, это сраный искусственный язык\nА на суржике говорят. Суржик настоящий. Только тут суржика минимум. Сплошь русский матерный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2292953/#30849810",
+      "archive": ""
+    }
+  ]
+}

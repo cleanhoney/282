@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-26",
+      "time": "12:22",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], х***л, мне не интересен твой язык.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119139/#28846981",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-26",
+      "time": "12:35",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], х***л, мне не интересно какой язык твой родной.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119139/#28847035",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-26",
+      "time": "12:37",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], х***л, мое отсутствие интереса к украинскому языку обо мне ничего говорить не может.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2119139/#28847045",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-26",
+      "time": "23:34",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], так вы х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212543/#29928711",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-26",
+      "time": "23:46",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], не понимаю, этот подсайт про космос, смехуечки можно нести на шапито, но я так понимаю [user] благоволит и потакает х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2212543/#29928798",
+      "archive": ""
+    }
+  ]
+}

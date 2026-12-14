@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-07",
+      "time": "10:45",
+      "account": "Zitron",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user],\nВойска там есть, но нет линии фронта, потому что со стороны х****в тоже одни \"партизаны\" по посадкам.\nДля наступления нужны некоторые силы, их концентрация. Это будет заметно сразу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370770/#31520665",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-07",
+      "time": "13:03",
+      "account": "Zitron",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Мда уж, х***ы конкретно всем задолжали. Проще закрыть уже лавочку, ножницами порезать на части, как Чад и Судан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2371079/#31520895",
+      "archive": ""
+    }
+  ]
+}

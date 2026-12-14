@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-30",
+      "time": "22:01",
+      "account": "cameo",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "А минусаторам и возразить–то нечего.\nВообще, это пустая трата времени — что–то говорить ура–патриотам.\nОни такие же безмозглые, как и х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2482871/#32301672",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-30",
+      "time": "22:29",
+      "account": "cameo",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "Казахов не меньше чем х****в обрабатывают против России.\nА парню респект.\nЕсли ты читаешь эти строки — буду рад видеть тебя в Воронеже, жму руку, обнимаю по–братски.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2483036/#32301698",
+      "archive": ""
+    }
+  ]
+}

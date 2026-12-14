@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-05",
+      "time": "13:46",
+      "account": "b100",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "[user], Лассаль, Фердинанд. Родился в переселившейся из Восточной Европы в Германию е*******й семье богатого торговца шёлком. Маркс в письме к Энгельсу называет его по происхождению «е*******м негром»: «Форма его головы и курчавые волосы доказывают, что он происходит от негров, которые присоединились к Моисею в Египте»[5]. Судя по сохранившемуся юношескому дневнику, в 15–16 лет он был уже чрезвычайно развитым юношей, однако весьма падким до разного рода удовольствий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2124202/#28880806",
+      "archive": ""
+    }
+  ]
+}

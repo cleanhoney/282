@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-11",
+      "time": "11:46",
+      "account": "toomany",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], блин, какой смешной скриншот, ярко показывающий тупость и бесчеловечность х*************ы :) Нормальному человеку из него видно, насколько серьёзно Россия подходит к минимизации жертв среди населения вражеской страны, но эти — как обычно, «мало ебёте».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316325/#31066184",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-11",
+      "time": "15:45",
+      "account": "toomany",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну да. Я просто ожидал, что там набьётся толпа ебанутых х****в, которые начнут её хуесосить за зраду и русский язык, например.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2316372/#31066783",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-03-13",
+      "time": "10:15",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Но постойте, господа на букву Хэ, вы же сами всего этого хотели!\nВспомните  \"м*******у на гиляку\",  \"сами себя обстреляли\",  \"самки колорадов\", \"Батька ваш Бандейра\" и \"виковична боротьба\"... было же весело! Что же вы не смеетесь, господа на букву Хэ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2559248/",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-13",
+      "time": "19:17",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Недорабатывают пиндосы...\nПеревод:\n2 из 3–х е*******х подростков сталкивались с антисемитизмом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2559328/",
+      "archive": ""
+    },
+    {
+      "date": "2026-03-13",
+      "time": "20:11",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Усе так и було!\nПеревод:\nПиндосские школьники в 2090 читают как иранцы убили 12 миллионов е****в в войне Эпштейна 2026–го года.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2559348/",
+      "archive": ""
+    }
+  ]
+}

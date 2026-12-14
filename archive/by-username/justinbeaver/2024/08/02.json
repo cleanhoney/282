@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-02",
+      "time": "08:02",
+      "account": "justinbeaver",
+      "community": "mimezis",
+      "kind": "post",
+      "quote": "Основы либерального мировоззрения общечеловеков\nЕ***и объясняют, что Талмуд говорит о неевреях (неевреях):\n\n\"Неевреи — животные, звери. Так написано\".\n\n\"Они существуют, чтобы служить е****м\".\n\n\"Они не люди\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2450726/",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-02",
+      "time": "09:54",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], х****м з консирвами заборонено!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2450685/#32094621",
+      "archive": ""
+    }
+  ]
+}

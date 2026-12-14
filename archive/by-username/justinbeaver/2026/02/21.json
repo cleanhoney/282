@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-21",
+      "time": "08:56",
+      "account": "justinbeaver",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Что за ублюдочная манера повторять за х*****и их сраный СУГС? Правильный лозунг — Ебать х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2555344/#32671284",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-21",
+      "time": "17:05",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "А это, дети, легендарный х***********ь Залу..ный со своей жинкой",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2555223/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-03-27",
+      "time": "13:51",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], что, х*****а, что тебя тревожит? Хочешь поговорить о шароварном боге Торе? Давай, размовляй!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2353973/#31392541",
+      "archive": ""
+    },
+    {
+      "date": "2023-03-27",
+      "time": "22:52",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Си Цзиньпин уже просится, чтобы его приняли в Куиви\nВоистину, косноязычие кастрюль способно сравниться с их тупрстью.\nПо–моему, никто из них не способен правильно произнести \"Си Цзиньпин\".\n\nЗЫ. Ах, да \"мувитон\"! Запомните это слово, дети! Х**********т знает о чем говорит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2354133/",
+      "archive": ""
+    }
+  ]
+}

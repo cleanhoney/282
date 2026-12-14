@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-19",
+      "time": "08:53",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], хай нигра губата, або не м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2331380/#31197039",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-19",
+      "time": "14:09",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], ну уж нет. Пускай хлопы срутся над куском сала с цибулей — нужна к нему горилка чи ни. А паны м*****и — над философскими вопросами, да. Каждому своё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2331520/#31197433",
+      "archive": ""
+    }
+  ]
+}

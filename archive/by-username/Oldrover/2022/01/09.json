@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-09",
+      "time": "11:17",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л это же не национальность, а особый склад ума. Этот недуг ещё ждёт своего вдумчивого исследователя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241364/#30276198",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-09",
+      "time": "20:56",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], аххахах. Вот именно из–за таких заявлений так весело смотреть, как мировой смотрящий с уморительно серьёзным выражением лица подпускает себе в штаны ж*****я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2241548/#30278460",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-08",
+      "time": "09:33",
+      "account": "bezbash",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Нормально бабахнуло. Теперь всех поголовно х****в можно везде пиздить как террористов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315612/#31059044",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-08",
+      "time": "13:19",
+      "account": "bezbash",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], баланс между мирной и контртеррористической деятельностью трудно обеспечить. Е***и–то не всегда успевают, а у них размер мизерный с нашим. Но охрана — да, точно прощелкала в данном случае.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315656/#31059627",
+      "archive": ""
+    }
+  ]
+}

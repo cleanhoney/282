@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-02",
+      "time": "10:29",
+      "account": "shadowgraf",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], х***ы сделали все что могли, чтобы их не было жалко. С этим надеюсь ты спорить не будешь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2475826/#32268978",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-02",
+      "time": "15:43",
+      "account": "shadowgraf",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], у меня вообще есть некоторая ассоциация, что боевые х***ы это вроде зомби или оборотней, но когда они умирают, они снова становятся русскими. Проклятие уходит.\nЭто сложно объяснить, но вот как то так",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2477645/#32269273",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-02",
+      "time": "18:48",
+      "account": "shadowgraf",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], долбоеб, часть х****в это русские",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2477645/#32269476",
+      "archive": ""
+    }
+  ]
+}

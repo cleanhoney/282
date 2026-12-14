@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-16",
+      "time": "20:03",
+      "account": "rinso",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], “Название «Эдельвейс» — неутвержденное и документально нигде не зафиксированное, но чаще всего употребляемое самими бойцами отряда. “\nВ разделе «Интересные факты» блять.\nХ***л, ты малохольный? Ну не пались так",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2345045/#31317702",
+      "archive": ""
+    }
+  ]
+}

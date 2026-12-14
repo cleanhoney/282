@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-16",
+      "time": "08:23",
+      "account": "torero",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Пусть х***ы прям хаймарсами начинают ебашить по Польше. Еще больше \"ущерба\" России нанесут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324306/#31132852",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-16",
+      "time": "16:23",
+      "account": "torero",
+      "community": "z",
+      "kind": "comment",
+      "quote": "200 тыс. уже пройдено однозначно, будут брать новые вершины, правда х***ы начинают заканчиваться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324392/#31133626",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-16",
+      "time": "16:30",
+      "account": "torero",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Это е***************й, одному их е********у богу известно, какого хера ему тут вообще надо. Так что, нет никакого смысла с ним что–то обсуждать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2323758/#31133637",
+      "archive": ""
+    }
+  ]
+}

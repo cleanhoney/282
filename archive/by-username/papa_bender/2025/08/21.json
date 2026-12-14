@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-08-21",
+      "time": "06:48",
+      "account": "papa_bender",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Тем временем, х***ы..\nА кто, кто — в чат–рулетке с х*****и говорит? Как там у них е***о (хариуз)?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2523244/",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-21",
+      "time": "18:06",
+      "account": "papa_bender",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user], а сами х***ы вообще не приделах? ага!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2523337/#32502646",
+      "archive": ""
+    }
+  ]
+}

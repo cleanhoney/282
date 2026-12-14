@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-23",
+      "time": "11:19",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Может потому что большинство из них–х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104267/#28660955",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-23",
+      "time": "11:25",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ты ч***а нерусская толе? Слово \"сени\" для тебя незнакомо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104567/#28660976",
+      "archive": ""
+    },
+    {
+      "date": "2021-01-23",
+      "time": "18:52",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ты еще и очко кому–то вылизываешь? Тяжелая у тебя жизнь, х*******й рагулёныш, ох тяжёёлаяяя... Полай?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104830/#28663354",
+      "archive": ""
+    }
+  ]
+}

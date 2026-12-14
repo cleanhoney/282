@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-05",
+      "time": "23:06",
+      "account": "rzhewskiy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], колбасник — ок, спасибо что не х*****к. Про галоперидол пошёл гуглить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2261911/#30587417",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-05",
+      "time": "23:10",
+      "account": "rzhewskiy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Самый мощный инфоизолятор создан вокруг Владимира Владимировича. Про нациста–е***я–наркомана например.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2264965/#30587429",
+      "archive": ""
+    }
+  ]
+}

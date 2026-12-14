@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-25",
+      "time": "12:00",
+      "account": "kybik",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], из е****в поди",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2211949/#29920707",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-25",
+      "time": "21:29",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], источники у тебя охуенные, сирожа с жареным мясом и то посерьезней будет.\nИсточник который не может даже название страны написать, заслуживает внимания и доверия, ну и откровенный пиздеж про никак, это уровень х****в которые в математику тоже не могут.\nБыло 200 — стало 500, тариф не изменился, значит гос–во компенсирует остальные 300, вопрос откуда у молдаван такие деньги",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2211847/#29923338",
+      "archive": ""
+    }
+  ]
+}

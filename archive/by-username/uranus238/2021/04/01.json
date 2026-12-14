@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-01",
+      "time": "17:33",
+      "account": "uranus238",
+      "community": "georgia",
+      "kind": "comment",
+      "quote": "[user], Да, так и вижу толпу немцев, англичан ( хотя они уже были в Батуми в 1918 году) и х****в, прущих в Грузию толпами. Азербайджанцы и турки, наверняка же, присматривают ваших девочек и мальчиков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135007/#29007942",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-01",
+      "time": "17:43",
+      "account": "uranus238",
+      "community": "georgia",
+      "kind": "comment",
+      "quote": "[user], он х***л, он думкой богатет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135007/#29008024",
+      "archive": ""
+    }
+  ]
+}

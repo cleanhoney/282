@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-06-06",
+      "time": "08:44",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], то ли дело х***ы! Вот у кого всё по делу: сходили в контрнаступ — и сразу видно по свежим кладбищам, насколько успешно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370760/#31517834",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-06",
+      "time": "09:56",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ты неисправим, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370760/#31517960",
+      "archive": ""
+    },
+    {
+      "date": "2023-06-06",
+      "time": "18:54",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ваши летательные аппараты когда сбивают, обязательно об этом сообщают х*****к.\nНу а на примере Белгородской области, х*****к, ты можешь понять причины неизбежности СВО в целом и уничтожения х**************о режима в частности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2370760/#31519093",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-17",
+      "time": "00:17",
+      "account": "papa_bender",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], мне кажется, вы разжигаете! не стоит уподобляться х***у в выражении ненависти. Мы сами создаем мир вокруг себя из разного взаимодействия. Все таки, держитесь созидательных основ. Пожалуйста!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2416362/#31848558",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-17",
+      "time": "00:36",
+      "account": "papa_bender",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да не! действительно то, что неожиданно для всех, х***ы изобрели что–то своё! Чего раньше не существовало. Это может вогнать некоторых людей в ступор. Про это точно будут книжки писать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2416393/#31848568",
+      "archive": ""
+    }
+  ]
+}

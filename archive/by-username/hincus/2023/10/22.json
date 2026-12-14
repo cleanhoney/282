@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-22",
+      "time": "11:12",
+      "account": "hincus",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "[user], ну надо же, какие людоеды! И ведь тихарились, прикидывались хорошими!\nПонадобилось всего лишь вырезать мирное население нескольких кибуцев да расстрелять молодежный музыкальный праздник, подумаешь, убили всего–то пару тысяч е****в, так они почему–то озверели и стали стрелять в ответ. Странно, правда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399788/#31723994",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-22",
+      "time": "12:29",
+      "account": "hincus",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "[user], позвольте полюбопытствовать, а к кому вы меня причислили этим вашим \"вы все\"? К е****м, палестинским головорезам или х****м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2399788/#31724080",
+      "archive": ""
+    }
+  ]
+}

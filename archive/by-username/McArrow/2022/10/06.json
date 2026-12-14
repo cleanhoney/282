@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-10-06",
+      "time": "07:17",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], до чего развились х***ы! Они сначала придумывают фейк, потом к нему фейковое опровержение выпускают, а потом ещё и посты на д3 с фейковых аккаунтов публикуют. Просто, сценарий фильма \"Х*********о\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315113/#31054398",
+      "archive": ""
+    },
+    {
+      "date": "2022-10-06",
+      "time": "07:19",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Маск сделал для отопления куева больше, чем Кличко. Х***л, отправляй маску кличковатую зарплату!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2315142/#31054399",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-09-12",
+      "time": "21:28",
+      "account": "Durer",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], а дак ты х***л. Запишу, хорошо. Молодец что рассказал о себе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2457151/#32139636",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-12",
+      "time": "21:59",
+      "account": "Durer",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], зря ты паришься. Он дурак просто. Ну или х***л. Политота — как диагноз уже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2457257/#32139665",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-12",
+      "time": "22:22",
+      "account": "Durer",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], у х****в НАТО есть. А что честно, пока решают наверху. Им оттуда точно виднее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2457384/#32139709",
+      "archive": ""
+    },
+    {
+      "date": "2024-09-12",
+      "time": "22:23",
+      "account": "Durer",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], а, здарова. Иди лекарства прими для начала. Потом беседы веди. Хотя лекарство от идиота ещё наврятли изобрели. Ты походу вообще информацию не в состоянии ни обрабатывать ни выдавать.\nИли ты просто х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2457384/#32139712",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-10",
+      "time": "00:09",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], сколько н/п сдано сегодня, х*****к? А сколько без боя?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2266461/#30602041",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-10",
+      "time": "20:48",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], самая большая трагедия х****в — никто за рубежом не представляет себе, кто такие эти х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2266731/#30605432",
+      "archive": ""
+    }
+  ]
+}

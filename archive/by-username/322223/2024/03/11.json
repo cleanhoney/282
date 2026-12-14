@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-11",
+      "time": "22:21",
+      "account": "322223",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], Но сборка — х*******я: глянь линк про Магуру :)\n\nА так–то да — без старлинка, британских разработок и НАТОвской разведки с целеуказанием это всё ни о чём...\n\nЗЫ: А как смеялись в своё время над теми, кто ещё в самом начале говорил, что старлинк — это чиста военная разработка для управления дронами по всему миру, а гражданский интернет там — так, побочка ради пары копеек в тех регионах, где ещё нет войны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427070/#31921504",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-11",
+      "time": "22:24",
+      "account": "322223",
+      "community": "mimezis",
+      "kind": "post",
+      "quote": "И снова хитрые х***ы перехитрили глупых русских. Да что ж ты будешь делать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427089/",
+      "archive": ""
+    }
+  ]
+}

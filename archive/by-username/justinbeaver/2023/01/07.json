@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-07",
+      "time": "15:31",
+      "account": "justinbeaver",
+      "community": "q",
+      "kind": "comment",
+      "quote": "[user], Все ушли на фронт. Ебать х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335634/#31233243",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-07",
+      "time": "15:50",
+      "account": "justinbeaver",
+      "community": "q",
+      "kind": "comment",
+      "quote": "[user], а вы в курсе, что \"ебанько\" это украинская фамилия? Как теперь х****м в глаза смотреть будете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335634/#31233287",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-07",
+      "time": "16:02",
+      "account": "justinbeaver",
+      "community": "entropy",
+      "kind": "comment",
+      "quote": "[user], скажи, х**л, у тоби свитло е?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335617/#31233312",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-07",
+      "time": "16:04",
+      "account": "justinbeaver",
+      "community": "q",
+      "kind": "comment",
+      "quote": "[user], вот вы зря меня так неумело оскорбляеть пытаетесь. Ебанько это х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2335634/#31233322",
+      "archive": ""
+    }
+  ]
+}

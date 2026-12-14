@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-06-26",
+      "time": "11:13",
+      "account": "Terran",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Немного неправильно фразу построил, ключевое слово забыл. Все айтишники Х********А свалили В ЯНДЕКС, вот Яндекс и работает чёрти как.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2294030/#30860878",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-26",
+      "time": "14:29",
+      "account": "Terran",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Эти наркоманы вообще охуели. Ладно, с х*********м у России война. А белорусы то тут при чем? Не начали воевать с Россией на стороне х***********в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2294110/#30861137",
+      "archive": ""
+    }
+  ]
+}

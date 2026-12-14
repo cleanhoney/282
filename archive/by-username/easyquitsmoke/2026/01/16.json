@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-01-16",
+      "time": "01:00",
+      "account": "easyquitsmoke",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], слабоумный автор поста даже не в состоянии приложить ссылку на данные, которые он запостил и подсовывает какие–то скриншоты с цитатами Ленина из его фейсбука. На вопросы начинает ругаться х****м, ведет себя как совершенно опустившийся дегенерат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549314/#32635256",
+      "archive": ""
+    },
+    {
+      "date": "2026-01-16",
+      "time": "21:24",
+      "account": "easyquitsmoke",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], слышь, пан х***л, вопрос:\n\nоткуда взял электричество для высеров?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2549364/#32636276",
+      "archive": ""
+    }
+  ]
+}

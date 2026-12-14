@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-07",
+      "time": "11:48",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], штормшэдоу прекрасно к ним цепляется и у х****в этого говна ещё навалом, как с весны наши дали его завезти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2414457/#31834463",
+      "archive": ""
+    },
+    {
+      "date": "2024-01-07",
+      "time": "13:18",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кого? Если штормшэдоу и скальпов, это одно и то же, то х****м передали более 200 штук",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2414457/#31834570",
+      "archive": ""
+    }
+  ]
+}

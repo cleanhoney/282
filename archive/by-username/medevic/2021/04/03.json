@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-03",
+      "time": "10:28",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], с х*****и так и надо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135619/#29015965",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-03",
+      "time": "22:22",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], помню, отец ещё в 90–х говорил про х****в–предателей. Я тогда ещё подумал, как же так. В 2014 году дошло как.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135607/#29018438",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-03",
+      "time": "23:05",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дурачок, всё стало понятно ещё до распятых мальчиков. А вы, х***ы, до сих пор понять это не можете. В этом ваша проблема.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2135607/#29018613",
+      "archive": ""
+    }
+  ]
+}

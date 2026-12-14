@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-30",
+      "time": "14:06",
+      "account": "Zubareff",
+      "community": "blue",
+      "kind": "comment",
+      "quote": "[user], эстонские снеговики — х***ы?\nЯ кстати грешным делом думал с тобой 0,7 раздавить, да узнать \"тайну золотого ключика\", чего ты так х****в не любишь, личная обида что ли в жизни была?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2546848/#32621259",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-30",
+      "time": "16:28",
+      "account": "Zubareff",
+      "community": "blue",
+      "kind": "comment",
+      "quote": "[user], я не х***л и не либерда. Я умеренный ватник. Я спорить не фанат, тем более по пьяни. Так и до мордобоя дойти может.\n\nВодку не пью. Тяжело от неё. Виски вчера взял себе. Две по 0,7. Джим Бим. С мёдом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2546848/#32621329",
+      "archive": ""
+    }
+  ]
+}

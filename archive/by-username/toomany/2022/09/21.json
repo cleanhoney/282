@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-09-21",
+      "time": "22:40",
+      "account": "toomany",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], а кто говорит, что это х******е технологии? Это могут быть турки, например.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2311923/#31023814",
+      "archive": ""
+    }
+  ]
+}

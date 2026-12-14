@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-28",
+      "time": "13:27",
+      "account": "CherieDeVille",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user],  Одна резня львовских е****в\n\nРезня е****в — это вообще национальный спорт носящих чуб на протяжении веков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2178902/#29544819",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-28",
+      "time": "20:15",
+      "account": "CherieDeVille",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], Ты видел, что \"х***л\" первым в россиян прошёл или у тебя выборочное зрение?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2179448/#29546474",
+      "archive": ""
+    }
+  ]
+}

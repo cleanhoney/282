@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-08-31",
+      "time": "11:05",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "ТЦК, не сдавайтесь!\nОдесса.\nХто не скачэ тiт м*****ь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2525034/",
+      "archive": ""
+    },
+    {
+      "date": "2025-08-31",
+      "time": "22:36",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], в этом деле главное методичность. Если х***ы будут знать, что каждый, кто залупится на Россию гарантированно умрет, желающих залупаться не будет.\nА так хули бы не залупаться, русский добрые, всё простят и снова будут спонсировать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2525154/#32511209",
+      "archive": ""
+    }
+  ]
+}

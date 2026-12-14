@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-08-14",
+      "time": "12:00",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "Fire–Fly, о! Х********а! Что у вас там с отечественной космонавтикой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2185136/#29616246",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-14",
+      "time": "13:48",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], о! Представитель украшки подвалил. Х*****к сколько там укряндия пусков совершила? Хотя постой, х********е пердаки запускаются ежеминутно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2185136/#29616622",
+      "archive": ""
+    },
+    {
+      "date": "2021-08-14",
+      "time": "15:44",
+      "account": "SuperOzma",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], вот это да! То есть если х***л работает в SpaceX уборщицей значит Украина это уже космическая держава, ну ладно если так.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2185136/#29616974",
+      "archive": ""
+    }
+  ]
+}

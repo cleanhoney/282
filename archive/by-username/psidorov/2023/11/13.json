@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-11-13",
+      "time": "01:53",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], бей, говорит, ж**а — политрука!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403690/#31754206",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-13",
+      "time": "10:56",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Генерал Мыкола Маломуж расскажет о потужных подвигах х****в\nСлушаю его и чем–то таким совковым повеяло, прямо квинтэссенцией совка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403744/",
+      "archive": ""
+    },
+    {
+      "date": "2023-11-13",
+      "time": "19:16",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы не хотят работать\nА как еще по–вашему они просрали свою страну?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2403869/",
+      "archive": ""
+    }
+  ]
+}

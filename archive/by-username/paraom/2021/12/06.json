@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-06",
+      "time": "10:27",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А шо не так? Каратель х***********а обычный ребёнок. Только хуй большой и автомат настоящий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2228666/#30121303",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-06",
+      "time": "12:22",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х**********т беженцев, значит, расстреливает, а я, значит, опровергай. Сам опровергай. У рабов слуг нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2228380/#30121709",
+      "archive": ""
+    }
+  ]
+}

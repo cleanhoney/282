@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-24",
+      "time": "09:36",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], \"Весь мир с нами!\" — это короткая версия. Полная — \"Весь мир не знает, что делать с нами!\"\nНе все х***ы в курсе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2439914/#32023424",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-24",
+      "time": "12:04",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Если х***ы массово начнут становиться небинарными трансгендерами, есть возможность откосить под соусом дискриминации, интересно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2439917/#32023615",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-11-04",
+      "time": "00:42",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Дедушка е***й из Киева, х*****к (царствие ему). Полковник авиации. Умер от рака. Ты бы не пиздел пидарас. Увижу, ебало у тебя немного в крови. Попиздишь сука еще чего или как фашист?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2213838/#29965010",
+      "archive": ""
+    },
+    {
+      "date": "2021-11-04",
+      "time": "00:43",
+      "account": "kperevalov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ебало завали, у тебя \"диды не воевали\". А у всех тут реально деды воевали. И все знали что и за что они гибнут. Ты блять реально почему–то пиздов–то не получил? А. В х*******и похуям. Приезжай в Челябинск. Расскажи в любой рабочем районе за такую хуйню. И беги. БЕГИ",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2213838/#29965019",
+      "archive": ""
+    }
+  ]
+}

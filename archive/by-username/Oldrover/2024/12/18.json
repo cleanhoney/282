@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-12-18",
+      "time": "08:06",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], зачем зеркалишь, дорогой? Около миллиона это по консервативной оценке МО РФ, они там считают только то, что можно хоть как–то идентифицировать. Китай оценивает потери х****в в 1.5 — 1.8 миллиона человек.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474647/#32250878",
+      "archive": ""
+    },
+    {
+      "date": "2024-12-18",
+      "time": "22:50",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], кто конкретно из руководства остаётся безнаказанным? Так–то на той неделе очередного х*********о начальника из военных прижмурили, например.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2474864/#32252226",
+      "archive": ""
+    }
+  ]
+}

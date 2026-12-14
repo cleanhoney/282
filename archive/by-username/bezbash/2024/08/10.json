@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-10",
+      "time": "09:59",
+      "account": "bezbash",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], зачем мне видосики х****в смотреть? Они на таких как ты специально рассчитаны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451953/#32102932",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-10",
+      "time": "16:36",
+      "account": "bezbash",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], х***ы со своим пограничным столбом любят ходить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2451953/#32103182",
+      "archive": ""
+    }
+  ]
+}

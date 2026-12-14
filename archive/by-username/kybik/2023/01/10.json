@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-10",
+      "time": "09:27",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], эт еще что за достижения такие, выступать и предупреждать, как она м******й крыла до этого, а потом хуяк и возит гуманитарку, типа толика шария",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336021/#31238192",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-10",
+      "time": "21:58",
+      "account": "kybik",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/ef/21/1673377284-ef21fc4ab9109fa5d5e260c49bf4edfa.png][user], смешней всего х***ы в твитере, который мимикрируют под европейцев, но пытаются ругаться на английском",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336260/#31239520",
+      "archive": ""
+    }
+  ]
+}

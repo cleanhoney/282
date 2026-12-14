@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-23",
+      "time": "08:37",
+      "account": "ponchik",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "Фото сделанное х*****и при копании Черного моря.\n[image: https://cdn.jpg.wtf/futurico/55/dc/1745386643-55dc31d041b497276a0e5f65949f2238.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2499836/#32394652",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "08:56",
+      "account": "ponchik",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user]: волонтёрам при этом вешают на погоне лычки — х***л без лычки, что манда без затычки!\nИз фольклора Советской Армии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2499855/#32394669",
+      "archive": ""
+    }
+  ]
+}

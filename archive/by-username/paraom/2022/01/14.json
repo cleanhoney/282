@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-14",
+      "time": "12:29",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], социальный эксперимент по превращению населения бУССР в коленопреклонное, агрессивное и тупое быдло считаю неоконченным.\nВпереди ещё много уникальных опытов над этим социумом.\n\nИбо х***ы даны нам в назидание и на потеху.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243351/#30303386",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-14",
+      "time": "16:13",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х*******н мне не Родина, мальчик. Это раз.\n Язык и перианальные складки к проктологии не относятся. Это два.\n\nЕщё вопросы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243402/#30304504",
+      "archive": ""
+    }
+  ]
+}

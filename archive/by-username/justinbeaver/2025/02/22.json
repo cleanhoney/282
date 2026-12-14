@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-22",
+      "time": "17:00",
+      "account": "justinbeaver",
+      "community": "theatre",
+      "kind": "comment",
+      "quote": "[user], нет, здесь только я прав. Цитируя Германа Геринга — только я решаю, кто в Люфтваффе е***й, а кто нет.\n\nА если серьезно, то если приглядеться, одни и те же имена и персонажи кочуют из фильма в фильм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2487756/#32329012",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-22",
+      "time": "17:07",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], скажу больше, х***л хуже колымского пидараса!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2487678/#32329020",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-22",
+      "time": "17:20",
+      "account": "justinbeaver",
+      "community": "theatre",
+      "kind": "post",
+      "quote": "Х***ы такие х***ы. Служили два товарища. Эпизод \"У махновцев\"\n— Мы, ядрёна шишка, мы союзники или нет?\n— Може, союзники, а може и ни.\n— Вот те на! Это как же так?\n— А так, що бильшовикам виры немае. Ви рэволюцию продалы́!\n— Дуролом ты! Да ты… ты дубина стоеросовая! Ну, скажи, ну, кому мы её продали? Ну, скажи, ну, кому?\n— А хто його знае! Кому вона потрибна, тому й продалы́.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2487787/",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-22",
+      "time": "17:22",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], пшел нахуй, ж*****к",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2487678/#32329033",
+      "archive": ""
+    }
+  ]
+}

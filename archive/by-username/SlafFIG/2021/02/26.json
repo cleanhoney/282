@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-26",
+      "time": "05:06",
+      "account": "SlafFIG",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user], какой нахуй расы, каких блять ариев, каких в пязду потомков? далбайоп ты наш х***********й! это у вас, у ущербных принято в предках выискивать каких нибудь копарей ЧМ, нормальным странам этого не надо, у низ и так с историей всё в поряндосе...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2120885/#28845827",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-26",
+      "time": "18:08",
+      "account": "SlafFIG",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Ебать, вы бы ещё Великую Восточную Стену вспомнили, защищающую цивилизованный мир от варварских м*********х орд...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2121465/#28848656",
+      "archive": ""
+    }
+  ]
+}

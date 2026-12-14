@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-25",
+      "time": "08:18",
+      "account": "hellkite",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х****м пизды дают? Дают!\n\nЧё тебе ещё, собака, надо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2488105/#32331919",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-25",
+      "time": "18:02",
+      "account": "hellkite",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну или х***ы взяли денег и кинули. Хотя такого никогда раньше же не было.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2488105/#32332885",
+      "archive": ""
+    }
+  ]
+}

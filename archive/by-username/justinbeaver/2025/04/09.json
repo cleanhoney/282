@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-09",
+      "time": "00:17",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х***ы, а х***ы... это вам не плыне кача ваша сраная",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2497113/",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-09",
+      "time": "12:14",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], так ч***и же нерусские, епта!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2496964/#32381846",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-09",
+      "time": "19:50",
+      "account": "justinbeaver",
+      "community": "archeology",
+      "kind": "comment",
+      "quote": "[user], ну само собой, для красоты, а для чего еще? И при чем тут тут только соски? Они же и мышцы изобразили. У них же культ красоты тела был, это тебе не христианство с ущербно–лицемерной ж*******й моралью.\n\nВы пожалуйста новое предложение с большой буквы начинайте, а то глаза режет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2497185/#32382213",
+      "archive": ""
+    }
+  ]
+}

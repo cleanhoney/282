@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-05-17",
+      "time": "17:25",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Х**********а\nOldie but a goldie.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365648/",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-17",
+      "time": "19:09",
+      "account": "justinbeaver",
+      "community": "anti_7_tism",
+      "kind": "comment",
+      "quote": "[user], зачем кого–то отмазывать? Х****в надо декоммунизировать окончательно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365647/#31484641",
+      "archive": ""
+    },
+    {
+      "date": "2023-05-17",
+      "time": "19:38",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Что блджад  у них вместо мозгов?\n\"Система Patriot успевает раздуплиться в автоматическом режиме\" — х**********д Кочетков",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2365666/",
+      "archive": ""
+    }
+  ]
+}

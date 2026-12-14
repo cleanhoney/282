@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-21",
+      "time": "13:03",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Санкции же не работают, правда?\nА сейчас [user] нам расскажет, почему санкции против России, а жить хуже стали х***ы.\n\nPS последняя ссылка на 2018 год, за последующие 3 года х***ы уверенно углубили своё дно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2176851/",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-21",
+      "time": "14:07",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну, хохотун, давай, объясни, как же так вышло, что санкции против России, а жить хуже стали х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2176851/#29514422",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-21",
+      "time": "15:07",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ахаха! Где ты в моём вопросе увидел тезисы и доводы?! Бобёр, ты идиотище! Поэтому бабы от тебя и шарахаются!\nНо я дам тебе второй шанс — объясни, как же так вышло, что санкции против России, а жить хуже стали х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2176851/#29514763",
+      "archive": ""
+    }
+  ]
+}

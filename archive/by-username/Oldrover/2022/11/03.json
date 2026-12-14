@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-03",
+      "time": "16:36",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], мы сожгли русских за то, что они русские, и вообще, единичный случай, мы не виноваты, это всё русская пропаганда.\n\nКак я и говорю, звериная жестокость вкупе с отчаянной трусостью — самая лучшая характеристика х***а. Пшёл вон отсюда, животное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2318983/#31110028",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-03",
+      "time": "16:40",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], опять кто–то должен х***у. Нет, дружок, Украина будет перевоспитываться за свои. Учиться жить за свой счёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2321074/#31110035",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-10-08",
+      "time": "18:51",
+      "account": "alexfisherman",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "х***ы воюют с маскалями вроде как или уже всё?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397167/#31703673",
+      "archive": ""
+    },
+    {
+      "date": "2023-10-08",
+      "time": "22:39",
+      "account": "alexfisherman",
+      "community": "btw",
+      "kind": "comment",
+      "quote": "[user], ч***а же,\n\nмне вот сразу видно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2397221/#31704039",
+      "archive": ""
+    }
+  ]
+}

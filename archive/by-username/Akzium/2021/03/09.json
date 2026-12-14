@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-03-09",
+      "time": "16:09",
+      "account": "Akzium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Какой он политик, когда он просто Берлинский пациент? Так Путин сказал. Или тебе слово Путина — не важно? Либераст что ли? В жопу ебешься, как в гейропе? Скакун х*******й? Уууу, падла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2125642/#28896716",
+      "archive": ""
+    },
+    {
+      "date": "2021-03-09",
+      "time": "17:15",
+      "account": "Akzium",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А кто тебе сказал, что он политик? Ж**о–Меркель? Меньше слушай западные жопотрахательные пархатые голоса, а то Х***о–скакуном станешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2125642/#28897043",
+      "archive": ""
+    }
+  ]
+}

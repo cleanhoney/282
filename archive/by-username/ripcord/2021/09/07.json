@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-09-07",
+      "time": "14:02",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ницше в свое время очень точно о х****х с их вышиванками и мракобесием написал:\n\n\"Везде, где еще процветает невежество, грубость нравов и суеверие, где торговля хромает, земледелие влачит жалкое существование, а мистика могущественна, там встречаем мы и национальный костюм\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2193958/#29715379",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-25",
+      "time": "00:41",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],во времена первой столицы Советской Украины такого не было.\nНа КДПВ — пример того, на что в основном способны незалежные х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235965/#30210880",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-25",
+      "time": "01:24",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х*****к порвался и заверещал «а нас–то за що», какая прелесть!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2235517/#30211065",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-25",
+      "time": "19:42",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], пишет нам х***л, у которого всё когда–то было.\nУж вы–то всё сделали правильно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2236050/#30214045",
+      "archive": ""
+    }
+  ]
+}

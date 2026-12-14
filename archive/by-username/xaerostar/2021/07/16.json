@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-07-16",
+      "time": "00:26",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], божи, это так умилительно слышать от х***а! Налей горилки и сразу выпей, наслаждаться тебе осталось совсем недолго.\n[image: https://cdn.jpg.wtf/futurico/be/9e/1626384368-be9eff5a0d21f12d7c95d14308b11481.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2174941/#29489568",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-16",
+      "time": "00:27",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], божечки, опять х***л куда–то жаловаться побежал, что–то требовать, всё мечтает, что за него кто–то другой всё сделает. Никогда такого не было, и вот опять!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2174902/#29489577",
+      "archive": ""
+    },
+    {
+      "date": "2021-07-16",
+      "time": "01:12",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Рубрика \"Вопрос редакции\"\nЧому х***ы такие тупые?! Ну как объяснить это повально отупение? Почему они даже закон прочитать вдумчиво не могут, но уже кого–то куда отправить хотят?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2174962/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-29",
+      "time": "02:03",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы своих не бросают\nНа самом деле бросают. Всегда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2213461/",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-29",
+      "time": "09:09",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Сферический х***л в вакууме. На Пипетку нашего похож.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2213493/#29940046",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-29",
+      "time": "16:51",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я в курсе, что слово \"мрия\" придумали х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2213642/#29942529",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-29",
+      "time": "19:17",
+      "account": "Nic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ХЗ. Я мог бы у х****в спросить, но я на юкрейн забанен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2213740/#29943223",
+      "archive": ""
+    }
+  ]
+}

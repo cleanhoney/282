@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-02-18",
+      "time": "14:31",
+      "account": "Nic",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Кто это не хочет? Вон х***ы орут, что хотят, но правительство не разрешает. Готовы ждать 2023 года.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2117913/#28811098",
+      "archive": ""
+    },
+    {
+      "date": "2021-02-18",
+      "time": "22:20",
+      "account": "Nic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], А хитрые украинцы подождут 2023 года и посмотрят, как на всех подействует вакцина Спутник V. Но потом привьются любой. Тому що, аби як, аби не по–м*********и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2118115/#28813334",
+      "archive": ""
+    }
+  ]
+}

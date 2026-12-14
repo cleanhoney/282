@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-04-26",
+      "time": "13:59",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я на днях читал тут, что никаких корейцев не было, это всё ципсошный пиздёжь, а я х*****а. Я бля их своими глазами видел, а диванные победители мне до соплей доказывали, что ихтамнет, дебилы, чё с них взять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2500451/#32397601",
+      "archive": ""
+    },
+    {
+      "date": "2025-04-26",
+      "time": "17:03",
+      "account": "VadimoV",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да при чем тут блядь Москва? Я спрашиваю тех дебилов, которые это упорно отрицали точно так же, как эти же дебилы говорили, что х****в специально запустили на Курщину и это был четкий план генштаба.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2500451/#32397855",
+      "archive": ""
+    }
+  ]
+}

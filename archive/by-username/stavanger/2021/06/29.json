@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-06-29",
+      "time": "11:40",
+      "account": "stavanger",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], читать домен.ru — себя наебать.\nда, дерти читаю, иногда запрещенки ( в приличных кругах) хочется. каждый раз радуюсь, что я — не м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2168328/#29412080",
+      "archive": ""
+    },
+    {
+      "date": "2021-06-29",
+      "time": "12:09",
+      "account": "stavanger",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], бачу, що м*****ь.\nУкраїнською це буде \"заткни пельку\"\nВчи ще.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2168328/#29412226",
+      "archive": ""
+    }
+  ]
+}

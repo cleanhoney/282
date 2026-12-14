@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-06-24",
+      "time": "10:04",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Кiзяцьке життя\n\"На колени, блядь, перед хероем! Склонить головы!\", — кричит матюгальник х****м. Х***ы послушно падают на колени. Рабское племя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2511805/",
+      "archive": ""
+    },
+    {
+      "date": "2025-06-24",
+      "time": "14:33",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Есть такой захохол–эмигрант Сергей Любарский, родом из Харькова, но давно живет в Америчке, любит хутор, ненавидит р***ю. После 4–х месяцев командировки в Сратую он выкатил смешной стрим, в котором, среди прочего, объясняет что из себя представляют современные х***ы. Если коротко — тупые, необразованные, при этом с высоким самомнением и вороватые. Ничего со временем не изменилось, а этот старый дурак только прозрел. .",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2511805/#32454301",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-20",
+      "time": "11:23",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user] расскажи как ты смело в интернетиках хуями кроешь м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2257346/#30504086",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-20",
+      "time": "11:29",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это того самого, [user] недообрезаного поца?\nИли маланца [user]? Который ссыкливое чмо?\nИли жопамойцу [user]? Который ссыклив настолько, что своим липовым искривлением позвоночника отказался служить в ЦАХАЛе. ( Хотя по правде, ЦАХАЛ превратился в ж*********т, уничтожая ослоёбов вместе с мирняком).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2257346/#30504106",
+      "archive": ""
+    }
+  ]
+}

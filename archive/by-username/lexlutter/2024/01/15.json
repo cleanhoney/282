@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-01-15",
+      "time": "11:19",
+      "account": "lexlutter",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],\n> какие–то радикалы на нескольких видео, которые никак не представляли украинское государство\nОдин даже в составе \"миротворческого батальона\", прославившийся жестокостью по отношению к русским, заседал в Раде.\n\n> Во–вторых, кретин ты йододефицитный, кроме бормотания они никаких м******й на ножи не брали\nПросто отправляли добровольцев и оружие тем, кто конфликтовал с РФ.\n\n> слово «братья» в последней строке никто не говорил.\nДа, говорили \"а как же \"братские народы и вот это все?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2415954/#31846008",
+      "archive": ""
+    }
+  ]
+}

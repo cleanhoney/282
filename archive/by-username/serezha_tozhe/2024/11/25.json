@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-25",
+      "time": "21:45",
+      "account": "serezha_tozhe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Похуесосят пару дней х****в, поедут говнами мэрии свои обливать — национальная традиция, праздник же скоро.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2470450/#32224483",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-25",
+      "time": "22:01",
+      "account": "serezha_tozhe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Так весело же, был бы я поляком, да с трактором!\nЧем им еще заняться, х***ы на литовских фурах или наших (если не пускают — швейцарских тогда) своё дело все равно сделают. Для телевизора же всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2470450/#32224506",
+      "archive": ""
+    }
+  ]
+}

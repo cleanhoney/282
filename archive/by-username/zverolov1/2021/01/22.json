@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-01-22",
+      "time": "19:51",
+      "account": "zverolov1",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], Вот точно. Украинцы спокойные, умные и адекватные люди, а х***ы из Ростова шваль и босяки.\nТебе сказать, какая реклама крутится на табло вокруг останкинской башни? Мне из окна видно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2104415/#28657757",
+      "archive": ""
+    }
+  ]
+}

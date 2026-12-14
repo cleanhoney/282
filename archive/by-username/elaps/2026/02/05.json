@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-02-05",
+      "time": "00:10",
+      "account": "elaps",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user], а почему ник Белорусочка у х******и не интересно?)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552655/#32654355",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-05",
+      "time": "09:27",
+      "account": "elaps",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], но вы же сказали \"вера выдаёт х***а\"... Выходит, есть исключения?)\nВот, например, чуток выше в этой теме Путина назвали Темнейшим. Это тоже был х***л или человек на зарплате?\nhttps://tass.ru/info/15972469 — а вот тут посмотрите? Ну те, у кого фамилии на \"...ко\" кончаются — с этими всё ясно... Но там есть люди, которых я бы никогда в х******е не заподозрил!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552686/#32654628",
+      "archive": ""
+    },
+    {
+      "date": "2026-02-05",
+      "time": "09:50",
+      "account": "elaps",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], бррр... а уважительно поименовать — это оплаченное мнение или вера?)\nЯ вот хочу как вы ловко вычислять х****в, к примеру. Но как же мне отличить \"веру\", \"оплаченное мнение\" и \"ироничное поименование\", если они до похожи до степени смешения? Сдается мне, вы скрываете еще какой–то секрет!)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2552686/#32654650",
+      "archive": ""
+    }
+  ]
+}

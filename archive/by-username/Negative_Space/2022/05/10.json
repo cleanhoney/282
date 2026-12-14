@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-05-10",
+      "time": "00:55",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Самое смешное, что х***ы ее пошлют нахуй в силу определенного склада ума. Навальный не даст соврать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2283649/#30769655",
+      "archive": ""
+    },
+    {
+      "date": "2022-05-10",
+      "time": "23:34",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Пока в активе всего какая по счету мобилизация у х****в? 3–я или 4–я? С чего бы это, интересно? Ведь силы наступающих были значительно меньше.\nИ натовское оружие зачем–то поставляется? Свое поломалось что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2283692/#30771484",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-04",
+      "time": "09:06",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да, действительно, зачем х***ы уничтожили советский чудесный самолёт, который просто стоял?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274373/#30689841",
+      "archive": ""
+    },
+    {
+      "date": "2022-04-04",
+      "time": "09:08",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Кто о чем, а х***ы о том как кто и что спиздив. Профессиональная зависть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2274373/#30689844",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бесполезная статистика · Доказательства нарушений по статье 282 УК РФ на сайте d3.ru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
+<link rel="stylesheet" href="style.css?v=badf7a7d-49e2-4c3d-86b1-7f2392507147">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html" aria-label="Доказательства нарушений"><img src="logo.png" alt=""><span>282</span></a>
+  <div>
+    <h1>Доказательства нарушений по <a href="https://base.garant.ru/10108000/34cf1a95f263311c1d1e79d6d700631d/">статье 282 УК РФ</a> на сайте <a href="https://d3.ru/">d3.ru</a></h1>
+    <p class="why">На d3.ru вольготно чувствуют себя неонацисты: безнаказанно, методично и уверенно они продвигают свою повестку. Администрация делает вид, что ничего не замечает: на жалобы пользователей советует «игнорировать» таких авторов — по сути, по-страусиному спрятать голову в песок, — а самых настойчивых и неугодных «выпиливает» с сайта. Говорить о 282-й статье на d3.ru не принято, поэтому доказательства возбуждения ненависти по национальному признаку собираются здесь — до лучших времён.</p>
+  </div>
+</header>
+<nav class="nav">
+  <a href="index.html">Журнал</a>
+  <a href="offenders.html">Аллея «славы»</a>
+  <a href="communities.html">Сообщества</a>
+  <a href="stats.html" class="active">Бесполезная статистика</a>
+  <a href="about.html">Что вот это вот все такое?</a>
+</nav>
+
+<main class="page">
+  <div class="head-row">
+    <div>
+      <h2 id="title">Бесполезная статистика</h2>
+      <p class="summary" id="summary">&nbsp;</p>
+    </div>
+  </div>
+  <div class="stats-controls">
+    <label>с <input type="date" id="from" disabled></label>
+    <label>по <input type="date" id="to" disabled></label>
+    <div class="seg" id="by" role="group" aria-label="Шаг">
+      <button type="button" data-by="day">день</button>
+      <button type="button" data-by="week">неделя</button>
+      <button type="button" data-by="month">месяц</button>
+    </div>
+    <a href="#" class="reset" id="reset">сбросить</a>
+    <div class="user-filter">
+      <input id="userFilter" list="userOptions" type="search" placeholder="Поиск по username"
+             autocomplete="off" aria-label="Показать нарушения автора" disabled>
+      <datalist id="userOptions"></datalist>
+    </div>
+  </div>
+  <div class="chart-panel">
+    <div class="chart" id="chart"></div>
+    <div class="chart-msg" id="chartMsg"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+  </div>
+</main>
+
+<footer>
+  <p class="footer-note" id="footerNote">Записи собираются автоматически, а ошибки случаются.
+  Если <a href="offenders.html">Вы оказались в списке</a> по ошибке, приношу Вам свои извинения, напишите мне<span id="adminContact"></span> —
+  записи будут перепроверены, а ваш username удален с этого сайта.</p>
+  <p>Независимый архив, не связан с администрацией d3.ru.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js"
+        integrity="sha384-pPi0zxBAoDu6+JXW/C68UZLvBUUtU+7zonhif43rqj7pxsGyqyqzcian2Rj37Rss" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/i18n/langRU.js"
+        integrity="sha384-H+rdOIyJ92TRxybEf87RK5EeRDIQEhr4c9gtpjf8v8usn4PelCXeDFrVBnkBTFfA" crossorigin="anonymous"></script>
+<script src="common.js?v=badf7a7d-49e2-4c3d-86b1-7f2392507147"></script>
+<script>
+const MONTHS = ["январь","февраль","март","апрель","май","июнь","июль",
+  "август","сентябрь","октябрь","ноябрь","декабрь"];
+const MONTHS_SHORT = ["янв","фев","мар","апр","май","июн","июл","авг","сен","окт","ноя","дек"];
+const BYS = ["day","week","month"];
+
+let USERS = null;     // username -> {count, months, tag} from usernames.json
+let LISTED = [];      // the authors offered in the search, [name, count]
+let MIN = 1;          // min_number_of_offences_to_enlist from config.json
+let PERIOD = null;    // {from, to}: the first and last record dates of the archive
+let USER = null;      // the author shown, or null for everyone
+let FROM = null, TO = null;   // the dates shown, "YYYY-MM-DD", both included
+let BY_SET = null;    // the step picked by the reader, or null to pick it from the dates shown
+let BY = "month";     // the step in use
+let COUNTS = null;    // "YYYY-MM-DD" -> count of the author shown
+let BUCKETS = [];     // [{key, start, end, n}] over the whole period at step BY
+let GEN = 0;          // bumped on every render, so late loads of a previous view are dropped
+const SERIES = new Map();   // author ("" for everyone) -> Promise of their day counts
+
+const clampDate = k => k < PERIOD.from ? PERIOD.from : k > PERIOD.to ? PERIOD.to : k;
+
+// The bucket a day falls in: the day itself, the Monday of its week, or its month "YYYY-MM"
+function bucketKey(k, by){
+  if(by === "day") return k;
+  if(by === "week") return addDays(k, -((new Date(toTime(k)).getUTCDay() + 6) % 7));
+  return k.slice(0, 7);
+}
+const bucketStart = (b, by) => by === "month" ? `${b}-01` : b;
+function bucketEnd(b, by){
+  if(by === "day") return b;
+  if(by === "week") return addDays(b, 6);
+  const [y, m] = b.split("-").map(Number);
+  return keyOf(Date.UTC(y, m, 0));
+}
+function nextBucket(b, by){
+  if(by === "day") return addDays(b, 1);
+  if(by === "week") return addDays(b, 7);
+  return addDays(bucketEnd(b, by), 1).slice(0, 7);
+}
+
+// The step that fits the dates shown: days up to a quarter, weeks up to two years, months beyond
+function autoBy(from, to){
+  const span = daysBetween(from, to) + 1;
+  return span <= 92 ? "day" : span <= 731 ? "week" : "month";
+}
+
+// The buckets of the whole period, with the author's offences in each; the dates shown only zoom into them
+function buildBuckets(counts, by){
+  const sums = new Map();
+  for(const [k, n] of counts) if(k >= PERIOD.from && k <= PERIOD.to){
+    const b = bucketKey(k, by);
+    sums.set(b, (sums.get(b) || 0) + n);
+  }
+  const last = bucketKey(PERIOD.to, by), buckets = [];
+  for(let b = bucketKey(PERIOD.from, by); b <= last; b = nextBucket(b, by))
+    buckets.push({key: b, start: clampDate(bucketStart(b, by)), end: clampDate(bucketEnd(b, by)), n: sums.get(b) || 0});
+  return buckets;
+}
+
+const bucketIndex = k => Math.max(0, BUCKETS.findIndex(b=>b.end >= k));
+
+// "9 декабря 2026", "неделя с 7 декабря 2026", "декабрь 2026"
+function bucketLabel(b){
+  if(BY === "day") return longDate(b.key);
+  if(BY === "week") return `неделя с ${longDate(b.key)}`;
+  const [y, m] = b.key.split("-");
+  return `${MONTHS[+m-1]} ${y}`;
+}
+
+const WEEKDAYS_SHORT = ["Вс","Пн","Вт","Ср","Чт","Пт","Сб"];   // by Date.getUTCDay()
+
+// Axis labels: "9 дек", "2026" and "Ср" on three lines for days, the first two for weeks, "дек 2026" for months
+function axisLabel(key){
+  const [y, m, d] = key.split("-");
+  if(!d) return `${MONTHS_SHORT[+m-1]}\n${y}`;
+  const day = BY === "day" ? `\n${WEEKDAYS_SHORT[new Date(toTime(key)).getUTCDay()]}` : "";
+  return `${+d} ${MONTHS_SHORT[+m-1]}\n${y}${day}`;
+}
+
+const offences = n => `${n.toLocaleString("ru-RU")} ${pluralForm(n, ["нарушение","нарушения","нарушений"])}`;
+
+// The day counts of everyone or of one author, loaded once
+function loadSeries(user){
+  const id = user ?? "";
+  if(!SERIES.has(id)){
+    const load = user === null
+      ? loadDailyCounts(ALL_BASE, monthsBetween(PERIOD.from.slice(0, 7), PERIOD.to.slice(0, 7)))
+      : loadDailyCounts(userBase(user), (USERS[user].months || []).slice().sort());
+    SERIES.set(id, load.catch(err=>{ SERIES.delete(id); throw err; }));
+  }
+  return SERIES.get(id);
+}
+
+// The view in the URL: #user=<name>&from=YYYY-MM-DD&to=YYYY-MM-DD&by=day|week|month, all optional
+function stateFromHash(){
+  const params = new URLSearchParams(location.hash.replace(/^#/, ""));
+  const user = params.get("user") || null;
+  let from = params.get("from"), to = params.get("to");
+  from = isDate(from) ? clampDate(from) : PERIOD.from;
+  to = isDate(to) ? clampDate(to) : PERIOD.to;
+  if(from > to) [from, to] = [PERIOD.from, PERIOD.to];
+  const by = BYS.includes(params.get("by")) ? params.get("by") : null;
+  return {user, from, to, by};
+}
+
+// The view as a hash, leaving out what is the default
+function hashOf(user, from, to, by){
+  const params = new URLSearchParams();
+  if(user !== null) params.set("user", user);
+  if(from !== PERIOD.from) params.set("from", from);
+  if(to !== PERIOD.to) params.set("to", to);
+  if(by !== null) params.set("by", by);
+  const query = params.toString();
+  return query ? `#${query}` : "";
+}
+
+// Put the view into the URL without a history entry
+function writeHash(){
+  const hash = hashOf(USER, FROM, TO, BY_SET);
+  if(hash === location.hash) return;
+  history.replaceState(null, "", hash || location.pathname + location.search);
+}
+
+const chartMsg = document.getElementById("chartMsg");
+function showMsg(html){ chartMsg.innerHTML = html; chartMsg.hidden = false; }
+const hideMsg = () => { chartMsg.hidden = true; };
+
+const chart = echarts.init(document.getElementById("chart"), null, {locale: "RU"});
+window.addEventListener("resize", ()=>chart.resize());
+
+function renderTitle(){
+  const title = document.getElementById("title");
+  title.innerHTML = USER === null
+    ? "Бесполезная статистика"
+    : `Абсолютно бесполезная статистика по ${offenderTag(USER, USERS)}<a href="${esc(offencesLink(USER))}" title="Все нарушения автора">${esc(USER)}</a>`;
+}
+
+// The total of the dates shown, and their busiest and quietest buckets
+function renderSummary(){
+  const summary = document.getElementById("summary");
+  if(!COUNTS){ summary.innerHTML = "&nbsp;"; return; }
+  let total = 0;
+  for(const [k, n] of COUNTS) if(k >= FROM && k <= TO) total += n;
+  const shown = BUCKETS.slice(bucketIndex(FROM), bucketIndex(TO) + 1);
+  const peak = shown.reduce((best, b)=>b.n > (best ? best.n : 0) ? b : best, null);
+  // the quietest bucket, the first of equals; none when nothing was recorded at all
+  const low = peak ? shown.reduce((least, b)=>b.n < least.n ? b : least) : null;
+  const bold = n => `<b class="num">${n.toLocaleString("ru-RU")}</b>`;
+  const extremes = [
+    peak ? `больше всего: ${esc(bucketLabel(peak))} — ${bold(peak.n)}` : "",
+    low && low !== peak ? `меньше всего: ${esc(bucketLabel(low))} — ${bold(low.n)}` : "",
+  ].filter(Boolean).join(" · ");
+  summary.innerHTML = `С ${longDate(FROM)} по ${longDate(TO)}: ${bold(total)} ${pluralForm(total, ["нарушение","нарушения","нарушений"])}`
+    + (extremes ? ` · ${extremes}` : "");
+}
+
+function renderControls(){
+  const from = document.getElementById("from"), to = document.getElementById("to");
+  for(const input of [from, to]){
+    input.min = PERIOD.from; input.max = PERIOD.to; input.disabled = false; input.classList.remove("invalid");
+  }
+  from.value = FROM; to.value = TO;
+  document.querySelectorAll("#by button").forEach(b=>b.classList.toggle("on", b.dataset.by === BY));
+  const input = document.getElementById("userFilter");
+  input.value = USER ?? "";
+  input.classList.remove("invalid");
+}
+
+function drawChart(){
+  const css = getComputedStyle(document.documentElement);
+  const color = name => css.getPropertyValue(name).trim();
+  chart.setOption({
+    textStyle: {fontFamily: color("--font")},
+    animationDuration: 300,
+    grid: {left: 44, right: 16, top: 16, bottom: BY === "day" ? 100 : 84},
+    tooltip: {
+      trigger: "axis", axisPointer: {type: "shadow"},
+      formatter: params=>{
+        const b = BUCKETS[params[0].dataIndex];
+        return `${esc(bucketLabel(b))}<br><b>${esc(offences(b.n))}</b>`
+          + (b.n ? `<br><span style="color:${color("--faint")};font-size:12px">клик в подробности</span>` : "");
+      },
+    },
+    xAxis: {
+      type: "category", data: BUCKETS.map(b=>b.key),
+      axisLabel: {formatter: axisLabel, color: color("--muted"), hideOverlap: true},
+      axisLine: {lineStyle: {color: color("--faint")}}, axisTick: {alignWithLabel: true},
+    },
+    yAxis: {
+      type: "value", minInterval: 1,
+      axisLabel: {color: color("--muted")}, splitLine: {lineStyle: {color: color("--line")}},
+    },
+    dataZoom: [
+      {type: "inside", startValue: bucketIndex(FROM), endValue: bucketIndex(TO)},
+      {type: "slider", startValue: bucketIndex(FROM), endValue: bucketIndex(TO), height: 26, bottom: 10,
+        brushSelect: false, labelFormatter: i=>BUCKETS[i] ? axisLabel(BUCKETS[i].key).replaceAll("\n", " ") : "",
+        fillerColor: "rgba(80,129,196,.15)", borderColor: color("--line"),
+        handleStyle: {color: color("--accent"), borderColor: color("--accent")},
+        dataBackground: {areaStyle: {color: color("--accent"), opacity: .25}, lineStyle: {opacity: 0}}},
+    ],
+    series: [{
+      type: "bar", data: BUCKETS.map(b=>b.n), barMaxWidth: 28, large: BUCKETS.length > 1000,
+      itemStyle: {color: color("--mark")}, emphasis: {itemStyle: {color: color("--accent")}},
+    }],
+  }, true);
+}
+
+// The slider or the wheel moved the window: the dates follow it, the step stays until the dates are typed
+chart.on("datazoom", ()=>{
+  const zoom = chart.getOption().dataZoom[0];
+  const first = BUCKETS[zoom.startValue], last = BUCKETS[zoom.endValue];
+  if(!first || !last) return;
+  FROM = first.start; TO = last.end;
+  document.getElementById("from").value = FROM;
+  document.getElementById("to").value = TO;
+  renderSummary();
+  writeHash();
+});
+
+// A bar opens its records: those of the author shown, or of everyone, between the bar's first and last day
+chart.on("click", p=>{
+  const b = BUCKETS[p.dataIndex];
+  if(b && b.n) location.href = offencesPageLink({user: USER, from: b.start, to: b.end});
+});
+
+// Show the view: load the author's counts if needed, bucket them, draw
+function render(){
+  const gen = ++GEN;
+  BY = BY_SET ?? autoBy(FROM, TO);
+  renderTitle();
+  renderControls();
+  writeHash();
+  if(USER !== null && !(USERS && Object.prototype.hasOwnProperty.call(USERS, USER))){
+    COUNTS = null; renderSummary();
+    document.getElementById("userFilter").classList.add("invalid");
+    showMsg(`<div class="empty-msg">Нарушитель «${esc(USER)}» не найден.</div>`);
+    return;
+  }
+  showMsg(loaderHtml());
+  loadSeries(USER).then(counts=>{
+    if(gen !== GEN) return;
+    COUNTS = counts;
+    BUCKETS = buildBuckets(counts, BY);
+    hideMsg();
+    chart.resize();
+    drawChart();
+    renderSummary();
+  }).catch(err=>{
+    if(gen !== GEN) return;
+    COUNTS = null; renderSummary();
+    showMsg(errorHtml(err));
+  });
+}
+
+function openFromHash(){
+  const state = stateFromHash();
+  USER = state.user; FROM = state.from; TO = state.to; BY_SET = state.by;
+  render();
+}
+
+// Dates typed or picked: kept within the period, and only when the first is not after the last
+function applyDates(){
+  const from = document.getElementById("from"), to = document.getElementById("to");
+  const f = isDate(from.value) ? clampDate(from.value) : null, t = isDate(to.value) ? clampDate(to.value) : null;
+  from.classList.toggle("invalid", !f || (t && f > t));
+  to.classList.toggle("invalid", !t || (f && f > t));
+  if(!f || !t || f > t) return;
+  FROM = f; TO = t;
+  render();
+}
+document.getElementById("from").addEventListener("change", applyDates);
+document.getElementById("to").addEventListener("change", applyDates);
+
+// The step: a click on the step in use goes back to picking it from the dates
+document.getElementById("by").addEventListener("click", e=>{
+  const button = e.target.closest("button[data-by]");
+  if(!button || !PERIOD) return;
+  BY_SET = BY_SET === button.dataset.by ? null : button.dataset.by;
+  render();
+});
+
+document.getElementById("reset").addEventListener("click", e=>{
+  e.preventDefault();
+  if(!PERIOD) return;
+  USER = null; FROM = PERIOD.from; TO = PERIOD.to; BY_SET = null;
+  render();
+});
+
+// The offender search: a picked suggestion or Enter on a known name shows that author, an empty field everyone
+(()=>{
+  const input = document.getElementById("userFilter");
+  const apply = ()=>{
+    const value = input.value.trim();
+    if(!value){
+      input.classList.remove("invalid");
+      if(USER !== null){ USER = null; render(); }
+      return;
+    }
+    const user = offenderFromField(value, USERS);
+    if(user === null){ input.classList.add("invalid"); return; }
+    input.value = user;
+    input.classList.remove("invalid");
+    if(user !== USER){ USER = user; render(); }
+  };
+  input.addEventListener("input", e=>{
+    input.classList.remove("invalid");
+    if(!input.value || !e.inputType || e.inputType === "insertReplacementText") apply();
+  });
+  input.addEventListener("change", apply);
+  input.addEventListener("keydown", e=>{
+    if(e.key === "Escape"){ input.value = USER ?? ""; input.classList.remove("invalid"); }
+  });
+})();
+
+function showError(err){
+  document.getElementById("summary").textContent = "Не удалось загрузить данные";
+  showMsg(errorHtml(err));
+}
+
+Promise.all([
+  fetchJson("config.json").catch(()=>({})),
+  fetchJson(USERNAMES_URL),
+])
+  .then(([config, data])=>{
+    MIN = minOffences(config);
+    if(!data || typeof data.usernames !== "object" || data.usernames === null) throw new Error("неверный формат");
+    USERS = data.usernames;
+    LISTED = enlisted(rankOffenders(USERS), MIN);
+    document.getElementById("userOptions").innerHTML = offenderOptions(LISTED);
+    document.getElementById("userFilter").disabled = !LISTED.length;
+    return loadPeriod(USERS);
+  })
+  .then(period=>{
+    if(!period){ showMsg(`<div class="empty-msg">Записей пока нет.</div>`); return; }
+    PERIOD = period;
+    window.addEventListener("hashchange", openFromHash);
+    openFromHash();
+  })
+  .catch(showError);
+</script>
+</body>
+</html>

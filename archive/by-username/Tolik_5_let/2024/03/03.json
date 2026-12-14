@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-03",
+      "time": "12:01",
+      "account": "Tolik_5_let",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "те кто ответил, что страна движется в неправильном направлении, добавили: надо больше ебашить х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2425567/#31910778",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-03",
+      "time": "12:02",
+      "account": "Tolik_5_let",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "заебался оправдываться перед х*****и и сам слил переговоры своих генералов.\nхитрец",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2425568/#31910784",
+      "archive": ""
+    }
+  ]
+}

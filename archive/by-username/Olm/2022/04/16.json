@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-04-16",
+      "time": "06:44",
+      "account": "Olm",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], да–да, помним... хорошие вiршi писал.\n\nПрощевайте, х***ы! Пожили вместе, хватит.\n Плюнуть, что ли, в Днипро: может, он вспять покатит,\n брезгуя гордо нами, как скорый, битком набитый\n отвернутыми углами и вековой обидой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2277778/#30723928",
+      "archive": ""
+    }
+  ]
+}

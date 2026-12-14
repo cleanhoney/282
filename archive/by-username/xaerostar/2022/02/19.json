@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-19",
+      "time": "17:17",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Новости Украины: Всё стабильно\n\"М******в на ножі!\", — активисты проводят в Днепре Марш единства.\nУкраинцы страстно мечтают о войне, изо всех сил выпрашивают пиздюлей от старшего брата.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2257248/",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-19",
+      "time": "17:37",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***ы реально тупые дебилы. Феерические! Мож их правда чем–то облучают, как иначе всё это объяснить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2257248/#30500560",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-19",
+      "time": "18:58",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], но стоило на троллитоте сделать пост и назвать х****в фашистами, как сразу заверещали!\nЧто, на мосфильме эти ролики снимают?? https://mp.d3.ru/novosti–ukrainy–vsio–stabilno–2257248/",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2257271/#30501016",
+      "archive": ""
+    }
+  ]
+}

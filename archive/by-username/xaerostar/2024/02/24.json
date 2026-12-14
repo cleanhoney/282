@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-24",
+      "time": "00:00",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Украинский ответ полякам\nНа блокировку границы х***ы ответили привычно — в виде циркового представления.\nК границе привезли металлолом и выставили на обозрение, назвав его \"разбитой из–за войны с/х техникой\".\n\nТеперь польские фермеры, видимо, должны пустить слезу и обанкротиться ради украинских.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423743/",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-24",
+      "time": "16:19",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Пиздеж, а не подсчеты. У Германии не 5,3 млн, а под 8.\nОсобенно мне нравится финт, когда погибших за Германию х****в, власовцев и т.п. записывают в потери СССР.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2423858/#31900948",
+      "archive": ""
+    }
+  ]
+}

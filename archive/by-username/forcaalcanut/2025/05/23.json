@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-05-23",
+      "time": "12:25",
+      "account": "forcaalcanut",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "Этот шаттл еще и над городом с каким–то смешным названием взорвался — Палестина, что ли? — и все шутили что его не то е***и, не то арабские террористы сбили.\n\nА пиндосы замалчивали катастрофу, потому что им стыдно было, что на старье сыпящемся летают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2505173/#32424756",
+      "archive": ""
+    },
+    {
+      "date": "2025-05-23",
+      "time": "16:23",
+      "account": "forcaalcanut",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], сначала ты давай повтори что там Медицинский такого лютого задвинул! Почему у вас, дамочки, проблемы с тем, чтобы процитировать грозные патриотичные и х*********е речи этого peace–duke–а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2505242/#32425083",
+      "archive": ""
+    }
+  ]
+}

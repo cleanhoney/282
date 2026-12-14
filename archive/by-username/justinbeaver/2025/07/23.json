@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-23",
+      "time": "08:31",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Надо просто бить х****в сильнее и больше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2517219/#32476560",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-23",
+      "time": "14:05",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Египетская саранча атакует х****в следуя непреклонной воле злобного Влада Путена\nЮтуб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2517298/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-11-15",
+      "time": "22:23",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вы таки намекаете, что х***ы Волынь повторить пытаются?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324226/#31132487",
+      "archive": ""
+    },
+    {
+      "date": "2022-11-15",
+      "time": "22:40",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Вопросов 2:\n1. Зачем х***ы снова убивают поляков?\n2. Почему поляки это терпят?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2324233/#31132529",
+      "archive": ""
+    }
+  ]
+}

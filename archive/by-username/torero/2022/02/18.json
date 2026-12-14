@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-02-18",
+      "time": "14:34",
+      "account": "torero",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Нифига ты на лету генеришь х*******у!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256737/#30494653",
+      "archive": ""
+    },
+    {
+      "date": "2022-02-18",
+      "time": "19:10",
+      "account": "torero",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Че х****в все–таки заставили поработать пушечным мясом. Не зря вся их элитка с таким энтузиазмом сдриснула оттуда. Ну теперь думаю, уже окончательно решится вопрос с этой недостраной.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2256884/#30496259",
+      "archive": ""
+    }
+  ]
+}

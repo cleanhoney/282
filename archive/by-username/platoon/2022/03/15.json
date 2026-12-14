@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-03-15",
+      "time": "08:46",
+      "account": "platoon",
+      "community": "stannikem",
+      "kind": "comment",
+      "quote": "У х****в настала стадия причитаний.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268137/#30621458",
+      "archive": ""
+    },
+    {
+      "date": "2022-03-15",
+      "time": "12:47",
+      "account": "platoon",
+      "community": "stannikem",
+      "kind": "comment",
+      "quote": "[user],\nНе тебе пиздеть о доносиках, х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2268137/#30622244",
+      "archive": ""
+    }
+  ]
+}

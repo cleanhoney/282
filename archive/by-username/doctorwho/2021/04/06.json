@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-06",
+      "time": "12:26",
+      "account": "doctorwho",
+      "community": "idiods",
+      "kind": "comment",
+      "quote": "[user], как пел Том Лерер,\nand the white folks hate the black folks,\nand the muslims hate the hindu\n...далее идет длинный перечень, и рефреном:\n...and everybody hate the jews!\n\nКстати, у меня в графе \"хотите узнать, что про вас пишут?\"\nполно коротких замечаний: Ж*Д!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2136661/#29028877",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-06",
+      "time": "13:22",
+      "account": "doctorwho",
+      "community": "idiods",
+      "kind": "comment",
+      "quote": "[user], \"из–за этих ж***в уже яблоку негде упасть!\"\nНаилучший вариант антисемитизма в Узбекистане, оттуда последние е***и уехали лет 30 назад, выросло поколение, которое в глаза не видело живого е***я, и там это просто бранное слово. Мягкое, необидное, неперсонифицированное.\nА вот в России потребуется еще лет 500, не меньше. Уже и русских, волне возможно, к тому времени не будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2136661/#29029161",
+      "archive": ""
+    }
+  ]
+}

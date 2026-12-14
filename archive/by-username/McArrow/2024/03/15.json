@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-03-15",
+      "time": "06:44",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Мой вялый, ты столь убог, что даже мил: сидишь тут, мечтаешь панувать. ты не ж*д, ты х***л, ну или трансхохол. Смирись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427391/#31925777",
+      "archive": ""
+    },
+    {
+      "date": "2024-03-15",
+      "time": "17:15",
+      "account": "McArrow",
+      "community": "lastday",
+      "kind": "comment",
+      "quote": "[user], а какая разница сколько несуществующих ракет х****м запускать)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2427594/#31926628",
+      "archive": ""
+    }
+  ]
+}

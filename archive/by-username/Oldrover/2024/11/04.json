@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-11-04",
+      "time": "11:01",
+      "account": "Oldrover",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], потрясающе, это ещё одно доказательство того, что х***ы — единственная человеческая формация, которая стесняется своего самоназвания.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2464209/#32197254",
+      "archive": ""
+    },
+    {
+      "date": "2024-11-04",
+      "time": "12:19",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тю! Союз ещё только готовился развалиться, а х***ы уже были почти Европой. По данным Дойче Банк, my ass!\n[image: https://cdn.jpg.wtf/futurico/b1/bf/1730711787-b1bf41a03f56e4551a2eef0642dcb034.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2466498/#32197397",
+      "archive": ""
+    }
+  ]
+}

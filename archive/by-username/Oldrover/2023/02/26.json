@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-02-26",
+      "time": "00:10",
+      "account": "Oldrover",
+      "community": "medvedev",
+      "kind": "comment",
+      "quote": "[user], кстати, а вас–то за що, х*****к?\nзапомни: твоё мнение, так же как и мнение х****в в целом никого не интересует, так что прекращай пузыриться. С вами поступят так, как вы заслужили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2345969/#31334723",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-26",
+      "time": "23:16",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "На фронте у х****в жопа, поэтому они срочно разгоняют очередную волну твиттер–перемог.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2347385/#31336099",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-26",
+      "time": "23:48",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], бгг. Ишь! Записывают обращения, живые, значит.\n\nх****в тем временем утилизируют тысячами за неделю. И неважно, Вагнеры или мобилизованные. Не вывозят х***ы, не держат, дохнут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2347385/#31336138",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-26",
+      "time": "23:53",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], повторюсь: х***ы могилизируются тысячами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2347385/#31336152",
+      "archive": ""
+    },
+    {
+      "date": "2023-02-26",
+      "time": "23:54",
+      "account": "Oldrover",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], у жителей будет выбор. А у х****в — нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2347385/#31336155",
+      "archive": ""
+    }
+  ]
+}

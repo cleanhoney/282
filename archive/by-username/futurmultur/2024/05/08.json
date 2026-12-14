@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-05-08",
+      "time": "09:06",
+      "account": "futurmultur",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user],\nкарма — это 400 человек, те кто поставили минус — это 2015–2022 года — х***ы и шваль либеральная (поди и ты там?) и их боты. человек там ну 50–70. И что это значит: что есть в мире 50–70 ебанатов, которые якобы влияют на \"карму\" кого–то? а на самом деле тупой счетчик на яве–скрипте поди написанный. вот и всё ваше влияние i=i+i\n\nфизкультура и спорт, как спортивные секции это одно и тоже — это всегда массовое и любительское. есть еще проф. спорт, но #этодругое,.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437046/#32003538",
+      "archive": ""
+    },
+    {
+      "date": "2024-05-08",
+      "time": "09:24",
+      "account": "futurmultur",
+      "community": "gaza",
+      "kind": "comment",
+      "quote": "[user],\nа там вроде про хамас, а е***и убивают женщин и детей",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2437039/#32003554",
+      "archive": ""
+    }
+  ]
+}

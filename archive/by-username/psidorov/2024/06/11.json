@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-06-11",
+      "time": "09:28",
+      "account": "psidorov",
+      "community": "serious",
+      "kind": "comment",
+      "quote": "[user], так то х***ы, у них до сих пор первобытнообщинный строй. Поэтому они такие... и пиздят все, что неприколочено.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2442841/#32043552",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-11",
+      "time": "16:39",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "post",
+      "quote": "Х*********ь делит голову Путина\nЧто меня всегда умиляло в х****х, так это их дешевый пафос, как правило, внезапно обрывающийся фразой \"а мене за що\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2442951/",
+      "archive": ""
+    },
+    {
+      "date": "2024-06-11",
+      "time": "20:32",
+      "account": "psidorov",
+      "community": "dunning-krueger",
+      "kind": "comment",
+      "quote": "[user], чивоооо? Это гнида и зверье как и все остальные. На все это ж*****е надо бомбу сбросить, сжечь это клоповник и забыть и мир сразу станет чище.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2442879/#32044107",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-01-05",
+      "time": "15:49",
+      "account": "Negative_Space",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Х***ы и политота прекрасно осведомлены о том, чем россиянам срут по телеку. Но при этом телевизор х***ы и политота, конечно же, не смотрят. Такой вот телек Шредингерчука.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2477862/#32272300",
+      "archive": ""
+    },
+    {
+      "date": "2025-01-05",
+      "time": "19:14",
+      "account": "Negative_Space",
+      "community": "z",
+      "kind": "comment",
+      "quote": "[user], Обычно х***ы с темы соскакивают таким неказистым способом. Но ты же не х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2478135/#32272504",
+      "archive": ""
+    }
+  ]
+}

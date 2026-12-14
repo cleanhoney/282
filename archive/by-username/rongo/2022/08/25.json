@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-08-25",
+      "time": "18:30",
+      "account": "rongo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а ничего, что там тоже украинцы живут? Которые попадут в самый центр заражения? Или это восточные украинцы, а то и вовсе р***я, их не жалко?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2305845/#30969620",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-25",
+      "time": "21:34",
+      "account": "rongo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ох бля, там же х***ы ЦХОЯТ заколхозили. Кстати, интересную новость тут нашёл. На отдельный пост, наверное https://lenta.ru/news/2022/05/25/uran/",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2305845/#30969986",
+      "archive": ""
+    },
+    {
+      "date": "2022-08-25",
+      "time": "21:37",
+      "account": "rongo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], из тебя очень хуёвая ванга, крепыш. Твои потуги здесь покрутить жирной х********й жопкой особо смешны. Иди лучше на лепру дурачков глупыми картинками развлекай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2305845/#30969989",
+      "archive": ""
+    }
+  ]
+}

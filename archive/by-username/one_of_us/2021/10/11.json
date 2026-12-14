@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-10-11",
+      "time": "07:41",
+      "account": "one_of_us",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], а вы не заметили расовой сегрегации что ли? А давайте наоборот сыграем : Германия выплатит компенсации всем блокадникам, КРОМЕ блокадников–е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2206530/#29855957",
+      "archive": ""
+    },
+    {
+      "date": "2021-10-11",
+      "time": "08:11",
+      "account": "one_of_us",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], у меня не истерика а ненависть. Спокойная и холодная. Мне например теперь хорошо видны причины антисемитизма в мире. Пусть не обижаются, когда из них снова торшеры будут готовить. Представляю, какой вой бы начался, если Германия наоборот, именно е****в бы решили обделить. А тут надо же, какая смелость — Захарова сказала(!!!) — как в анекдоте про мужа, который смело сбегал из кухни в туалет, пока любовник его жену трахал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2206530/#29856019",
+      "archive": ""
+    }
+  ]
+}

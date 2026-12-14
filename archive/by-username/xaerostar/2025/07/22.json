@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-07-22",
+      "time": "21:18",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Х***ы\nИстория должна была быть про немецкий менталитет, но оказалась про украинский...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2517152/",
+      "archive": ""
+    },
+    {
+      "date": "2025-07-22",
+      "time": "21:21",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Потери ВСУ\nЕще одно эпичное видео вчерашнего ракетно–дронового удара ВС РФ по объектам противника в Киеве.\n\nДа, ППО х****в дежурно заявило, что сбило все летевшие ракеты и дроны...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2517154/",
+      "archive": ""
+    }
+  ]
+}

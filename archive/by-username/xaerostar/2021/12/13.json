@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-12-13",
+      "time": "11:42",
+      "account": "xaerostar",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Так как политота теперь редко заходит к эксперову, то напишу — перестаньте палить прошку! Своими постами он никого из россиян не сможет в чем–то там убедить/переубедить, потому что они живут в РФ и видят реальное положение дел. А вот всяких х****в и прочих собирателей польской клубники он с легкостью заставит верить во все эти бредни, тем самым уводя ещё дальше от реальности. И чем в большую дичь верят политотошники, чем дальше они отдаляются от реальности, тем лучше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2231320/#30154439",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-13",
+      "time": "20:45",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х***ы не смогли пройти мимо\nно в силу своего тупого пафоса не поняли посыл оригинала, отчего у них получилось коряво, тупо и смешно. Но, тем не менее, некоторые хавают и такое, прихрюкивая и причмокивая.\nВстречайте — Rammstein — Deutschland | Адаптація українською",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2231516/",
+      "archive": ""
+    },
+    {
+      "date": "2021-12-13",
+      "time": "21:19",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х********д, наверное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2231516/#30157083",
+      "archive": ""
+    }
+  ]
+}

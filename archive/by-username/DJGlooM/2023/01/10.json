@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2023-01-10",
+      "time": "02:27",
+      "account": "DJGlooM",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "Остальных м*****и себе украли и присвоили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336131/#31238048",
+      "archive": ""
+    },
+    {
+      "date": "2023-01-10",
+      "time": "03:03",
+      "account": "DJGlooM",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а что у сраных х****в осталось кроме пушечного мяса? Спутники? Тяжелое вооружение? ПТРК? ЗРК? Авиация? Х***ы восемь лет орали что воюют с Россией, потому что у ЛДНР оружие российское. Почему мы не можем ту же логику использовать? К тому же там документально зафиксированы кучи наемников со всех стран НАТО.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2336039/#31238063",
+      "archive": ""
+    }
+  ]
+}

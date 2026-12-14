@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-06-25",
+      "time": "08:35",
+      "account": "Butch_ara",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну то есть ты согласен с тем, что х***ы отвоевали 600 квадратных километров?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2577207/#32798109",
+      "archive": ""
+    },
+    {
+      "date": "2026-06-25",
+      "time": "12:44",
+      "account": "Butch_ara",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты чьих будешь, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2577207/#32798289",
+      "archive": ""
+    }
+  ]
+}

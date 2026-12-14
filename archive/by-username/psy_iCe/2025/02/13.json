@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-02-13",
+      "time": "06:52",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Не, это наш азиатский рагуль. Хотя может душа у него х******а, мдээ. Только селюк может транслировать свои мечты о панибратстве с президентами в повелительном наклонении.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485615/#32317780",
+      "archive": ""
+    },
+    {
+      "date": "2025-02-13",
+      "time": "17:47",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы–нет, а украинцы–нужны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2485653/#32318538",
+      "archive": ""
+    }
+  ]
+}

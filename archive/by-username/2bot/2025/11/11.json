@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-11-11",
+      "time": "14:13",
+      "account": "2bot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], кроме х****в у тя в голове чтонить есть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2537662/#32567731",
+      "archive": ""
+    },
+    {
+      "date": "2025-11-11",
+      "time": "16:38",
+      "account": "2bot",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ну начинается...\nкак тявкать х***ы так он первый\nа как страну от х****в спасать — он не знает где в добровольцы записывают...\n\nссыкуха диванная штоле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2537662/#32567839",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-12-14",
+      "time": "12:15",
+      "account": "justinbeaver",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], то есть, по–твоему, х***ы по определению — дезертиры и предатели родины? Этому сброду прямая дорога в мясорубку. Вот это круто.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2330392/#31186937",
+      "archive": ""
+    },
+    {
+      "date": "2022-12-14",
+      "time": "17:34",
+      "account": "justinbeaver",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], что, блять, за \"расположенность\"? Давай еще раз. Семиты это народы. Арабы это народ. Е***и это арабы с Яхве. Е***и и арабы в первую очередь арабы, а потом уже семиты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2329956/#31187647",
+      "archive": ""
+    }
+  ]
+}

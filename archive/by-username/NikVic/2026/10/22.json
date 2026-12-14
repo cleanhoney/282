@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2026-10-22",
+      "time": "08:05",
+      "account": "NikVic",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], Правильно. Их надо переписать, а потом тщательно уничтожить.\n\nПотому что они плохие, а мы — хорошие.\n\nМы не такие, как х***ы. Мы не боремся с памятниками, мы просто боремся с неправильными памятниками. И мы не делим людей на сорта, просто есть хорошие люди, а есть плохие. Хорошие люди соберутся, убьют всех плохих людей, и будет счастье. И никакого фашизма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2598811/#32916915",
+      "archive": ""
+    },
+    {
+      "date": "2026-10-22",
+      "time": "08:14",
+      "account": "NikVic",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], никак не отношусь — вообще ни одно произведение не читал и не собираюсь.\n\nА теперь поднапыжься и попробуй объяснить, какое отношение это имеет к тезису \"мы не х***ы, мы не боремся с памятниками и не делим людей на сорта\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2598811/#32916926",
+      "archive": ""
+    }
+  ]
+}

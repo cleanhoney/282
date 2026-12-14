@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-10-11",
+      "time": "00:02",
+      "account": "xaerostar",
+      "community": "retrospectiva",
+      "kind": "post",
+      "quote": "Я тебя породил, я тебя и убью!\nКанадский шиз же опять прошёлся катком по х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2461907/",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-11",
+      "time": "00:11",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Действительно\nх***ы в восторге от российских ракет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2461911/",
+      "archive": ""
+    },
+    {
+      "date": "2024-10-11",
+      "time": "15:20",
+      "account": "xaerostar",
+      "community": "woman",
+      "kind": "post",
+      "quote": "Битва при Wildberries\nОсновательница Wildberries Татьяна Бакальчук(уже Ким) забила стрелу бывшему мужу в Судже возле Пятерочки.\n\n\"Х****в уже прогнала, ты следующий, червяк\" — добавила бизневумен\n\nшутка, конечно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2462008/",
+      "archive": ""
+    }
+  ]
+}

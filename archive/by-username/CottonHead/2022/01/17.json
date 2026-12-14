@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-01-17",
+      "time": "08:20",
+      "account": "CottonHead",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], как я понимаю уберменш недоволен? вот убивать унтерменшей х****в за то что они не русские — это норм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2243369/#30317061",
+      "archive": ""
+    },
+    {
+      "date": "2022-01-17",
+      "time": "13:25",
+      "account": "CottonHead",
+      "community": "kamepa_motop",
+      "kind": "comment",
+      "quote": "[user], проход в х***ы на втором уровне и только два часа спустя? ну так себе...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2244437/#30318202",
+      "archive": ""
+    }
+  ]
+}

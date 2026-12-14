@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2021-04-28",
+      "time": "09:23",
+      "account": "Lumbergh",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], бачу, це м*****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2145093/#29132025",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-28",
+      "time": "09:59",
+      "account": "Lumbergh",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], м*******и в цирку у тебе",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2145093/#29132137",
+      "archive": ""
+    },
+    {
+      "date": "2021-04-28",
+      "time": "10:02",
+      "account": "Lumbergh",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Це м*****и же:\nhttps://www.rbc.ru/rbcfreenews/5f8e84739a7947f99673ab38",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2145093/#29132149",
+      "archive": ""
+    }
+  ]
+}

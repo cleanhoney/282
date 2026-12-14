@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-08-12",
+      "time": "11:29",
+      "account": "Ivan008",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], раньше тут была куча упоротых х****в, но они были веселые, а ты был жалкий. Теперь их нет, а ты по прежнему жалкий...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452211/#32104398",
+      "archive": ""
+    },
+    {
+      "date": "2024-08-12",
+      "time": "12:54",
+      "account": "Ivan008",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ха–ха–ха, насмешил))))\nПомниться как–то х********р пиздатый, ну или как–то так...с другим х**********м чорнойКалифорнией, чморили тебя этой присказкой)))\nЯ ж говорю, они хоть веселые были, а ты — унылое и жалкое, и ничего нового придумать не можешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2452211/#32104488",
+      "archive": ""
+    }
+  ]
+}

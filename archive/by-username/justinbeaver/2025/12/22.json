@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-22",
+      "time": "09:37",
+      "account": "justinbeaver",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user], если вдруг чо не нравится — вали к х****м или сразу в Изгаиль.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2545252/#32615126",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-22",
+      "time": "12:01",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Polska strong!*\nВстречают х****в как богов тащемта!\n____________________________________________________\n*Pierdoliaj — уё_ывай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2545322/",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-22",
+      "time": "13:12",
+      "account": "justinbeaver",
+      "community": "serious",
+      "kind": "post",
+      "quote": "Дайте хрошей!\nТов. Кох траливалит х*****у.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2545325/",
+      "archive": ""
+    }
+  ]
+}

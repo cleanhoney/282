@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2022-06-10",
+      "time": "01:51",
+      "account": "Arsen86",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Эйден с 2018 в ВСУ служит и гражданин х********а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2290651/#30828766",
+      "archive": ""
+    },
+    {
+      "date": "2022-06-10",
+      "time": "09:19",
+      "account": "Arsen86",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], >но из Палестины Израиль придумали при помощи запада\n\nЗапада по имени товарищ Сталин? Под крыло запада Израиль и Китай ушли благодаря \"талантливому\" х***у Хрущеву.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2290651/#30829081",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2025-12-24",
+      "time": "11:48",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "post",
+      "quote": "Украинские перемоги\nОбещали – сделали. Теперь каждый х***л может побывать в Крыму и попробовать на вкус легендарный крымский кофе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2545705/",
+      "archive": ""
+    },
+    {
+      "date": "2025-12-24",
+      "time": "13:13",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], абы не як у м******й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2545712/#32616772",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2024-02-04",
+      "time": "11:08",
+      "account": "psidorov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], постановлением Совета министров \"Би–2\" переименован в \"Ж***а\"!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2419749/#31873410",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-04",
+      "time": "20:09",
+      "account": "psidorov",
+      "community": "mimezis",
+      "kind": "comment",
+      "quote": "[user], не устаю повторять — не будет х****в, не будет и войны!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2420038/#31873889",
+      "archive": ""
+    },
+    {
+      "date": "2024-02-04",
+      "time": "22:50",
+      "account": "psidorov",
+      "community": "eyes",
+      "kind": "comment",
+      "quote": "Так, а по кому ёбнут–то? По х****м или по общечеловекам? Лучше, конечно, по общечеловекам, там территории с гулькин хуй, с одного разу весь клоповник картавый сжечь можно. А окраина и нам пригодится, х***ы в Европу сбегут, там их местные добъют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2420039/#31873979",
+      "archive": ""
+    }
+  ]
+}
