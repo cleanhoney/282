@@ -235,8 +235,8 @@ const LOADER_CYCLE = 7;
 function loaderHtml(){
   const delay = `animation-delay:-${(performance.now() / 1000 % LOADER_CYCLE).toFixed(2)}s`;
   return `<div class="loader" role="status"><span class="loader-bird" style="${delay}">`
-    + `<img class="to-right" src="logo-loader.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49" style="${delay}">`
-    + `<img class="to-left" src="logo-loader-left.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-right" src="logo-loader.svg?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-left" src="logo-loader-left.svg?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f" alt="" width="57" height="49" style="${delay}">`
     + `</span><span class="visually-hidden">Загрузка…</span></div>`;
 }
 
@@ -244,7 +244,7 @@ function loaderHtml(){
 // flaps in place with a message, any other error is named as it is
 function errorHtml(err){
   if(err instanceof TypeError)
-    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49">`
+    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f" alt="" width="57" height="49">`
       + `<p>Твой интернет пропал username!<br />Не пора ли протереть модемчик спиртиком?</p></div>`;
   return `<div class="empty-msg">Ошибка: ${esc(String(err))}.</div>`;
 }
@@ -255,6 +255,14 @@ const statsLinkHtml = (name, date) => !name || name === "[unknown]" ? ""
   : `<a class="stats-link" href="stats.html#user=${esc(encodeURIComponent(name))}" data-user="${esc(name)}"`
     + ` data-date="${esc(date || "")}" aria-label="Бесполезная статистика автора">`
     + `<span aria-hidden="true">📊</span></a>`;
+
+// The author's total number of offences, as on the offenders list, linked to all the author's offences; nothing when
+// the authors are not given or the author has none
+function offenceTotalHtml(name, usernames){
+  if(!name || !usernames || !Object.prototype.hasOwnProperty.call(usernames, name)) return "";
+  const total = Number(usernames[name] && usernames[name].count) || 0;
+  return total ? `<a class="n rec-total" href="${esc(offencesLink(name))}" title="Все нарушения">${total}</a>` : "";
+}
 
 const MONTHS_PREP = ["январе","феврале","марте","апреле","мае","июне","июле",
   "августе","сентябре","октябре","ноябре","декабре"];   // for "в январе 2026-го"
@@ -348,8 +356,9 @@ function statsPreviewHtml(name, date, days){
   }
 })();
 
-// One record as a card, dated "11 декабря 2026, 05:54", the author after the rank tag when the authors are given
-function recordHtml(r, usernames){
+// One record as a card, dated "11 декабря 2026, 05:54", the author after the rank tag and with the total number of
+// offences when the authors are given; withTotal false leaves the total out
+function recordHtml(r, usernames, withTotal = true){
   const when = [r.date ? longDate(r.date) : "", r.time || ""].filter(Boolean).join(", ");
   return `
     <article class="rec">
@@ -357,6 +366,7 @@ function recordHtml(r, usernames){
         ${authorLink(r.account, usernames)}
         <span class="tag kind">${KIND[r.kind]||esc(r.kind)}</span>
         ${r.community?communityLink(r.community):""}
+        ${withTotal ? offenceTotalHtml(r.account, usernames) : ""}
         ${statsLinkHtml(r.account, r.date)}
         ${when?`<span class="time">${esc(when)}</span>`:""}
       </div>

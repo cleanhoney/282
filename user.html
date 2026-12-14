@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=badf7a7d-49e2-4c3d-86b1-7f2392507147">
+<link rel="stylesheet" href="style.css?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f">
 </head>
 <body>
 <header>
@@ -33,20 +33,20 @@
       <h2 id="title">&nbsp;</h2>
       <p class="summary" id="summary"></p>
     </div>
+  </div>
+  <div class="stats-controls">
+    <label>с <input type="date" id="from"></label>
+    <label>по <input type="date" id="to"></label>
+    <a href="#" class="reset" id="reset">сбросить</a>
     <div class="user-filter">
       <input id="userFilter" list="userOptions" type="search" placeholder="Поиск по username"
              autocomplete="off" aria-label="Найти нарушителя" disabled>
       <datalist id="userOptions"></datalist>
     </div>
   </div>
-  <div class="stats-controls">
-    <label>с <input type="date" id="from"></label>
-    <label>по <input type="date" id="to"></label>
-    <a href="#" class="reset" id="reset">сбросить</a>
-  </div>
   <nav class="pager" id="pagerTop" aria-label="Страницы"></nav>
   <div id="list"></div>
-  <div id="listLoader"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=badf7a7d-49e2-4c3d-86b1-7f2392507147" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+  <div id="listLoader"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
   <nav class="pager" id="pagerBottom" aria-label="Страницы"></nav>
   <div class="list-panel">
     <img class="page-pic" src="proofs.jpg" alt="«Где пруфы, Билли? Нам нужны пруфы!»" width="600" height="452" loading="lazy">
@@ -60,7 +60,7 @@
   <p>Независимый архив, не связан с администрацией d3.ru.</p>
 </footer>
 
-<script src="common.js?v=badf7a7d-49e2-4c3d-86b1-7f2392507147"></script>
+<script src="common.js?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f"></script>
 <script>
 const DEFAULT_PER_PAGE = 20;
 let PER_PAGE = DEFAULT_PER_PAGE;
@@ -202,13 +202,13 @@ function renderPage(){
     ? "Все нарушения"
     : `Разносчик нацизма ${offenderTag(USER, USERS)}${authorLink(USER)}`;
   document.getElementById("summary").innerHTML =
-    (total === null ? "… нарушений" : `${total.toLocaleString("ru-RU")} ${plural(total)}`)
+    (total === null ? "… нарушений" : `<b class="summary-total">${total.toLocaleString("ru-RU")}</b> ${plural(total)}`)
     + (FROM || TO ? ` ${esc(rangeText())}` : "")
     + (total !== null && last > 1 ? ` · записи ${from+1}–${Math.min(from+PER_PAGE, total)}` : "")
     + (USER !== null ? ` · <a href="${esc(userLink(USER))}">журнал автора по дням →</a>` : "")
     + ` · <a href="offenders.html">← Аллея «славы»</a>`;
   document.getElementById("list").innerHTML =
-    shown.map(r=>recordHtml(r, USERS)).join("")
+    shown.map(r=>recordHtml(r, USERS, false)).join("")
     + (waiting || shown.length ? "" : `<div class="empty-msg">Записей нет.</div>`);
   // The bird lives in its own element and is only shown or hidden, so new records don't restart its flight
   document.getElementById("listLoader").hidden = !waiting;
