@@ -197,10 +197,11 @@ function communityLink(name){
     + `${esc(name)}<span class="ext" aria-label="внешняя ссылка">↗</span></a>`;
 }
 
-// A button that copies the URL to the clipboard, shown next to a link
+// A button that copies the URL to the clipboard, shown next to a link as an icon only: its label is for screen
+// readers, and it turns green for a moment once the link is copied
 const COPY_ICON = `<svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>`;
 const copyLinkHtml = url =>
-  `<button type="button" class="copy-link" data-url="${esc(url)}" title="Скопировать ссылку">${COPY_ICON}<span>скопировать ссылку</span></button>`;
+  `<button type="button" class="copy-link" data-url="${esc(url)}" title="Скопировать ссылку">${COPY_ICON}<span class="visually-hidden" aria-live="polite">скопировать ссылку</span></button>`;
 
 // Copy a URL to the clipboard; the older way for browsers without the clipboard API or outside https
 function copyText(text){
@@ -225,7 +226,7 @@ document.addEventListener("click", e=>{
   copyText(button.dataset.url)
     .then(()=>{ label.textContent = "скопировано"; button.classList.add("done"); })
     .catch(()=>{ label.textContent = "не удалось скопировать"; })
-    .finally(()=>setTimeout(()=>{ label.textContent = "копировать ссылку"; button.classList.remove("done"); }, 1500));
+    .finally(()=>setTimeout(()=>{ label.textContent = "скопировать ссылку"; button.classList.remove("done"); }, 1500));
 });
 
 // The loading indicator: the flapping bird, with the word for screen readers. A bird made later picks up the flight
@@ -235,8 +236,8 @@ const LOADER_CYCLE = 7;
 function loaderHtml(){
   const delay = `animation-delay:-${(performance.now() / 1000 % LOADER_CYCLE).toFixed(2)}s`;
   return `<div class="loader" role="status"><span class="loader-bird" style="${delay}">`
-    + `<img class="to-right" src="logo-loader.svg?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f" alt="" width="57" height="49" style="${delay}">`
-    + `<img class="to-left" src="logo-loader-left.svg?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-right" src="logo-loader.svg?v=870b1569-332c-460e-b562-c27fb117e264" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-left" src="logo-loader-left.svg?v=870b1569-332c-460e-b562-c27fb117e264" alt="" width="57" height="49" style="${delay}">`
     + `</span><span class="visually-hidden">Загрузка…</span></div>`;
 }
 
@@ -244,7 +245,7 @@ function loaderHtml(){
 // flaps in place with a message, any other error is named as it is
 function errorHtml(err){
   if(err instanceof TypeError)
-    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f" alt="" width="57" height="49">`
+    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=870b1569-332c-460e-b562-c27fb117e264" alt="" width="57" height="49">`
       + `<p>Твой интернет пропал username!<br />Не пора ли протереть модемчик спиртиком?</p></div>`;
   return `<div class="empty-msg">Ошибка: ${esc(String(err))}.</div>`;
 }

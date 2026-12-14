@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f">
+<link rel="stylesheet" href="style.css?v=870b1569-332c-460e-b562-c27fb117e264">
 </head>
 <body>
 <header>
@@ -40,7 +40,8 @@
     </div>
   </div>
   <div class="list-panel">
-    <ol class="offenders" id="offenders"><li class="loading"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></li></ol>
+    <h3 class="panel-title">Тролльбат виртуально-диванных войск</h3>
+    <ol class="offenders" id="offenders"><li class="loading"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=870b1569-332c-460e-b562-c27fb117e264" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=870b1569-332c-460e-b562-c27fb117e264" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></li></ol>
     <p class="list-note" id="listNote" hidden></p>
     <img class="page-pic" src="proofs.jpg" alt="«Где пруфы, Билли? Нам нужны пруфы!»" width="600" height="452" loading="lazy">
   </div>
@@ -53,13 +54,13 @@
   <p>Независимый архив, не связан с администрацией d3.ru.</p>
 </footer>
 
-<script src="common.js?v=fd998dc8-54fe-4e6f-b110-e9d0fcfd1f3f"></script>
+<script src="common.js?v=870b1569-332c-460e-b562-c27fb117e264"></script>
 <script>
 let USERS = null;     // username -> {count, months}
 let RANKED = [];      // [name, count], most records first
 let LISTED = [];      // RANKED with at least MIN records, the ones shown
 let MIN = 1;          // min_number_of_offences_to_enlist from config.json
-const DOZEN = 13;     // the first authors framed as «Чёртова дюжина», the ones with a rank tag
+const DOZEN = 13;     // the first authors framed as «Элита батальона», the ones with a rank tag
 
 // The author named in the URL, as offenders.html#{name}; null when there is none
 function anchoredName(){
@@ -78,7 +79,7 @@ const anchorHtml = name =>
 
 
 // The list, or only the authors whose names hold the query (case ignored), each keeping its rank in the full list;
-// the rows of the top DOZEN authors that are shown are framed together as «Чёртова дюжина»
+// the rows of the top DOZEN authors that are shown are framed together as «Элита батальона»
 function renderList(query = ""){
   const q = query.trim().toLowerCase();
   const anchored = anchoredName();

@@ -254,7 +254,7 @@ a.n:hover{text-decoration:underline dotted}
 .offenders li:hover a.anchor-link,.offenders li.hl a.anchor-link,.offenders li a.anchor-link:focus-visible{opacity:1}
 .offenders li a.anchor-link.done{color:#2e7d32;opacity:1}
 .offenders li.hl,.offenders li.hl:hover{background:#fff3c4;box-shadow:inset 3px 0 0 var(--mark)}
-/* «Чёртова дюжина»: the first 13 authors, the ranked ones, framed together with the name on the top border */
+/* «Элита батальона»: the first 13 authors, the ranked ones, framed together with the name on the top border */
 .offenders li.dozen{border:4px solid #666;border-width:0 4px;border-radius:0}
 /* the rows outside the frame keep to the width of the ones inside it, so the columns line up */
 #offenders li:not(.dozen){margin-left:4px;margin-right:4px}
@@ -262,13 +262,16 @@ a.n:hover{text-decoration:underline dotted}
   padding-top:26px}  /* clear of the name, which hangs 13px below the border */
 .offenders li.dozen-last{border-bottom-width:4px;border-radius:0 0 4px 4px;margin-bottom:10px}
 .offenders li.dozen-first.dozen-last{border-radius:4px}
-.offenders li.dozen-first::after{content:'Элита диванных тролль-войск';position:absolute;top:-17px;left:14px;padding:0 8px;
+.offenders li.dozen-first::after{content:'Элита батальона';position:absolute;top:-17px;left:14px;padding:0 8px;
   background:var(--panel);color:#666;font-size:24px;font-weight:700;line-height:30px;
   text-transform:uppercase;letter-spacing:.3px;white-space:nowrap}
 @media (max-width:760px){.offenders li.dozen-first::after{font-size:17px}}
 @media (max-width:480px){.offenders li.dozen-first::after{font-size:12px;letter-spacing:0;line-height:30px}}
 /* offenders.html, communities.html: the list and the picture below it share one white panel; user.html: the picture alone in one */
 .list-panel{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding-bottom:20px}
+.list-panel .panel-title{margin:0;padding:18px 16px 4px;text-align:center;color:#666;font-size:24px;font-weight:700;
+  line-height:30px;text-transform:uppercase;letter-spacing:.3px}
+@media (max-width:760px){.list-panel .panel-title{font-size:17px}}
 .list-panel .panel-intro{margin:0;padding:14px 16px 6px;font-size:14px;line-height:1.4;text-align:center}
 .list-panel .offenders{border:0;border-radius:0;background:none}
 .page-pic{display:block;width:calc(100% - 40px);max-width:360px;height:auto;margin:20px auto 0;border-radius:3px}
