@@ -28,6 +28,7 @@ Website: **https://cleanhoney.github.io/282/**
 - `about.html` — about the site: why it exists, what each page holds and how to use them (in the voice of a Vogon).
 - `style.css`, `common.js` — shared styles (in d3.ru colors and fonts) and functions used by all pages.
 - `logo.png` — the logo; the number "282" is overlaid on it in the page markup.
+- `favicon.svg` — the tab icon: the bird from `logo.png` with the number "282"; browsers without SVG icons show `logo.png`.
 - `archive/all/{YEAR}/{MONTH}/{DAY}.json` — the data, one file per day (for example
   `archive/all/2026/12/10.json`), `{"records": [...]}`. Each record contains the date, account, community, quote,
   a link to the original and a link to the archived copy. A record is stored in the file of the day it was made:
