@@ -236,8 +236,8 @@ const LOADER_CYCLE = 7;
 function loaderHtml(){
   const delay = `animation-delay:-${(performance.now() / 1000 % LOADER_CYCLE).toFixed(2)}s`;
   return `<div class="loader" role="status"><span class="loader-bird" style="${delay}">`
-    + `<img class="to-right" src="logo-loader.svg?v=870b1569-332c-460e-b562-c27fb117e264" alt="" width="57" height="49" style="${delay}">`
-    + `<img class="to-left" src="logo-loader-left.svg?v=870b1569-332c-460e-b562-c27fb117e264" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-right" src="logo-loader.svg?v=0257bb9d-09bc-49f2-94a9-103806731670" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-left" src="logo-loader-left.svg?v=0257bb9d-09bc-49f2-94a9-103806731670" alt="" width="57" height="49" style="${delay}">`
     + `</span><span class="visually-hidden">Загрузка…</span></div>`;
 }
 
@@ -245,7 +245,7 @@ function loaderHtml(){
 // flaps in place with a message, any other error is named as it is
 function errorHtml(err){
   if(err instanceof TypeError)
-    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=870b1569-332c-460e-b562-c27fb117e264" alt="" width="57" height="49">`
+    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=0257bb9d-09bc-49f2-94a9-103806731670" alt="" width="57" height="49">`
       + `<p>Твой интернет пропал username!<br />Не пора ли протереть модемчик спиртиком?</p></div>`;
   return `<div class="empty-msg">Ошибка: ${esc(String(err))}.</div>`;
 }
@@ -390,3 +390,15 @@ function renderAdminContact(){
 }
 
 renderAdminContact();
+
+window.goatcounter = {path: ()=>location.pathname + location.search + location.hash};
+(()=>{
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "//gc.zgo.at/count.js";
+  s.dataset.goatcounter = "https://cleanhoney.goatcounter.com/count";
+  document.head.appendChild(s);
+})();
+window.addEventListener("hashchange", ()=>{
+  if(window.goatcounter.count) window.goatcounter.count({path: location.pathname + location.search + location.hash});
+});
