@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-20",
+      "time": "02:00",
+      "account": "lesswrong",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Но это и не отменяет проблему оголтелого расизма по отношению к неграм, который никуда не пропал.\n\nДа и оголтелый расизм со стороны негров по отношению ко всем остальным тоже никуда не пропал.\n\n Кстати, в русскоязычном обществе, почему–то негров ненавидят еще сильнее, хотя большинство даже вживую с ними не пересекались.\n\nНе больше, чем всех остальных. Наверняка намного меньше, чем \"х****в\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2055282/#28133564",
+      "archive": ""
+    }
+  ]
+}

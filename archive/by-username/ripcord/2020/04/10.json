@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-10",
+      "time": "12:50",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Iсторія теж м*********а лженаука\n\"Кроме этого, в этот период, в 58 году Царь иван Грозный начинает так называемую Ливанскую войну. Эта была война с Ливанским орденом. И основная идея ее была в том, чтобы Россия получила выход к Балтийскому морю. Это было чрезвычайно полезно\", — ведет онлайн–урок укроисторик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1959473/",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-10",
+      "time": "12:55",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Этот крымско–турецкий дурачок после объявления в России недельного выходного скакал и радостно хрюкал на тему того, какие русские рабы, и что им приказали сидеть дома. Спустя неделю уже сам агитиривал х****в сидеть дома и не шляться по улицам, ибо вирус опасен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1959472/#27004479",
+      "archive": ""
+    }
+  ]
+}

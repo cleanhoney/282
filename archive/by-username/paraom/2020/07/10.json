@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-10",
+      "time": "17:33",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], х****и чемпионы по сранью себе в шаровары.\nТам, если слышал, отмерал укромарине уже Севастополь бомбить собрался и повторить весь черноморский флот.\nХ****и жрут это говно, чавкают и требуют добавки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2007257/#27562789",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-10",
+      "time": "17:37",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], не, цэ ж**ы. Настоящие е***и таки русские.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2007692/#27562807",
+      "archive": ""
+    }
+  ]
+}

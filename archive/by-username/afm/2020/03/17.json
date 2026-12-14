@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-17",
+      "time": "11:16",
+      "account": "afm",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а это серьезно имеет значение, кого где среди чего? Типа \"ж********м?\" как формация Иллюминатов приславших Илюшу?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1943828/#26830407",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-17",
+      "time": "15:44",
+      "account": "afm",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так я о том и написал. Расово верный ж*******г, как остальные штейны и гаузены. Мюнхгаузен не даст соврать! Расовые эстонцы ведь тоже оказываются героическими дорогими россиянами и это нормально.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1943828/#26832153",
+      "archive": ""
+    }
+  ]
+}

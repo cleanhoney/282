@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-19",
+      "time": "20:11",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], general dynamics, значит, ведущий завод для оборонки. Яснопонятно.\nПочему ты такой тупой, х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1965075/#27067080",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-19",
+      "time": "20:39",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], Вау, ссылка на Википедию? Ты залез на неё и выяснил, что GD не завод, а корпорация?\nТы можешь объяснять хоть миллион раз, но х***а видно за версту, по его дремучей тупизне.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1965075/#27067386",
+      "archive": ""
+    }
+  ]
+}

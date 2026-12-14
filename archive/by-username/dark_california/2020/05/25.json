@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-25",
+      "time": "01:08",
+      "account": "dark_california",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], старый больной е***й опять со своим нудением :–(",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1984689/#27296505",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-25",
+      "time": "18:03",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], > Уёбок [user] впитывает очами любое количество росы.\n\nпо существу вопроса тебе ответили — иран–контрас была тайная инициатива пары людей, а не политика государства.\n\n Получается это у тебя роса, старый, лживый, больной е***й :–(",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1984407/#27300145",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-25",
+      "time": "18:54",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], и что ты там удивительного прочел, старый, глупый е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1984407/#27300411",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-14",
+      "time": "21:20",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это новости твоей рідной неньки Україны. Или ты чо, х****в не любишь??!? Путиноид штоле??",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1928105/#26647919",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-14",
+      "time": "21:55",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у тебя х******а головного мозга! Ты во всём и всюду видишь нападки на рідну Україну. Тебе кукуху лечить надо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1928105/#26648114",
+      "archive": ""
+    }
+  ]
+}

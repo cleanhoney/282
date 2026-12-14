@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-20",
+      "time": "16:54",
+      "account": "VadimoV",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user], о, х***ы подтянулись, сейчас начнётся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2055756/#28136835",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-20",
+      "time": "18:11",
+      "account": "VadimoV",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user], вот видишь, кроме прессы, так же как у остальных, кто здесь пишет, но почти все они до усрачки будут мне рассказывать про гомиков в Чечне и что кавказскому узлу надо верить безоговорочно. Вот тем и отличается тупая либерда, х*****а и остальная протестная и проплаченная пиздота от простых, нормальных и умных людей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2055756/#28137163",
+      "archive": ""
+    }
+  ]
+}

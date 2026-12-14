@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-03",
+      "time": "22:00",
+      "account": "summertime",
+      "community": "architects",
+      "kind": "comment",
+      "quote": "[user], да что ж вас прорвало–то так сегодня всех внезапно? В какой пост не зайдешь, везде найдут повод упомянуть «как там у х****в». Квест «найди пост без упоминания украины без причины».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1936882/#26748063",
+      "archive": ""
+    }
+  ]
+}

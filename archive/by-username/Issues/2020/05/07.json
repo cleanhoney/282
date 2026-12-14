@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-07",
+      "time": "00:25",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], еще раз могу сказать что ты тупой х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1974507/#27183734",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-07",
+      "time": "00:32",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***у повторить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1974507/#27183767",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-07",
+      "time": "00:38",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***у повторить.\n[image: https://cdn.jpg.wtf/futurico/9e/78/1588801168-9e78c8d1a94f1c950da6f1d47190930b.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1974507/#27183799",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-07",
+      "time": "01:28",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], значит важно, вона как бегаешь, тупая х*******я скотина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1974507/#27183991",
+      "archive": ""
+    }
+  ]
+}

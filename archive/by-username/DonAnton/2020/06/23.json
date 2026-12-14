@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-23",
+      "time": "14:20",
+      "account": "DonAnton",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], такой нет, потому что укрпрограммист, это такой программист в вакууме, которые ничего родить достойное общественности не может, только из подпалки и работая на дядю. Сам не способен — это одна из особенностей х*********ы — \"гастерство\", как и \"хата с краю\" и \"не зъим так понадкусюю\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1999802/#27472821",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-23",
+      "time": "14:35",
+      "account": "DonAnton",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в целом по подсайтам не важно — важно, что х***ы сидят на ru — потому что своего родить не могут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1999802/#27472901",
+      "archive": ""
+    }
+  ]
+}

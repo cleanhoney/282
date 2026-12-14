@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-13",
+      "time": "16:12",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], о нет. Жрать говно это любимое занятие вас, х****в. Ты меня к этой хуйне не приплетай, шаровароносный тарась.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1909240/#26456412",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-13",
+      "time": "18:42",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а зэлибобочку называете ж********к или х***********м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1909139/#26457385",
+      "archive": ""
+    }
+  ]
+}

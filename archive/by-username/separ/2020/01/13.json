@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-13",
+      "time": "13:05",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "Вакарчук поет перед Путиным и российскими олигархами\nЧем справжнее и свидомее х**********т и порохобит, тем за большие деньги он встанет раком перед российскими олигархами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1909511/",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-13",
+      "time": "13:22",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user],...и тильки справжний х*****д та порохобит пишет в профиле Буркина Фасо!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1909511/#26455347",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-13",
+      "time": "13:22",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "ЧТУХ. Прозрение\nОчередная зрадушка от братьев наших меньших. Все плохо, кругом враги и долбоебы и тильки порохобиты знают истинный дао х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1909512/",
+      "archive": ""
+    }
+  ]
+}

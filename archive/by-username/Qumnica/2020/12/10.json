@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-10",
+      "time": "07:02",
+      "account": "Qumnica",
+      "community": "wtf",
+      "kind": "comment",
+      "quote": "Я поставила минус, потому что это была бесполезная информация, поданная явно в негативном ключе. Бессмысленный сарказм относительно \"коварных м******й\" притянут за слоновьи уши, как будто спам с рекламой порнухи является каким–то эксклюзивом на государственном уровне.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2054413/#28416713",
+      "archive": ""
+    }
+  ]
+}

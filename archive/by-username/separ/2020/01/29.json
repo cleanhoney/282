@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-29",
+      "time": "12:09",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "Х***ы на перепутье:  признать проигрыш или продолжать проигрывать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1916291/",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-29",
+      "time": "13:52",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], ох, лепота! У тебя была возможность оспорить ваш проигрыш, но ты решил по–другому. И это правильно. Проигравший х***л должен знать свое место.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1916291/#26551148",
+      "archive": ""
+    }
+  ]
+}

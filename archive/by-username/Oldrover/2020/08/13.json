@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-13",
+      "time": "16:18",
+      "account": "Oldrover",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], Давай попробуем в логику, ок?\nСначала ты возмущаешься, что я говорю за ВСЕХ Россиян, что нас не устраивает како то х*******н. Потом ты говоришь, что не знаешь никакого х********а.\nТак что же тебя возмущает–то? То, что я говорю за тебя, хотя тебя вполне устраивает х*******н, или то, что я употребляю незнакомые тебе слова?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023387/#27741934",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-13",
+      "time": "18:06",
+      "account": "Oldrover",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], Это же представитель народа–словодела. У них такой язык, в котором можно придумывать свои слова, главное, чтобы не как у м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023447/#27742529",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-13",
+      "time": "19:14",
+      "account": "Oldrover",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], давай.\nРоссия это страна;\nх*******н — территории, некогда бывшие страной. Ну, наверное, да, земля, деревья, вот это вот всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023387/#27742888",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-13",
+      "time": "19:54",
+      "account": "Oldrover",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], 1) ну, как бы тебе объяснить? Вот Россия — это страна\n2) х*******н — это бывшая страна, которую проскакали её жители.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023387/#27743113",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-13",
+      "time": "22:40",
+      "account": "Oldrover",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], Тебя устраивает х*******н под боком, маленький мазохист?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023387/#27743966",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-21",
+      "time": "12:04",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Это как сосед–алкаш выигравший в лоторею миллион.\nДа это же х***ы. Решили, что богатая Украина времён СССР — это их заслуга, быстренько под лозунги \"хватит кормить м******й\" оформили независимость, хотели стать второй Францией, прожрали запасы СССР и получили что получили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1966054/#27078813",
+      "archive": ""
+    }
+  ]
+}

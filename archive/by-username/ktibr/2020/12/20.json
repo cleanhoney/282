@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-20",
+      "time": "02:54",
+      "account": "ktibr",
+      "community": "dogs",
+      "kind": "comment",
+      "quote": "[user], был бы Рамштайн, если е***и.(с) анекдот",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2090031/#28473340",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-20",
+      "time": "20:10",
+      "account": "ktibr",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Эксперов, так скромненько, водя пальцем ноги по песку на асфальте: \" Ну извините... я столько пишу, что мне некогда читать е*******е анекдоты на анекдот.д3.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2090556/#28476325",
+      "archive": ""
+    }
+  ]
+}

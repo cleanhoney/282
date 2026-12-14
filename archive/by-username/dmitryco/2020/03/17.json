@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-17",
+      "time": "08:19",
+      "account": "dmitryco",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ленин говорил так о всех буржуазных интеллигентах и я придерживаюсь того же мнения. Ну а тот факт, что в эту самую \"интеллигенцию\" затесалось большое количество граждан е********о происхождения пусть каждый трактует по мере сил своих.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1943828/#26829598",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-17",
+      "time": "11:16",
+      "account": "dmitryco",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], нет, конечно же, я считаю, что во всех нациях есть свои подлецы и хорошие люди. Мне так моя бабушка говорила, а звали её Роза Авраамовна. А ещё дедушка мой Дмитрий Моисеевич иногда приговаривал, что \"есть, Дима, ж**ы, а есть е***и\".\n\nПросто, понимаешь, вот эти Кацы–Шацы–Альбацы, это не е***и как бы, а кто они — пусть каждый вывод сам делает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1943828/#26830408",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-17",
+      "time": "12:03",
+      "account": "dmitryco",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ксенофобии к кому? К е****м или к, прости уж, \"говну нации\" (да хоть бы и е*******й)?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1943828/#26830746",
+      "archive": ""
+    }
+  ]
+}

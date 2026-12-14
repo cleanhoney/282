@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-18",
+      "time": "12:21",
+      "account": "randoom666",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user], > Ага, и подпись — Фишман.\n> А сам на здоровье, жахайся в зубы с \"ж**о–бандеривцами\",\n > и кстати, не припомню, чтоб зиговал, советское многонациональное воспитание не позволяет.\nОх, тяжело тебе в жизни будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1979793/#27254314",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-18",
+      "time": "15:58",
+      "account": "randoom666",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user], ну, если вы проводите аналогию между е*******й фамилией и татаро–монгольским игом... Я понял, прочитав ваш ответ, что вы намекаете на коммунистически–е*******е иго, а это уже обобщение и ксенофобия. Надеюсь, что я просто не правильно понял.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1979793/#27255595",
+      "archive": ""
+    }
+  ]
+}

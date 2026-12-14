@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-05",
+      "time": "19:07",
+      "account": "Motolog",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кристальный х***л,\nГромадяне, вы в жопе!\nТююю, так в России ещё хуже...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1956341/#26970358",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-05",
+      "time": "19:21",
+      "account": "Motolog",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у нас в Ольгино я самый быстрый по скорости реакции на х****в...даже повышенный коэффициент за сообщения получаю.\nКонечно не как у вас в Африке, но на ежедневного ежа хватает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1956341/#26970492",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-05",
+      "time": "19:43",
+      "account": "Motolog",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], такую логику ещё хоть как–то понять можно, у х****в все гораздо хуже.\n«Пускай у меня сарай горит, а вот говорят, что у соседа корова сдохла».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1956341/#26970695",
+      "archive": ""
+    }
+  ]
+}

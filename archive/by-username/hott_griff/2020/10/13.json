@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-13",
+      "time": "08:15",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ну, жопой юлишь ты, как типичный х***л. Четко скажи ты за Байдена или за Трампа.\nИли кишка тонка и порох в пороховницах отсырел, а ягоды в ягодицах усохлись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2052003/#28095554",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-13",
+      "time": "18:05",
+      "account": "hott_griff",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], ну куда же без мнения х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2052441/#28098658",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-13",
+      "time": "22:54",
+      "account": "hott_griff",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], х***л, в данном контексте, не национальность, а определение характера.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2052441/#28100464",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-13",
+      "time": "23:22",
+      "account": "hott_griff",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], информация из официальных источников является верной, если не доказано иное.\n\nОзхо даже не вспоминай, уже не позорься и не закапывай себя дальше.\nТак что с доказательствами? Будут? Или как х***ы с Мариком, будешь утверждать, что качки–милиционеры кидали сами в себя?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2052441/#28100638",
+      "archive": ""
+    }
+  ]
+}

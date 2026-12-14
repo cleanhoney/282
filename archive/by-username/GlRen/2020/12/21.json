@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-21",
+      "time": "12:29",
+      "account": "GlRen",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "vorchuchelo, да какие 6, уж скоро 30 лет будет, как у них м*****и во всем виноваты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2090824/#28478860",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-21",
+      "time": "20:43",
+      "account": "GlRen",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], оно х***л, оно тупое",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2090516/#28481620",
+      "archive": ""
+    }
+  ]
+}

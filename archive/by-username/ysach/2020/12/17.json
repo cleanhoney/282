@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-17",
+      "time": "15:11",
+      "account": "ysach",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], может забанить этого ебанутого? Х***ы уже вылезли. Это существо неадекватно. Говорить не умеет даже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2088811/#28459797",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-17",
+      "time": "18:33",
+      "account": "ysach",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], Причем опять х***ы? Нужно быть х****м, чтобы говорить очевидные вещи?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2088811/#28460885",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-25",
+      "time": "13:20",
+      "account": "iocus",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], вы забыли добавить \"е***и\", остальные вполне себе оставались, разрабатывая для Адольфа новую технику, ту же ФАУ2, реактивную авиацию",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1916234/#26530212",
+      "archive": ""
+    }
+  ]
+}

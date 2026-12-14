@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-23",
+      "time": "05:56",
+      "account": "C-licker",
+      "community": "kamepa_motop",
+      "kind": "comment",
+      "quote": "[user], ну раньше и нигеров с ж****и можно было по–всякому упоминать. А теперь чуть не так упомянешь — и можно работы лишиться. Они тоже ненормальные? Книжки и фильмы с нигерами тоже запретить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2070572/#28327069",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-23",
+      "time": "09:21",
+      "account": "C-licker",
+      "community": "kamepa_motop",
+      "kind": "comment",
+      "quote": "[user], ну то есть ж***в и нигеров тоже надо запретить снимать в кино и книжки про них не печатать? Или их можно считать за нормальных людей?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2070572/#28327393",
+      "archive": ""
+    }
+  ]
+}

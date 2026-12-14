@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-15",
+      "time": "20:16",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], погоди, болезный, но флаг Белоруссии выглядит несколько иначе. Ты не знал? Тебе простительно, ты же х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2024517/#27754889",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-15",
+      "time": "20:42",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], меня всегда умиляет, как у вас все легко — пошел и флаг сделал, пошел и наколенники купил, пошел и бутылку молотова купил, и всё спонтанно и неорганизованно.\nА потом визжите, что в военторге кто–то что–то покупает.\nСкажи, х***л, за что ты так белорусов ненавидишь, что желаешь им участи Украины? Скажи, мразь ты лицемерная, ты действуешь по принципу вляпался сам, заляпай других?\nТы меня, кстати, на еще один пост надоумил, ща поглумимся над вашим углеродным следом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2024517/#27755007",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-15",
+      "time": "21:21",
+      "account": "xaerostar",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], написал х***л из Польши.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2024494/#27755239",
+      "archive": ""
+    }
+  ]
+}

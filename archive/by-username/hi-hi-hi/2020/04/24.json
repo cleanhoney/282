@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-24",
+      "time": "01:02",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а вот тебя, судя по всему, таки пиздили, если это первое, что ты смог выдумать своей тупой х******й башкой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1967777/#27099517",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-24",
+      "time": "01:03",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а что ты за Россиюшку так распереживался, чому не пышаешься потужными досягненнями х***о–танкостроення?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1967764/#27099520",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-24",
+      "time": "12:28",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну, подъебал так подъебал! Или, постой, ты сейчас эстонское танкостроение с украинским сравнил? Не скрою, лучше х****в обосрать даже у меня бы не получилось, молодец!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1967764/#27101431",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-24",
+      "time": "12:35",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], утрись, х*****д, смени шаровары, ты всрався",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1967764/#27101477",
+      "archive": ""
+    }
+  ]
+}

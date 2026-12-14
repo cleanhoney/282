@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-08",
+      "time": "09:30",
+      "account": "hott_griff",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], так х***ы и картоплю завезли в Америку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2082943/#28404712",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-08",
+      "time": "10:02",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Х***ы считали, что китайцев можно разжалобить на братскую дружбу.\nХуем–по–губам. Киты ещё и последние обосраные шаровары заберут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2082978/#28404825",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-08",
+      "time": "22:03",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], просто х********и проебали то, что досталось им от нас, от всего Союза. То есть просрали наше, общее, советское.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2082978/#28408914",
+      "archive": ""
+    }
+  ]
+}

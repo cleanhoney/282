@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-27",
+      "time": "09:38",
+      "account": "hott_griff",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], хрущев что? Курировал создание бомбы? Человек не отличающий штуцер от румпеля?\nТы х***л чтоли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2029869/#27821100",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-27",
+      "time": "19:47",
+      "account": "hott_griff",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], тебе то, х***у что?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2030292/#27825210",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-27",
+      "time": "21:39",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ты то вообще полоумный х********к. С тебя и спроса то нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2030226/#27826031",
+      "archive": ""
+    }
+  ]
+}

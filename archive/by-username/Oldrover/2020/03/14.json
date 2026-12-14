@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-14",
+      "time": "18:13",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я думаю, ты обосрался в чатике, у тебя припекло, ты начал пытаться боксировать, и облажался окончательно.\nМой тебе совет: иди и строй свою страну, х***л, сам, в России ты уже всех заебал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1942399/#26813869",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-14",
+      "time": "22:01",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], мне кажется, ты разбалован нашим мобильным интернетом. Ну откуда у х*****ы на границе со Словенией доступ в инет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1942379/#26815124",
+      "archive": ""
+    }
+  ]
+}

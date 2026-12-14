@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-19",
+      "time": "12:38",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "volk–kuraga, твои х********е гены всё ещё не позволяют тебе понять, в чём посыл этого поста.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1944900/#26844208",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-19",
+      "time": "12:46",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кляты м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1944900/#26844258",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-19",
+      "time": "22:02",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как просто ты слился. Но я понимаю. Тяжело объяснять, почему говно не говно. Практически невозможно. Х****м остаётся только бездоказательно пиздеть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1944900/#26847907",
+      "archive": ""
+    }
+  ]
+}

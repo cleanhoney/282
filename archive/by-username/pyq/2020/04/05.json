@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-05",
+      "time": "11:29",
+      "account": "pyq",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****м тяжело принять, но Россия охрененно большая. Ты про Норильск что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1955835/#26967303",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-05",
+      "time": "21:12",
+      "account": "pyq",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у м******й есть тесты своей разработки. Вектор производит. Тот самый что изобрел вакцину от Эболы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1956341/#26971446",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-05",
+      "time": "21:35",
+      "account": "pyq",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], логика х***а чудна и непредсказуема. Тесты Вектора проверялись еще в Китае до того как эпидемия добралась до РФ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1956341/#26971641",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-05",
+      "time": "23:54",
+      "account": "pyq",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Боевой х***л как есть — нифига не знает, копирует первое попавшееся в гугле.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1956341/#26972732",
+      "archive": ""
+    }
+  ]
+}

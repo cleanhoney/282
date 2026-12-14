@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-17",
+      "time": "18:24",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], расскажи это местным х****м, которые сюда пачками лезут, а сидеть на жмеринка.ua не хотят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2040387/#27949113",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-17",
+      "time": "19:11",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], ну да, ну да, на Х*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2040465/#27949416",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-17",
+      "time": "20:58",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], тупые х***ы вообще ничего не построили. Вы даже сайт себе запилить не можете, сюда пачками лезете, жалкие вы и бесполезные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2040465/#27950058",
+      "archive": ""
+    }
+  ]
+}

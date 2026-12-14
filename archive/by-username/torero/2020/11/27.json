@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-27",
+      "time": "20:34",
+      "account": "torero",
+      "community": "america2020",
+      "kind": "comment",
+      "quote": "[user], А тут даже не показательные, а самые обычные е***и собрались и это как раз тоже показательно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2076913/#28352928",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-27",
+      "time": "20:52",
+      "account": "torero",
+      "community": "america2020",
+      "kind": "comment",
+      "quote": "[user], Я просто к тому, что когда вы кого–нибудь убиваете (даже не военного), то или радуйтесь где–нибудь в закрытых местах или не задавайте другим вопросы — а за что вы можете не любить е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2076913/#28353032",
+      "archive": ""
+    }
+  ]
+}

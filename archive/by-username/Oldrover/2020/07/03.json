@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-03",
+      "time": "12:52",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], нам? Очередная х*****а детектед. Да что же вы так палитесь–то, недотыкомки?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2004517/#27525460",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-03",
+      "time": "13:20",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], дискуссию? Ты спорол обычную для х***а херню. Никто с тобой дискутировать не собирался и не собирается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2004517/#27525600",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-03",
+      "time": "20:14",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Что ж, как известно, х***ы даны нам на потеху и в назидание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2004670/#27528059",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-03",
+      "time": "22:25",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], В Перу уже разгорается коррупционный скандал. Ничего необычного, так всегда случается, когда в деле замешаны х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2004670/#27528795",
+      "archive": ""
+    }
+  ]
+}

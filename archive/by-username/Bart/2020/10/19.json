@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-19",
+      "time": "23:05",
+      "account": "Bart",
+      "community": "caramba",
+      "kind": "comment",
+      "quote": "[user], ну, в ренуте все друг друга ненавидят. +х***ы и провокаторы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2055391/#28132832",
+      "archive": ""
+    }
+  ]
+}

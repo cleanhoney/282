@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-10",
+      "time": "01:21",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], классный х******й получился. Вот что значит талантливый украинский народ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2067661/#28252729",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-10",
+      "time": "21:39",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], серьёзно?\nНе подскажешь, х***а кусок, что такое Sputnik–V?\n\n Крім цього, 12 серпня ц.р. Уряд штату Парана підписав Меморандум про взаєморозуміння з Російським фондом прямих інвестицій для розширення технічного співробітництва, трансферу технологій та проведення досліджень щодо російської вакцини “Sputnik–V”, а 11 вересня ц.р. Уряд штату Баія уклав угоду про співробітництво з Російським фондом прямих інвестицій щодо постачання 50 млн.доз російської вакцин",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2068091/#28257441",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-26",
+      "time": "18:35",
+      "account": "Murka",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], я говорила о простых ирландцах (которых [user] предложил именовать \"х*****и\", раз уж шельта, мол, перевели как \"цыгане\").",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1916694/#26536630",
+      "archive": ""
+    }
+  ]
+}

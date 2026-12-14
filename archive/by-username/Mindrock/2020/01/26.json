@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-26",
+      "time": "22:25",
+      "account": "Mindrock",
+      "community": "pechal",
+      "kind": "comment",
+      "quote": "[user], ещё один доморощенный демагог. Да, и на завтрак детей я тоже ем. Обожаю с хрустящей корочкой, на вертеле. При чём тут вообще антисемитизм? У меня много замечательных друзей е*******й национальности. Да, весьма меркантильная нация, ничего не хочу сказать. Точно также как русские — весьма распиздяйская нация. Давайте, записывайте уже и в русофобы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1913016/#26537890",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-26",
+      "time": "22:37",
+      "account": "Mindrock",
+      "community": "pechal",
+      "kind": "comment",
+      "quote": "[user], потому что можно быть просто меркантильным, а можно вдобавок ещё и вором–прайдохой. МБХ — квинтэссенция первого и второго. Гремучая смесь е********о интеллекта и меркантильности с воровской натурой и хитростью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1913016/#26537946",
+      "archive": ""
+    }
+  ]
+}

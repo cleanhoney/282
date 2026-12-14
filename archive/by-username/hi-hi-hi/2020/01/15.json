@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-15",
+      "time": "16:09",
+      "account": "hi-hi-hi",
+      "community": "antipolitota",
+      "kind": "comment",
+      "quote": "Дай угадаю. Это х***ы/х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1910866/#26469267",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-15",
+      "time": "17:14",
+      "account": "hi-hi-hi",
+      "community": "antipolitota",
+      "kind": "comment",
+      "quote": "[user], это х***л–борцун.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1910866/#26469735",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-15",
+      "time": "19:37",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], какой меч? Разве е***и кого–то победили во 2–ой мировой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1910886/#26470737",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-15",
+      "time": "20:13",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], ага. Вместе с Википедией. Е*******й терроризм — акты насильственных действий, совершавшихся е*****и на территории Подмандатной Палестины или в Израиле. Современный е*******й терроризм на территории Израиля оформился в 1930—1940–е годы в процессе борьбы е*******й общины за обретение политической независимости и за национальный суверенитет Израиля.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1910886/#26470942",
+      "archive": ""
+    }
+  ]
+}

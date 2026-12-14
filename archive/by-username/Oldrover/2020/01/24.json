@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-24",
+      "time": "19:00",
+      "account": "Oldrover",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Это что же, х***ы вот прям настолько всех задрали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1915824/#26526109",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-24",
+      "time": "22:55",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], он не жадный: после того как стальные легионы х****в, стремительным домкратом прокатившись по мокшанским болотам, сломят всякое сопротивление, они позволят своим второстепенным союзникам символически взять столицу Мордора.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1916073/#26527675",
+      "archive": ""
+    }
+  ]
+}

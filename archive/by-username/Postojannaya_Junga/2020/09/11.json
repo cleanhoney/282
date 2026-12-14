@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-11",
+      "time": "11:27",
+      "account": "Postojannaya_Junga",
+      "community": "sprosi_d3",
+      "kind": "comment",
+      "quote": "Политота — этот анекдотичный рассадник хомяков Ваняльного, х********в и откровенных дебилов. Ну, что ещё там можно обсуждать?\nКороче, она утонула. Давно. В собственных испражнениях.\n\nИ потому все приличные люди давно поставили этот азилум в игнор.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2037507/#27911761",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-11",
+      "time": "20:23",
+      "account": "Postojannaya_Junga",
+      "community": "fey",
+      "kind": "post",
+      "quote": "Из цикла \"Петербуржские х******и\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2037820/",
+      "archive": ""
+    }
+  ]
+}

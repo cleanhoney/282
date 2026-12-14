@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-09",
+      "time": "01:49",
+      "account": "rongo",
+      "community": "wtf",
+      "kind": "comment",
+      "quote": "[user] ты же не будешь оспаривать факт, что украинские vpn сервера редки и нужны специальные усилия, чтобы найти их, дабы у постов появился жовтоблакитный флажок. Ну да ладно, спишем на клятых хитрых м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2054413/#28409844",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-09",
+      "time": "01:56",
+      "account": "rongo",
+      "community": "wtf",
+      "kind": "comment",
+      "quote": "[user], есть такая фигня — Бритва Оккама называется. Глянь на досуге.\n\nНо м*****и безусловно коварны и хитры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2054413/#28409867",
+      "archive": ""
+    }
+  ]
+}

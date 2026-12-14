@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-09",
+      "time": "12:57",
+      "account": "torero",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], Да е******о–фашисто, празднуйте свои праздники в своем тесном кругу. Всем остальным насрать на ваши пейсахи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1958544/#26997651",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-09",
+      "time": "13:29",
+      "account": "torero",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], Просто заебало, что е***и вечно всю свою хуету, которая всем остальным нахер не вперлась, выставляют напоказ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1958544/#26997844",
+      "archive": ""
+    }
+  ]
+}

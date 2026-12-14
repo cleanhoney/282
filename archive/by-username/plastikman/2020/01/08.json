@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-08",
+      "time": "00:54",
+      "account": "plastikman",
+      "community": "kocmoc",
+      "kind": "comment",
+      "quote": "Уважаемые х***ы, зачем вы пишете про российские проблемы? У вас свои закончились?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1906580/#26423319",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-08",
+      "time": "12:29",
+      "account": "plastikman",
+      "community": "kocmoc",
+      "kind": "comment",
+      "quote": "[user], а ты очень умный и сиксуальный х******к, стоишь в белом красивом пальто, оно, правда, с тылу маненько копченое )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1906580/#26425667",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-25",
+      "time": "07:06",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], доооо! 30 000 рублей — це ж гроши! Мать родную возненавидишь, не то что ж*************в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1948620/#26881858",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-25",
+      "time": "19:07",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну, признали вину. Что не так–то?\nУ тебя какая–то тупая логика — \"если человек приятный, значит, не преступник\". Педагог, член партии и вообще украинец Чикатило хихикает в кулачок.\nИ, если ты не в курсе, благодаря безбожной тоталитарной ж**************й власти Королёв и стал тем Королёвым, которого мы знаем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1948620/#26885620",
+      "archive": ""
+    }
+  ]
+}

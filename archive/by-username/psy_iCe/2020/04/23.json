@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-23",
+      "time": "19:22",
+      "account": "psy_iCe",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Мальчик, я там родился и меня не раз и не два кацапом и м******м называли еще в 1987 году, усёк?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1967129/#27097274",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-23",
+      "time": "23:07",
+      "account": "psy_iCe",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Вы, х***ы, сами себе первейшие враги. НИКТО на вашу целостность не посягает кроме вас же самих. Нормальные украинцы в Донецке и Луганске первыми опомнились и до сих пор находятся под обстрелом х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1967129/#27098882",
+      "archive": ""
+    }
+  ]
+}

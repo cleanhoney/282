@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-25",
+      "time": "15:16",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "\"М*****и, отъебитесь от нас, мы идем в Европу, а вы мокши на болотах\", — сказали украинцы, и попросили у Автоваза продать им линию по сборке автомобилей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1948841/#26884012",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-25",
+      "time": "16:11",
+      "account": "ripcord",
+      "community": "citatio",
+      "kind": "post",
+      "quote": "Ахха–ха–ха–ха!\nКогда х***л 6 лет думал, что воюет с Россией, а потом узнал, что Украина начала производить у себя российские автомобили на ЗАЗе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1948916/",
+      "archive": ""
+    }
+  ]
+}

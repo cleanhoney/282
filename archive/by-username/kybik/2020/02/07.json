@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-07",
+      "time": "09:10",
+      "account": "kybik",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], е***и, хули",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1923927/#26603346",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-07",
+      "time": "09:48",
+      "account": "kybik",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], а схуяли собственно осуждать сирийцев, если охуевшие е***и в наглую расстреливают столицу суверенного гос–ва?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1923927/#26603520",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-07",
+      "time": "23:35",
+      "account": "kybik",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "а не хуй с е*****и в друзья играть",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1924182/#26608322",
+      "archive": ""
+    }
+  ]
+}

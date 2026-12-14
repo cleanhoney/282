@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-05",
+      "time": "18:18",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], диванный е***й опять человеческой крови жаждет..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2005457/#27536881",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-05",
+      "time": "22:15",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ок, тебя изнасиловали \"х***ы\" и теперь везде видятся, извини :–(",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2005457/#27538225",
+      "archive": ""
+    }
+  ]
+}

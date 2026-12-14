@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-22",
+      "time": "10:43",
+      "account": "hott_griff",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], Гамбург имеет отношение к гамбургеру?\nХуясе шмаль у вас. Х*******я, легализованная?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2091216/#28484464",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-22",
+      "time": "23:26",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а воду крымчанам, золы перекрыли из большой любви к ним, да? Ну, чтобы все в Крыму высохло. А чтобы любовь х*******я крымчанам ровнее зашла, вы потом ещё и электроэнергию обрубили, правильно? Опять же, чтобы любовь х*******ю крымчане прочувствовали через отключение летскихбсадов, школ, больниц и роддомов от электричества и водоснабжения?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2091500/#28488537",
+      "archive": ""
+    }
+  ]
+}

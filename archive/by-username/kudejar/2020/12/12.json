@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-12",
+      "time": "12:06",
+      "account": "kudejar",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Боярскому:\n\nЗачем ты, Миша, так орешь,\nДавно ограбленный е***й?\nТы Д’Артаньяна не тревожь,\nОн дворянин, а ты — плебей.\n\nМихалкову:\n\n Россия!\n Чуешь этот странный зуд?!\n Три Михалкова по тебе ползут!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2086090/#28430013",
+      "archive": ""
+    }
+  ]
+}

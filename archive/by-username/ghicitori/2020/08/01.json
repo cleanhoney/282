@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-01",
+      "time": "09:24",
+      "account": "ghicitori",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], Так кремлеботы даже на нашем замшелом 74.ru в комментариях драмы устраивали: в 2014 про Украину новость появляется — тут же толпа сочувствующих Путину одинаковыми словами, и несколько \"буйных х****в\" с напористым \"мы вас, русских, на сало порежем\".\n\nА про меня вы сами нихрена не знаете, а уже домыслили как ничего не знающего, и вписали во враги народа. И каждый раз у вас с таким усердием и ненавистью. Вот поэтому вас и называю дискредитированием левого движения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2016912/#27674684",
+      "archive": ""
+    }
+  ]
+}

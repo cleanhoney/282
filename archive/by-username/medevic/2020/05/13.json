@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-13",
+      "time": "15:20",
+      "account": "medevic",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], интересно, а какой–то в х*******и НДС? Ой, 20%. Прям как в России. И больше чем в СА. Це зрада или перемога?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1978643/#27224238",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-13",
+      "time": "15:24",
+      "account": "medevic",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], это же про х****в — жрут говно, лишь бы м******м назло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1978643/#27224258",
+      "archive": ""
+    }
+  ]
+}

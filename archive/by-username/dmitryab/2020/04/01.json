@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-01",
+      "time": "16:50",
+      "account": "dmitryab",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Этот тоже все время дискутирует с воображаемой х******й. Все свободное время шерстит в сети, ищет какие–то аргументы, ролики, кому–то их предъявляет в пустоту...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953453/#26936953",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-01",
+      "time": "20:05",
+      "account": "dmitryab",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да сам ты сука кастрюлеголовая. Какой дрянью вы с утра накидываетесь, что вам целый день мерещатся х***ы, кастрюли и шаровары?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953450/#26938658",
+      "archive": ""
+    }
+  ]
+}

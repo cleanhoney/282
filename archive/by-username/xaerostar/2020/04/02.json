@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-02",
+      "time": "00:29",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], поделись, как ты умудрился сделать такие выводы? Не стесняйся, это очень интересно. Понимаешь, х*********а еще полностью не изучена и твой ответ поможет в этом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953768/#26940584",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-02",
+      "time": "14:22",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да, косяк, надо было назвать не \"занимательная математика\", а \"х*******я математика\". Это картинка с украинского паблика, если ты не заметил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953996/#26944036",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-02",
+      "time": "14:26",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я неправильно назвал пост и не все оценили эту картинку с украинского паблика, надо было назвать не \"занимательная математика\", а \"х*******я математика\".\nНо возбудились!\n\n[image: https://cdn.jpg.wtf/futurico/5c/b3/1585826727-5cb395747318a5c7474014cc2ac4aad5.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953996/#26944068",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-04",
+      "time": "02:17",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****м больно и это прекрасно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1954948/#26957583",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-04",
+      "time": "02:19",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А я вот думаю, что х***ы сразу рождаются со зрадой. В дупе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1955263/#26957588",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-04",
+      "time": "12:32",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], давай еще разок, х*****д, все хуйня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1954738/#26959648",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-04",
+      "time": "16:12",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я смотрю, в какого х***а не плюнь — обязательно попадешь в талантливого экономиста, нефтяника, вирусолога и фтизиатра в одном лице. Одно непонятно, почему же вы в глубокой жопе?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1955496/#26961284",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-25",
+      "time": "00:04",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], 75 лет назад 24 июня фашистские знамёна были брошены к подножию мавзолея. Вам, х****м, лучше об этом не забывать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2000677/#27481443",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-25",
+      "time": "01:15",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], ох как тебя подорвало, х*****к! Видать, многое дед успел высказать по поводу независимой Украины. Счастье, что он не увидел, во что вы скатились.\n И это тебе держать ответ перед дедом за то, как ты просрал всё, что он защищал и за что проливал свою кровь. Ты же предал его, понимаешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2000677/#27481714",
+      "archive": ""
+    }
+  ]
+}

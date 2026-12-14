@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-15",
+      "time": "19:24",
+      "account": "hi-hi-hi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], вау, 1 пист аж с 2015 года. Потужно врезал, х*****д, очень потужно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980092/#27239486",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-15",
+      "time": "20:20",
+      "account": "hi-hi-hi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], це не люди, це х***ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980092/#27239911",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-15",
+      "time": "20:50",
+      "account": "hi-hi-hi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], не ссы, х*****к",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980092/#27240145",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-15",
+      "time": "20:54",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], горишь, х*****д",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980059/#27240171",
+      "archive": ""
+    }
+  ]
+}

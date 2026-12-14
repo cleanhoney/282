@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-04",
+      "time": "22:49",
+      "account": "Kapitan_Krab",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], как давно нацисты везде мерещатся? Высказывание 'х***л' разве не признак того же нацизма или шовинизма?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2048504/#28049110",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-04",
+      "time": "23:30",
+      "account": "Kapitan_Krab",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], какое еще определение, \"проффесор\"? Да, х***л — оскорбление по национальности. Впрочем ты и сам знаешь, ради этого собственно и используешь, попутно включая дурачка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2047966/#28049262",
+      "archive": ""
+    }
+  ]
+}

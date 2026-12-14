@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-29",
+      "time": "17:56",
+      "account": "322223",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Забавный нюанс ещё и в том, что у х*****ы с российской проксёй в профиле вообще Кипр указан. Совсем запутался, собака, остров наш своими высерами позорит...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1951036/#26913925",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-29",
+      "time": "19:33",
+      "account": "322223",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Да, совершенно верно. Оно ещё и \"россиянином\" себя называет. С сербским флажком, х********и взглядами и Германией в профиле. Налицо явная дисфункция межушного ганглия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1951404/#26914608",
+      "archive": ""
+    }
+  ]
+}

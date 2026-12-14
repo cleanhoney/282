@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-18",
+      "time": "11:22",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну в 86 положим х****в еще не было, а вот щас да",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1964310/#27057379",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-18",
+      "time": "22:50",
+      "account": "kybik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не, не было, были селюки, кугуты, роклы, западенцы, а х****в не было",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1964310/#27061769",
+      "archive": ""
+    }
+  ]
+}

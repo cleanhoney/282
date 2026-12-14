@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-30",
+      "time": "00:12",
+      "account": "TotSamyiStalinist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], думаешь, х******й не знает об этом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1950817/#26916989",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-30",
+      "time": "02:44",
+      "account": "TotSamyiStalinist",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Неизменный [user], чьи родители среди миллионов украинских гастарбайтеров и проституток трудятся в России, сменил Рвана на Драна и ооочень доволен переменами. Колесо Генотьбы служит не просто в качестве циркового аттракциона для россиян, но и как грозное предупреждение — не становитесь животными — х*******и дегенератами как [user] и прочая шваль.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1951307/#26917534",
+      "archive": ""
+    }
+  ]
+}

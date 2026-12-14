@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-11",
+      "time": "11:16",
+      "account": "Terran",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Все равно вылезет сейчас какой–нибудь х***л, который придумает, почему Россия и в этом виновата.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1908328/#26443816",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-11",
+      "time": "14:48",
+      "account": "Terran",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Я все гадал, как русских приплетут к трагедии. Х***ы не до всех взрывов еще добрались. Они то не знают, кто устроил Большой взрыв, из которого родилась вселенная. Не спрашивайте, как это Путин сумел сделать. Х***ы и это придумают.\n\nP.S. Х***ы — это не все жители Украины, а говнистая мини–нация внутри страны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1908411/#26445028",
+      "archive": ""
+    }
+  ]
+}

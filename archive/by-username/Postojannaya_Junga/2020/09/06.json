@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-06",
+      "time": "12:46",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Нет более подлого восточноевропейца, чем поляк. Всю жизнь поляк завидует фрицу и хочет стать им, хотя в душе и ненавидит. Но ещё больше поляк ненавидит и боится русского.\nА белорусы и х***ы для поляка — просто корм.\nСволочная нация эти поляки. Хуже румын.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2034959/#27880121",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-06",
+      "time": "14:27",
+      "account": "Postojannaya_Junga",
+      "community": "pareidolia",
+      "kind": "comment",
+      "quote": "Суудя по шнобелю и выпученым зенкам, он всё–таки загорелый е***й. Из дерьмантина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2035033/#27880597",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-06",
+      "time": "18:48",
+      "account": "Postojannaya_Junga",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], это как в старом е*******м анекдоте:\n — Изенька, никогда не спорь с идиотом. Люди со стороны могут непонять, кто из вас кто? :))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2035074/#27881718",
+      "archive": ""
+    }
+  ]
+}

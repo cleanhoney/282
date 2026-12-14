@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-07",
+      "time": "20:51",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Всё это хорошо, но как же ж**ы могут продавать оружие ч****м?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2066120/#28240516",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-07",
+      "time": "22:28",
+      "account": "Postojannaya_Junga",
+      "community": "context",
+      "kind": "comment",
+      "quote": "[user], с чего ты взял, что не российские? Х***ы, вон отапливаются российским газом и жрут российскую свинину, и не брезгуют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2066167/#28241154",
+      "archive": ""
+    }
+  ]
+}

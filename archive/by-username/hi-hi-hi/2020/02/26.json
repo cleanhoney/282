@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-26",
+      "time": "15:40",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], то другое. Картавая либерда и х*****а просто обязаны иметь ботов, чтобы противостоять орде.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1933824/#26711161",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-26",
+      "time": "17:34",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], представляешь, какой–то ч***а, а хуесосит х********в — мое почтение!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1933936/#26711761",
+      "archive": ""
+    }
+  ]
+}

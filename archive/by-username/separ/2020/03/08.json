@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-08",
+      "time": "15:47",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "Максим Ткачук поет «Смуглянку» в Лондоне\nНу что, х***ы, держите дупы!\n\nПобеду сразу в трех номинациях песенного конкурса Stars of the Albion одержал Максим Ткачук, обойдя представителей 23 стран. Конкурс был посвящен 75–летию Победы в Великой Отечественной войне. На родине победителя встретили травлей и негодованием.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1939258/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-03",
+      "time": "08:39",
+      "account": "medevic",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], я знаю. Удел х****в — тихо украсть, а не референдумы проводить. Как 30 лет назад Крым прибрали.\nНо то время прошло, теперь Украина — цеевропа, демократическое государство и всё такое. А не тюрьма народов. Поэтому назови закон Украины, по которому любой регион может провести референдум и отделиться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2033026/#27860741",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-03",
+      "time": "12:18",
+      "account": "medevic",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], Крым планировался со своей Конституцией, законами и своим президентом. Практически должен быть отдельным государством. За это и голосовали на референдуме. Но х***ы при содействии алкаша насрали на мнение крымского народа.\nВ 14 году просто всё повторилось. На этот раз без алкаша.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2033026/#27862086",
+      "archive": ""
+    }
+  ]
+}

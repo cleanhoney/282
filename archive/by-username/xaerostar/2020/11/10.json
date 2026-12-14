@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-10",
+      "time": "00:04",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], совершенно верно! Никакой разницы нет, ведь это все х*******и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2067661/#28252424",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-10",
+      "time": "08:40",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], совершенно верно! Никакой разницы нет, ведь это все х*******и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2067661/#28253443",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-10",
+      "time": "11:09",
+      "account": "xaerostar",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], А ты молодец, настоящий х*****к — обосрался, но голову высоко держишь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2067785/#28254017",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-10",
+      "time": "11:37",
+      "account": "xaerostar",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Ахаха! Ты бы, дебил, сначала посмотрел, как проходят эти газовые потоки. Лучше скажи, кто х****в выдавил с побережья Черного моря!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2067785/#28254156",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-10",
+      "time": "23:48",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], нет, нет, ты не ебанутый. Ты еще хуже — ты х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2068091/#28258093",
+      "archive": ""
+    }
+  ]
+}

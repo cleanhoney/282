@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-10",
+      "time": "19:05",
+      "account": "torero",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Да ладно, не преувеличивай! Президентик — е***й, барыги — е***и и куча местных укроевреев любят обниматься с потомками рагулей которые ходят между трупами на фото.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1977128/#27206650",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-10",
+      "time": "19:33",
+      "account": "torero",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], В каком списке? Леня тут страдает по поводу Освенцима и Бабьего Яра, я ему объясняю, что он какой–то глупый чувствительный е***й, более продвинутые кричат \"Слава Украине\" и обнимаются с рагулями любящими Бандеру и Упа. Так что, Леня, ты не переживай так, ты просто старомодный какой–то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1977128/#27206799",
+      "archive": ""
+    }
+  ]
+}

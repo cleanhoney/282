@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-25",
+      "time": "14:30",
+      "account": "Postojannaya_Junga",
+      "community": "hoboctu",
+      "kind": "comment",
+      "quote": "Опять х*******я пропаганда? Как там Лвiв поляки ещё не спиздили?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2029183/#27810588",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-25",
+      "time": "23:57",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Блять, как пить дать, м*****и со спутника лазером подожгут, чтобы устроить х****м Бурнинг Мэна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2029425/#27813553",
+      "archive": ""
+    }
+  ]
+}

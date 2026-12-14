@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-27",
+      "time": "02:40",
+      "account": "Vitruvius",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "Эх, опять закрасят. Не те стихи написали. Надо было:\n\n\"скатертью вам, х***ы, и рушником дорога.\nСтупайте от нас в жупане, не говоря в мундире,\nпо адресу на три буквы на все четыре\n\nстороны. Пусть теперь в мазанке хором Гансы\nс ляхами ставят вас на четыре кости, поганцы\"\n\nЭти еще двести лет провесят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1986134/#27308335",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-14",
+      "time": "01:01",
+      "account": "Postojannaya_Junga",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user], а вот эти \"придомовые\", которые все как один, держат ч***и, торгующие по ночам бухлом, нужно вообще нахер закрывать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2086937/#28438290",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-14",
+      "time": "11:47",
+      "account": "Postojannaya_Junga",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user], ясно. Ты из Х*******и и потому в русский магазин схощить не можешь. Тогда поскачи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2086937/#28439506",
+      "archive": ""
+    }
+  ]
+}

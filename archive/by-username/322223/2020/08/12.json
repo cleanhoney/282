@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-12",
+      "time": "11:36",
+      "account": "322223",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], Человек, мне кажется, что ты не понял, что я всего лишь пытаюсь помочь тебе разобраться, почему выше [user], обращаясь к тебе, упомянул х****в :)))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2022403/#27733930",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-12",
+      "time": "14:08",
+      "account": "322223",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "G–Host, \"Новость\" 2015 года с х*******й помойки? И чё, и как?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2022897/#27734814",
+      "archive": ""
+    }
+  ]
+}

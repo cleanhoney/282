@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-27",
+      "time": "17:22",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я про то и укропу талдычу шесть, блд, лет — в таких делах ты либо за народ, либо за игры в самостийность. Ну пройдено уже всё, бери учебник политической истории ХХ века, читай. Но нет, укропу проще убивать донбасский мирняк и могилизироваться в угоду чужим миллиардам, чем начать читать и думать.\nКляти м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1950096/#26899116",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-27",
+      "time": "19:12",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], пролетариату нечего терять, кроме своих цепей, говорили тоталитарные ж************и начала ХХ века.\nАмериканские граждане ХХI века крутили у виска от зависти, слушая это",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1950096/#26899907",
+      "archive": ""
+    }
+  ]
+}

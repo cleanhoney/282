@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-11",
+      "time": "12:39",
+      "account": "greensky",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], ну вы же понимаете: ситуация, мягко говоря, не аналогична.\nЕсли бы Боинг сбили какие–нибудь боевики над сектором Газа (из иранского оружия), можете не сомневаться — Иран никогда не признал бы своей вины или ответственности. Сразу заявили бы, что это е***и во всем виноваты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1908302/#26444251",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-23",
+      "time": "14:10",
+      "account": "SlafFIG",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Так вот мы х****м про это же и говорим!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1967423/#27094885",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-23",
+      "time": "14:28",
+      "account": "SlafFIG",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Если ты заметил, то я про украинцев ничего не говорил. Я говорил про х****в, а это разные люди.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1967423/#27095072",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-23",
+      "time": "14:32",
+      "account": "SlafFIG",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Скажу, это прикольно и лишний раз упорышей подыбнуть завсегда веселит. 1% — это как раз таки тот х**********к и будет который эту хуйню и написал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1967423/#27095110",
+      "archive": ""
+    }
+  ]
+}

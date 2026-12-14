@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-18",
+      "time": "08:43",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А арендодатели кто? Х***ы! То есть х***ы ахуели!\n ага, ага, 13 лет он там работал и вдруг жаба задушила? Сам–то веришь?\n это не у людей на гамбургер денег нет, а просто х***ы как всегда жадность свою проявил? Откуда у людей на Украине деньги на гамбургер?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1944282/#26836236",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-18",
+      "time": "10:06",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты что, ленте.ру не веришь??! Этот х***л сломался, несите нового!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1944466/#26836546",
+      "archive": ""
+    }
+  ]
+}

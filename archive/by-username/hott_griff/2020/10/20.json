@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-20",
+      "time": "09:35",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], это тот самый х***л, который победил российскую армию ссаными тряпками.\nМрии х****в такие смешные. Яка страна, такие и херуи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2055393/#28134496",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-20",
+      "time": "10:11",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], опять м*****и спаивали 30 лет славных бандероуцив.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2055213/#28134654",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-20",
+      "time": "22:33",
+      "account": "hott_griff",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], ой вэй, х***л! Та ти що!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2055804/#28138680",
+      "archive": ""
+    }
+  ]
+}

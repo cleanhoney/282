@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-17",
+      "time": "16:26",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], укротота второй день льёт слезы, як подлые русские офицеры пообещали укромедикам коридор, и их поубивали.\nТо, что они в составе дрг вдруг сами взорвались на растяжке, х*********ы предпочитают не замечать. Веруют в русскую армию, которую никто не видел.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2010287/#27601438",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-17",
+      "time": "19:48",
+      "account": "paraom",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Что характерно, дальше Лемберга янкесы не лезут, предпочитая поябывать х******к и х****в в расположении.\nА то вдруг на Домбассе убьют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2011110/#27602280",
+      "archive": ""
+    }
+  ]
+}

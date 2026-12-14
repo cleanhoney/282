@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-24",
+      "time": "08:29",
+      "account": "fenrirchik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], все эти феномены — е*******я академическая болтовня. Фукуямовщина.\nПраво появляется по методичкам Шарпа и Люттвака, это всем известно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2012252/#27635830",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-24",
+      "time": "08:33",
+      "account": "fenrirchik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Смех–смехом, но сибиряк это одичавший х***л, это всем известно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2014287/#27635839",
+      "archive": ""
+    }
+  ]
+}

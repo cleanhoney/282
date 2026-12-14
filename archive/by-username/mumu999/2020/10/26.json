@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-26",
+      "time": "07:20",
+      "account": "mumu999",
+      "community": "america2020",
+      "kind": "comment",
+      "quote": "[user], это были Proud Boys, которым ответочка прилетела или это были Е***и за Трампа?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2058640/#28167044",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-26",
+      "time": "08:30",
+      "account": "mumu999",
+      "community": "america2020",
+      "kind": "comment",
+      "quote": "[user], то что демократы никакие не защитники меншинств получило очередное подтверждение. Если ты чёрный, но за Трампа, то ты не чёрный, если е***й — получи камни и перцовым баллончиком. Я думаю этого достаточно, чтобы понять что демократы ничуть не лучше нациков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2058640/#28167183",
+      "archive": ""
+    }
+  ]
+}

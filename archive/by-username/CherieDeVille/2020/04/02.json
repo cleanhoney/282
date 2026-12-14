@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-02",
+      "time": "03:36",
+      "account": "CherieDeVille",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user],  у себя опять построили советский союз 2.0, и так каждые семьдесят лет.\n\nДа–да, пусть у меня сарай сгорит, лишь бы у соседа корова сдохла. Все знают, на что х***ы горазды — в схронах прятаться да е****в резать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953782/#26941258",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-02",
+      "time": "04:03",
+      "account": "CherieDeVille",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Та не, я просто показал х*******ю натуру, не льсти себе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953782/#26941291",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-02",
+      "time": "18:07",
+      "account": "CherieDeVille",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а как подобное явление называется в РФ, например?\n\nХ*****а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953453/#26946035",
+      "archive": ""
+    }
+  ]
+}

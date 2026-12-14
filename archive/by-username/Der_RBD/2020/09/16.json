@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-16",
+      "time": "23:44",
+      "account": "Der_RBD",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ты такое же ёб...е шимпанзе, как х***ы из ролика.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2040078/#27944179",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-16",
+      "time": "23:58",
+      "account": "Der_RBD",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], посмотрел, и подумалось: а ведь лучезарные арийцы делали бы такое с советскими людьми, если бы победили. Ну и подлизы арийцев, а теперь пиндосов из Х*******и и Прибалтики хотят этого до сих пор. Только не понимают, что если США или Рейх выиграют, то то же самое ожидает и их. А них... не жизнь в качестве надсмотрщиков и \"охотников\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2037946/#27944243",
+      "archive": ""
+    }
+  ]
+}

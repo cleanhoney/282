@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-11",
+      "time": "13:18",
+      "account": "medevic",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], вы — это кто? Х***ы или юаровцы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2022403/#27728804",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-11",
+      "time": "18:22",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], что же тогда х***ы вцепились в ненадёжного поставщика как клещи? Аж даже про \"войну\" свою с агрессором забывают. А?\nИ как же тогда Германия с таким ненадёжным поставщиком делают \"Северный поток\"? Да ещё как раз после 2009 года. Дурачки они что ли? Да ещё в обход честнейших укров. Ну точно дураки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2022545/#27730488",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-11",
+      "time": "18:25",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], и сразу после этого построили Северный поток. И произошло чудо! В отсутствии х****в ненадёжный поставщик превращается в надёжного!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2022545/#27730501",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-30",
+      "time": "09:07",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у них в ЦИПсО напряжёнка с кадрами. Вишь как [user] х********р из села Лобкова Балка, жопу на матрасный флаг рвёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2094817/#28525532",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-30",
+      "time": "20:16",
+      "account": "hott_griff",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], у х***а полыхает дупа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2095080/#28528291",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-30",
+      "time": "22:16",
+      "account": "hott_griff",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], вот я точно подозревал, что это х********р пидераст.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2095187/#28528792",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-30",
+      "time": "22:20",
+      "account": "hott_griff",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], а что вы от х*********а хотели?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2094747/#28528808",
+      "archive": ""
+    }
+  ]
+}

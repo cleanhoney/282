@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-27",
+      "time": "07:15",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], хер там был, очень отличает. Славянам куда сложнее просочиться в Фашистяндию, чем ч********м.\nИ скоро от этой маразматичной политики Фашистяндия взвоет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2076555/#28349394",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-27",
+      "time": "22:19",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Если выбирать между маньячным Ираном и ж****и, я за ж***в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2076977/#28353449",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-27",
+      "time": "22:46",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ж**ы представляют собой уже практически европейскую культуру. А мохнорылые басмачи с аллахом в голове и ядрёной бомбой под мышкой — это армаггедон и кошмар футуриста.\nКороче, я планировал пожить без ядерной зимы. Тут бы обычную обкашлять...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2076977/#28353591",
+      "archive": ""
+    }
+  ]
+}

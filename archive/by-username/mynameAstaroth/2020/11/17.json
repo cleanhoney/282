@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-17",
+      "time": "10:45",
+      "account": "mynameAstaroth",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], глядя украинские новости, каждому видно, что очень тяжело. Крымчане днём плачут, а ночами хором спивают гимн Украины и зовут Неньку вернуться. И с каждым днём любят её все больше и больше.\nВ четвёртый раз повторюсь: мне очень нравится украинская политика в отношении Крыма. Наглядная демонстрация х******а как он есть — что может быть лучше?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2070768/#28293473",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-17",
+      "time": "10:59",
+      "account": "mynameAstaroth",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], разве нет? То есть активы Сберегательного банка УССР он не получал?\nИли по вашей национальной традиции (см. \"х*****м\") он получил только активы и отказался от пассивов? Ну молодцы, чо!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2070768/#28293560",
+      "archive": ""
+    }
+  ]
+}

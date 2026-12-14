@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-03",
+      "time": "22:26",
+      "account": "Ragero",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user], своевременный, демонстрирующий лозунг от х********а. Спасибо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1922056/#26582532",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-03",
+      "time": "22:42",
+      "account": "Ragero",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user], ну–тко, личинка х***********я, что я провалил? Доложи, будь любезен. Перед собранием всех выпердышей х***********в. Чтобы ржали над тобой и пальцем, как в прокаженного мозгом тыкали, Ну–тко!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1922056/#26582623",
+      "archive": ""
+    }
+  ]
+}

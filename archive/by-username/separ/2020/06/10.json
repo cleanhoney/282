@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-10",
+      "time": "12:01",
+      "account": "separ",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], а скажи, ж*****к, вот лично ты почем продал бы убитого великим актером отца, жену, дочь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1993937/#27397633",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-10",
+      "time": "15:27",
+      "account": "separ",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], так точно, лицемерные и пиздливые либерда и ж**ы отмазывают Мишеньку",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1993937/#27399003",
+      "archive": ""
+    }
+  ]
+}

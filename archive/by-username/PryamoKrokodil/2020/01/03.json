@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-03",
+      "time": "00:44",
+      "account": "PryamoKrokodil",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], ярый шовинизм на национальной почве, тем более, с примесью этнофолизмов не должен быть на Политоте. Если бы вместо слово \"м*****и\" было бы слово \"оккупанты\", это было бы относительно корректно. Затем, вы начали еще зачем–то вещать про \"еврогеев\"\n\nМесяц бана.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1903908/#26397969",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-03",
+      "time": "01:09",
+      "account": "PryamoKrokodil",
+      "community": "politota",
+      "kind": "comment",
+      "quote": ">> и ни слова не написал про личность\n\nВы прямо назвали оппонента ватой, еще и безосновательно. Впрочем, Ваш оппонент дальше проявил агрессивный антисемитизм, и был забанен на неделю другим модератором за заявление \"д3 — это ж*******я помойка\". Возможно, даже увеличим длительность бана.\n\nПро пруфы: я просто объяснял ситуацию, почему Ваш коммент был именно переходом на личности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1903708/#26398069",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-04",
+      "time": "13:37",
+      "account": "NikVic",
+      "community": "blahblahblah",
+      "kind": "comment",
+      "quote": "[user], х***л пришёл на русский сайт рассказывать по–русски, что от него никак не отъебутся? Попробуй волшебную комбинацию alt–f4, должна помочь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1973614/#27168626",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-04",
+      "time": "15:59",
+      "account": "NikVic",
+      "community": "blahblahblah",
+      "kind": "comment",
+      "quote": "[user], что–то я в твоём великорусском никакой латиницы не замечаю. Впрочем, тупой х***л всегда шизофреник — государственная религия обязывает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1973614/#27169384",
+      "archive": ""
+    }
+  ]
+}

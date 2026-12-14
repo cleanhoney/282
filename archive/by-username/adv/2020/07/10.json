@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-10",
+      "time": "15:52",
+      "account": "adv",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], А как роль е****в в развитии Одессы влияет на поведение нацистов? Что ты вообще хочешь оспорить или опровергнуть?\nЯ тебе конкретный вопрос задал как там продвигаются дела с решением е********о вопроса у истинных арийцев из Азова и Ко, а ты мне заголи по заголям про страдания е********о народа в ВМВ заливать начинаешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2006099/#27562312",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-10",
+      "time": "15:52",
+      "account": "adv",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], \" е***и склонны к торговле и финансовым операциям \"\nНет ли тут расизма?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2006099/#27562317",
+      "archive": ""
+    }
+  ]
+}

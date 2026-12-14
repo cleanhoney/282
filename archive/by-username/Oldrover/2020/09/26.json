@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-26",
+      "time": "01:06",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], х*****е здесь не место.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2044543/#27998073",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-26",
+      "time": "22:49",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], чудесный комментарий, который показывает, что происходит в башке у тебя. Скачи отсюда, х***л, ты всех заебал!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2044754/#28001947",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-26",
+      "time": "22:55",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], как можно соглашаться с умалишённым? Вали отсюда, х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2044754/#28001983",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-26",
+      "time": "23:17",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], не путай украинцев с х*****и, ага. Не все украинцы — х***ы, но все х***ы — умалишённые ублюдочные нацисты. Усёк?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2044754/#28002067",
+      "archive": ""
+    }
+  ]
+}

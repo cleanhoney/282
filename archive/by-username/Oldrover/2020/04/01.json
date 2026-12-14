@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-01",
+      "time": "13:12",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], А ты и правда Хаим?\nЕ***й, да ещё и х***л? Ой–вей, гевальт!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953296/#26935200",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-01",
+      "time": "16:11",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "volk–kuraga, не путай украинцев и х****в, прошу, не оскорбляй украинцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953296/#26936624",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-01",
+      "time": "16:48",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "ЦеЭуропа\nКогда какая–нибудь х*****а вздумает поучить вас жизни, просто возьмите её за загривок и заставьте посмотреть этот ролик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953453/",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-01",
+      "time": "16:52",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], (обращаясь к залу) очередной копрофил, коллеги. Пора вводить копрофилию в качестве основного фенотипического признака х*****ы.\n\n(Возвращаясь к пациенту) Ты знаешь, что такое фенотипический признак, животное?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953296/#26936974",
+      "archive": ""
+    }
+  ]
+}

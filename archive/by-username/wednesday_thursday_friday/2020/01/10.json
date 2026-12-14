@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-10",
+      "time": "23:14",
+      "account": "wednesday_thursday_friday",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], нет, ТАКИЕ анекдоты я никогда не слышала в пересказе е***я. И да — ценителей подобных \" шуток \" и любителей их рассказывать никогда не приглашали в дом моей семьи.\nДа, ещё мы не смеемся над анекдотами и картинками третьего рейха. Наверное, вы и это найдете необычным или признаком излишней чувствительности",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1907142/#26441738",
+      "archive": ""
+    }
+  ]
+}

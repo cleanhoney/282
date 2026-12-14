@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-06",
+      "time": "04:51",
+      "account": "From_Cold20",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], написал мне матерное письмо в PM и заминусовал на 18 потому что мне не понравились рассказы Рабиновича.\nВот за это, я вас, ж***в, и ненавижу.\n\nВстречал в жизни многих уважаемых и в высших степени достойных е****в, до сих пор им благодарен.\n\nА ж***м как ты — место в пепельнице \"Мерседеса\". Ты — позор своей нации.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2004768/#27539293",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-06",
+      "time": "04:56",
+      "account": "From_Cold20",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], не ведись, у этого Рабиновича 2–3 приличных рассказа а остальное местечковое дрянцо про могилевских ж***в. Кстати и аффтар этого поста, похоже, сам и аффтар этих пописулек, на любую критику реагирует вонючей струёй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1999513/#27539296",
+      "archive": ""
+    }
+  ]
+}

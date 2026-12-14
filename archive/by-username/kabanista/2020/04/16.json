@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-16",
+      "time": "15:00",
+      "account": "kabanista",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user],\n\n— Мама, меня назвали ж*******й мордой!\n— Привыкай, сынок, ты будешь ж*******й мордой в школе, в институте, в аспирантуре, когда защитишь докторскую... Зато когда ты получишь Нобелевскую премию, тебя назовут великим русским учёным!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1963151/#27044576",
+      "archive": ""
+    }
+  ]
+}

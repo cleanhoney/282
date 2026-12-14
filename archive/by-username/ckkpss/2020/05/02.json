@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-02",
+      "time": "17:15",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну так перестаньте писать посты про х****в. Или у москвичей никаких других проблем уже не осталось?\n\nнеужели москва — город глупых и бесполезных болонок?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1972656/#27157963",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-02",
+      "time": "17:32",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так это же ты рогуль, и ты х***л, и окончательно оскотинился как раз ты. А не я.\n\nскоро и сам себя сжигать начнешь, рассказывая всем как это хорошо и правильно\n\n[image: https://cdn.jpg.wtf/futurico/6f/fd/1588430037-6ffd338e7529eeb176d3e3487c31c1bb.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1972656/#27158040",
+      "archive": ""
+    }
+  ]
+}

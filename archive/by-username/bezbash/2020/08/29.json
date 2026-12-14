@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-29",
+      "time": "13:53",
+      "account": "bezbash",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Вообще, х***ы обычно трусливы. Сегодня только разгонял шайку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2031133/#27835322",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-29",
+      "time": "21:37",
+      "account": "bezbash",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Придурок, ты все, что попало решил теперь прицеплять? Х********й дегенерат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2031138/#27837227",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-29",
+      "time": "21:42",
+      "account": "bezbash",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], да я умею, в отличие от тебя. Кстати, интересно, местные х***ы спорадически пишут то на русском, то на украинском. Непонятно, от чего зависит. Может, от месячных.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2031124/#27837250",
+      "archive": ""
+    }
+  ]
+}

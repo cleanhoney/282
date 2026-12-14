@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-11",
+      "time": "17:29",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ну вот я, е***й, православный чувствую себя русским. Я живу в России.\nАзохен вей, эти поцы куда? Шо за шлимазлы там тянут свои поганые ручонки до России?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2051351/#28085980",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-11",
+      "time": "19:25",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], я так понимаю, ты, Шломиэль, один из них.\nОдин из посев, что срыгнули из неньки в 90х и семерична больший х***л чем Ющенко старший.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2051351/#28086492",
+      "archive": ""
+    }
+  ]
+}

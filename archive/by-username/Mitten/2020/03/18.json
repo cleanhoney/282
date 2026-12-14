@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-18",
+      "time": "22:09",
+      "account": "Mitten",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это собирательный образ компа, который уж точно нада обновить. Потому и слово кампуктер, так бабуси говорят.\n\nС этим маркетингпорном разобрались.\n\nТеперь жду вопля ровера, что реклама нипричом, а трамвай старый и облезлый, хахаха, нищие х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1944900/#26841134",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-18",
+      "time": "22:11",
+      "account": "Mitten",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Явно м*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1944931/#26841145",
+      "archive": ""
+    }
+  ]
+}

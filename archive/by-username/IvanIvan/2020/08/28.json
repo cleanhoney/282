@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-28",
+      "time": "08:43",
+      "account": "IvanIvan",
+      "community": "show",
+      "kind": "comment",
+      "quote": "Х***ы голосуют против России, эка невидаль. А что им еще делать, если на Украине работы нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2030335/#27827905",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-28",
+      "time": "23:08",
+      "account": "IvanIvan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Отличная история про советских людей. Именно этим они отличаются от всякой нынешней швали вроде х*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2030813/#27833021",
+      "archive": ""
+    }
+  ]
+}

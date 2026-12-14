@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-24",
+      "time": "01:13",
+      "account": "Zianovietrusiki",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Это армянское лобби, оно сильное в США. Армяне, как и е***и, народ со сложной судьбой, а потому настырный и говнистый.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2057683/#28156958",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-24",
+      "time": "15:07",
+      "account": "Zianovietrusiki",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "vorchuchelo, Любители аналогий с интернетика практически всегда оказываются х*****и. Видимо у них какая–то приррдная тяга к аналогиям, притчам. Селюковский склад ума чтоли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2057938/#28158809",
+      "archive": ""
+    }
+  ]
+}

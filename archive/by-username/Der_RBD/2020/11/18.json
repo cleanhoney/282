@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-18",
+      "time": "01:16",
+      "account": "Der_RBD",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а где факты, подтверждающие твои слова про отключение? Я джентльменам на слово не верю, х***ы научили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2071408/#28298318",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-18",
+      "time": "01:44",
+      "account": "Der_RBD",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], \"в\", \"на\", как ни назови — у вас там всегда, как независимость дали, херня. Всё, что х********е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2070858/#28298409",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-18",
+      "time": "18:19",
+      "account": "Der_RBD",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], главное, крымчан не забыли спросить. А за Севастополь х***ы ещё не ответили, так что не извиняю. И за убийства гражданского населения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2070858/#28302373",
+      "archive": ""
+    }
+  ]
+}

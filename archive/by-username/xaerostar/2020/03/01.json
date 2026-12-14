@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-01",
+      "time": "18:45",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], опять х*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1935910/#26734724",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-01",
+      "time": "19:12",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Ещё забавней только то, что х***ы на стороне ихтамнетов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1935910/#26734878",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-01",
+      "time": "19:19",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], рано зубоскалишь, у сирийцев, как и у х****в, нет ПВО переднего края. Но они что нибудь придумают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1935548/#26734923",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-01",
+      "time": "20:05",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ох, уж эти х*******и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1935832/#26735268",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-26",
+      "time": "09:58",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как вычислить х***а?\nДаже если показать х***у на нем обосраные шаровары, он будет усираться дальше и рвать глотку, доказывая, что это не он.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2058487/#28167517",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-26",
+      "time": "20:25",
+      "account": "hott_griff",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], хотим и радуемся.\nА вообще–то грустно наблюдать, как белорусы идут уверенной поступью по х*******м стопам, к разрушению страны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2058924/#28170622",
+      "archive": ""
+    }
+  ]
+}

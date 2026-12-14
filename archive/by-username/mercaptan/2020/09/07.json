@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-07",
+      "time": "10:30",
+      "account": "mercaptan",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], это программа действий для головного мозга, а не доя межушного ганглия с х******м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2033205/#27884829",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-07",
+      "time": "19:19",
+      "account": "mercaptan",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], ты ещё в свои шаровары нахезай ж****м — я на миазмы тоже поведусь, обещаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2033556/#27887851",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-07",
+      "time": "06:01",
+      "account": "illarion958",
+      "community": "marketingporn",
+      "kind": "comment",
+      "quote": "[user], а ведь е***й Попович не с тугариным непонятным должен был сражаться, а с татариным, змеем. Только вот во главе телевидения то Березовский, то Гусинский, то Эрнст.\nКак е***й Звездинский пел: \"Е***и, е***и, кругом одни е***и\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1974875/#27184343",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-07",
+      "time": "06:04",
+      "account": "illarion958",
+      "community": "marketingporn",
+      "kind": "comment",
+      "quote": "И да, я знаю, что е****в в этой песне высмеивал автор песни Константин Беляев. А так же то, что исполнял её не только Звездинский.\nКто минусует, тот обрезанный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1974875/#27184349",
+      "archive": ""
+    }
+  ]
+}

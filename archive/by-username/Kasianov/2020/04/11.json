@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-11",
+      "time": "21:06",
+      "account": "Kasianov",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], мы не х***ы, мы терцы. Я бы хотел, что бы от Дона до Терека была казачья земля, и что бы вонючая Русь там не правила.\n\nНо к сожалению казаки извелись остались лишь ряженные алкаши.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1959731/#27013503",
+      "archive": ""
+    }
+  ]
+}

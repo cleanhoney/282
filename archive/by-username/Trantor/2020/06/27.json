@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-27",
+      "time": "07:56",
+      "account": "Trantor",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Тебе ли, х***у, об этом говорить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2001740/#27492628",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-27",
+      "time": "18:53",
+      "account": "Trantor",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], все вы х***ы россиянами прикидываетесь. Свою страну угробили, за Россию принялись?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2001740/#27495032",
+      "archive": ""
+    }
+  ]
+}

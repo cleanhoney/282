@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-17",
+      "time": "18:59",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], с играми в странные вопросы предлагаю обратиться к твоим политиксным коллегам. Старому е***ю [user] например",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980627/#27250556",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-17",
+      "time": "20:29",
+      "account": "dark_california",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], кстати у [user] точно такие фантазии о ролевых играх бывают. Он правда старый больной е***й, но вдруг вы подружитесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980765/#27251164",
+      "archive": ""
+    }
+  ]
+}

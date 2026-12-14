@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-13",
+      "time": "01:51",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а что? И не убили, и авторитет уронили ниже плинтуса. Кто в ч******м мире пассивного пидора слушать будет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2086441/#28433754",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-13",
+      "time": "18:50",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Глупость порождает пошлость. Внукам х****в будет за дедов стыдно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2086823/#28436573",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-13",
+      "time": "21:17",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], какая ещё ссылка? Ты на любой х**********т зайди, они тебе это сами вслух озвучат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2086823/#28437271",
+      "archive": ""
+    }
+  ]
+}

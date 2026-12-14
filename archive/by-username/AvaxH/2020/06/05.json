@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-05",
+      "time": "17:15",
+      "account": "AvaxH",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "hi–hi–hi, Пиши мне больше. Зато отвлекаешься, дочу и жену топором не зарубишь – хотя может и следовало бы. Вдруг они х***ы??",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1991736/#27370388",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-05",
+      "time": "17:19",
+      "account": "AvaxH",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "hi–hi–hi, Ты там дрочишь что ли, пока пишешь и ответов ждёшь?\n\nНу что я могу сказать.. мужик.\n\nИ да, х*****д у тебя в штанах и в мозгу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1991736/#27370421",
+      "archive": ""
+    }
+  ]
+}

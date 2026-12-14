@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-22",
+      "time": "21:00",
+      "account": "rongo",
+      "community": "koronavirus",
+      "kind": "comment",
+      "quote": "[user], давай перечислим посты на подсайте, где есть ценная информация. По пальцам. Остальное — х***л тычет в соседа пальцем, когда у самого хата пылает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1947230/#26867353",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-02",
+      "time": "15:58",
+      "account": "Ivostok",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], погоди, ты вроде работаешь сейчас пиздабол? Чо там у х****в, кстати?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1954004/#26944836",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-02",
+      "time": "21:21",
+      "account": "Ivostok",
+      "community": "muraveytv",
+      "kind": "comment",
+      "quote": "О бля, в итоге м*****и разнесли заразу по стране! А то, что пол страны вахтами в крупных городах работает и потом домой едут это типа нихуя не считается?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1954403/#26947771",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-04",
+      "time": "13:14",
+      "account": "Oldrover",
+      "community": "blahblahblah",
+      "kind": "comment",
+      "quote": "[user], и х*****а тоже, спасибо за уточнение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1973614/#27168523",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-04",
+      "time": "13:20",
+      "account": "Oldrover",
+      "community": "blahblahblah",
+      "kind": "comment",
+      "quote": "[user], Ну что ты, какой у меня юмор, зачем я буду отбирать у х****в их хлеб? Да и как вообще можно соревноваться с трибой, у которой вожак — клоун?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1973614/#27168547",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-04",
+      "time": "14:28",
+      "account": "Oldrover",
+      "community": "blahblahblah",
+      "kind": "comment",
+      "quote": "[user], у любого х***а всегда наготове схрон, бгг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1973614/#27168932",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-04",
+      "time": "17:53",
+      "account": "Oldrover",
+      "community": "blahblahblah",
+      "kind": "comment",
+      "quote": "[user], аххаха!\nХ***ы, не врите хотя бы Гуглу, блядь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1973614/#27170030",
+      "archive": ""
+    }
+  ]
+}

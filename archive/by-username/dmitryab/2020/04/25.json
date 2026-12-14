@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-25",
+      "time": "01:25",
+      "account": "dmitryab",
+      "community": "twitter",
+      "kind": "comment",
+      "quote": "[user], тот мудак, который решил что я ольгинский, может список моих банов посмотреть, например, чтобы убедиться в том, что он таки мудак. В одной из приписок к банам даже знаещь что написано? \"Консерва х*******я\"! )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1968388/#27107262",
+      "archive": ""
+    }
+  ]
+}

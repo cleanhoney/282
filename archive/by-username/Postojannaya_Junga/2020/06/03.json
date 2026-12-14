@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-03",
+      "time": "09:35",
+      "account": "Postojannaya_Junga",
+      "community": "historyporn",
+      "kind": "post",
+      "quote": "Чарли Чаплин, 1916 год\nА говорили, что не е***й. Ну, вылитый же Абрамович!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1990433/",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-03",
+      "time": "10:01",
+      "account": "Postojannaya_Junga",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], это не цыгане, а \"бродяги\". В Америке их зовут грубее — трейлерное быдло. С этническими цыганами, шастающими по Восточной Европе вплоть до Испании они не имеют ничего общего.\nА Чаплин — е***й ;))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1990433/#27354151",
+      "archive": ""
+    }
+  ]
+}

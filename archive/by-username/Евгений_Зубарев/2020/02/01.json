@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-01",
+      "time": "00:45",
+      "account": "Евгений_Зубарев",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], чувак, тебе внятно вроде написали — пиши на мове, раз ты такой весь из себя х***л.\nПочему ты пишешь по–русски?! Это язык оккупанта же. Ты должен писать на суахили или на мове.\nДавай, соберись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1920275/#26566263",
+      "archive": ""
+    }
+  ]
+}

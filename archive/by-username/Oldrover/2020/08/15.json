@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-15",
+      "time": "08:18",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х********ь давить без сомнения надо. Где это я писал, что х********ь давить не надо, м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023878/#27752095",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-15",
+      "time": "16:57",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], нет, х*********й додавили, как мы видим, нынче всё проходит тихо и мирно.\nВидишь, как полезно бывает вовремя выдать живительного пиздюля.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023878/#27754020",
+      "archive": ""
+    }
+  ]
+}

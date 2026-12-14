@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-08",
+      "time": "14:21",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], опять бумеранг х****м в дупу?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938922/#26775147",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-08",
+      "time": "16:24",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], рогуль, рогуль, вон ты как за х****в запетушился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938922/#26775644",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-08",
+      "time": "18:12",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л, сегодня твой праздник, не праздновал в феврале — принимай поздравления.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938922/#26776119",
+      "archive": ""
+    }
+  ]
+}

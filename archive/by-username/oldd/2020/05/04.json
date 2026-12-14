@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-04",
+      "time": "12:36",
+      "account": "oldd",
+      "community": "blahblahblah",
+      "kind": "comment",
+      "quote": "[user], на своих и чужих по национальному признаку немногие народы делят. Но е***и да, к таким относятся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1973614/#27168324",
+      "archive": ""
+    }
+  ]
+}

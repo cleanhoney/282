@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-20",
+      "time": "00:53",
+      "account": "kybik",
+      "community": "belki",
+      "kind": "comment",
+      "quote": "что интересно, этому поцу еще как полгода назад местные е***и насовали полную панамку хуев именно за антисемитизм, а он, хуяк и переобулся, и в своей подотришке теперь сам разоблачает \"антисемитизм\", чудно то как",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2072610/#28311228",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-20",
+      "time": "02:38",
+      "account": "kybik",
+      "community": "belki",
+      "kind": "comment",
+      "quote": "[user], так поляки вместе с европейскими собратьями е****в у себя повывели, до 39 года было три миллиона, сейчас 30 тысяч",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2072610/#28311620",
+      "archive": ""
+    }
+  ]
+}

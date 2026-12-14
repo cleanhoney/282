@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-09",
+      "time": "13:17",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], За х*****и наблюдать. Как в цирке, ей–богу!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1939565/#26780162",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-09",
+      "time": "21:21",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тю, х*******а, когда припрёт — любые средства будут хороши! Всеблагой Валинор, к примеру, вообще маленькие победоносные войны организовывает под выборы. Так что это тебе пища для размышлений: Так ли у России всё плохо, как тебе мечтается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1939836/#26782500",
+      "archive": ""
+    }
+  ]
+}

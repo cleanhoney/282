@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-19",
+      "time": "23:03",
+      "account": "poplanu",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], уже ничто не отберет у вас ваше штурвальное погоняло.. Так что можешь угомониться. Будешь меркаптана х*******й называть..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1965071/#27068504",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-19",
+      "time": "23:06",
+      "account": "poplanu",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у этой psy \"Х******а\"_iCe к вечеру х******а обострилась, уже не знает чем троллить, видать выдохся совсем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1965071/#27068526",
+      "archive": ""
+    }
+  ]
+}

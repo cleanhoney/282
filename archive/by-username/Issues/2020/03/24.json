@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-24",
+      "time": "01:52",
+      "account": "Issues",
+      "community": "koronavirus",
+      "kind": "comment",
+      "quote": "[user], а под х*****и и либерахами политотошными вам типа норм?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1947951/#26875156",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-24",
+      "time": "13:36",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], если ты иудей, зачем ты х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1948136/#26877472",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-24",
+      "time": "13:42",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и после этого ты не х***л? буду мудаком — лишь бы у м******й \"горело\" — первый признак рогуля. Цекака не даст соврать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1948136/#26877510",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-24",
+      "time": "14:07",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], оп, попався. А то иудей, не х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1948136/#26877672",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-17",
+      "time": "18:25",
+      "account": "afm",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Может быть предлагали мало денег? Пока не представляется? Ты точно пробовал, или гипотезы строишь? Умиляет меня это шаблонный \"проход в х***ы\" в каждом втором комментарии, казалось бы — для чего? Отчего? Ну нет, \"пусть будет\" на всякий случай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2025263/#27765810",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-17",
+      "time": "20:31",
+      "account": "afm",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], от чистого сердца пишу, как всегда. (Но меня раздражает конечно вся эта х******а головного мозга, которая у мурзилок через одного. Чуть что, включается режим \"у х****в то, у х****в сё\". )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2025263/#27766709",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-17",
+      "time": "21:28",
+      "account": "afm",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Не знаю. Но давай я буду за твою победу. Действуй! А для чего ты сейчас \"вышел в х****в\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2025572/#27767060",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-17",
+      "time": "21:34",
+      "account": "afm",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Ну раз у тебя получается, это прекрасно. (Про выходы в х****в не помню, но мож я запамятовал).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2025572/#27767108",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-01",
+      "time": "23:34",
+      "account": "dmitryco",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], вот вся его идеология — \"идеология\" маньяка и убийцы:\n\n30 июня 1941г., глава наиболее влиятельной фракции ОУН Степан Бандера обратился к своим сторонникам с не требующим никаких комментариев лозунгом: \"Народе! Знай! Москва, Польша, Мадяри, Ж****а — це Твоi вороги. Нищ iх! Ляхiв, ж***в, комунiстiв знищуй без милосердя!\".\n\nЦДАВОВ. Ф. 3833. Оп. 1. Д. 63. Л. 12; Д. 42. Л. 35; Оп. 2. Д. 18. Л. 87",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1903508/#26393311",
+      "archive": ""
+    }
+  ]
+}

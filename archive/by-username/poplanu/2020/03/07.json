@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-07",
+      "time": "21:19",
+      "account": "poplanu",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], как таких дебилов как копм пускают, обернись быстрей, у тебя за плечом х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938922/#26772272",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-07",
+      "time": "21:30",
+      "account": "poplanu",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], несите этого в крематорий, у него х******а. Перегорел на работе, а сколько стульев прожёг, не счесть!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938922/#26772348",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-07",
+      "time": "22:23",
+      "account": "poplanu",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], тебя х***л какой в детстве отымел?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938922/#26772657",
+      "archive": ""
+    }
+  ]
+}

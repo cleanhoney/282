@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-10",
+      "time": "11:55",
+      "account": "VadimoV",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], он уехал ещё из СССР и России близко не видел, но там в крови гадить, ты почитай его посты, это же русофобище конченное и превозносящее е****в везде, куда дотянется, там внутри нацист сидит страшнее Алоизовича в тыщу раз.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2067785/#28254227",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-10",
+      "time": "14:23",
+      "account": "VadimoV",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], московские рынки все под е*****и, которые граждане РФ, это тебе для информации к размышлению.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2067785/#28255145",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-10",
+      "time": "17:32",
+      "account": "VadimoV",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], да, специально для х****в — Турция по приглашению Азербайджана будет всего лишь в роли НАБЛЮДАТЕЛЯ за миротворческой миссией, никаких там турецких миротворцев и войск и близко не будет, теперь сиди и переваривай это.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2067785/#28256088",
+      "archive": ""
+    }
+  ]
+}

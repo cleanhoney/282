@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-12",
+      "time": "19:09",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы всё проебали, даже борщ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2086017/#28432087",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-12",
+      "time": "19:43",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Что–то он отступил от щирых канонов. Х****м кто–то должен построить процветающую экономику. Причем тот кто будет строить им — х****м процветающую экономику не должен обращать внимание на этнокультурные особенности, на тотальное воровство и мздоимство.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2086297/#28432242",
+      "archive": ""
+    }
+  ]
+}

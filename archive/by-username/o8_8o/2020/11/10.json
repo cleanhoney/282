@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-10",
+      "time": "16:20",
+      "account": "o8_8o",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], хоспаде... Какие же вы недалекие. Верите всему, что написано где–то. Потому из вас и вьют веревки. Навязали вам сказки про х****в, а вы и рады подхватить и распространять. Жаль мне вас, дурачков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2065230/#28255741",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-10",
+      "time": "16:22",
+      "account": "o8_8o",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "* Пришел х***л и вставил свою пять копеек. Наблюдает, что будет дальше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2067330/#28255754",
+      "archive": ""
+    }
+  ]
+}

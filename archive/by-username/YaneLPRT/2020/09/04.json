@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-04",
+      "time": "13:35",
+      "account": "YaneLPRT",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], да я так считаю и да тебе придурку ещё рас скажу х***л не равно украинец. Х***л это блялская субстанция, которая только думает что он украинец",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2033956/#27869319",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-04",
+      "time": "13:52",
+      "account": "YaneLPRT",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], нацист тут ты так как приравнял х***а и украинца",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2033956/#27869448",
+      "archive": ""
+    }
+  ]
+}

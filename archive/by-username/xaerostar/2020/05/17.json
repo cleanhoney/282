@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-17",
+      "time": "09:52",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ах, так она должна сказать спасибо, что её не добили!! Укрологика во всей красе! Ебать ты тупой х***л!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980092/#27247689",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-17",
+      "time": "09:53",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], проснись х***л, ты опять обосрался в шаровары!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980092/#27247693",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-17",
+      "time": "21:28",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а ты вообще х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980092/#27251458",
+      "archive": ""
+    }
+  ]
+}

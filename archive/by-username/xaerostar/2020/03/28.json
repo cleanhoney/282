@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-28",
+      "time": "16:08",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Х*********а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1950863/",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-28",
+      "time": "18:36",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты не понял. Я живу здесь, поэтому воочию вижу текущий уровень. А ты всего лишь купился на пропаганду тупых х****в, оккупировавший сайт и поющих во все голоса, как в рашке все плохо.\nТак что там с моргами? Уже пригнали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1950791/#26906515",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-28",
+      "time": "19:42",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], опять тебе в шаровары насрали? Интересно, а другие проблемы у х****в есть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1950948/#26907091",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-28",
+      "time": "21:06",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], что, х***л, просрал свою страну?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1950865/#26907740",
+      "archive": ""
+    }
+  ]
+}

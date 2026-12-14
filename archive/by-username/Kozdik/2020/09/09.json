@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-09",
+      "time": "22:15",
+      "account": "Kozdik",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "Привет, [user]!\nВаш пост \"\"Сюпруг\", между 17 и 20 веком.\" в сообществе HISTORYDOCS распубликован по решению администрации сообщества, а точнее, по решению [user].\n\nПричина:\nпост не соответствует правилам подсайта.\n\nГоспода е***и! все свободны )) моя визитная карточка у вас уже при себе на руке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2036846/#27902255",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-29",
+      "time": "00:45",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну, это понятно, в твоих проблемах виноваты исключительно кляти м*****и, но скажи, кто перекрыл воду для жителей Крыма?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1987270/#27320182",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-29",
+      "time": "23:56",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], что такое валютный эквивалент? Я живу в России, у меня тут валюта — рубль, мне валютный эквивалент по барабану, уже лет десять как.\nКстати, по этому валютному эквиваленту моментально срасовывается х*****а. Они, застрявшие в девяностых, до сих пор всё считают в баксах. Ты х*****а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1987675/#27326592",
+      "archive": ""
+    }
+  ]
+}

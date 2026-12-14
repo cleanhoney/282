@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-19",
+      "time": "18:46",
+      "account": "elicaster",
+      "community": "anekdot",
+      "kind": "post",
+      "quote": "*****\nПриезжает е***й в Одессу, хочет узнать, где бордель, а стесняется. Спрашивает местного прохожего:\n — Извините, где здесь живёт раввин?\n — Пальмовая, 19.\n — Что? Раввин живёт прямо напротив борделя???\n — Что вы! Бордель в трёх кварталах отсюда.\n — Спасибо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2055330/",
+      "archive": ""
+    }
+  ]
+}

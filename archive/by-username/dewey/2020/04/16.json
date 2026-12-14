@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-16",
+      "time": "14:50",
+      "account": "dewey",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "hi–hi–hi, А что вы больше любите, мокать х****в в дерьмо или наступать на хвост?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1963190/#27044506",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-16",
+      "time": "14:55",
+      "account": "dewey",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "hi–hi–hi, очень интересно! А есть разница с кем это делать? например казахов или белорусов не так прикольно? Больше предпочитаешь х****в?\nА ты помнишь своего первого х***а, которому ты наступил на хвост?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1963190/#27044537",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-16",
+      "time": "15:44",
+      "account": "dewey",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "hi–hi–hi, Я наверное я действительно тупой х***л. Я не вижу в этих словах поддержку тотальной декомунизации, по моему совсем наоборот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1963190/#27044854",
+      "archive": ""
+    }
+  ]
+}

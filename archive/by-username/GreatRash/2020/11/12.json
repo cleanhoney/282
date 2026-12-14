@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-12",
+      "time": "12:16",
+      "account": "GreatRash",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], что ж ты лаешь на всех как пёс шелудивый? Вы там у себя в х*******и по–человечески общаться разучились?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2063728/#28264926",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-12",
+      "time": "12:20",
+      "account": "GreatRash",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], не пизди, канал Украина не строила. Канал построил СССР. А теперь х***ы вынашивают мрии о том, чтобы воду в Крым продавать. Но мриям тем сбыться не суждено, к твоему сожалению.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2063728/#28264942",
+      "archive": ""
+    }
+  ]
+}

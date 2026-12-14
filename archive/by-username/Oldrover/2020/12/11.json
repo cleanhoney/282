@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-11",
+      "time": "11:36",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], порвался, х*****к, от натуги лопнул по шву.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2084833/#28423822",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-11",
+      "time": "12:04",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], вести с х****м аргументированную беседу? Бесполезная трата времени.\nТак что пиздуй отсюда, х***л, ты уже всех заебал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2084833/#28423978",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-11",
+      "time": "12:39",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], х***л, ты всех заебал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2084833/#28424155",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-11",
+      "time": "22:39",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "В нашем районе бомжам никто денег не дает — русские считают что люди среднего возраста без видимых увечий должны работать, а не суетиться (прямо по апостолу Павлу), а е***и гоям не подают.\n\nДостойно быть отлитым в граните.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2085819/#28427445",
+      "archive": ""
+    }
+  ]
+}

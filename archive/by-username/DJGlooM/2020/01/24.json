@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-24",
+      "time": "19:43",
+      "account": "DJGlooM",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], рассчиталась своими е*****и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1915981/#26526391",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-24",
+      "time": "22:20",
+      "account": "DJGlooM",
+      "community": "it",
+      "kind": "comment",
+      "quote": "[user], ну какой–то е***й из далеких ебеней рассказывает мне кто и что у меня украл, а я отсылаю его к известной поговорке. Если тебе везде антисемитизм мерещится, то это вряд ли моя проблема. Мне насрать какой ты национальности или вероисповедания, тем более что ты советской национальности и вероисповедания.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1915955/#26527433",
+      "archive": ""
+    }
+  ]
+}

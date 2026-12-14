@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-11",
+      "time": "17:03",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Опять ты насрал тут больше лошади, Леня? Иди лучше нахуй и в своем ж*******м царстве права качай и с режимом борись. Тебя там быстро причешут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1926253/#26628264",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-11",
+      "time": "17:30",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "ex–exebichi, не спорь с ним, он просто многословный долбоеб. Леня представляет из себя классического \"сотого е***я.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1926253/#26628379",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-11",
+      "time": "06:50",
+      "account": "gambler",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], Х***ы даже в других странах когда напьются, ходят орут свой гимн и занимаются беспределом, я представляю что происходит на Украине, и как мучаются украинцы от таких ебанутых х****в. Вы х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938303/#27008871",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-11",
+      "time": "14:16",
+      "account": "gambler",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Да, да...Х***л он и в африке х***л, за копейку удавиться. У меня друг сдал квартиру х****м, так они еще и недовольны были что дорого, и каждый раз хотели наебать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1960035/#27010806",
+      "archive": ""
+    }
+  ]
+}

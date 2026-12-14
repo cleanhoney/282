@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-14",
+      "time": "10:13",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не 50, а до 50. А это совсем другое дело.\n\nИ что–то мне подсказывает, эта выплата предназначена для белых людей, а не для х****в–папуасов, которые максимум что получат, так это хуем по губам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1979047/#27229062",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-14",
+      "time": "16:51",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А баржа с кавунами там может проплыть? То–то же, м*******и, выкусите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1979265/#27231358",
+      "archive": ""
+    }
+  ]
+}

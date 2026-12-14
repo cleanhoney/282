@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-09",
+      "time": "12:20",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "ААААА! Воны, м*****ы, хочь слабкы як воякы, затэ хороши як могутны ебакы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1907312/#26431628",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-09",
+      "time": "13:00",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], х*******ц, чо!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1907294/#26431881",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-09",
+      "time": "19:30",
+      "account": "hi-hi-hi",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Пост норм, но КДПВ зашкварное. Стыдно быть х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1907462/#26434353",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-09",
+      "time": "21:48",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], бля, ну до чего же вы, х***ы, жалкие. Стыдно быть х****м. Зашкварно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1907560/#26435191",
+      "archive": ""
+    }
+  ]
+}

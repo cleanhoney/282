@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-19",
+      "time": "17:27",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], о, знакомый типаж х***а–хуеплёта. Попизди мне тут про Роскосмос, ага.\n[image: https://cdn.jpg.wtf/futurico/af/0e/1608387971-af0ee2d67fcf8689f2f1f4304e91e375.jpeg]\n[image: https://cdn.jpg.wtf/futurico/7f/a4/1608387988-7fa408b5e69a05ddd439c43ddd0ffa7d.jpeg]\n\nа вообще, тебе лучше отсюда свалить, х***ы уже всех заебали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2089818/#28471049",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-19",
+      "time": "17:27",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], х***ы же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2089818/#28471052",
+      "archive": ""
+    }
+  ]
+}

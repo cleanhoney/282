@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-11",
+      "time": "08:02",
+      "account": "one_of_us",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], я не говорю, что откроем им глаза. Надо просто постоянно напоминать, чтоб на подкорку зашло. Как е***и постоянно про Холокост напоминают. Я раньше думал, что из–за назойливости. Нет, потому, что забывается быстро.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2037432/#27910860",
+      "archive": ""
+    }
+  ]
+}

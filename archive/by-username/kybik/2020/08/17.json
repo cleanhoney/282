@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-17",
+      "time": "22:19",
+      "account": "kybik",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], она походу вообще ничего не умеет. там в каротфелянде вообще кто нибудь в революцию умеет, посмотришь на х****в образца 14 года, так там ад и израиль, а тут какая то сельская дискотека в коровнике",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2025606/#27767407",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-17",
+      "time": "22:52",
+      "account": "kybik",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], так даже картофельной революцией х***ы руководят, судя по количеству жовтоблакытных флажков в комментах",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2025606/#27767623",
+      "archive": ""
+    }
+  ]
+}

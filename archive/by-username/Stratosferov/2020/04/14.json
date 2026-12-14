@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-14",
+      "time": "23:03",
+      "account": "Stratosferov",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], У нас разное говорят, пресловутое и такое няшное \"кляті м*****і\" это так... по хорошему. Обычно говорят не так по доброму. Мне лично нравится классическое \"кацапы\". Моя бабушка так называла вас обычно. В детстве не понимал почему, когда подрос дошло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1962218/#27034075",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-14",
+      "time": "23:09",
+      "account": "Stratosferov",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Ну... у тебе не так вже й погано виходить як на козломордого. Хоча й з помилками. Продовжуй вчити солов'їну мову м*******у.) Наступного разу розповіси мені віршика, треба ускладнювати процес розвитку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1962218/#27034104",
+      "archive": ""
+    }
+  ]
+}

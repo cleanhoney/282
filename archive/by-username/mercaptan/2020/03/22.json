@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-22",
+      "time": "13:53",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], вот за это нас, ж***в, и не любят. Удавимся за шекель. Даже за чужой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1946984/#26864155",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-22",
+      "time": "21:28",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты чей хлоп? Польский, итальянский или м*********й? Объявись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1947187/#26867584",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-22",
+      "time": "21:31",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А там убить могли. Хотя, казалось бы, а нас–то за що?! Но це ж м*****и, бурятско–финские мокши.\n\nЧто–то вспомнил \"Маски на Диком Востоке\", чи як воно там.\nНа дембеля с подругой–х*******й напала местная шпана, выдвинули какого–то конфуцианца, носителя стиля Пьяного Тигра; тот выхлестал пузырь в одно лицо, помахал руками и упал.\nВот как–то так.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1943148/#26867609",
+      "archive": ""
+    }
+  ]
+}

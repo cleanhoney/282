@@ -1,0 +1,71 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-12",
+      "time": "08:19",
+      "account": "Oldrover",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], у вас х******а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1908744/#26449053",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-12",
+      "time": "09:38",
+      "account": "Oldrover",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "[user], нихуя себе х*****а дерзкая! Твоя мамка знает, что ты в интернете матные слова пишешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1908722/#26449213",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-12",
+      "time": "11:25",
+      "account": "Oldrover",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], тяжелейший случай х******и, пациент отправлен на обёртывания.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1908744/#26449508",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-12",
+      "time": "11:38",
+      "account": "Oldrover",
+      "community": "kocmoc",
+      "kind": "comment",
+      "quote": "[user], страдай, х******а. Или х******а. Х***л, короче.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1908897/#26449567",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-12",
+      "time": "12:10",
+      "account": "Oldrover",
+      "community": "kocmoc",
+      "kind": "comment",
+      "quote": "[user], вот и х***ы надеялись...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1908897/#26449695",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-12",
+      "time": "12:13",
+      "account": "Oldrover",
+      "community": "kocmoc",
+      "kind": "comment",
+      "quote": "[user], я бы такого развития ситуации попросту не допустил, забанив х**********а и удалив его провокационный комментарий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1908897/#26449713",
+      "archive": ""
+    }
+  ]
+}

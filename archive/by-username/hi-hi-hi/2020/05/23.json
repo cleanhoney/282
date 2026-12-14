@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-23",
+      "time": "01:26",
+      "account": "hi-hi-hi",
+      "community": "alcomusic",
+      "kind": "post",
+      "quote": "Константин Беляев. \"Кругом одни е***и\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1984072/",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-23",
+      "time": "16:22",
+      "account": "hi-hi-hi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Х****в нагибает всяк кому не лень, любой чиновник изПиндосии. Даже Порох в разговоре с Байденом признает, что причин снимать Шокина нет, тем более, что он взялся за коррупцию в Бурисме и взялся именно за сынка Байдена, но по рабскому ватному мировоззрению, этой правды бомбит у кацапов! Гидно, чо!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1982579/#27288676",
+      "archive": ""
+    }
+  ]
+}

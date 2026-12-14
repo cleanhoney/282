@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-11",
+      "time": "02:44",
+      "account": "kudejar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ни как нет, три дня на разграбление города после того как киргизы и прочие ч***и до белых тел дотянулись отменил Сталин",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2037432/#27910456",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-11",
+      "time": "10:49",
+      "account": "kudejar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], если государство отказывается от своих граждан, то и другой стороне это обуза, вспомни цыган которых этот твой е***й Саркози в 48 часов вывез из Франции к румынам",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2037432/#27911549",
+      "archive": ""
+    }
+  ]
+}

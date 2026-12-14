@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-17",
+      "time": "01:47",
+      "account": "Biochemik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ваши пидоры удалили Ватоксперова и Ж*********у? признавайся, сколько вкинули?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2054025/#28119542",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-17",
+      "time": "23:50",
+      "account": "Biochemik",
+      "community": "georgia",
+      "kind": "comment",
+      "quote": "Казлина ты р******я, вот ты кто",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2054406/#28122955",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-17",
+      "time": "23:56",
+      "account": "Biochemik",
+      "community": "georgia",
+      "kind": "comment",
+      "quote": "[user], ты р***я, как експеров или политксные, мечтаешь о Грузии в составе спидораши, вот этоты кто!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2054406/#28122979",
+      "archive": ""
+    }
+  ]
+}

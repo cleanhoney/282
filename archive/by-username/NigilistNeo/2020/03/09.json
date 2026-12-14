@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-09",
+      "time": "12:49",
+      "account": "NigilistNeo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], его х***ы в Киеве покусали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938051/#26779960",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-09",
+      "time": "12:49",
+      "account": "NigilistNeo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], и при этом х***ы и политота празднуют перемогу.\nВо, дебилы, бл!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938051/#26779963",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-09",
+      "time": "13:06",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], чисто над Вами поржать.\nЭто как во всем городе пожар, а старый е***й пошел на суд из–за обосанного заборчика.\nНу Вы смешные!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1939574/#26780072",
+      "archive": ""
+    }
+  ]
+}

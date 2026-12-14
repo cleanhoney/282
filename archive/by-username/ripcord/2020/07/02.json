@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-02",
+      "time": "15:13",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Кляти м*****и вкралы украинську культуру\nоставив украиньцям только вышиванки, шаровары и гопак. И теперь у маленьких укроиньцив другой культуры нет.\n\nМ*****и, за що?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2004144/",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-02",
+      "time": "19:10",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], И название Русь у Руси–Украины, осталась просто Украина. Кляти м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2004144/#27521615",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-02",
+      "time": "19:41",
+      "account": "ripcord",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], фу, стыдно быть таким лохом. Ты х***л что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2003974/#27521777",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-02",
+      "time": "22:00",
+      "account": "ripcord",
+      "community": "citatio",
+      "kind": "post",
+      "quote": "Оказался слабоват\nТеперь понятно почему х***ы снюхались с нашими либерасами и топят за Сисяна?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2004358/",
+      "archive": ""
+    }
+  ]
+}

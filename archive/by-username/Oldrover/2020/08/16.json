@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-16",
+      "time": "01:46",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Я же сказал, твои страдания доставляют мне удовольствие. Такое вот guilty pleasure — люблю наблюдать за страданиями х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2024075/#27756602",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-16",
+      "time": "14:17",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], на самом деле всё проще: это стандартный приём х*****ы, забалтывать неудобные темы, уводить в сторону, флудить, лишь бы увести акцент с национализма, с осознанного выбора протестувальниками пронацистской символики.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2024589/#27758356",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-16",
+      "time": "15:11",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], (скучливо) о важности конкретно этого фронта говорит тот факт, что на местные амбразуры х***ы бросают одного, максимум двух флудерастов одновременно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2024810/#27758626",
+      "archive": ""
+    }
+  ]
+}

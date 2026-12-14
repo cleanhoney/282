@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-25",
+      "time": "21:17",
+      "account": "TolstiyEnot",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Odessa–Rus, проход в х***ы!\nЗаберите 15 рублей в кассе в понедельник.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1968929/#27113368",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-25",
+      "time": "21:19",
+      "account": "TolstiyEnot",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Odessa–Rus, проход в х***ы!\nЗаберите 15 рублей в кассе в понедельник.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1968929/#27113384",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-25",
+      "time": "23:36",
+      "account": "TolstiyEnot",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], самим своим появлением на любую тему он уже проходит в х***ы своим ником",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1968929/#27114626",
+      "archive": ""
+    }
+  ]
+}

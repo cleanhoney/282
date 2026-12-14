@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-09",
+      "time": "14:27",
+      "account": "Postojannaya_Junga",
+      "community": "hootorok",
+      "kind": "post",
+      "quote": "Служба доставки от \"Бедного Е***я\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2084146/",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-09",
+      "time": "18:07",
+      "account": "Postojannaya_Junga",
+      "community": "show",
+      "kind": "comment",
+      "quote": "Не замечаю уменьшения количества ч***к в Питере. Полно их тут, к сожалению.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2084168/#28413417",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-09",
+      "time": "20:58",
+      "account": "Postojannaya_Junga",
+      "community": "show",
+      "kind": "comment",
+      "quote": "C–licker, это разные ч***и. Таджики, азеры и ещё чёрт знает какие черти. Полно. И пиздЯт по–ч*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2084168/#28414436",
+      "archive": ""
+    }
+  ]
+}

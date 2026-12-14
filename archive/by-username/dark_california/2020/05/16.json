@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-16",
+      "time": "04:52",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "поздравим [user] с каминг аутом, он наконец набрался смелости рассказать что он е***й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980253/#27241895",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-16",
+      "time": "18:08",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], е***й ненавидящий Израиль и топящий за исламских экстремистов и сталина, это разве не странно?..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980253/#27244709",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-16",
+      "time": "22:46",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], старый глупый больной е***й опять ищет самоутешения в своих фантазиях :–(",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980627/#27246160",
+      "archive": ""
+    }
+  ]
+}

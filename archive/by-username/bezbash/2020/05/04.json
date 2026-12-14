@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-04",
+      "time": "21:11",
+      "account": "bezbash",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], так дерти живёт только за счёт показа рекламы х****м. Даже ерохов давно на Пикабу перебрался. А у него нюх.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1972789/#27171261",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-04",
+      "time": "21:48",
+      "account": "bezbash",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], В данном случае — именно х****м. У вас вместо мозгов говно. Поэтому сюда и пишете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1972789/#27171473",
+      "archive": ""
+    }
+  ]
+}

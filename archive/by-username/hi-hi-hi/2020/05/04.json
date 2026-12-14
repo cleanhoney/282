@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-04",
+      "time": "11:01",
+      "account": "hi-hi-hi",
+      "community": "rightmusicvideo",
+      "kind": "comment",
+      "quote": "[user], повторять за мной, это все на что способен справжний х*****д?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1972770/#27167847",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-04",
+      "time": "12:27",
+      "account": "hi-hi-hi",
+      "community": "rightmusicvideo",
+      "kind": "comment",
+      "quote": "[user], вот у тебя и полыхает, х*****д, именно это я и сказал. А ты по врожденному х************ю кроме как в \"сам дурак\" ничего больше не умеешь, ибо скудоумие — ваше второе \"я\". Во как вы свою краину всратую просрали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1972770/#27168279",
+      "archive": ""
+    }
+  ]
+}

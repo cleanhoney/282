@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-20",
+      "time": "01:12",
+      "account": "Postojannaya_Junga",
+      "community": "belki",
+      "kind": "comment",
+      "quote": "[user], да пинать у тебя не очень получается, ты всё больше запинаешься. Я про \"ж***в\" как слово. По мне, так нормальное оно и вполне годно к употреблению, и не наносит совершенно никакой оскорбительности, а просто персонифицирует лицо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2072610/#28311325",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-20",
+      "time": "20:34",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***ы–то с чего \"младший брат\"? Наоборот, старший брат–олух, проходивший мимо соседского панского дома, учуявший запах галушек и теперь громко стучащийся в дверь в надежде за сытный ужин продать свою душу в рабство.\nНо за этой дверью его ждёт только унижение и плеть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2073046/#28315826",
+      "archive": ""
+    }
+  ]
+}

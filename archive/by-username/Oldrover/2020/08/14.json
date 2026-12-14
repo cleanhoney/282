@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-14",
+      "time": "20:54",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***ы даны нам на потеху и в назидание, ибо в вас, как в грязной луже, отражается всё то плохое, что мы могли бы сделать со своей страной. Ну и смешные вы, конечно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2024075/#27750126",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-14",
+      "time": "21:13",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], кажется, х****в. Они сильнее всех стараются его свергнуть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2021765/#27750235",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-14",
+      "time": "23:09",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], давить надо х********ь, давить в зародыше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023878/#27750842",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-08",
+      "time": "21:59",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Х***ы хотят получить высший дан по изощренному вылизыванию жоп пиндосам. Черный пояс!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1993270/#27388646",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-08",
+      "time": "22:47",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "jovan–pedik, меняет всё? Пиндосы хотят вылизать жопы х****м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1993270/#27388913",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-08",
+      "time": "22:52",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "jovan–pedik, т.е. х***ы сначала хотели вылизать сраки пиндосам, потом передумали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1993270/#27388955",
+      "archive": ""
+    }
+  ]
+}

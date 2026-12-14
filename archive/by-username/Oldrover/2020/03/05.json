@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-05",
+      "time": "23:24",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ребят, я понял: виноваты х***ы. Понимаете, за что ни берутся эти олеги, всё превращается в говно; Можно обогатиться в тотализаторе, используя простую формулу: всё, что начинают поддерживать х***ы — обречено на провал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938051/#26761526",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-05",
+      "time": "23:50",
+      "account": "Oldrover",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да, действительно, надо поправить:\nх***ы за всё берутся смело\nвсё превращается в говно\nа если за говно берутся\nто просто тратят меньше сил",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938051/#26761679",
+      "archive": ""
+    }
+  ]
+}

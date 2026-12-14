@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-19",
+      "time": "12:01",
+      "account": "Sirozha",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], а почему, любезный, ты приписал мне свою вековую х***о–мечту? Отвечай за себя. Хотя ты неспособен, т.к. слова \"х***л, окраина, амер\" уже о тебе все сказали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2041279/#27958653",
+      "archive": ""
+    }
+  ]
+}

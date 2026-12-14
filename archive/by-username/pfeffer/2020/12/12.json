@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-12",
+      "time": "17:36",
+      "account": "pfeffer",
+      "community": "america2020",
+      "kind": "comment",
+      "quote": "[user], о ja! Ich bin красный пархатый ж**о–казак! И я буду до последней капли крови бороться за дело социализма под знамёнами Обамы, Гитлера, Чингисхана, Троцкого, Ивана Грозного, Рузвельта и Чикатило! Хайль Маркс!! Хайль Каганович!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2085850/#28431651",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-12",
+      "time": "17:59",
+      "account": "pfeffer",
+      "community": "america2020",
+      "kind": "comment",
+      "quote": "[user], мы, либерал–коммунистические ж**о–нацисты, перепишем все ваши учебники и отравим ваш мозг пропагандой кровавой советской BLM–педофилии!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2085850/#28431777",
+      "archive": ""
+    }
+  ]
+}

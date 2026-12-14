@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-11",
+      "time": "02:45",
+      "account": "Issues",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], да это ж х***ы у них все дисциплины — м********и лженауки. Им и Рюрики — украинцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1959731/#27008592",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-11",
+      "time": "13:07",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], за 10 рублей только х***л удавится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1960035/#27010430",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-11",
+      "time": "14:04",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы зато такие принципиальные, Зелебобу прям так принципиально в интернетике чихвостят. Вы там орали вроде власть неугодную сметать собирались, что пошло не так?! Долго зрадника терпеть еще будете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1960035/#27010733",
+      "archive": ""
+    }
+  ]
+}

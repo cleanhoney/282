@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-14",
+      "time": "11:14",
+      "account": "Parahodoff",
+      "community": "pirozhki",
+      "kind": "comment",
+      "quote": "В.И.: — Петька, что за книгу читаешь?\nПетька : — Про летчика, АС Пушкин называется.\nВ.И. : — А кто написал?\nПетька : — Да, е***й какой–то. УЧПЕДГИЗ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2069648/#28275952",
+      "archive": ""
+    }
+  ]
+}

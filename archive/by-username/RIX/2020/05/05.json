@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-05",
+      "time": "18:47",
+      "account": "RIX",
+      "community": "revision",
+      "kind": "comment",
+      "quote": "Заход в х****в с первого комментария.\n\nХ***ы спиздили у ж***в Первокнижие!\nВот!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1974401/#27176110",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-05",
+      "time": "19:20",
+      "account": "RIX",
+      "community": "revision",
+      "kind": "comment",
+      "quote": "[user],\nНет!\nЕсли х***ы \"достали\", то это только и единственно что?\nПравильно, это оно и есть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1974401/#27176290",
+      "archive": ""
+    }
+  ]
+}

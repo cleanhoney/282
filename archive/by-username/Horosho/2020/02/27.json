@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-27",
+      "time": "15:44",
+      "account": "Horosho",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Тупая х*****а, празднуют новый контракт газовый, где им чет перепало. Там реально капля в море, злобный агрессор с того контракта получает немереный гешефт, содержит на те бабки всю страну, армию, и тех парней что крошат ВСУшников.\nНо тупым укропитекам \"цена на газ для населения уменьшилась\", и всё, гиканье и улюлюканье.\nВы парней своих продали за 3 копейки, говноеды скудоумные, живите с этим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1934273/#26717013",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-27",
+      "time": "16:23",
+      "account": "Horosho",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], долбоеб, ты все воюешь в РФ?\nТебе враг продает энергоресурсы? И ты помогаешь ему торговать с Европами?\nЭто какая–то особая х*******я логика?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1934273/#26717220",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-27",
+      "time": "17:20",
+      "account": "Horosho",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], да я понимаю, что х****м сложно в историю. Про поправку Джексона Вэника почитай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1934273/#26717572",
+      "archive": ""
+    }
+  ]
+}

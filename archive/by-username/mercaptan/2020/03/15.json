@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-15",
+      "time": "12:12",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Мва–хха–ха–ха. РЖД отменяет поезда в Молдавию и на Украину.\nБезмерно коварство м******й и путiна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1942799/",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-15",
+      "time": "13:14",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], хлоп должен знать язык панов м******й, рагулятко. Пиши на имперском.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1942799/#26818030",
+      "archive": ""
+    }
+  ]
+}

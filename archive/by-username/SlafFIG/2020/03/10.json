@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-10",
+      "time": "11:02",
+      "account": "SlafFIG",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Ваша фиксация на \"опустили\" кагбэ намекает...\nА \"х***ы\", как вы изволили выразиться, нам только пищу для сарказма подкидывают, премного нас веселящую.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1939824/#26784927",
+      "archive": ""
+    }
+  ]
+}

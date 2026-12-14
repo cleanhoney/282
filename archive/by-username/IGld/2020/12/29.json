@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-29",
+      "time": "14:55",
+      "account": "IGld",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user], то х***ы с Дамбаса, который вы в помойку превратили и где зарплаты по 10к рублей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2094565/#28521637",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-29",
+      "time": "15:16",
+      "account": "IGld",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user], как только они в Рашке, так сразу для вяликоросов х****м становятся)) Ну а из Киева и Львова никакого смысла нет в Рашку ехать, где зарплаты всего в 1,7 раза выше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2094565/#28521717",
+      "archive": ""
+    }
+  ]
+}

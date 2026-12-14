@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-05",
+      "time": "00:01",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], Никто в здравом уме не будет называть человека ни ж***м, ни ч****й. Кроме, х***а, конечно, потому что х***л = нацист.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2048504/#28049379",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-05",
+      "time": "00:18",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], это х***ы рассказали:\n[image: https://cdn.jpg.wtf/futurico/88/97/1601846307-88979fa956f1a50fe3ffde918c3af95d.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2048504/#28049437",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-05",
+      "time": "00:20",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], не каждый украинец — х***л. Х***л — это особый, больной склад ума.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2047966/#28049445",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-05",
+      "time": "00:27",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], конечно! Википедия пишется нарочито, а в таких картинках проступает нутряное, сокровенное. В Википедии х***л пишет то, чем хочет казаться, а объявлениях, что на картинке — то, чем х***л является.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2048504/#28049460",
+      "archive": ""
+    }
+  ]
+}

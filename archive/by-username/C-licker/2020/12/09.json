@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-09",
+      "time": "18:54",
+      "account": "C-licker",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user], ну так это же посконные российские ч***и. В конце сюжета сказали что там народ из Тывы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2084168/#28413633",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-09",
+      "time": "21:11",
+      "account": "C-licker",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user], разбираешься в сортах ч***к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2084168/#28414514",
+      "archive": ""
+    }
+  ]
+}

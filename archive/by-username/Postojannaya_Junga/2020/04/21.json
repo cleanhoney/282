@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-21",
+      "time": "22:18",
+      "account": "Postojannaya_Junga",
+      "community": "zametki",
+      "kind": "comment",
+      "quote": "[user], какая токсичная картинка ;))\n...А я сегодня \"Ж**а Зюсса\" скачал ;)) Буду наслаждаться геббельсовской пропагандой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1966467/#27082950",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-21",
+      "time": "22:41",
+      "account": "Postojannaya_Junga",
+      "community": "zametki",
+      "kind": "comment",
+      "quote": "[user], это Вовка ч**************ю распустил, а в 90–ые можно было зайти в питерскую мечеть, пёрнуть, а тебе бы только эхо ответило, да мулла бы сказал \"аллаху акбар\", радуясь, что хоть кто–то туда зашёл.\nНадеюсь, ч************ю со временем пересмотрят. И в мире, и в России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1966470/#27083120",
+      "archive": ""
+    }
+  ]
+}

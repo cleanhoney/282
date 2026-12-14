@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-05",
+      "time": "20:37",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], погоди–погоди, вроде не Х*******ю обсуждают, нахрена ты приперся защитник щирых х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2005457/#27537564",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-05",
+      "time": "22:14",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], мне видятся х***ы, а украинцев под х****в ты сам подвёл, получается тебе везде видятся украинцы, я всегда говорил, что ты туповат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2005457/#27538221",
+      "archive": ""
+    }
+  ]
+}

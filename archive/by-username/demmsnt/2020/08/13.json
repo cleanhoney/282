@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-13",
+      "time": "16:13",
+      "account": "demmsnt",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], Главное обожаю когда он за ВСЕХ Россиян говорит, что нас не устраивает какой то х*******н. Я не знаю никакого х********а — а вы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023387/#27741901",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-13",
+      "time": "19:04",
+      "account": "demmsnt",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], Давай разберем тезисы. Тезис номер 1 \"Россию не устраивает х*******н\". Вопрос Россия это что? Это территория? Земля, деревья или что? 2 Что такое х*******н",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023387/#27742833",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-13",
+      "time": "19:37",
+      "account": "demmsnt",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], Отлично 1) Что такое страна. 2) какая территория это х*******н?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023387/#27743030",
+      "archive": ""
+    }
+  ]
+}

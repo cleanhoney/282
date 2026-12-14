@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-23",
+      "time": "15:46",
+      "account": "lonestar",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], а кто не пляшет тот м*****ь? А поезда дружбы? а фашисты в азове? Вы говорите, да не заговаривайтесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2070768/#28329296",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-23",
+      "time": "18:39",
+      "account": "lonestar",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "У них сейчас на все один ответ: клятi м*****i, заграница нам поможет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2074874/#28330246",
+      "archive": ""
+    }
+  ]
+}

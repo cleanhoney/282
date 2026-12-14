@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-29",
+      "time": "04:42",
+      "account": "Zianovietrusiki",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Куев оккупировать и кормить? Нет уж, нахуй х****в с возу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1935120/#26726499",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-29",
+      "time": "04:45",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Ну так и пусть Нотрдам мечетью становится, французам он все равно не нужен, а ч****м пригодится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1935205/#26726501",
+      "archive": ""
+    }
+  ]
+}

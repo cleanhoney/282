@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-03",
+      "time": "01:49",
+      "account": "UndeadBane",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], да–да, ути–божечки, забрали землюшку, злые ж**ы! А когда их, по старинке, на нож посадить хотели, оказалось, что они и сами кому хошь люлей вывесят. Осталось только иметь непрямых ништяков, категорически отказываться от мирного решения вопроса и устраивать террор за профит.\nТак чего, ж***в всех в печь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2063214/#28213578",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-03",
+      "time": "01:55",
+      "account": "UndeadBane",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Так как решить конфликт–то? Е****в в печь или не в печь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2063214/#28213600",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-13",
+      "time": "16:04",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], х***л взлетает на стуле.jpg",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2052377/#28097831",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-13",
+      "time": "21:41",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "vorchuchelo, оно тут поначалу пыталось в высокомерную велеречивость, но быстро лопнуло, или треснуло по шву, явив из–под шаровар стандартный х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2052377/#28099941",
+      "archive": ""
+    }
+  ]
+}

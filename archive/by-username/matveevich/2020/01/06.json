@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-06",
+      "time": "14:53",
+      "account": "matveevich",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Но ведь в качестве альтернативы именно российскую модель предлагали.\nДа и нам россиянам нужно прежде всего на внутренних проблемах сосредоточиться, а не вечно кукарекать \"что там у х****в?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1905708/#26414952",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-11",
+      "time": "20:04",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], \"пердак полыхает\"... Да, х***а видно издалека. Не удивительно, что люди от вас всячески открещиваются.\nhttps://mp.d3.ru/novosti–kultury–stydno–byt–ukraintsem–1977580/",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1977162/#27212960",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-11",
+      "time": "21:55",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***л цепляется за соломинку! Ахахаха!\nЧто, обидно? Бывает, привыкай. Еще много такого будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1977162/#27213991",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-11",
+      "time": "23:57",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Ты е***й? Ты слишком, просто чрезвычайно туп для е***я.\nА они знают, что русским быть стыдно? нет, не знают? Но знаю, что украинцем быть стыдно.\nа как стыдливо Милла сказку читает!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1977162/#27215084",
+      "archive": ""
+    }
+  ]
+}

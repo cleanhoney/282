@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-13",
+      "time": "09:28",
+      "account": "SuperOzma",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], и как всегда принято у х****в фоток иностранной армейщины нет, Зато есть куча видео с белорусских протестов. Ты маленький пиздабол, пшел на хуй отседова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023153/#27739588",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-13",
+      "time": "22:47",
+      "account": "SuperOzma",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "А ещё есть пидарасы типа [user], которые развалили свою страну, призывают к люстрации в Беларуси, хотя в своей х**********е кроме памятников Ленину никого так и не люстрировали. Бесят эти гандоны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023424/#27744005",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-18",
+      "time": "14:43",
+      "account": "paraom",
+      "community": "informburo",
+      "kind": "comment",
+      "quote": "[user], х********т зеркалирует свое свинячье житье на коленях на нормальных людей, хрюкает и угрожает смертью бабам и детишкам. Но фашисты это русские и белорусские менты.\nТолько напалм и химическая кастрация спасут 404.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2025463/#27770639",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-18",
+      "time": "20:17",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ты нам 7.5 ярдов верни сначала, белорус. А то пока злобный Путяра вам да х****м баксы то дарил, то одалживал, да преференции устраивал, в Архангельске за 20 лет газа природного не появилось в домах, в отличие от вас, лимитрофы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2026018/#27772268",
+      "archive": ""
+    }
+  ]
+}

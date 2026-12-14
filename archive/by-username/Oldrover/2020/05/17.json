@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-17",
+      "time": "09:25",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], зачем это мне стоять на коленях перед кем–либо? Я не х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980627/#27247622",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-17",
+      "time": "09:43",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], бгг, откопал древнюю фоточку акции либерашек. Это всё, дурачок?\nКстати, хорошая иллюстрация тезиса, что х***л жильные национальность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980627/#27247668",
+      "archive": ""
+    }
+  ]
+}

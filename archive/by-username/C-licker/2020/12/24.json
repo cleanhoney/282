@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-24",
+      "time": "13:44",
+      "account": "C-licker",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], т.е. в америке негр–миллионер тоже ездил на заднем сиденье автобуса?\nА негр–губернатор? А негр–член законодательного собрания? Подозреваю что ровно так же, как е***й–купец — нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2092327/#28496844",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-24",
+      "time": "14:02",
+      "account": "C-licker",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], странный вопрос, он же ж*д, вот почему. Или вы тоже из этих?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2092327/#28496941",
+      "archive": ""
+    }
+  ]
+}

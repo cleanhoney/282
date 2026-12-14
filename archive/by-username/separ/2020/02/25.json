@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-25",
+      "time": "14:08",
+      "account": "separ",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Арифметика от Пороха или \"больше 80\", пиши — \"сотня\"!\nНу как же так, ебана?!! Х***ы, вы куда смотрите?! Порох в открытую глумится над ценностями майдана! Сначала над негорящей покрышкой слезы лил, теперь из сотни 80 сделал. Вы там иди Пороха уймите или еще 20 на майдане расстреляйте. А то непорядок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1933377/",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-25",
+      "time": "14:15",
+      "account": "separ",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], когда х***у больно, хорошему человеку — хорошо!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1932599/#26704260",
+      "archive": ""
+    }
+  ]
+}

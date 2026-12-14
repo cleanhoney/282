@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-04",
+      "time": "02:25",
+      "account": "Probus",
+      "community": "coronavirus",
+      "kind": "comment",
+      "quote": "[user], фогнюз, аэроспэйс, короновирус, через \"к\", а так да их нет х***ы все захватили, опять русский народ обижают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1955135/#26957610",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-04",
+      "time": "18:53",
+      "account": "Probus",
+      "community": "coronavirus",
+      "kind": "comment",
+      "quote": "[user], опять е***и виноваты. Религия зло. А нельзя просто изолировать эти районы? Блядь, по ходу я только что гетто придумал. Все, понял, нужно законодательно ввести субботу на все время карантина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1955643/#26962498",
+      "archive": ""
+    }
+  ]
+}

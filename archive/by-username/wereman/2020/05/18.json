@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-18",
+      "time": "11:02",
+      "account": "wereman",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], то есть, это не ты пришел в пост про арест ублюдка–пропагандиста руандийского геноцида, с комментарием про \"чо там у х****в\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1981268/#27253911",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-18",
+      "time": "12:25",
+      "account": "wereman",
+      "community": "streetart",
+      "kind": "comment",
+      "quote": "hi–hi–hi, ты зашел в пост про российские стены с \"х*****и\", а пригорает у кого–то другого? Ты еще штаны проверь — вдруг кто–то другой тебе туда нагадил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1981492/#27254340",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-18",
+      "time": "14:35",
+      "account": "wereman",
+      "community": "streetart",
+      "kind": "comment",
+      "quote": "hi–hi–hi, погоди, но чтобы писать такое, нужно, наверняка, быть в центре событий, отраженных на исходной фотографии поста. Иначе, какой тогда, кроме вялого вброса, смысл в нем?\nНаписал бы: вот я герой труда, спас Россию от грязи и нищеты, не то что вы плохие х***ы! А так — пук в лужу выходит, как обычно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1981492/#27255085",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-17",
+      "time": "09:29",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], мы ж не х***ы, но список примечателен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1943828/#26829884",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-17",
+      "time": "13:51",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ой, это ты с козырей зашел, мурзилка. У ВВП друг Ротенберг, и чо?\n\n Вальцман и Зе заберут то, что за петрлюру и бендеру х***ы задолжали. Уверен, что при Зе долг не будет выплачен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1943828/#26831431",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-17",
+      "time": "14:04",
+      "account": "McArrow",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], неее, это долго, х***ы так не могут. Вопрошающий про \"Россию для русских\" никакого отношения к вопросу не имеет, являясь приверженцем \"понад усе\". Мой ему ответ лишь в том, чтоб в своей вотчине разбирался, а в нашу потом, как разберётся, приходил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1943828/#26831492",
+      "archive": ""
+    }
+  ]
+}

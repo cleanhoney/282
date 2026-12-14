@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-29",
+      "time": "10:44",
+      "account": "kybik",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], то их х***ы покусали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2060174/#28185855",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-29",
+      "time": "22:39",
+      "account": "kybik",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], так этот еблан тоже с головой не дружит, бежал в израиль недавно, сам то ли с минска то ли какого то зажопинска, и из него е***й не идейный, бежал за колбасой и перевоспитываться в е*******о походу не собирается",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2060435/#28190341",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-29",
+      "time": "22:57",
+      "account": "kybik",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], о, все так! у него еще чего то с головой не то было, видать на фоне стресса работы с х*****и, у него развилалсь некая anxiety, все ныл тут как бы ему вылечится",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2060435/#28190456",
+      "archive": ""
+    }
+  ]
+}

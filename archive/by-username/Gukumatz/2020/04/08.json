@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-08",
+      "time": "14:04",
+      "account": "Gukumatz",
+      "community": "alliancegrachei",
+      "kind": "comment",
+      "quote": "[user], не те врачи, не та страна, да, х*****к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1958197/#26991075",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-08",
+      "time": "14:34",
+      "account": "Gukumatz",
+      "community": "alliancegrachei",
+      "kind": "comment",
+      "quote": "[user], х***л, руки прочь от российских врачей!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1958197/#26991279",
+      "archive": ""
+    }
+  ]
+}

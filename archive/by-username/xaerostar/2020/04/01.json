@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-01",
+      "time": "00:27",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у х****в сейчас душевный подъем, сбылись их мечты!\n\n[image: https://cdn.jpg.wtf/futurico/ac/5c/1585689998-ac5c4a293eeb4e3d971c3f5f2f597dd0.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953073/#26932411",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-01",
+      "time": "23:18",
+      "account": "xaerostar",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], бабах!! Ахахаха! В этом и есть ваша х*******я проблема — вы сами ничего не можете, все ждете, что за вас кто–то сделает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953394/#26940031",
+      "archive": ""
+    }
+  ]
+}

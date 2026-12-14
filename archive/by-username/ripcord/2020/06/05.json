@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-05",
+      "time": "09:44",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Кто виноват, что х***ы такие неудачники, а их полиция — взяточники?\nПравильно, Россия!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1991521/",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-05",
+      "time": "10:11",
+      "account": "ripcord",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Кляти м*****и! 29 лет мешают Украинушке процветать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1991521/#27367750",
+      "archive": ""
+    }
+  ]
+}

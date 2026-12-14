@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-04",
+      "time": "11:17",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Какая сволочь стреляла?\nНастоящие боевые пид.. пiбратимы–ослоебы наших любимых бандеровцев получают неоценимый опыт боевых действий в условиях, когда  их выпиливают русские.\nГодное видео.\nСпойлер: в конце все умерли.\nТреба терминово зупыниты кляту м********у ахрессию!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1973619/",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-04",
+      "time": "17:54",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], когда пошёл повбываты сатрапов режима, м******й и неверных, но что–то пошло не так.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1973619/#27170038",
+      "archive": ""
+    }
+  ]
+}

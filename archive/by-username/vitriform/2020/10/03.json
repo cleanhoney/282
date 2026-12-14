@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-03",
+      "time": "02:56",
+      "account": "vitriform",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Вспоминается анекдот:\n\nЗвонок в общество \"Память\":\n — Здравствуйте, говорит Рабинович. Я слышал, будто е***и Россию продали. Это правда?\n — Да, продали, ж*******я морда.\n — В таком случае, Вы не подскажете, где я могу получить свою долю?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2047817/#28039887",
+      "archive": ""
+    }
+  ]
+}

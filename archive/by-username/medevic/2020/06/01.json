@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-01",
+      "time": "13:20",
+      "account": "medevic",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], Для тебя мрази, лжецы, подлецы и убийцы — герои?\nВ х*******и ещё какие. СУГС!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1989319/#27341463",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-01",
+      "time": "13:35",
+      "account": "medevic",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ах эти сладкие мрии х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1989319/#27341559",
+      "archive": ""
+    }
+  ]
+}

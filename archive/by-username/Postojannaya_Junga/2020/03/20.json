@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-20",
+      "time": "08:04",
+      "account": "Postojannaya_Junga",
+      "community": "non-standardlife",
+      "kind": "comment",
+      "quote": "[user], это умеют только е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1945594/#26849830",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-20",
+      "time": "11:08",
+      "account": "Postojannaya_Junga",
+      "community": "non-standardlife",
+      "kind": "comment",
+      "quote": "[user], е***й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1945594/#26850683",
+      "archive": ""
+    }
+  ]
+}

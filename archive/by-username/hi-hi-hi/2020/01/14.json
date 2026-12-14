@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-14",
+      "time": "01:42",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Завидую х****м!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1909909/#26459829",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-14",
+      "time": "18:02",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Поскорее бы продавать начали. Х***ы это заслужили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1910268/#26463360",
+      "archive": ""
+    }
+  ]
+}

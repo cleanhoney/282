@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-14",
+      "time": "11:30",
+      "account": "T4ddy",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], я тот самый х***л, уехавший из Луганска в Киев, донатящий ВСУ и вот это всё, но этому рад. Космонавтики надо много и везде. Конкуренция это хорошо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2087216/#28439432",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-14",
+      "time": "15:01",
+      "account": "T4ddy",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], я ответил дабы показать, что тот самый канонический х***л может радоваться успехам в науке вне зависимости от страновой принадлежности. Это же стереотип, что украинцев должно передергивать от каждого успеха РФ. Это глупо и я хотел это показать. И да, стоило ожидать, что если я себя обозначу таким образом, то будет такая реакция. Не воспринимайте как провокацию. Читал 12 лет дерти в режиме ридонли и, пожалуй, так же и буду делать в дальнейшем. Хорошего дня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2087216/#28440679",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-02",
+      "time": "02:18",
+      "account": "paraom",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Россия это оккупанты. Европа всегда поможет111!!!\nЛюбой прогрессивный армянин и х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2062296/#28207464",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-02",
+      "time": "02:22",
+      "account": "paraom",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], разряженные машины с арабами в экипажах? Ты нормальный?\nУ тебя базы в Ираке под прикрытием хваленого янки–ПВО распидорили иранцы как тузик грелку. Ракетами уровня древних складов, но гонору очень много. Х***л штоле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2062296/#28207469",
+      "archive": ""
+    }
+  ]
+}

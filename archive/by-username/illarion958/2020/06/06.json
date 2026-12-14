@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-06",
+      "time": "13:33",
+      "account": "illarion958",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], походу, семиты с хуёвыми обрезами не очень любят гойский камнеты.\nИли я не прав, ж*****я?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1992026/#27375110",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-06",
+      "time": "13:36",
+      "account": "illarion958",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], да этим ж***м лишь бы на публику выйти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1989506/#27375124",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-13",
+      "time": "08:39",
+      "account": "hott_griff",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], на х*******й мойве.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1995245/#27414599",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-13",
+      "time": "16:16",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], по моему квадратному подбородку всегда скатывается скупая мужская слеза радости,когда х***********д, при упоминании Путина, бежит за огнетушителем для своего пукана.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1994934/#27416380",
+      "archive": ""
+    }
+  ]
+}

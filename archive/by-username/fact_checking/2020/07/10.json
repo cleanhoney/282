@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-10",
+      "time": "21:22",
+      "account": "fact_checking",
+      "community": "truck",
+      "kind": "comment",
+      "quote": "[user], Там все на иврите написано, но, я надеюсь, цифру 10 Вы сможете отличить.\nОтличил. Только зачем вы мне скидываете описание ELF, когда писали: \"Помню как–то разгружался на берегу моря, на Isuzu npr 10тонном грузовике.\"?\nП.С.: Обосраться на ровном месте и со злости срать в карму собеседнику — это так по е******и взрослому.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2007838/#27563980",
+      "archive": ""
+    }
+  ]
+}

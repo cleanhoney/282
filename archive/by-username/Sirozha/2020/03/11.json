@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-11",
+      "time": "20:23",
+      "account": "Sirozha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "hi–hi–hi, дык у тебя, м*******у, не только интернет мериканский, айбо и процесор в компуктере тоже мериканский. Втайне от тебя в ЦРУ твои логи отправляет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1940215/#26795627",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-11",
+      "time": "20:56",
+      "account": "Sirozha",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "hi–hi–hi, а ти стурбований м******к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1940215/#26795883",
+      "archive": ""
+    }
+  ]
+}

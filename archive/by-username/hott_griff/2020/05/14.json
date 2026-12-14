@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-14",
+      "time": "10:05",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Я считаю, это прекрасное видео.\nБоль бандеровца при виде русского оружия –это замечательно.\nКогда в Чечне бандеровцы убивали наших пацанов, в ответ на все наши вопросы, типо братья, вы чего делаете, нас со смехом посылали нахуй.\nТак вот, х***ы и бандеровцы идите нахуй. И вам пизда. Мочитесь на свою бандеру, пидоры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1978934/#27229023",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-14",
+      "time": "10:09",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], давно уже.\nЕму как дозу не дадут, так у него высеры прям один за одним. Тяжко быть х****м ебанутым.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1978849/#27229041",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-14",
+      "time": "19:26",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ууууу, да ты ещё и х********й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1979413/#27232433",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-14",
+      "time": "19:34",
+      "account": "hott_griff",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "kot–obormot–va, х***л спалился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1979328/#27232494",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-03",
+      "time": "07:57",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], И в мыслях не было обижать украинцев, но платежки (пока 2) придут как раз им. И х****м, и рагулям, и, увы, нормальным гражданам Украины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1935477/#26743254",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-03",
+      "time": "11:52",
+      "account": "psy_iCe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Я не х***л, а ты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1936515/#26744276",
+      "archive": ""
+    }
+  ]
+}

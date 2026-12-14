@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-20",
+      "time": "01:49",
+      "account": "bedopear",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], да нихуя мы не выяснили. Ты только пизданул, что раз не говорят \"на Грузии\" и \"на Латвии\" — значит шовинизма нет. Но для Украины мы делаем исключение. Почему? Потому что идут х***ы нахуй, вот почему. Очень удобно, опять же, никакого шовинизма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2040465/#27961936",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-20",
+      "time": "01:58",
+      "account": "Tooluka",
+      "community": "holodilnik",
+      "kind": "comment",
+      "quote": "[user], это чтоб графики всякие русофобские не строили, проклятые ж********ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2041507/#27961945",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-20",
+      "time": "12:50",
+      "account": "vomdjv",
+      "community": "historydocs",
+      "kind": "comment",
+      "quote": "Хто не скаче тот м*****ь...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2041684/#27963324",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-20",
+      "time": "16:27",
+      "account": "Vad",
+      "community": "historydocs",
+      "kind": "comment",
+      "quote": "[user], хуйло грузин или е***й? От вашего комментария веет недосказанностью",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2041871/#27964289",
+      "archive": ""
+    }
+  ]
+}

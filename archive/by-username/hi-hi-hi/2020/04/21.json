@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-21",
+      "time": "03:06",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], постоянно на кого–то ориентироваться — удел ограниченных х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1965947/#27077131",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-21",
+      "time": "03:16",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], смеяться над либердой и х*****и это прекрасно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1965947/#27077163",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-21",
+      "time": "17:13",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], потому что х***ы тупые и всем на них похуй",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1966263/#27080909",
+      "archive": ""
+    }
+  ]
+}

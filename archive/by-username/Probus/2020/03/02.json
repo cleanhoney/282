@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-02",
+      "time": "22:25",
+      "account": "Probus",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], но ведь казалось бы, причем тут Украина? \"перемога\", это сбить беспилотник с росписью, или тут есть тайный, сакральный, смысл? типа если этот сбили то уж \"небо то точно наш\"? или что пытался сказать этой картинкой?\nP.S. а можно добавить \"упоротая\" перед \"Х*****а\"?, и в данном контексте \"Х*****а\" пишется с прописной, на политиксе могут и не понять или вам все равно на мнение старших товарищей?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1936405/#26741827",
+      "archive": ""
+    }
+  ]
+}

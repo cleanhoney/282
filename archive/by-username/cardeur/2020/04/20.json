@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-20",
+      "time": "13:45",
+      "account": "cardeur",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Япона мать, Собянин оказывается и х*****у в электронный гулаг загнал, сразу после либерастов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1965533/#27071844",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-20",
+      "time": "20:14",
+      "account": "cardeur",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], О, \"твое сало сiл м*****ь\" в исполнении Альберты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1965747/#27074735",
+      "archive": ""
+    }
+  ]
+}

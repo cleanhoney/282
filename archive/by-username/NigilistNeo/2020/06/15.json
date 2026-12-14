@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-15",
+      "time": "18:59",
+      "account": "NigilistNeo",
+      "community": "short",
+      "kind": "comment",
+      "quote": "[user], прорыв будет когда она захочет стать гражданкой Украины.\nПервого свободного от засилья м******й государства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1996318/#27428477",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-15",
+      "time": "19:58",
+      "account": "NigilistNeo",
+      "community": "proisshestviya",
+      "kind": "comment",
+      "quote": "[user], зачем врать?\nСтрелять стал не водитель такси, которого остановили за грязные номера.\nА проходящий мимо х***к с Ингушетии.\nЧто на него нашло, хз.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1996401/#27428845",
+      "archive": ""
+    }
+  ]
+}

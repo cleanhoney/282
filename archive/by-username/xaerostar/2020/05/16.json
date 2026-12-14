@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-16",
+      "time": "19:14",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], знаешь чем х*******и отличаются от любых других мрий? Они никогда не исполняются.\nhttps://mp.d3.ru/rubrika–retrospektiva–1979774/",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980558/#27245068",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-16",
+      "time": "21:04",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ахаха! Опять мрии? Знаешь чем х*******и отличаются от любых других мрий? Они никогда не исполняются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980558/#27245623",
+      "archive": ""
+    }
+  ]
+}

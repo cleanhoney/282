@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-27",
+      "time": "13:27",
+      "account": "IGld",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], это всё что ты можешь возразить? Очень ж******о.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1969830/#27124498",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-27",
+      "time": "14:24",
+      "account": "IGld",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], \"Мы скинем Израиль в море\", \"уничтожим всех е****в\", а потом \"Ай, что делается, хулиганы зрения лишают\"))\n\nНу и такие же картинки СССР после 1945 года будут?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1969830/#27124946",
+      "archive": ""
+    }
+  ]
+}

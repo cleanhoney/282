@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-07",
+      "time": "20:52",
+      "account": "Kafka_Grefnewaya",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это османы и х***ы. Ты в голубой рубашке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938922/#26772100",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-07",
+      "time": "21:02",
+      "account": "Kafka_Grefnewaya",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], а чё тебя–то так бомбит, м*****ь? Или ты штукатур из дырявой страны в Москве?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938922/#26772171",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-07",
+      "time": "22:06",
+      "account": "Kafka_Grefnewaya",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы как всегда изгадят нормальные авто, как уже было с другими марками, что там собирались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938944/#26772557",
+      "archive": ""
+    }
+  ]
+}

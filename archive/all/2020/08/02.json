@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-02",
+      "time": "15:45",
+      "account": "platoon",
+      "community": "uc",
+      "kind": "comment",
+      "quote": "[user], вот так по чуть чуть, х***ы дичают и забывают русский язык. И останется у них только га и шо, и в принципе, им этого хватит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2018331/#27680058",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-02",
+      "time": "19:08",
+      "account": "god_sr",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], любой м*****ь имеющий хоть какое–то отношение к армии, охранной службе или не дай бог реконструктор, рано или поздно попытается что–то отжать или сбить. Поэтому ими лучше сразу удобрять землю. Так спокойнее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2018409/#27680779",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-02",
+      "time": "23:15",
+      "account": "afm",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ты принес пруфы? Новостные выпуски с японского телевидения, где постоянно обсуждают острова, в том же объеме, в котором в новостных выпусках РФ обсуждают х****в? Давай трудись.\n\"The Wall Street Journal\" поищи тут фейки, потом сравним с другими российскими изданиями. Факс не факс, а говно от апельсина отличу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2017856/#27682062",
+      "archive": ""
+    }
+  ]
+}

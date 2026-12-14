@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-24",
+      "time": "16:34",
+      "account": "futurmultur",
+      "community": "show",
+      "kind": "comment",
+      "quote": "[user],\nза себя скорей всего.\nч***а–наркоман и педофил с деньгами это достаточно распростарнено\nим и их религия позволяет все это делать даже в европе",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2043717/#27988111",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-24",
+      "time": "17:09",
+      "account": "futurmultur",
+      "community": "putya",
+      "kind": "comment",
+      "quote": "[user],\nу кого что болит — тот о том и говорит\nа х***л — о независимости страны.\nсмешно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2043796/#27988354",
+      "archive": ""
+    }
+  ]
+}

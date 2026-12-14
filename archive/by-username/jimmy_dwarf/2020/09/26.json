@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-26",
+      "time": "17:15",
+      "account": "jimmy_dwarf",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Если бы Адик не был таким воинственным да не ссорился с е*****и, то вообще мог бы войти в историю как весьма успешный лидер нации и подниматель с колен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2044544/#28000595",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-26",
+      "time": "23:29",
+      "account": "jimmy_dwarf",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "Сходил на тот подсайт, там сейчас обсуждают трагедию с АН–26. Если вкрации, первом же комменте намекают на м******й и Путена. Блядь, они хуже любой пародии, любого гротеска.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2044870/#28002114",
+      "archive": ""
+    }
+  ]
+}

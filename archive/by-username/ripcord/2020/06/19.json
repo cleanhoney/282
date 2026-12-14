@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-19",
+      "time": "15:05",
+      "account": "ripcord",
+      "community": "citatio",
+      "kind": "post",
+      "quote": "Чубатый дурачок предлагает уничтожить Москву и Питер\nЗаходить хлопець до хати й питає:\n\n–Мамо, а де рушниця?\n–Йой, синку, ну нащо вона тобі здалася?\n–М******в піду стріляти!\n–А якщо вони тебе постріляють?\n–А мене за шо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1998228/",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-19",
+      "time": "15:17",
+      "account": "ripcord",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], Он узнал, что м*****и вкрали до Эрмитажу иконы из Куива. Как поможет уничтожение Петербурга атомной бимбой возврату икон в Куив он не поясняет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1998228/#27452148",
+      "archive": ""
+    }
+  ]
+}

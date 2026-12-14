@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-19",
+      "time": "01:05",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], да–да, как бы мог жить сын деревенского плотника Юрка Гагарин, если бы не проклятые ж************и. Эх!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2072024/#28304513",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-19",
+      "time": "09:20",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], и кого в мире тогда удивляли права пилота? А цель какая была — чтоб воевал за французские кредиты?\n\nПосле семнадцатого ещё и поколение не сменилось, как проклятые ж************и в целях умучивания русского народа изобрели Осоавиахим, сделав доступ к авиации массовым.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2072024/#28305612",
+      "archive": ""
+    }
+  ]
+}

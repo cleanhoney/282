@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-19",
+      "time": "11:56",
+      "account": "romangen",
+      "community": "kamepa_motop",
+      "kind": "comment",
+      "quote": "[user], \"х***ы всьо мриють\" — думаете ваша \"служба\" будет также востребована?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2072223/#28306434",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-19",
+      "time": "12:18",
+      "account": "romangen",
+      "community": "kamepa_motop",
+      "kind": "comment",
+      "quote": "[user], вау, новый проход из \"х***ы всьо мриють\" в \"сперва добейся\" и \"вы школота\"\nя смотрю вы не прогуливаете брифинги по новым методичкам.\n\nМне до вас далеко, никакое обучение не поможет, может только год терапии боярышником и голландским штурвалом, и то вряд–ли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2072223/#28306556",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-19",
+      "time": "13:04",
+      "account": "romangen",
+      "community": "kamepa_motop",
+      "kind": "comment",
+      "quote": "[user], уже лучше, я–б сказал намного лучше в сравнении с \"х*****и\"!\nps.\nИ пока вы не слишком увлеклись, замечу, про боярышник и штурвал я пошутил, впрочем не смею вас отвлекать, вам явно помогает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2072223/#28306860",
+      "archive": ""
+    }
+  ]
+}

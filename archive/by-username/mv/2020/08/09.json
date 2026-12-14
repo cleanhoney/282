@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-09",
+      "time": "00:58",
+      "account": "mv",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], да, это ты кажется уверял, что российскую инфолпомойку не смотришь? Че, любишь х****в — артисов посматривать? ;)) УУУ! Ты извращенец!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2020371/#27715152",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-09",
+      "time": "01:09",
+      "account": "mv",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], оооо, да я вижу дела совсем плохи!!! Ну реально, 40 каналов и на всех лылсе х***ы... а после этого ты пытаешься меня убедить, что нет никакой информ войны и везеде одни ихтамнеты порылись...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2020371/#27715199",
+      "archive": ""
+    }
+  ]
+}

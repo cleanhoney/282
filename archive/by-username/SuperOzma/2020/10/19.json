@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-19",
+      "time": "17:36",
+      "account": "SuperOzma",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], какая зелёная шелупонь? Чего ты несёшь тупой х***л? Какой ещё попил бабла в Х*******и? Это же страна эльфов, всё по закону. Сними кастрюлю со своей головы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2055148/#28130623",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-19",
+      "time": "17:37",
+      "account": "SuperOzma",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], просто х***ы — куколды, всегда могут быть только под господином.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2055148/#28130627",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-19",
+      "time": "23:08",
+      "account": "SuperOzma",
+      "community": "caramba",
+      "kind": "comment",
+      "quote": "[user], не веришь в х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2055391/#28132859",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-04",
+      "time": "10:13",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Придёт Сисень и всё исправит.\n\nА вообще, стыдно за х****в. В больнице, в Питере лежу, лечу ковид. Х***а–гастера помещают в палату. Приходят делать уколы.\n — Червиченко — кто?\n — Я — ЧервиченкоВ! Меня в Крыму, в 2000 году насильно в х***ы записали. Я русский!\n***\nВечером в коридоре пиздит по сотовому на мове. Увидев меня, спешно переходит на русский.\nПри этом ни грамма шовинизма ни мною, ни пациентами, ни персоналом по отношению к Червиченко проявлено не было.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2019115/#27688309",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-04",
+      "time": "14:18",
+      "account": "Postojannaya_Junga",
+      "community": "sky",
+      "kind": "comment",
+      "quote": "Самолётик фирмы Ан –\nВсе претензии — х****м!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2019210/#27689643",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-26",
+      "time": "21:02",
+      "account": "sibearian",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Интересно — кацап копошащийся в дерьме х****в — это уже самое дно или может быть хуже??",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1969366/#27120370",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-26",
+      "time": "21:56",
+      "account": "sibearian",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а с чего ты взял что я в украине?? Х******а качана головы у тебя??\nМожет я тебя в Ригу приглашаю",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1969366/#27120754",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-26",
+      "time": "22:26",
+      "account": "sibearian",
+      "community": "blahblahblah",
+      "kind": "comment",
+      "quote": "[user], что может быть примитивне кацапа который роется в делах х****в?? Даже ты сходил и посмотрел, что ж за хер такой каждый день макает таких важных, высокооплачиваемых шалав, в говно )) и как?? Что выяснил, может пора старших товарищей позвать?? Ты ж явно не тянешь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1969282/#27121014",
+      "archive": ""
+    }
+  ]
+}

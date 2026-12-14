@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-20",
+      "time": "04:34",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], еще раз повторяю для тебя лично, тупая ты х*******а: \"я по–украински не разговариваю\"!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1964696/#27069679",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-20",
+      "time": "04:36",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], кто о чем а х***л о \"всем известно\".\nСвинарник у вас и есть, свинопасы ебаные, хотели в людей селюков вывести, промышленность, программы вплоть до космической — но нет, скатились опять в собирание панам кулубники, тьфу, блядь, животные ебаные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1962208/#27069681",
+      "archive": ""
+    }
+  ]
+}

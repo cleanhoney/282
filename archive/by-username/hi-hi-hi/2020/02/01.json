@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-01",
+      "time": "21:12",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], наверное стыдно быть х****м, если приходится постоянно оправдываться?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1920874/#26570537",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-01",
+      "time": "21:29",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], эх, до чего же ты жалок, х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1920874/#26570655",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-01",
+      "time": "22:14",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], а в самый этот момент у меня под окнами без перерывов и выходных по 14 часов в день ибошат бесправные х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1920874/#26570882",
+      "archive": ""
+    }
+  ]
+}

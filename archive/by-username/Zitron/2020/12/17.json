@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-17",
+      "time": "17:16",
+      "account": "Zitron",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user],\nУ х********в сегодня трудный день. Корёжит и разрывает похлеще тех крыс из мультика \"Оч.странные дела\".\nВся главная в ошмётках.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2088811/#28460521",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-17",
+      "time": "18:47",
+      "account": "Zitron",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user],\nДля х****в может и \"очевидные\".\nНавальный же в некотором роде украинец, не так ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2088811/#28460935",
+      "archive": ""
+    }
+  ]
+}

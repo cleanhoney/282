@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-17",
+      "time": "01:57",
+      "account": "hi-hi-hi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], да, забыл добавить, лучше чем сами х***ы скомпрометировать Окраину вряд ли кто–то еще сможет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980765/#27246944",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-17",
+      "time": "14:18",
+      "account": "hi-hi-hi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], само собой из Жмеринки. Только х***л не умеет расставить запятые и будет писать \"что бы\" вместо \"чтобы\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1980765/#27248965",
+      "archive": ""
+    }
+  ]
+}

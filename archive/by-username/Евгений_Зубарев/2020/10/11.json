@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-11",
+      "time": "10:15",
+      "account": "Евгений_Зубарев",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Сейчас набегут х*******ы, они вам расскажут, как все было на самом деле. Не устоят, уверен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2051357/#28084518",
+      "archive": ""
+    }
+  ]
+}

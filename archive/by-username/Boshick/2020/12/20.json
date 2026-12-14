@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-20",
+      "time": "20:04",
+      "account": "Boshick",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], вот представь–я не х***л и не бомбит. А твои ответы — риторика обиженки. Тебя не били в школе? Может папа алкоголик был? А мамка ни разу не обняла? У вас у русских это норма",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2090471/#28476300",
+      "archive": ""
+    }
+  ]
+}

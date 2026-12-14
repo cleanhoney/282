@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-07",
+      "time": "14:54",
+      "account": "IGld",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "hi–hi–hi, х***ы с Лугандона))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1975121/#27186566",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-07",
+      "time": "15:32",
+      "account": "IGld",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], конечно не будешь, у тебя от этих фактов пригорает. Ну и х***ы с Навароссии тоже украинцы, у них у всех украинское гражданство.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1975121/#27186837",
+      "archive": ""
+    }
+  ]
+}

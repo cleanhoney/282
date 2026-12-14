@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-10",
+      "time": "00:05",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Х****м очень не хочется оставаться единственными дебилами с майданом, которые просрали и страну и сам майдан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2021765/#27719602",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-10",
+      "time": "13:42",
+      "account": "nazi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Узпакойтесь! В Белоруссии не смотря на истерику х****в и либсрани все спокойно. Расходимся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2021948/#27722173",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-13",
+      "time": "10:20",
+      "account": "lexlutter",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Угу, именно Россия кричала \"Х***а на виселицу\", \"Кто не ходит, тот х***л\", обещала \"Утопить Херсон\". Именно Россия агрессор, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2008925/#27576067",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-26",
+      "time": "00:42",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], во–первых, \"эстет\". Во–вторых, а як там на Буркина Фасо с салом? Или тебе просто самому себе зашкварно признаться, что ты живешь на всратой окраине, а, х*****д?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1985577/#27302678",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-26",
+      "time": "00:53",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], а что тут несерьезного? Эстет во втором слоге пишется через \"е\".\nСерьёзно правильно пишется через \"ё\". А ты, тупой х*****д, стыдишься написать в профиле \"Украина, Зажопинск\", поэтому у тебя в профиле стоит \"Буркина Фасо\". В чем именно я неправ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1985577/#27302734",
+      "archive": ""
+    }
+  ]
+}

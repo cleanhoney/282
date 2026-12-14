@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-08",
+      "time": "09:31",
+      "account": "IvanIvan",
+      "community": "pugaet",
+      "kind": "comment",
+      "quote": "Я только \"за\". Отличное предложение. Поскольку Д3 захвачен хохоботами, эта помойка быстренько сдохнет. А х*******ы вернутся на историческую родину, будут трещать строго на мове и радовать пропагандой исключительно своих дурачков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2035799/#27890937",
+      "archive": ""
+    },
+    {
+      "date": "2020-09-08",
+      "time": "09:33",
+      "account": "IvanIvan",
+      "community": "entropy",
+      "kind": "comment",
+      "quote": "Кармадрочеры и х*******ы празднуют победу над кровавым режимом. Сука, какие же вы идиоты, это неописуемо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2035826/#27890951",
+      "archive": ""
+    }
+  ]
+}

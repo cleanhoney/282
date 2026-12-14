@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-26",
+      "time": "18:58",
+      "account": "north_spb",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "Набежавшая куча укроты, е****в, либерхомяков — все искренне желают процветания России и поздравляют с Новым годом. Ссспасибо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2093313/#28508165",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-26",
+      "time": "20:57",
+      "account": "north_spb",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], укры вульгарис очень тупо паляться, у них гидность из ушей лезет и давит на мозг, лишая их разума. Отсюда смешные словечки вроде ваши, рашкованец и т.д. типа обидные для м******й. Ну тупо же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2091044/#28508928",
+      "archive": ""
+    }
+  ]
+}

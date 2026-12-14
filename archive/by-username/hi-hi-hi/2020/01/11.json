@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-11",
+      "time": "16:15",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], По–вашему выходит, что х***ы по жизни — терпилы и с этим трудно спорить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1908382/#26445508",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-11",
+      "time": "19:20",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], а разве е***и от арабов чем–то отличаются?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1908431/#26446618",
+      "archive": ""
+    }
+  ]
+}

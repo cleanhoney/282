@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-01",
+      "time": "00:37",
+      "account": "Vseradostneejit",
+      "community": "proisshestviya",
+      "kind": "comment",
+      "quote": "[user], Великолепный комментарий.\nКто то сказал что русские — это е***и 21 века",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1971859/#27148295",
+      "archive": ""
+    }
+  ]
+}

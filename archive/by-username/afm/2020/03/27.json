@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-27",
+      "time": "23:23",
+      "account": "afm",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], так тебя бабло интересует или маск? Чет нить твоих великомудрых рассуждений истлела до предела. Тут топик про маска похоже? Давай уж про х****в, че там. Как там?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1950449/#26901451",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-27",
+      "time": "23:44",
+      "account": "afm",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], конечно будут. В очередь стоят. Вернем долг рептилоидам и ж**********м с процентами!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1950449/#26901602",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-20",
+      "time": "21:08",
+      "account": "DJGlooM",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], бля, ну наконец–то! А я уже думал попкорн сгинет зря. Аккурат в феврале, как и ожидалось, очередная движуха! Ай да молодцы х***ы, не подкачали с новым сезоном сериала!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1931133/#26679355",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-20",
+      "time": "22:23",
+      "account": "DJGlooM",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это же колесо генотьбы. Любая х***********а неизбежно превращается в зраду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1931062/#26679763",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-20",
+      "time": "22:30",
+      "account": "DJGlooM",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ты скрины чата читал? У них все равно м*****и виноваты. Путин устроил майдан им и Путин же Зеленского выбрал. Выдавать паспорта и делать Приднепровские республики раз за разом, пока оставшиеся селюки не сбегут в Польшу. Иначе потом будут рыдания дайте грошей в любом случае.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1931133/#26679813",
+      "archive": ""
+    }
+  ]
+}

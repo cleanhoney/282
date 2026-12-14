@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-08",
+      "time": "12:31",
+      "account": "mv",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ну и чего ты тогда с ботом базаришь? Давай, мотай на свою рыбалку!\nПеред тем не забудь посмотреть новости про Украину на своем любимом телеканале. Чтобы знать как там погодка у х****в...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2020371/#27712204",
+      "archive": ""
+    }
+  ]
+}

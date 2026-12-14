@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-27",
+      "time": "22:34",
+      "account": "jesusdiedforyou",
+      "community": "short",
+      "kind": "comment",
+      "quote": "Россия строит, у х****в пердаки рвутся! Это норма!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2030380/#27826330",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-27",
+      "time": "23:48",
+      "account": "jesusdiedforyou",
+      "community": "short",
+      "kind": "comment",
+      "quote": "[user], заебись у тебя пригорает. Всё–таки х*******я начала поставлять газ в Канаду. У себя получается словацкий жгут, а на канадщину свой родной пуканистый эшелонами...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2030380/#27826766",
+      "archive": ""
+    }
+  ]
+}

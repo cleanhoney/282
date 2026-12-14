@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-14",
+      "time": "07:01",
+      "account": "hi-hi-hi",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Пирогов? Сортировка? 5 постов с 2013–го года? А дай–ка я и тебя макну? Слушай внимательно и запоминай.\n\nПирогов — основатель российской военно–полевой хирургии. Военно. Полевой. Хирургии. В 19–м веке. У нас сейчас по всей Земле 21–й век и война и хирургия актуальны, да?\n\n А теперь для особо тупой либерды и х****в: Пирогов дефинировал войну как эпидемию травматизма. Травматизма, блять.\n\nТы тяжелые травмы с рваными, колотыми, пулевыми итд ранениями, где счет идет на секунды из–за кровопотери отличить от вирусной инфекции, длящейся неделями, способен? А секунды и дни различать можешь? А 19–й век от 21–го? Или кроме хуя в голову тебе ничего не лезет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1961674/#27028665",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-14",
+      "time": "16:13",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], уууу, х*****к, больно тебе, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1961670/#27031407",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-14",
+      "time": "19:13",
+      "account": "hi-hi-hi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], мастера видно по стойке, а х***а — по обосранным шароварам",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1962140/#27032581",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-01",
+      "time": "16:21",
+      "account": "mash8055",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Если я куплю у китайцев немного мозгов, и подарю тебе, кого ты будешь благодарить. Написал, и сам посмеялся: х***л — благодарить! Только не говори, что ты русский, — \"за километр видно, что ты людоедом был!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953401/#26936703",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-01",
+      "time": "16:26",
+      "account": "mash8055",
+      "community": "futurerussia",
+      "kind": "comment",
+      "quote": "Кроме х****в, для которых будущее своей страны очевидно, здесь бывает ещё кто нибудь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1953371/#26936740",
+      "archive": ""
+    }
+  ]
+}

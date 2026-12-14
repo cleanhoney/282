@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-01",
+      "time": "23:27",
+      "account": "Grasian",
+      "community": "proisshestviya",
+      "kind": "comment",
+      "quote": "[user], по русски разговаривает, максимум русский е***й из Украины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1972391/#27154075",
+      "archive": ""
+    }
+  ]
+}

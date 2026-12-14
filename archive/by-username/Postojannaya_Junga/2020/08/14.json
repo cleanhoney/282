@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-14",
+      "time": "14:20",
+      "account": "Postojannaya_Junga",
+      "community": "hootorok",
+      "kind": "post",
+      "quote": "Х*******ь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2023897/",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-14",
+      "time": "22:08",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Ну, слава богу, вот и всплыла местная х*****а. А то я уж опасался, что окочурились бедные от какого расстройства.\n\nА вот возьмут белорусы и договорятся миром! И натянут этим всем злобным пидарасам нос.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2024126/#27750526",
+      "archive": ""
+    }
+  ]
+}

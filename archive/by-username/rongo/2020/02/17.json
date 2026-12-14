@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-17",
+      "time": "01:16",
+      "account": "rongo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], одна сволочь рассказала, пока я трамвай подеевреевал.\n\nГруппа израильских туристов едет из Германии на экскурсию в Освенцим. Автобус ломается, немец водитель сам починить не смог, идёт в ближайший дом. Открывает старый поляк.\n — Герр, помоги, у меня полный автобус е****в, вёз в Освенцим, а автобус сломался.\n — Да я бы с радостью помог, но у меня только микроволновка...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1929326/#26658850",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-17",
+      "time": "23:14",
+      "account": "rongo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Прекрасный выбор страны, где остались одни пенсионеры. Ну и побыть буфером–проституткой у русского медведя с его Искандерами тоже стоит денег — за что и получают в кормушки комбикорм. Х***ы тоже хотели повернуть дупу к этому теплу, да не вышло — мир тесен, а Россия одна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1929871/#26663480",
+      "archive": ""
+    }
+  ]
+}

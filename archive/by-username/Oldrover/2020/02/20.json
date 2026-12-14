@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-20",
+      "time": "00:28",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], зачем, вот зачем ты начинаешь демонстрировать свою селюковскую недалёкость?\nэто USS Freedom, он вошел в строй в 2008 году. Сейчас ВМС США его уже списывает, ибо корыто это оказалось никому не нужным говнищем.\nпредставляешь, сколько бабла спустили в трубу? А ведь могли бы раздать х****м!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1930631/#26674528",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-20",
+      "time": "07:03",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], тут не так давно х*****а заливалась соловьём, как в Керчи для людей работы нет. Однако же вот, полно! Работа есть, и за неё платят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1930839/#26675308",
+      "archive": ""
+    }
+  ]
+}

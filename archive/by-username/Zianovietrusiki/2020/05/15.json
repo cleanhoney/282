@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-15",
+      "time": "00:41",
+      "account": "Zianovietrusiki",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], О, наглядное пособие бомбящего х***а подоспело)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1979384/#27234367",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-15",
+      "time": "22:15",
+      "account": "Zianovietrusiki",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Х****м скучно тысячный раз гонять по кругу сугсятину, все уже выгорело и обрыдло. Поэтому и лезут в рунет. Поэтому даже самые одноизвилинные с юкрейн по пьяни пишут на политиксе, не хватает людям общения вне секты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1979749/#27240715",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-11",
+      "time": "19:01",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], > чувствую себя русским\n\nтипа люто ненавидишь других е****в как сталинист?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2051351/#28086376",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-11",
+      "time": "20:29",
+      "account": "dark_california",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у тебя в последнем комментарии столько противоречий:\n — вопросом не живешь, но глубокие знания кто где и куда имеешь\n — сам е***й, но е****в ненавидишь, это тебя как и сталиниста трансформирует из е***я в ж***а если ты не в курсе\n — я за е****в не вписывался\n\n Ты женщина?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2051351/#28086860",
+      "archive": ""
+    }
+  ]
+}

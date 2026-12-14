@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-11",
+      "time": "16:26",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], блят. Убег ф даль, посыпая голову пеплом позора.\n\nПоправил.\n\nХотя, некоторые моменты орфографии и в русском языке для меня — загадка.\nОтвлечение, к примеру. Отвлекать, отвлекаю, отвлекают и, хуяк, отвлеЧемся...\nХ****м хорошо, они на ходу правила мовы пишут, а вот шо робыти старому е***ю парому?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2067871/#28260793",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-11",
+      "time": "16:46",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], понять и простить. Сладкие мрии х********в о том, як сама могутна армия Европы уж теперь точно вернет \"домбас\" и \"крiм\" обернулись очередным полужидким в шароварах и бесконечным, глубинным, я бы так сказал, позором.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2067739/#28260909",
+      "archive": ""
+    }
+  ]
+}

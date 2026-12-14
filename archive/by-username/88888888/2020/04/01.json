@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-01",
+      "time": "16:04",
+      "account": "88888888",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Эмиль где твоя родина, ты не нервничай так. Е*******й раб вахахахаха. Ты пиздец, вроде посмотрел профиль х***л какой то, а столько экспрессии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1952317/#26936571",
+      "archive": ""
+    }
+  ]
+}

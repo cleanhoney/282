@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-22",
+      "time": "14:01",
+      "account": "BoBpatriot1000",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], убит, что зачистили всех свидетелей, только не учли того что три х***а имеют двух предателей",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2074126/#28323679",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-22",
+      "time": "16:59",
+      "account": "BoBpatriot1000",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], о блядь х********я",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2074136/#28324375",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-22",
+      "time": "19:34",
+      "account": "BoBpatriot1000",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], х***л опять не за тех воюешь, Азеры вас в лнр режут, идиоты",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2074136/#28325173",
+      "archive": ""
+    }
+  ]
+}

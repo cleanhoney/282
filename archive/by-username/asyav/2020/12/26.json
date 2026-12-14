@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-26",
+      "time": "22:03",
+      "account": "asyav",
+      "community": "coronavirus",
+      "kind": "comment",
+      "quote": "[user], Жаль долбоёба [user], которого наебали сказками про \"х***а холуя\", сосущего у Путлерья. Извините за слог, не поэт ни разу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2093440/#28509251",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-26",
+      "time": "22:25",
+      "account": "asyav",
+      "community": "coronavirus",
+      "kind": "comment",
+      "quote": "[user], Я в душе не знаю вакцинируют украинцев или нет, но проход в \"х***ы\" в первом же комменте говорит о многом об комментирующем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2093440/#28509372",
+      "archive": ""
+    }
+  ]
+}

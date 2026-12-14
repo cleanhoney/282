@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-05",
+      "time": "15:54",
+      "account": "VadimoV",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "От этих е****в вечно одни проблемы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2081524/#28392501",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-05",
+      "time": "16:25",
+      "account": "VadimoV",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], а в х*******и с 2015 года сколько российских сайтов в бане? Да что там х*******я, в Литвах, Латвиях, Эстониях что там с российскими сайтами и СМИ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2081154/#28392619",
+      "archive": ""
+    }
+  ]
+}

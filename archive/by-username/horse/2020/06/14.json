@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-14",
+      "time": "12:32",
+      "account": "horse",
+      "community": "mil_history",
+      "kind": "comment",
+      "quote": "[user], на пациента неожиданно напали призрачные х***ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1995760/#27420653",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-14",
+      "time": "12:49",
+      "account": "horse",
+      "community": "mil_history",
+      "kind": "comment",
+      "quote": "[user], проклятые х***ы... Они опять приходили этой ночью?\nБили, унижали тебя?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1995760/#27420715",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-14",
+      "time": "13:44",
+      "account": "horse",
+      "community": "mil_history",
+      "kind": "comment",
+      "quote": "[user], поговорить о х****х решил ты сам. Моя цель — помочь тебе выговориться.\nВернёмся к конвенции?\nЧто ещё ты не подписывал, но хочешь чтобы это соблюдалось по отношению к тебе?\nКак насчёт насчёт ипотеки в нашем банке? Отличные условия не требующие подписи, выплаты начинаешь прямо сейчас. Мы в ответ ничего не должны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1995760/#27421006",
+      "archive": ""
+    }
+  ]
+}

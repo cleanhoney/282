@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-25",
+      "time": "20:50",
+      "account": "Damns",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], пробивает очередное дно.\n[image: https://cdn.jpg.wtf/futurico/9c/ab/1590429033-9cab4c008a212a7e699e2304ccf09203.jpeg]Ты снова обосрался. Неудивительно что на d3 ты для всех синоним позора и посмешище. Кукарекни ещё про х****в. Но сначала беги подмойся олдлолка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1984544/#27301181",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-25",
+      "time": "21:00",
+      "account": "Damns",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], когда обосрался с кукареканьем про х****в остаётся кукарекать про туалеты",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1984544/#27301268",
+      "archive": ""
+    }
+  ]
+}

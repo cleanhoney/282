@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-28",
+      "time": "19:15",
+      "account": "AvaxH",
+      "community": "zametki",
+      "kind": "comment",
+      "quote": "hi–hi–hi, Физтех? Или харьковское гвардейское высшее танковое командное училище? Ну раз ты на х****в такой злой – что, жизнь не склолась? Печальненько.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1970576/#27133790",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-28",
+      "time": "23:02",
+      "account": "AvaxH",
+      "community": "zametki",
+      "kind": "comment",
+      "quote": "hi–hi–hi, Да. Потому что кругом х***ы. Нужно бороться, давать отпор. Товарищи, вставайте на борьбу!\n\nБоже, и этот человек считает себя советским.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1970576/#27135328",
+      "archive": ""
+    }
+  ]
+}

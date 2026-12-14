@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-08",
+      "time": "12:29",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ну такая опухоль, нацистская. Естественно, происходящее там вызывает озабоченность, но и приступы хохота, конечно, ведь х***ы даны нам на потеху и в назидание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2020371/#27712198",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-08",
+      "time": "22:15",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], мне от этого смешно. Ну выбрали х***ы Эуропу. Кружевные труселя, кава у венской оперы. Гордились этим. А потом мы наблюдаем вот этакое. Так сказать, ауткам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2021188/#27714493",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-08",
+      "time": "22:26",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], мы прослушали влажные мечты х***а. Весь набор здесь, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2021078/#27714538",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-08",
+      "time": "23:10",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ну вот, очередной х*******н порвался, несите следующего!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2020371/#27714688",
+      "archive": ""
+    }
+  ]
+}

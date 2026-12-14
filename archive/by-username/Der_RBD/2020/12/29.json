@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-29",
+      "time": "01:25",
+      "account": "Der_RBD",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], соберут и построят. Не то что сраные х***ы — сп...т и продадут. На Украине это \"бизнес\" называется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2094393/#28519599",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-29",
+      "time": "04:04",
+      "account": "Der_RBD",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], узнаю ж*******ю либерду по кривлянию, вместо того, чтобы ответить на простой вопрос.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2094357/#28519898",
+      "archive": ""
+    }
+  ]
+}

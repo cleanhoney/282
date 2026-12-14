@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-06",
+      "time": "21:22",
+      "account": "afm",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Да как же с тобой трудно. Давай ты отставишь в сторону сопляков, надежды, ж***в, и водку. И прямо сосредоточишь свое сознание над ответом — почему же автократия это не есть — \"Свобода для себя?\"\n\nВерю, что у тебя получится!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2005370/#27543541",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-06",
+      "time": "22:29",
+      "account": "afm",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Жаль что упустил такую замечательную тему! Этот гражданин бахвалится тем, что превзошел \"х****в\" в самолетостроении? Какой молодец!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2004670/#27543928",
+      "archive": ""
+    }
+  ]
+}

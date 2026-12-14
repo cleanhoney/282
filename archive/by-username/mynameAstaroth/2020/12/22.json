@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-22",
+      "time": "13:54",
+      "account": "mynameAstaroth",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], живу в Донецке\nРусский не родной: путаешь прошедшее и настоящее время? В любом случае: так и я об Уркаине писал (ты же считаешь Донецк Уркаиной?) Молодец что согласен.\nговорил о предизенте роисси\n\"предизенте роисси\" играет на тебе своим хуем? Тебе не повезло, х******к. Сочувствую.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2091216/#28485551",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-22",
+      "time": "14:00",
+      "account": "mynameAstaroth",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], я понял, что твой русский очень плох. Пиши на своём селюковском диалекте, тогда я тебя лучше пойму.\nЧто такое \"зеркальная болезнь\", х******к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2091216/#28485583",
+      "archive": ""
+    }
+  ]
+}

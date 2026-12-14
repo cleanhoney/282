@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-12",
+      "time": "10:35",
+      "account": "2015",
+      "community": "1941-1945",
+      "kind": "comment",
+      "quote": "[user], Это отрывок корреспондента французской “L Illustration” R.Vaucher из книги «L Enfer Bolchevik a Petrograd” 1919.\n\n «Когда мы жили в тесном контакте с чиновниками большевистского правительства, сразу бросается в глаза факт, что практически все они е***и. Я далёк от антисемитизма, но я должен подтвердить, что везде: в Петрограде, в Москве, в провинции, во всех комиссариатах, в районных учреждениях, в Смольном, в бывших министерствах, в Советах, я встречал е****в и только е****в. Чем больше изучаешь эту революцию, тем больше убеждаешься, что большевизм – это е*******е движение».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1918234/#26632233",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-12",
+      "time": "11:32",
+      "account": "2015",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Уволить кого–нибудь из Белого Дома не попав на е***я не представляется возможным",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1926743/#26632545",
+      "archive": ""
+    }
+  ]
+}

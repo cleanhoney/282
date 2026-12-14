@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-10",
+      "time": "07:44",
+      "account": "Goodwin",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], понятно. Только всё равно не по–человечески:\n\nКак будто суки с кобелями\nЖ**ы связались с м*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1939940/#26784293",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-10",
+      "time": "08:01",
+      "account": "Goodwin",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Тарас Шевченко актуален — как сегодня сочинено:\n\nСтепи мої запродані\nЖ****і, німоті,\nСини мої на чужині,\nНа чужій роботі,\n\nДніпро, брат мій, висихає,\nМене покидає,\nІ могили мої милі\nМ*****ь розриває…\n\nЕсли в Дніпро нет воды, воду выпили кто? — Правильно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1939940/#26784321",
+      "archive": ""
+    }
+  ]
+}

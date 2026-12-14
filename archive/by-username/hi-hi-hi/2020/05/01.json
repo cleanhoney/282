@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-01",
+      "time": "00:50",
+      "account": "hi-hi-hi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], ну опять ты про свою детскую дупабиль. Я же тебе говорю, наебни сальца полегчает, наебни сальца если ты не ч***а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1971174/#27148339",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-01",
+      "time": "21:54",
+      "account": "hi-hi-hi",
+      "community": "proisshestviya",
+      "kind": "comment",
+      "quote": "если иметь в виду, что е***и это те же арабы, то все становится понятно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1972391/#27153474",
+      "archive": ""
+    }
+  ]
+}

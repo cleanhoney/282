@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-30",
+      "time": "09:54",
+      "account": "ptuch",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Ну и топлю я за вас больше, а не палестинцев.\nНо вы — тоже те ещё е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1987995/#27328019",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-30",
+      "time": "18:09",
+      "account": "ptuch",
+      "community": "mil_history",
+      "kind": "comment",
+      "quote": "[user], Забавная фигня, у брата жена — х******а. Разговаривает с говорком. Но — она преподаватель русского языка и литературы. Ну и два племянника — я по скапу с ними правильное написание порой согласовываю.\n\nблин\nя отключил проверку орфографии в хроме, как её обратно включить?\nне то чтобы я доверяю, но явные косяки — вроде пропущенных букв, оно подчеркивало",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1987526/#27330247",
+      "archive": ""
+    }
+  ]
+}

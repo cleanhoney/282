@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-01",
+      "time": "11:07",
+      "account": "vadeg",
+      "community": "kapital",
+      "kind": "comment",
+      "quote": "[user], например, м******й, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2003563/#27513009",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-01",
+      "time": "11:39",
+      "account": "vadeg",
+      "community": "kapital",
+      "kind": "comment",
+      "quote": "[user], так вот же: \"м*****и\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2003563/#27513167",
+      "archive": ""
+    }
+  ]
+}

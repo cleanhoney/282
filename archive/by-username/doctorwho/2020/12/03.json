@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-03",
+      "time": "18:57",
+      "account": "doctorwho",
+      "community": "neg_karma",
+      "kind": "comment",
+      "quote": "[user], у нас было когда–то два миллиона \"русских немцев\", и никто не удивлялся такому термину. Потом сталин их в Казахстан выслал, потом немецкие немцы их взяли к себе вместе с их детьми, которые уже ни слова по–немецки не знали, и стали они непонятно кем. Их дети, возможно, будут немцами.\nА если я всю жизнь говорил по–русски, а на иврите знал лишь 3–4 слова, какой же я е***й? Ненастоящий...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2080199/#28383002",
+      "archive": ""
+    }
+  ]
+}

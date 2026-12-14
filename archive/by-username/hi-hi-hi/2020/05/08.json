@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-08",
+      "time": "13:25",
+      "account": "hi-hi-hi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], чтоп х***л, да про \"мамку\" не упомянул? Мастера видно по стойке!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1975747/#27192718",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-08",
+      "time": "13:27",
+      "account": "hi-hi-hi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], сиди в своем говне, х*****д и не учи других жить",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1975747/#27192726",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-08",
+      "time": "18:53",
+      "account": "hi-hi-hi",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Завидуй, р***я!\n[image: https://cdn.jpg.wtf/futurico/ea/f5/1578589513-eaf5e33c730a2e5deedd50b67663ec6c.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1976092/#27194953",
+      "archive": ""
+    }
+  ]
+}

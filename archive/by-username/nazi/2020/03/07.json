@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-07",
+      "time": "20:33",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ты еще один х***л, изнасилованный Олдровером?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938922/#26771979",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-07",
+      "time": "20:59",
+      "account": "nazi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], рваный ты гандон, а не м*****ь. Хи–хи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1938922/#26772146",
+      "archive": ""
+    }
+  ]
+}

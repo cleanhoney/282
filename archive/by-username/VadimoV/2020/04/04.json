@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-04",
+      "time": "20:12",
+      "account": "VadimoV",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Регион Ставропольский край, скорей всего выпила где–то в кафешке кофею и ч***и угорели добавив в напиток буратины, они так часто взгреваются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1955738/#26963163",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-04",
+      "time": "21:01",
+      "account": "VadimoV",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], а я ч***а, мне можно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1955738/#26963615",
+      "archive": ""
+    }
+  ]
+}

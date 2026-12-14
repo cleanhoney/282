@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-04",
+      "time": "13:47",
+      "account": "ptuch",
+      "community": "hootorok",
+      "kind": "comment",
+      "quote": "Либеральная хуета.\nЛадно бы что–то предлагали, нет — беспорядки, как у х****в. Нахуя в мире вторая, теретья (китайцы), сильная страна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1991061/#27362131",
+      "archive": ""
+    },
+    {
+      "date": "2020-06-04",
+      "time": "15:35",
+      "account": "ptuch",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], Ж**ы недообразанные!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1991091/#27362799",
+      "archive": ""
+    }
+  ]
+}

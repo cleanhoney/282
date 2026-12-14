@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-02",
+      "time": "13:41",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], нет–нет, погоди, тенденция к обнищанию у российского народа, судя по словам х*******х аналитиков, сохраняется уже как минимум шесть лет. Но за это время только какие–то новые электрички повляются да дороги с мостами строятся.\nГде хоть какое–то движение в предсказанном направлении–то?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2003974/#27519208",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-02",
+      "time": "18:39",
+      "account": "Oldrover",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], проводи, х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2003974/#27521412",
+      "archive": ""
+    }
+  ]
+}

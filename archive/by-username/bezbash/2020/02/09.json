@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-09",
+      "time": "22:08",
+      "account": "bezbash",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], ну, а ты заебал со своим \"совкам лишь бы оккупировать\". Тупой х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1925157/#26618529",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-09",
+      "time": "23:11",
+      "account": "bezbash",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], Х***ы только себя могут опускать. Ты чего, норму по словам не выполнил сегодня?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1925157/#26618886",
+      "archive": ""
+    }
+  ]
+}

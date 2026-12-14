@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-07-19",
+      "time": "16:30",
+      "account": "MG0",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ого, заход в х****в. Чтож так долго–то в теме про Андрея? Только с четвертого комментария удалось забить ГООООООЛ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2011708/#27610999",
+      "archive": ""
+    },
+    {
+      "date": "2020-07-19",
+      "time": "18:47",
+      "account": "MG0",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Ты уж там определись — пишет или х***л... тем более, что я многократно писал, а твои более любознательные коллеги прекрасно знают, что я е***й.\nзы. ах да — я и тут пишу, и что это должно означать в твоей воображаемой реальности?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2011708/#27611477",
+      "archive": ""
+    }
+  ]
+}

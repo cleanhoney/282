@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-08",
+      "time": "08:54",
+      "account": "BHj",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Вот, точно так же, ни слова не понимая по–украински без переводчика, человек, посмотрев ролик, хуячит пост, а другие люди хуячат к нему смешные комменты. Коронавирус коронавирусом, но х*******ч никто не отменял. Как вы правильно заметили — тупо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1958014/#26989049",
+      "archive": ""
+    }
+  ]
+}

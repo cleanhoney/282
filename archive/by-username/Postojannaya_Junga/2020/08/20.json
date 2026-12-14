@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-20",
+      "time": "23:27",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], я лишаю тебя вечерней порции картошки. Ты больше не белорус!\nТы... е***й!!!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2027139/#27784998",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-20",
+      "time": "23:55",
+      "account": "Postojannaya_Junga",
+      "community": "shadow",
+      "kind": "comment",
+      "quote": "Очередные провокации х****в, добывающих энергию исключительно из российской газовой трубы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2027198/#27785157",
+      "archive": ""
+    }
+  ]
+}

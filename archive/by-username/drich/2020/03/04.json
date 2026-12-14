@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-04",
+      "time": "17:13",
+      "account": "drich",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], эээ. как так? она не только в России запрещена. Дождь совсем ебанулся? (хотя да) А куда смотрят органы? дальше что? будем игил спонсировать, лишь бы насрать России? На украине кстати тоже их запрещали, но потом как свойственно х****м лихо переобулись, и теперь террористы стали народными мученниками и хероями",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1935562/#26752826",
+      "archive": ""
+    }
+  ]
+}

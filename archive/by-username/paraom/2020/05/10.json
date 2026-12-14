@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-10",
+      "time": "00:59",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Верните мне Киев и Одессу, х****и.\nА вам пора в Пiльшу на клiбнику.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1976797/#27202823",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-10",
+      "time": "10:47",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Странно, что Белый дом забыл вписать в победители французов и х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1976921/#27204011",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-13",
+      "time": "22:31",
+      "account": "hi-hi-hi",
+      "community": "tanks",
+      "kind": "comment",
+      "quote": "–Dmitriy–, дай угадаю: то другое, понимать надо? Что, х*****а, за меркаву пердачок горит?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1961613/#27027378",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-13",
+      "time": "23:00",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], [user], Чистейший, незамутненнейший х*****м. [image: https://cdn.jpg.wtf/futurico/d3/15/1579470052-d315c9aac504edf0025e7785ac692f51.jpeg]Соскин, Олег Игоревич, с 1975 по август 1991 — член КПСС. В 1983—1988 преподавал на экономическом факультете Киевского госуниверситета. В 1988—1990 годах преподавал в Институте политологии и социального управления (бывшая Высшая партийная школа), старший преподаватель, доцент кафедры международных отношений.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1961670/#27027573",
+      "archive": ""
+    }
+  ]
+}

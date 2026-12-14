@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-12",
+      "time": "02:01",
+      "account": "pyq",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "— Мыкола, пошли ж***в бить!\n — А если они нас?\n — А нас за шо?\nВ мире есть немало желающих пограбить американские танкеры. В Персидском заливе, например.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1960294/#27015143",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-12",
+      "time": "03:43",
+      "account": "pyq",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], дрочишь ты. На хероев ато. А я ебу х******к. Неудивительно что они на м******й вешаются, гарны хлопцы видать совсем не удовлетворяют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1960035/#27015371",
+      "archive": ""
+    }
+  ]
+}

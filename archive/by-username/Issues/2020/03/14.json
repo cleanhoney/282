@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-14",
+      "time": "16:59",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это хорошо, что вы, х***ы, начали забывать русский язык. Правильно, не к чему он вам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1942374/#26813425",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-14",
+      "time": "17:18",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], язык у нас живой, мы как х***ы не делаем из предлога причину гражданского конфликта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1942374/#26813557",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-14",
+      "time": "19:37",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], когда?\nТут просто если и закономерность, то, где х***ы — там проигрыш.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1942346/#26814333",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-14",
+      "time": "20:10",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну да, теперь то х****в нет. Когда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1942346/#26814533",
+      "archive": ""
+    }
+  ]
+}

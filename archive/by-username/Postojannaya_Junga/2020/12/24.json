@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-24",
+      "time": "00:22",
+      "account": "Postojannaya_Junga",
+      "community": "mos",
+      "kind": "comment",
+      "quote": "[user], не надо там говна искать. В каждом районе есть, где бомжи и ч***и. А они там теперь везде. Даже на банкоматах спят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2092082/#28494466",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-24",
+      "time": "00:36",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "И правитель у них — е***й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2092115/#28494514",
+      "archive": ""
+    }
+  ]
+}

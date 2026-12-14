@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-03-20",
+      "time": "12:41",
+      "account": "mercaptan",
+      "community": "whois",
+      "kind": "comment",
+      "quote": "[user], было бы, потому что весь западный мир так и пугал друг дружку (и особенно низшие слои), что вот–вот нападут кровавые ж************и и обобществят жён.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1943091/#26851192",
+      "archive": ""
+    },
+    {
+      "date": "2020-03-20",
+      "time": "15:44",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], читал когда–то давно, да и занят некоторым образом. Не нашёл в цитате ничего принципиально значимого. Ж**************я власть посадила кандидата в её ряды, а не ликовала \"так и надо, поделом\".\n\nЧёткие формальные критерии чего, Карл? Приемлемого уровня социальных благ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1945789/#26852436",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-24",
+      "time": "12:43",
+      "account": "TotSamyiStalinist",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], точно раньше тебя, х****п!\n\n[image: https://cdn.jpg.wtf/futurico/42/42/1608803019-42425e04c2641fb468fba151105f71dc.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2090472/#28496440",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-24",
+      "time": "15:21",
+      "account": "TotSamyiStalinist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Почему х*****ы так часто стыдятся Нэньки и пишут в личных данных отсебятину?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2092130/#28497357",
+      "archive": ""
+    }
+  ]
+}

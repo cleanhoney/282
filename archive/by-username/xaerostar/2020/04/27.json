@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-04-27",
+      "time": "12:55",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], все вопросы к х****м, новость с их ресурсов. Ту не веришь украинским СМИ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1969618/#27124309",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-27",
+      "time": "15:19",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], не раньше, чем все е***и отправятся в Биробиджан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1969830/#27125302",
+      "archive": ""
+    },
+    {
+      "date": "2020-04-27",
+      "time": "15:29",
+      "account": "xaerostar",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "[user], убийства русских и украинцев х*****и из соображений политической и национальной нетерпимости.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1969830/#27125356",
+      "archive": ""
+    }
+  ]
+}

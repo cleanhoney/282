@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-15",
+      "time": "09:43",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], скажи, как ты стал х****м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1979413/#27235352",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-15",
+      "time": "18:48",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], этот е***й более русский, чем такие как ты. Ты то продался за кружева обещалки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1979805/#27239235",
+      "archive": ""
+    }
+  ]
+}

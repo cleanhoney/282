@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-08-19",
+      "time": "10:48",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Ну, дык. Анекдот про партизанский отряд из трех х****в не на пустом месте возник)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2026280/#27775225",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-19",
+      "time": "11:15",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Ты недооцениваешь х********й хуцпы)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2026280/#27775353",
+      "archive": ""
+    },
+    {
+      "date": "2020-08-19",
+      "time": "11:23",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Один х***л — партизан. Два х***а — партизанский отряд. Три х***а — партизанский отряд с предателем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2026280/#27775404",
+      "archive": ""
+    }
+  ]
+}

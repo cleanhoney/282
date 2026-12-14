@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-20",
+      "time": "16:24",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "А чего этого цккпсесе тут так разорвало? Х***ы ему настолько в штаны насрали своим майданом, что смириться не может?\nВ принципе–то да, знатно они нашим либерахам поднасрали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1930364/#26677865",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-20",
+      "time": "19:09",
+      "account": "Issues",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***л–терпила и раб что–то хрюкнул про протесты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1931076/#26678669",
+      "archive": ""
+    }
+  ]
+}

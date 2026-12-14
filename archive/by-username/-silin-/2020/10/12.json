@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-10-12",
+      "time": "21:17",
+      "account": "-silin-",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Урок малювання\nА все комментаторы изволили общаться на \"м*********й мове\", однако))\nВместо искусства — малювання. Это полный пиздец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2052057/",
+      "archive": ""
+    },
+    {
+      "date": "2020-10-12",
+      "time": "21:33",
+      "account": "-silin-",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "И типичный комментатор, гигант мысли, отец что–там х***о...\n[image: https://cdn.jpg.wtf/futurico/37/3b/1602527558-373be20b23c36a994753a7b45380d72c.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2052057/#28093809",
+      "archive": ""
+    }
+  ]
+}

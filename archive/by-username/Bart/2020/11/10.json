@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-11-10",
+      "time": "22:04",
+      "account": "Bart",
+      "community": "caramba",
+      "kind": "comment",
+      "quote": "[user], это суть рунета, где пасутся х***ы, прибалты и белорусы, а так же те, кто давно покинул пределы экс СССР.\nИх неудержимо рвет на Родину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2068073/#28257594",
+      "archive": ""
+    },
+    {
+      "date": "2020-11-10",
+      "time": "22:56",
+      "account": "Bart",
+      "community": "caramba",
+      "kind": "comment",
+      "quote": "[user], украинцы на Украине, а тут х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2068073/#28257831",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-12-27",
+      "time": "00:38",
+      "account": "Postojannaya_Junga",
+      "community": "papa",
+      "kind": "comment",
+      "quote": "[user], а вот е*******е сказки детям не полезны. Лучше уж украинские, про Козу–Дерезу и Зайца, и про Злыдней. Злыдни — это очень по–украински.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2093228/#28509941",
+      "archive": ""
+    },
+    {
+      "date": "2020-12-27",
+      "time": "18:03",
+      "account": "Postojannaya_Junga",
+      "community": "mp",
+      "kind": "comment",
+      "quote": "Жалко х****в.\n[image: https://cdn.jpg.wtf/futurico/2c/30/1609081437-2c30b6f423bb0ad5440b213c69eb6ed6.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2093806/#28512623",
+      "archive": ""
+    }
+  ]
+}

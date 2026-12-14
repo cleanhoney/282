@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-24",
+      "time": "02:22",
+      "account": "hi-hi-hi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], вы, х***ы, своей всратой краиной бы занялись, а не торчали на сайтах краины агресора спилкуючись на мове краины агресора",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1984551/#27291295",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-24",
+      "time": "02:24",
+      "account": "hi-hi-hi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ты когда последний раз пользовался экзоскелетом, х*****д?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1984551/#27291301",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-24",
+      "time": "04:09",
+      "account": "hi-hi-hi",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], вытряхни говна из шаровар, х*****д",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1984551/#27291455",
+      "archive": ""
+    }
+  ]
+}

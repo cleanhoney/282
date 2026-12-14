@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-05-04",
+      "time": "09:41",
+      "account": "NigilistNeo",
+      "community": "monuments",
+      "kind": "comment",
+      "quote": "[user], а для Вас, е****в, есть разница?\nКто Вас убивал, расчленял, насиловал.\nНацисты или фашисты?\n[image: https://cdn.jpg.wtf/futurico/1f/ba/1547302718-1fba60dbb9cc9f003b478d89a600e839.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1973445/#27167556",
+      "archive": ""
+    },
+    {
+      "date": "2020-05-04",
+      "time": "14:04",
+      "account": "NigilistNeo",
+      "community": "monuments",
+      "kind": "comment",
+      "quote": "[user], а разве е***и не убивали в том числе и е****в?\nДавайте за это проклянем всех е****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1973445/#27168776",
+      "archive": ""
+    }
+  ]
+}

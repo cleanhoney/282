@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-01-24",
+      "time": "05:38",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Да шо там тот Бандера. Повбывав трошки ж***ы, м******в та ляхив. Вы шо, обиделись?\nГлавное, унитазы у мокряков никуда не пропадали. Чи зрада, чи перемога, пока непонятно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1915671/#26521933",
+      "archive": ""
+    },
+    {
+      "date": "2020-01-24",
+      "time": "06:34",
+      "account": "paraom",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], эка тебе пердак то разворотило, любо дорого посмотреть.\nРодня тебя на гиляку ещё не хочет подвесить, а, м*******у?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1915618/#26521989",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-09-08",
+      "time": "13:43",
+      "account": "glavryba",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Какой вы толерантный. Меня просто выворачивает от мрази, кем бы оно не притворялось.\nЭто как если бы е***и в концлагере возносили честь и хвалу директору, за то, что есть клуб с музыкой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/2035886/#27892496",
+      "archive": ""
+    }
+  ]
+}

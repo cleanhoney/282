@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-02-15",
+      "time": "21:01",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], только котлета по–киевски к Украине отношения не имеет.\nГорилка — это просто самогонка. Сало — и так понятно, что х***ы тут не при чём. Ну если только они не свиньи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1928775/#26652795",
+      "archive": ""
+    },
+    {
+      "date": "2020-02-15",
+      "time": "21:32",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], не х***ы же, которые любой контрафакт готовы жрать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1928775/#26652978",
+      "archive": ""
+    }
+  ]
+}
