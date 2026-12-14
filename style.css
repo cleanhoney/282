@@ -266,15 +266,15 @@ a.n:hover{text-decoration:underline dotted}
   padding-top:26px}  /* clear of the name, which hangs 13px below the border */
 .offenders li.dozen-last{border-bottom-width:4px;border-radius:0 0 4px 4px;margin-bottom:10px}
 .offenders li.dozen-first.dozen-last{border-radius:4px}
-.offenders li.dozen-first::after{content:'Элита батальона';position:absolute;top:-17px;left:14px;padding:0 8px;
+.offenders li.dozen-first::after{content:'Элита батальона «Чёртова дюжина»';position:absolute;top:-17px;left:14px;padding:0 8px;
   background:var(--panel);color:#666;font-size:24px;font-weight:700;line-height:30px;
-  text-transform:uppercase;letter-spacing:.3px;white-space:nowrap}
+  letter-spacing:.3px;white-space:nowrap}
 @media (max-width:760px){.offenders li.dozen-first::after{font-size:17px}}
 @media (max-width:480px){.offenders li.dozen-first::after{font-size:12px;letter-spacing:0;line-height:30px}}
 /* offenders.html, communities.html: the list and the picture below it share one white panel; user.html: the picture alone in one */
 .list-panel{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding-bottom:20px}
 .list-panel .panel-title{margin:0;padding:18px 16px 4px;text-align:center;color:#666;font-size:24px;font-weight:700;
-  line-height:30px;text-transform:uppercase;letter-spacing:.3px}
+  line-height:30px;letter-spacing:.3px}
 @media (max-width:760px){.list-panel .panel-title{font-size:17px}}
 .list-panel .panel-intro{margin:0;padding:14px 16px 6px;font-size:14px;line-height:1.4;text-align:center}
 .list-panel .offenders{border:0;border-radius:0;background:none}
