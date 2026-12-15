@@ -204,7 +204,7 @@ function communityLink(name){
 // readers, and it turns green for a moment once the link is copied
 const COPY_ICON = `<svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 3.5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>`;
 const copyLinkHtml = url =>
-  `<button type="button" class="copy-link" data-url="${esc(url)}" title="Скопировать ссылку">${COPY_ICON}<span class="visually-hidden" aria-live="polite">скопировать ссылку</span></button>`;
+  `<button type="button" class="copy-link" data-url="${esc(url)}" title="Скопировать ссылку">${COPY_ICON}<span class="visually-hidden">скопировать ссылку</span></button>`;
 
 // Copy a URL to the clipboard; the older way for browsers without the clipboard API or outside https
 function copyText(text){
@@ -221,12 +221,33 @@ function copyText(text){
   return ok ? Promise.resolve() : Promise.reject(new Error("copy failed"));
 }
 
+// A short message at the bottom of the screen, with an optional smaller line under it (such as the link copied),
+// gone after a moment; one box for the page, also read out by screen readers
+const showToast = (()=>{
+  let box = null, timer = null;
+  return (text, detail = "")=>{
+    if(!box){
+      box = Object.assign(document.body.appendChild(document.createElement("div")), {className: "toast"});
+      box.setAttribute("role", "status");
+    }
+    box.innerHTML = esc(text) + (detail ? `<span class="toast-detail">${esc(detail)}</span>` : "");
+    box.classList.add("show");
+    clearTimeout(timer);
+    timer = setTimeout(()=>box.classList.remove("show"), detail ? 3000 : 2000);
+  };
+})();
+
+// Copy a link and say so in a toast; a promise of the copy
+const copyLink = url => copyText(url)
+  .then(()=>showToast("Ссылка скопирована", url))
+  .catch(err=>{ showToast("Не удалось скопировать ссылку"); throw err; });
+
 // Any copy button on the page, including cards rendered later: copy its URL and say so for a moment
 document.addEventListener("click", e=>{
   const button = e.target.closest(".copy-link");
   if(!button) return;
   const label = button.querySelector("span");
-  copyText(button.dataset.url)
+  copyLink(button.dataset.url)
     .then(()=>{ label.textContent = "скопировано"; button.classList.add("done"); })
     .catch(()=>{ label.textContent = "не удалось скопировать"; })
     .finally(()=>setTimeout(()=>{ label.textContent = "скопировать ссылку"; button.classList.remove("done"); }, 1500));
@@ -239,8 +260,8 @@ const LOADER_CYCLE = 7;
 function loaderHtml(){
   const delay = `animation-delay:-${(performance.now() / 1000 % LOADER_CYCLE).toFixed(2)}s`;
   return `<div class="loader" role="status"><span class="loader-bird" style="${delay}">`
-    + `<img class="to-right" src="logo-loader.svg?v=713cd478-9335-45da-9f29-93af158b70da" alt="" width="57" height="49" style="${delay}">`
-    + `<img class="to-left" src="logo-loader-left.svg?v=713cd478-9335-45da-9f29-93af158b70da" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-right" src="logo-loader.svg?v=a9de5555-39f2-46f0-8232-5ed66deef88c" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-left" src="logo-loader-left.svg?v=a9de5555-39f2-46f0-8232-5ed66deef88c" alt="" width="57" height="49" style="${delay}">`
     + `</span><span class="visually-hidden">Загрузка…</span></div>`;
 }
 
@@ -248,7 +269,7 @@ function loaderHtml(){
 // flaps in place with a message, any other error is named as it is
 function errorHtml(err){
   if(err instanceof TypeError)
-    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=713cd478-9335-45da-9f29-93af158b70da" alt="" width="57" height="49">`
+    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=a9de5555-39f2-46f0-8232-5ed66deef88c" alt="" width="57" height="49">`
       + `<p>Твой интернет пропал username!<br />Не пора ли протереть модемчик спиртиком?</p></div>`;
   return `<div class="empty-msg">Ошибка: ${esc(String(err))}.</div>`;
 }
@@ -379,7 +400,7 @@ function recordHtml(r, usernames, withTotal = true){
       ${r.quote?`<div class="quote">${esc(r.quote)}</div>`:""}
       <div class="links">
         ${r.original?`<a class="original-link" href="${esc(r.original)}"><img src="d3-ru.ico" alt="" width="16" height="16">оригинал ↗</a>${copyLinkHtml(r.original)}`:""}
-        ${r.archive?`${r.original?`<span class="links-sep" aria-hidden="true">|</span>`:""}<a class="archive-link" href="${esc(r.archive)}" title="Архивная копия в Wayback Machine"><img src="archive-org.ico" alt="" width="16" height="16">архив ↗</a>`:""}
+        ${r.archive?`${r.original?`<span class="links-sep" aria-hidden="true">|</span>`:""}<a class="archive-link" href="${esc(r.archive)}" title="Архивная копия в Wayback Machine"><img src="archive-org.ico" alt="" width="16" height="16">архив ↗</a>${copyLinkHtml(r.archive)}`:""}
       </div>
     </article>`;
 }
