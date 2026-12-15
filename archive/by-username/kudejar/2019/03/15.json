@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-15",
+      "time": "15:53",
+      "account": "kudejar",
+      "community": "nekotoroe_dermo",
+      "kind": "comment",
+      "quote": "[user], А всё этой ж*******й шарагой руководил Лаврентий Павлович, вот кто настоящий создатель\n\n[image: https://cdn.jpg.wtf/futurico/48/3b/1507019287-483b2053d52cdee77c98db75a1def0ca.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1754416/#24739702",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-15",
+      "time": "17:34",
+      "account": "kudejar",
+      "community": "nash",
+      "kind": "comment",
+      "quote": "[user], христиан и будут резать те же иудеи как еретиков развязавших иудейскую войну приведшую к падению ж********о храма, морально конечно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1754441/#24740527",
+      "archive": ""
+    }
+  ]
+}

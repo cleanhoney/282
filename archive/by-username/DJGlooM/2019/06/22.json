@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-22",
+      "time": "10:24",
+      "account": "DJGlooM",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], там х****в понаехало многовато в наш Крым. Я в Новом Свете искал на сентябрь — все выбрано, кроме пару пафосных и дорогих мест.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1806195/#25326532",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-22",
+      "time": "12:02",
+      "account": "DJGlooM",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], х***ы обещают восполнить турпоток. Приедут со своим салом, солью и лежаками, бо дорого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1806195/#25326906",
+      "archive": ""
+    }
+  ]
+}

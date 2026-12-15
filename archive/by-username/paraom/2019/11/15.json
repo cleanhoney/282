@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-15",
+      "time": "10:26",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], и эти люди нас называют варварами и людожирами?\nХ***л таки квинтесенция лживости, недоговороспособности и человеконенавистничества.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1876763/#26128535",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-15",
+      "time": "12:40",
+      "account": "paraom",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], математика м*********я лженаука.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1877179/#26129236",
+      "archive": ""
+    }
+  ]
+}

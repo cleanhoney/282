@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-07",
+      "time": "00:04",
+      "account": "limun",
+      "community": "it",
+      "kind": "comment",
+      "quote": "[user],  но буду терпеть.  —  Украина, Полтава  — спалился м******к",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1856951/#25916636",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-07",
+      "time": "06:45",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], в начале было слово. И это слово было путен. Земля же была безвидна и пуста. И сказал путен — да будет Украина! И стала Украина. И увидел путен, что Украина это хорошо. И сказал путен — да быдут агенти! И стали агенти.\nТак что все суть агенти путена, просто не все ещё об этом знают. Вообще, главная цель х********и — осознать, что он агент путена. Ну и конечно насрать в шаровары.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1856952/#25917395",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-07",
+      "time": "12:25",
+      "account": "Kosta_3G",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "это местные националисты–бандеровцы, ведомые американо–е*******й рукой, чтобы свалить законно избранное правительство, как я понимаю? Печенек захотелось?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1857260/#25918650",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-07",
+      "time": "12:31",
+      "account": "Razboltai",
+      "community": "hootorok",
+      "kind": "comment",
+      "quote": "людей счастливее, а ж******ь холоднее!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1857224/#25918684",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-02",
+      "time": "16:59",
+      "account": "uboot",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], смешные утверждёния, что х***ы не могут себя прокормить от гражданина страны, которая вообще ничего не может без нефти. Ща сельское хозяйствов уж прокормить–то прокормит, тем более с украинскими–то почвами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1796714/#25221365",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-02",
+      "time": "18:25",
+      "account": "uboot",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "обсуждение х******и с патриотом путина обычно кончается тем, что обсуждают уже даже того, чего в принципе нет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1796714/#25221743",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-02",
+      "time": "19:33",
+      "account": "uboot",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], во–первых, я не знаю, почему у вас хуи в голове, но в том, что вы патриоты путина и украины — точно нет никаких сомнений\n\nво–вторых, для хуев в голове есть х******и. ну, и мамаша этого вашего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1796714/#25222084",
+      "archive": ""
+    }
+  ]
+}

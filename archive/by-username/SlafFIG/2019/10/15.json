@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-15",
+      "time": "13:19",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Е****в, ч***к и х****в забыл....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1861204/#25960690",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-15",
+      "time": "14:04",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Приношу свои глубочайшие извинения, конечно же Ж***В! Впредь постараюсь не допускать сию оплошность и ваще вельми вами понеже![image: https://cdn.jpg.wtf/futurico/c5/5e/1571137439-c55efbcc5a7a21238a38b08b161b32c8.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1861204/#25960870",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-15",
+      "time": "17:53",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Хммм...но вы же ж*д? А ненависть это когда например на улицу всю семью и топором хрясь–хрясь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1861204/#25961911",
+      "archive": ""
+    }
+  ]
+}

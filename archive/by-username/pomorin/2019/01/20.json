@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-20",
+      "time": "17:07",
+      "account": "pomorin",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], как антисемит вынужден вас поправить: у е****в президента нет. Есть у Израиля. Да, представительский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1722278/#24373291",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-20",
+      "time": "22:11",
+      "account": "pomorin",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], Бедные е***и! Азохен вэй!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1722278/#24375282",
+      "archive": ""
+    }
+  ]
+}

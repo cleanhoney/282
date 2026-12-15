@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-20",
+      "time": "14:07",
+      "account": "mynameAstaroth",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], нацбаты х********а себя украми и укропами начали называть до того, как это стало мейнстримом. Так что ничего нового я не придумал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1789917/#25146761",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-20",
+      "time": "14:15",
+      "account": "mynameAstaroth",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], древние укрские поверья говорят, что за х***л их Перун вытащит из реки смерти. 21 век вроде на дворе, но они старательно выбривают х***л и потом обижаются на это слово.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1789917/#25146814",
+      "archive": ""
+    }
+  ]
+}

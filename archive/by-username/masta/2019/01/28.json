@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-28",
+      "time": "15:46",
+      "account": "masta",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "х**и–трюкачи",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1727836/#24428348",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-28",
+      "time": "18:10",
+      "account": "masta",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user], я знаю, что за город Владикавказ, я там бывал много–много раз.\n>Х**и, в большей степени, — армяне. А это осетины.\nДа ради бога. Я так называю всех жителей гор с неадекватным/ненормальным/смешным поведением",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1727836/#24429359",
+      "archive": ""
+    }
+  ]
+}

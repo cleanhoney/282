@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-17",
+      "time": "21:10",
+      "account": "SuperOzma",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], о! У вас х****в ничего своего нет, про гавкать это моя фишка, я так над [user] стебусь. Х***ы какие же вы жалкие, а ты особенно, но ты не только жалок, но и труслив.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1738997/#24570505",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-17",
+      "time": "21:54",
+      "account": "SuperOzma",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], смешно ты оправдываешься, ну, что ещё от вас трусливых х****в ждать, мы рвём твою страну на запчасти, а ты мне в интернетиках пишешь, ебушки–воробушки какой же ты трус.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1738997/#24570719",
+      "archive": ""
+    }
+  ]
+}

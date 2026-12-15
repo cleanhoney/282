@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-07",
+      "time": "03:47",
+      "account": "pomorin",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], концлагеря для детей\", \"... жителя Германии 30х годов\nЧто–то е*******е в этом слышно. Причем, тех, кто Трампа любит, из бывшего СССР. Ксендзы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1841291/#25758648",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-07",
+      "time": "04:40",
+      "account": "pomorin",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], мне как–то похуй на е****в. самые упоротые из них уже поддерживали Гитлера. История повторяется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1841291/#25758733",
+      "archive": ""
+    }
+  ]
+}

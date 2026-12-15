@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-13",
+      "time": "06:42",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], да, заебали х***ы своими поучениями. Поучайте лучше ваших паучат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1815993/#25433527",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-13",
+      "time": "19:31",
+      "account": "Oldrover",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Что такого надо было вытворить на суде, чтобы вместо запрашиваемых обвинением 17 лет судья дал 24? Воистину, неисчерпаемы таланты х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1816222/#25435626",
+      "archive": ""
+    }
+  ]
+}

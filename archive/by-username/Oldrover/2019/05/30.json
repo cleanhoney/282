@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-30",
+      "time": "00:37",
+      "account": "Oldrover",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Как же у х*****ы печёт от какого–то автозаправщика! Он до сих пор даёт им просраться.\n[image: https://cdn.jpg.wtf/futurico/2b/61/1368188811-2b61f00afba98ee12132759261cf67e1.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1794937/#25202424",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-30",
+      "time": "21:27",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], х*****е здесь не место.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1795455/#25207482",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-30",
+      "time": "21:28",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], х*****е здесь не место.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1795455/#25207488",
+      "archive": ""
+    }
+  ]
+}

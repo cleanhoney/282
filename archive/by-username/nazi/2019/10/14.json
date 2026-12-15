@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-14",
+      "time": "12:08",
+      "account": "nazi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Надо признать, что х****м тщательно вычистили мозг столовыми ложками и насрали в череп. Теперь у них говна столько, что они пытаются другим раздать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1860791/#25954732",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-14",
+      "time": "15:30",
+      "account": "nazi",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Конец России на языке х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1860874/#25955904",
+      "archive": ""
+    }
+  ]
+}

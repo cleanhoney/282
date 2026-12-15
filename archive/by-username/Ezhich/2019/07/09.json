@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-09",
+      "time": "20:01",
+      "account": "Ezhich",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Вот тебе за закуску видосик. Можешь считать что х***ы всем миром в интернетах скинулись. Потерь нет, Тымчук подверждаэ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1814304/#25415168",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-09",
+      "time": "23:55",
+      "account": "Ezhich",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Ты там сепар или где? А, испанчик? Сепар? Ты кинул нарезку где х***ы стреляют по украинцам. И? Х***ы в этой войне таких пиздюлей неиллюзорных отхватили (котлы, ага), что получив больше 15к гробчиков пасть захлопнули. А ты чему радуешься испанский х***л? Что ты съебать успел, а на ридной неньке гражданская война идет? Ну радуйся, где же тебе еще шортецы просиживать как не дётичке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1814304/#25416498",
+      "archive": ""
+    }
+  ]
+}

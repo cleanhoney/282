@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-30",
+      "time": "19:18",
+      "account": "M-1-11",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], по этим фоткам нельзя понять, насколько это мирные граждане. Но это вообще не имеет никакого значения.\n Кажется я уже неоднократно слышал это магическое заклинание. Его постоянно произносили х*******ы, во времена майдана.\nС этой фразы начался эМэйЧинг по сбитому Боингу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1824550/#25532328",
+      "archive": ""
+    }
+  ]
+}

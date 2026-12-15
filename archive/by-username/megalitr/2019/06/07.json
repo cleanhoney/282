@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-07",
+      "time": "01:35",
+      "account": "megalitr",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user], так я ж не х***л, по–русски говорю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1796484/#25245480",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-07",
+      "time": "12:47",
+      "account": "megalitr",
+      "community": "crocodile",
+      "kind": "comment",
+      "quote": "[user], Из них ясно видно, что науськивали арабов (и вооружали) против е****в именно англичане.\nА не надо было их взрывать. Ты же в курсе, что Израиль — государство, созданное террористами?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1798617/#25247104",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-07",
+      "time": "12:49",
+      "account": "megalitr",
+      "community": "crocodile",
+      "kind": "comment",
+      "quote": "[user], кто поедет в отель в блокированном городе, постоянно подвергающемся артиллерийским и авиационным ударам? Кончайте тупить, е***и, вы же вроде как претендуете, что умные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1798617/#25247108",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-01",
+      "time": "20:11",
+      "account": "volgaoka",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "Дякую тоби, Боже, за х****в.\nИначе как бы мы узнали, что нам в России так тяжко живётся?\nСам–то в России никогда и не был, но вон весь исстрадался, щенок, пиздец как",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1714822/#24255136",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-01",
+      "time": "23:06",
+      "account": "volgaoka",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], я часто бываю в деревнях, если верить тебе–пиздуну, то из них газа нет в половине из них, но он везде есть, в частности в Центральной России. Кто ж тебе спиздел–то, что его тут нет? А, х***л–теоретик?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1714822/#24255894",
+      "archive": ""
+    }
+  ]
+}

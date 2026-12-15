@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-15",
+      "time": "16:51",
+      "account": "alexkent",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "Совковый анекдот!\nУ грузина спросили: — Что такое дружба советских народов? — А это когда все — русские, украинцы, грузины, е***и — собираются вместе, берутся за руки, и идут пи...ть армян!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1861250/#25961633",
+      "archive": ""
+    }
+  ]
+}

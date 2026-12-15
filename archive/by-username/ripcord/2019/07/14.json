@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-14",
+      "time": "20:28",
+      "account": "ripcord",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "Обычно на посты Джимма сразу слетается толпа либерастов и х****в из Жмеринки, очень переживающих за наш город, сразу плюсуют, и пост стартует. Потому что обычно Джимм пишет про что–нибудь плохое в Питере. А тут уже больше часа прошло, и всего пять ватников плюсануло какой–то дурацкий рыцарский фестиваль у Петропавловки.\n\nПлохо работаешь, Джимм, старайся лучше! Меньше позитива о Питере! Больше кривых рекламных вывесок и митингов жоппозиции, ты же так это любишь, и это дает тебе много плюсиков!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1816663/#25440111",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-14",
+      "time": "23:32",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Да, было такое. \"Отстаньте от нас, но оставьте нам транзит вашего газа в Европу, проклятые м*****и!\", — говорили они.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1816787/#25440908",
+      "archive": ""
+    }
+  ]
+}

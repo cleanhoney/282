@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-12",
+      "time": "09:57",
+      "account": "CYTEHEP",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], твои ж*******е мечты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1719173/#24318576",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-12",
+      "time": "13:53",
+      "account": "CYTEHEP",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], ну е***и тоже не самые хорошие соседи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1719194/#24319761",
+      "archive": ""
+    }
+  ]
+}

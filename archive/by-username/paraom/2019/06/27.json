@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-27",
+      "time": "11:35",
+      "account": "paraom",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "Заревом и плачем х*****а удовлетворен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1808649/#25352996",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-27",
+      "time": "22:02",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], как понять, что х***л пиздит?\nКогда он открывает рот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1808886/#25356584",
+      "archive": ""
+    }
+  ]
+}

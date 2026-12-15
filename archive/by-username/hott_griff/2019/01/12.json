@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-12",
+      "time": "16:58",
+      "account": "hott_griff",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], радуют х***ы своими смишными кортинками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1719305/#24320760",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-12",
+      "time": "19:29",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ну и я украинский ж*д. Меня тоже истреблять будешь, товарищ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1719406/#24321612",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-12",
+      "time": "20:35",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Вообще слышать от е***я слова о том, Что дядя Шилькгруьер таки не сильно плохой, не просто дико, а оторопь берёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1719406/#24322002",
+      "archive": ""
+    }
+  ]
+}

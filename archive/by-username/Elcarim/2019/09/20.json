@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-20",
+      "time": "12:48",
+      "account": "Elcarim",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], во мне больше русской крови чем в тебе (ну давай, еще к этим словам прицепись), если есть желание можем поговорить на эту тему. Я знал что ты придолбешся к словам, но смысл был показать только то, что после всего в твоей квартире живет твой сосед. но тебе этого не понять, ты же не х***л, ты же себя считаешь богом(с маленькой буквы).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1848066/#25830057",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-20",
+      "time": "12:49",
+      "account": "Elcarim",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], то что выделил красным цветом ты молодец, но по сути и на вопросы ты не ответил! может это ты х***л, причем из Одессы? ответы будут или съедешь с вопросов?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1848066/#25830065",
+      "archive": ""
+    }
+  ]
+}

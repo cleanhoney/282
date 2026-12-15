@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-08",
+      "time": "12:34",
+      "account": "separ",
+      "community": "navy",
+      "kind": "post",
+      "quote": "Надайте помощи! Военно–морские х***ы в боевой обстановке\nБлеющий тон хэроя доставляет особенно сильно интонациями напоминая тов. Ковтуна. Нихто не хочет помирать за ридну краину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1799558/",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-08",
+      "time": "17:19",
+      "account": "separ",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], во–первых, не Немцов, а Эйдман. Во–вторых, Навальному тоже давно пора с х*********ю идти на мост гулять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1799593/#25253245",
+      "archive": ""
+    }
+  ]
+}

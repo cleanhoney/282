@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-19",
+      "time": "13:50",
+      "account": "VadimoV",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "romaklimenko, так там и так пездюки в основном пубертатные сидят, и седомудые анлукеры из США с х*****и их погоняют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1774239/#24969067",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-19",
+      "time": "22:01",
+      "account": "VadimoV",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], да мне по хую, я сам ч***а, а ж**и и есть ж**и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1774628/#24972015",
+      "archive": ""
+    }
+  ]
+}

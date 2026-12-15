@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-02",
+      "time": "04:33",
+      "account": "uzhas",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "уже почти пол 2019 года прошло, а х*******ч все еще в тренде.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1781056/#25043916",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-02",
+      "time": "04:36",
+      "account": "uzhas",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "хоспаде, какая тупая х**********я хуйня. Ёбаный стыд.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1780974/#25043921",
+      "archive": ""
+    }
+  ]
+}

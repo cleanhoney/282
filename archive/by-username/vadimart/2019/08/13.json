@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-13",
+      "time": "07:48",
+      "account": "vadimart",
+      "community": "leprosorium",
+      "kind": "post",
+      "quote": "Из Американской жизни\nПриехал в мастерскую, сдал велосипед, чтоб все что надо подкрутили–смазали. А там владелец Билл.\n–О, — говорит, –ты же русский! Скажи–ка мне тогда, что такое ШЬМУШЬ?\n–Извини, я не знаю я что такое шьмушь.\n–Ха–ха, — какой же ты тогда русский, если не знаешь что такое шьмушь! Правда не знаешь?\n–Правда\n–Хм... Ну, тогда я, американец с армянскими корнями тебе скажу: Шьмушь — это такое поселение под Киевом, где живут одни е***и.\n–Билл, я ни разу не был в Киеве и я не е***й, откуда же мне знать это?\nВ ответ Билл посмотрел на меня с подозрением. Похоже моя русскость в его глазах немного поблекла",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1830944/",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-13",
+      "time": "08:13",
+      "account": "vadimart",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], Тогда еще меньше буду на е***я похож",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1830944/#25612472",
+      "archive": ""
+    }
+  ]
+}

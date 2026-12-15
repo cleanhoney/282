@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-17",
+      "time": "16:16",
+      "account": "zumwalt",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "А где же наши меньшие х*********я по разуму? Где весь цвет майданно–шароварной гидности? Позовем их сюда, пусть протестуют вместе с нами за свободу Надии! [user], [user], [user], [user], [user]–Khan, [user], [user], [user], [user], [user]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721920/#24354224",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-17",
+      "time": "17:18",
+      "account": "zumwalt",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], тю! Це справжний х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721920/#24354696",
+      "archive": ""
+    }
+  ]
+}

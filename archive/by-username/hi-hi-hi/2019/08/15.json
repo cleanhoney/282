@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-15",
+      "time": "22:10",
+      "account": "hi-hi-hi",
+      "community": "shelter",
+      "kind": "comment",
+      "quote": "[user], люблю, когда х***ы по самую жопу рвутся. вот как ты сейчас. А ты меня сейчас особо порадовал. Высоко планку задрал! Уровень, достойный тупого х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1832264/#25631183",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-15",
+      "time": "22:22",
+      "account": "hi-hi-hi",
+      "community": "shelter",
+      "kind": "comment",
+      "quote": "[user], видишь ли, то что для тебя есть серьезный вызов и подрыв пукана, для меня лишь мелочь, развлечение, фраза, брошенная мимоходом... а то что у тебя от этого пердачок полыхает — для меня лишь повод усмехнуться, не более того. Пойми, дружок, ты никто, тупой х***л, никчемное существо из серой толпы, на которого я и так потратил пару минут своего драгоценного времени. С учетом твоей ничтожности это неоправданно много.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1832264/#25631284",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-15",
+      "time": "22:24",
+      "account": "hi-hi-hi",
+      "community": "iherb",
+      "kind": "comment",
+      "quote": "[user], гори, х***л, гори\n[image: https://cdn.jpg.wtf/futurico/53/0f/1449084230-530f6d785abe575db6200c07d46172f8.gif]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1831742/#25631302",
+      "archive": ""
+    }
+  ]
+}

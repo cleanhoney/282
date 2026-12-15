@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-17",
+      "time": "04:22",
+      "account": "pabeda",
+      "community": "pabeda",
+      "kind": "post",
+      "quote": "Праздник\nЧестно говоря не знаю кем там приходится этот Азаров в х********й мифологии, но фамилия вроде знакомая",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721698/",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-17",
+      "time": "16:10",
+      "account": "pabeda",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "по форме черепа я могу со стопроцентной вероятностью сказать что мальчик слабоумный, не прямо уже даун со справкой, но еще чуть и настоящий х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721920/#24354176",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-17",
+      "time": "16:11",
+      "account": "pabeda",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "да что тут удивительного поляки ненавидят х****в, а тут еще х***ы сбивают расценки на местном рынке труда",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721914/#24354190",
+      "archive": ""
+    }
+  ]
+}

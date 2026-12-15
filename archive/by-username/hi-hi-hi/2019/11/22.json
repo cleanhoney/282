@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-22",
+      "time": "21:00",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], супер или нет это вопрос субьективный, красота всегда в глазах смотрящего. Но что–то мне подсказывает, что если бы такой дезигн нарисовал кто из российских дезигнеров, то все креаклы и креаклицы наперебой бы плевались слюной, а лидером выступили бы познавшие дзен строители хайперлупа из великой и потужной Х******и. Эти довбоебы готовы принять от Муска любую хуиту.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1881302/#26171123",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-22",
+      "time": "21:07",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Великая Х******я всех переиграла!\n[image: https://cdn.jpg.wtf/futurico/8b/01/1524580776-8b01884b262ffa5cea41d9a4a9b7104f.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1881302/#26171157",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-26",
+      "time": "12:54",
+      "account": "VLA",
+      "community": "img",
+      "kind": "comment",
+      "quote": "А потом говорят \"Что там у х****в\". На дёртичке плюнуть некуда, в жёлто–синее попадёшь обязательно. Прокрастинировать невозможно стало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1836716/#25687344",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-26",
+      "time": "14:23",
+      "account": "VLA",
+      "community": "img",
+      "kind": "comment",
+      "quote": "Админы, я хочу спросить, до которого часа х*******ч будет?\n\n[image: https://cdn.jpg.wtf/futurico/1d/5b/1536418746-1d5b1645e102c94b4a918227aa5fc5ec.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1836716/#25688148",
+      "archive": ""
+    }
+  ]
+}

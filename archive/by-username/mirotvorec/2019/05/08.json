@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-08",
+      "time": "13:00",
+      "account": "mirotvorec",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], зашел посмотреть в профиль, что за юзверь такой. А там в примечании уже когда–то давно написано мной \"Х******а головного мозга\". Надо же, каким точным диагноз оказался!\nПожалуй можно добавить приписку \"хроническая\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1783839/#25077953",
+      "archive": ""
+    }
+  ]
+}

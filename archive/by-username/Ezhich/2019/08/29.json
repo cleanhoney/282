@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-29",
+      "time": "04:01",
+      "account": "Ezhich",
+      "community": "wtf",
+      "kind": "comment",
+      "quote": "[user], Ну раз уж так, то иди нахуй х*******а ебучая)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1837894/#25705929",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-29",
+      "time": "13:47",
+      "account": "Ezhich",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Не ссы, никаких расхищений нет и добрые американцы нищим х****м подкинут еще бабла. Нормас все, консервы на дётичке получат свои три копейки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1838224/#25708312",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-29",
+      "time": "15:45",
+      "account": "Ezhich",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Х*****а сраная все \"маскируется\". Томск, блять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1838280/#25709146",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-28",
+      "time": "16:40",
+      "account": "rubberbandman",
+      "community": "uc",
+      "kind": "comment",
+      "quote": "[user], вспомнился старый анекдот, когда сын пишет маме письмо из армии: \"Здравствуй мама, у меня все хорошо. В роте у нас, правда, сплошные ч***и — один я узбек\".\nЯ не о киргизах как таковых. А в целом, об этнической группе мигрантов из Средней Азии. Хотя, стоило точнее написать, да...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1761756/#24826273",
+      "archive": ""
+    }
+  ]
+}

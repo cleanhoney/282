@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-06",
+      "time": "18:02",
+      "account": "w0rk",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], а вот Вы его загоните в противоречия, например, из Стругацких (Град обреченный):\n\n(Кацман — прим.)... нашёл склад солярки, после чего антисемитизм Эллизауэра сделался в значительной степени абстрактным. «Я ненавижу ж***в, — объяснялся он своему главному мотористу. — Нет ничего на свете хуже ж**а. Однако я никогда ничего не имел против е****в! Возьми, скажем, Кацмана…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1748508/#24682722",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-27",
+      "time": "01:19",
+      "account": "adv",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], Так же как драпанувшие с Авивима е***и оставили боеприпасы хезбаллонам?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1864029/#26024692",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-27",
+      "time": "21:31",
+      "account": "adv",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], Наших, читай внимательнее.\nЭта статья писалась для того чтобы у нас во время реабилитации фон Паннвица можно было писать в Новой Газете \"Вот просвещенные немцы уже не боятся ж*************в, пора и нам так же!\". И никто из читателей НГ не полезет проверять а был ли фон Брандт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1864258/#26028354",
+      "archive": ""
+    }
+  ]
+}

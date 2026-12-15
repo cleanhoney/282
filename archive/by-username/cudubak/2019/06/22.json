@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-22",
+      "time": "22:51",
+      "account": "cudubak",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], означает что х***ы и кацапы, которых х***ы периодически периодически призывают вырезать не так задевают Антошу, как ч***и и ослоебы, которых он принял то ли на близко к сердцу, то ли чего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1806453/#25329627",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-22",
+      "time": "23:20",
+      "account": "cudubak",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], день обиженного х***а за Грузию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1806453/#25329801",
+      "archive": ""
+    }
+  ]
+}

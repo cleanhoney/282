@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-13",
+      "time": "14:40",
+      "account": "horse",
+      "community": "true_traktor",
+      "kind": "comment",
+      "quote": "[user], это такой блядский иммигрантский типаж. Сначала колбасная эмиграция, дальше живёт, пользуется благами цивилизации, пособиями и тп, но людей вокруг ненавидит, язык учить не пытается, культуру презирает.\nНо, ясен пень, на Родину ехать не собирается.\nТипично для ближневосточных ч***к, русских, в какой–то мере китайцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1893012/#26287062",
+      "archive": ""
+    }
+  ]
+}

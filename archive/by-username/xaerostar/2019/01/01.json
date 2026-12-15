@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-01",
+      "time": "19:07",
+      "account": "xaerostar",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], хз — х**********ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1714822/#24254759",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-01",
+      "time": "20:47",
+      "account": "xaerostar",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], х******а, боярышник, путин, путын, абыр, абыр...\nты мало того, что смешной, ты ещё и жалкий. Жалкий и убогий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1714822/#24255339",
+      "archive": ""
+    }
+  ]
+}

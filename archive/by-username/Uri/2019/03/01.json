@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-01",
+      "time": "14:59",
+      "account": "Uri",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну так а в чем тогда проблема, че тебя так колбасит?\n\nНаоборот, радоваться надо — наконец х***ы решают проблемы транпорта; у них появились деньги и возможность, они строят дороги, уникальный мост, дела у них все лучше и лучше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1745073/#24646601",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-01",
+      "time": "16:57",
+      "account": "Uri",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], че, снова бомбит?\n\nТебя, я вижу, так разносит от любой новости \"у х****в не все так плохо\"? Щас что–нибудь поищу, чтобы вторая ступень включилась..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1745073/#24647522",
+      "archive": ""
+    }
+  ]
+}

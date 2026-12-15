@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-15",
+      "time": "10:52",
+      "account": "топырь",
+      "community": "music",
+      "kind": "comment",
+      "quote": "Всё в жизни случается в первый раз. Сегодня я увидел трёх несимпатичных е****к в одном месте.\nПоют хорошо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1846000/#25801259",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-15",
+      "time": "11:52",
+      "account": "топырь",
+      "community": "music",
+      "kind": "comment",
+      "quote": "Нууу... украинки ведь тоже в массе своей красивые. А несимпатичные е*****и, мне кажется, редкость.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1846000/#25801519",
+      "archive": ""
+    }
+  ]
+}

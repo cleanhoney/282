@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-22",
+      "time": "11:51",
+      "account": "CottonHead",
+      "community": "holodilnik",
+      "kind": "comment",
+      "quote": "ой, а вы видели чё там у х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1897774/#26338845",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-22",
+      "time": "22:52",
+      "account": "CottonHead",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], это когда ты к х****м ездил на родину?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1897956/#26341674",
+      "archive": ""
+    }
+  ]
+}

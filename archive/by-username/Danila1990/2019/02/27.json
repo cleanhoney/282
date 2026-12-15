@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-27",
+      "time": "00:15",
+      "account": "Danila1990",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], у вас проблема — не все в этом мире ебанутые х***ы. Поэтому под вас никто интернет подстраивать не будет, смиритесь уже с этим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1744797/#24629431",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-27",
+      "time": "00:20",
+      "account": "Danila1990",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], всегда смешно читать мечты х****в.\nЕще ни одна не сбылась.\nНо криков в экстазе всегда много, да.\nКричите, кричите, дурачки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1744797/#24629457",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-27",
+      "time": "00:21",
+      "account": "Danila1990",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], всегда смешно читать мечты х****в.\nИх трахают напрямую с Банковой, а они как бы не замечают этого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1744797/#24629464",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-12",
+      "time": "02:54",
+      "account": "Postojannaya_Junga",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "Жил противный Одуван,\nОн объездил много стран,\nИ не раз он посещал Срачестан.\n\nВ ямах с говнами тонул,\nТам, где вечно ж****й стул,\nНо вдруг вылез и всех грубо подъебнул:\n\nГоспода, господа, вы засранцы,\nВы \"на ты\" с говнищем много–много лет,\nГоспода, вам сейчас африканцы,\nШлют свой пламенный воняющий привет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1770129/#24921406",
+      "archive": ""
+    }
+  ]
+}

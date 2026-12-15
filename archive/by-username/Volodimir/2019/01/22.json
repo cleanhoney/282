@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-22",
+      "time": "14:14",
+      "account": "Volodimir",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], Гурвіник (до Карандаша). Шо, жалко ж**а? Може ти тоже ж*д?\nКарандаш (злякавшись). Нє, я — украінєц.\nСамодєлкін (танцює чочотку). Такий, як я китаєць.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1724435/#24386159",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-22",
+      "time": "14:18",
+      "account": "Volodimir",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], А третий слог, досуг имея, узнает всяк фамилию е***я",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1724209/#24386197",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-13",
+      "time": "17:15",
+      "account": "clayman",
+      "community": "sky",
+      "kind": "comment",
+      "quote": "[user], Так ты это у братика своего старшего спросить можешь. Кстати, каково там ему сейчас? Кое–как отучился на политолога, вроде бы, даже свою нишу нашел. Писать про свою родину гадости из–за рубежа начало приносить свои плоды. И тут — бац! Решил съездить к х****м, мнениями обменяться, а ему хуем на границе по губам поводили и пинком под зад обратно отправили. Каково ему там сейчас, бухает как ты или как по другому себя успокаивает?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1786417/#25105553",
+      "archive": ""
+    }
+  ]
+}

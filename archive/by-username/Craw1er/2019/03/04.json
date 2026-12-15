@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-04",
+      "time": "17:00",
+      "account": "Craw1er",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], у тебя х******а, как и у пациента над тобой. Я к Украине никакого отношения не имею, за исключением бабушки, которую оттуда в ебеня на Урале эвакуировали.\nP.S. Вовремя героически съеб, значит. Молодец, жопная чуйка имеется )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1747791/#24667601",
+      "archive": ""
+    }
+  ]
+}

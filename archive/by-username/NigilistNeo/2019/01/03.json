@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-03",
+      "time": "10:27",
+      "account": "NigilistNeo",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], и тут м*****и виноваты!\nВы неисправимы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1715236/#24261810",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-03",
+      "time": "15:25",
+      "account": "NigilistNeo",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], еще как промыл!\nНо на Украине их домыли до донышка. До гауптмана СС — благодетеля всех х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1715230/#24263034",
+      "archive": ""
+    }
+  ]
+}

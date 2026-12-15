@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-06",
+      "time": "21:11",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "Х***о–ПГМ в одной картинке",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1716745/",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-06",
+      "time": "22:38",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "17–009, О как у х*****ы горит! Для тупых поясняем: пост о тупых майдаунах и х******М. По холхлоПГМ есть что сказать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1716745/#24281541",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-06",
+      "time": "22:58",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "17–009, с каких пор майдаунное х*********о стало людьми? С вами говорить не о чем, вас нахуй давить надо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1716745/#24281656",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-06",
+      "time": "23:33",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "17–009, х***********м удовлетворен\n[image: https://cdn.jpg.wtf/futurico/59/8b/1504602754-598b74be9edc0fce618f39b0a2146788.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1716745/#24281891",
+      "archive": ""
+    }
+  ]
+}

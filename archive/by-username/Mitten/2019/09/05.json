@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-05",
+      "time": "14:00",
+      "account": "Mitten",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], ну да, русских — можно. давай–ка, запости то же самое про е****в, а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1841336/#25748159",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-05",
+      "time": "14:18",
+      "account": "Mitten",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], а почему мы фото отделяем от поста и его автора?\n\nна фото — просто люди, своеборазные, простые, деревня, фрики — да мало ли.\n\nно автор — персонаж е********о толка и рассуждает тут про генофонд.\n\nесли это он так шутит — то для представителя народа, который претерпел невиданные гонения по национальному признаку, это чудовищная, запредельная шутка.\n\nэто крео — как примерно если бы я начал прикалываться над твоими \"дидами, что они воевале\", чтоб тебе было понятнее.\n\nи странно, что это говно не было снесено в первые же минуты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1841336/#25748289",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-05",
+      "time": "16:00",
+      "account": "Mitten",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], ну да, русские у е***я геномусор, заебись.\n\nНе выделяется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1841336/#25748991",
+      "archive": ""
+    }
+  ]
+}

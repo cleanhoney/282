@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-31",
+      "time": "07:44",
+      "account": "Krueger",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], щоб м*****і від досади посдихалі, разумеется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1795612/#25209456",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-31",
+      "time": "07:46",
+      "account": "Krueger",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], да уж больно по–м********и звучит. Прям отдаёт оккупационным духом и имперскими амбициями, вот это вот всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1795612/#25209459",
+      "archive": ""
+    }
+  ]
+}

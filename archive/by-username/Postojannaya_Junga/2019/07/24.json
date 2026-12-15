@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-24",
+      "time": "14:31",
+      "account": "Postojannaya_Junga",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "Им–то чего делить? И те, и другие — ч***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1821493/#25494683",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-24",
+      "time": "15:09",
+      "account": "Postojannaya_Junga",
+      "community": "mil_history",
+      "kind": "comment",
+      "quote": "[user], все, кто не любит цивилизацию — ч***и ;))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1819539/#25494959",
+      "archive": ""
+    }
+  ]
+}

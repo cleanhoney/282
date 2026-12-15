@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-17",
+      "time": "03:00",
+      "account": "hi-hi-hi",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х****м слова не давали\n[image: https://cdn.jpg.wtf/futurico/53/0f/1449084230-530f6d785abe575db6200c07d46172f8.gif]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1877887/#26138522",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-17",
+      "time": "19:40",
+      "account": "hi-hi-hi",
+      "community": "thebest",
+      "kind": "comment",
+      "quote": "Забыли, совсем забыли за е*******й терроризм рассказать, который лежит в основе этой хуиты. И про геноцид арабов тоже забыли. Однако, искренне надеюсь, что иранские физики ядерщики исправят это недоразумение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1878539/#26141577",
+      "archive": ""
+    }
+  ]
+}

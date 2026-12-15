@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-31",
+      "time": "14:01",
+      "account": "NigilistNeo",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], подумайте, даже 1,5–ки проваливались под воду.\nА тут танк 48 тон.\nЭто физически невозможно. Сразу по двум причинам:\n1. потонет\n2. нечем тащить\n\nИ, главное, по статистике с началом осады выпуск КВ прекратился на заводе.\n\nКак в том анекдоте про е***я и дочь–блядь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1728102/#24449215",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-31",
+      "time": "19:39",
+      "account": "NigilistNeo",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], с моей кармой я не могу отвечать в инбоксы :–(\nДаже те, что написаны мне.\nЙован так и не починил этот глюк.\nЕсли про разбан — то я за. Банить повторно — только за личные оскорбления матом.\nПо Троцкому — ведь Керенский бы не справился сам с этим е*******м ИГИЛ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1727470/#24451512",
+      "archive": ""
+    }
+  ]
+}

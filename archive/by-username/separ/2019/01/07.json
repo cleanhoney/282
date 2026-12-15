@@ -1,0 +1,71 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-07",
+      "time": "21:28",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "Какие х***ы, такой и томос. Очередной переможный х********р\nУверен, что не последний!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1717144/",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-07",
+      "time": "21:40",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "На Окраине две беды: х***ы и мосты",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1717154/",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-07",
+      "time": "22:37",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], х********ю и х***********м удовлетворен!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1717154/#24287499",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-07",
+      "time": "22:39",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], что, х******й, пичот тебе, х******й? Смотри, шароварчики не пропукай, х******й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1717154/#24287507",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-07",
+      "time": "22:40",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], я думаю, надо серию пiстов о х*********х пилить. Вы можете запилить о подольском.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1717154/#24287513",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-07",
+      "time": "22:43",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], так это же х***ы, у них все через жопу. Во все времена. Вот и томос через жопу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1717144/#24287536",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-27",
+      "time": "21:51",
+      "account": "Andreich",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Выбить можно. Другим парнем, покруче.\nБыл случай, когда знакомый упоротую х******у — \"Путин напал, Россия выведи войска, вот это все — за несколько ночей перековал в нормального человека.\nПотом уехал на три месяца, приезжает, а она телевизора с украинской пропагандой насмотрелась — и все по новой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1836656/#25697665",
+      "archive": ""
+    }
+  ]
+}

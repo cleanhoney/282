@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-17",
+      "time": "10:59",
+      "account": "CottonHead",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], та ладно!!!\nпиндосы, х***ы, бульбаши, лягушатники, мелкобриты, приебалты, грызуны, ч***и, чухонцы, лысые, волосатые, рыжие, пидоры, голубоглазые, кареглазые, шестипальцевые, пятипальцевые, с одним носом и двумя глазами... была бы фантазия!\nну и конечно ж**ы, совсем забыл.\n(для модераторов: название специально даны в максимально уничижительном оттенке, дабы показать истинное лицо врага)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721590/#24351815",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-17",
+      "time": "11:09",
+      "account": "CottonHead",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], я ни с кем не срался, тебя обманули.\nно градус можно не повышать, а варьировать.\nзавтра Киселёв рассказывает не про злобных х****в, а про вновь поднимающую голову реваншистскую гадину Грузии, которую Россия простила, а они не помнят доброты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721590/#24351892",
+      "archive": ""
+    }
+  ]
+}

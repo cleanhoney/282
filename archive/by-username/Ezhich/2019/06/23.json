@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-23",
+      "time": "12:33",
+      "account": "Ezhich",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], Ой, да не ссы. Испанцы, мексиканцы и х***ы уже забукали все что только можно в джорджии, немного потерпеть осталось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1806659/#25331823",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-23",
+      "time": "23:59",
+      "account": "Ezhich",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], Если в х********е АЭС однажды ебнет и на политиксе и citatio о этом появятся 4 и 2 поста, ты не забудь доползти до клавиатуры и написать — значит все правильно сделали!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1806659/#25334673",
+      "archive": ""
+    }
+  ]
+}

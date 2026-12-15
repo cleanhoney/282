@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-22",
+      "time": "17:16",
+      "account": "Issues",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "Обменный материал это хорошо, но надо вести еще и информационную \"войну\".\nПочему типа президента не волнуют свои защитники неньки, один террорист Сенцов важней войнов–хероев? Помнится е***и за одного своего 1000 палестинцев освободили...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1791033/#25161283",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-22",
+      "time": "20:15",
+      "account": "Issues",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Обменный материал это хорошо, но надо вести еще и информационную \"войну\".\nПочему типа президента не волнуют свои защитники неньки, один террорист Сенцов важней воинов–хероев? Помнится е***и за одного своего 1000 палестинцев освободили...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1791008/#25162492",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-24",
+      "time": "17:04",
+      "account": "NigilistNeo",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Х***ы тоже в 2014–м были с украинскими. Украине это сильно не помогло!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1743506/#24612145",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-24",
+      "time": "21:19",
+      "account": "NigilistNeo",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], чем посты на х*********е отличаются от polit_satira? Только честностью. Ибо polit_satira на самом деле кацапосатира.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1743466/#24613801",
+      "archive": ""
+    }
+  ]
+}

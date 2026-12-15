@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-24",
+      "time": "15:18",
+      "account": "TotSamyiStalinist",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], ого, х**********ы уже золотые!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1880761/#26179366",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-24",
+      "time": "15:37",
+      "account": "TotSamyiStalinist",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], ж***в жалко.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1882033/#26179438",
+      "archive": ""
+    }
+  ]
+}

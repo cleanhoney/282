@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-27",
+      "time": "11:23",
+      "account": "medevic",
+      "community": "antipolitota",
+      "kind": "comment",
+      "quote": "[user], как легко определить х***а в треде? Он пишет \"украинцев\" и \"украинского\" с большой буквы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1867100/#26025656",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-27",
+      "time": "15:23",
+      "account": "medevic",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], вот видишь. Русский вам нужен, чтобы мне писать. А вот мне украинский не нужен, чтобы вам писать. Да вообще никому не нужен. Даже самим х****м не нужен, кроме упоротых. Догадываешься почему?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1867544/#26026556",
+      "archive": ""
+    }
+  ]
+}

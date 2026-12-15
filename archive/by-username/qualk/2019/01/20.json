@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-20",
+      "time": "08:22",
+      "account": "qualk",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], представительский? как у е****в?\nнет, не знал. пробел в образовании.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1722278/#24370666",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-20",
+      "time": "21:55",
+      "account": "qualk",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], как антисемит вы должны знать что у е****в и страны то своей нет.\nчужую отобрали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1722278/#24375166",
+      "archive": ""
+    }
+  ]
+}

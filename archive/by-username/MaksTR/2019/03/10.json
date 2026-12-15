@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-10",
+      "time": "05:09",
+      "account": "MaksTR",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Ну и, возвращаясь к теме поста, получается меньшинство ж***в таки продиктовало свою волю многонациональному народу Российской Империи.\n\nимперство хлещет все больше и больше...\n\n@",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1749538/#24704413",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-10",
+      "time": "05:12",
+      "account": "MaksTR",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], мне можно россиян называть имперцами? жартун использует слово ж**ы... и нормально?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1749538/#24704415",
+      "archive": ""
+    }
+  ]
+}

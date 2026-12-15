@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-30",
+      "time": "16:30",
+      "account": "Voen47",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], нацисты освобождали свои земли от лишних. Прицела именно на ж***в не было.\nИ, если вы не знали, нацисты даже спонсировали программы переселения ж***в из Европы на Восток. Подальше от себя, с глаз долой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1728826/#24443157",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-30",
+      "time": "16:36",
+      "account": "Voen47",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], важен контекст. Это памятная довоенная медаль, примерно 30–е года прошлого века, посвящена официальным нацистским программам переселения ж***в в Палестину. Им предоставили все условия для переезда.\nМедаль для поборников сионизма, способствующих переселения ж***в подальше из Рейха.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1728826/#24443205",
+      "archive": ""
+    }
+  ]
+}

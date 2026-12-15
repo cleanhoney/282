@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-31",
+      "time": "07:08",
+      "account": "mongol",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "У меня есть предложение, как теперь писать слово \"х******а\", но, боюсь, х****м оно не понравится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1795612/#25209380",
+      "archive": ""
+    }
+  ]
+}

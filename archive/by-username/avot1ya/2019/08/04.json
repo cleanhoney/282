@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-04",
+      "time": "15:21",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], копай глубже. Кто такие ж**ы, задайся вопросом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1826290/#25560674",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-04",
+      "time": "16:28",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ну зато ж**а откопали. В говне рептилоида. Цикл.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1826290/#25561035",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-04",
+      "time": "18:10",
+      "account": "avot1ya",
+      "community": "news",
+      "kind": "comment",
+      "quote": "дооо. Полезное. Ложкой наворачивайте. Х***ы скоро машинное масло будут в картоху лить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1826866/#25561559",
+      "archive": ""
+    }
+  ]
+}

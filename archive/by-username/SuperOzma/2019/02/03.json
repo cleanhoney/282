@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-03",
+      "time": "20:49",
+      "account": "SuperOzma",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user], чувак, когда ты ещё успеваешь коменты писать, у тебя же 100500 постов в день? Может съебнешь на свою политсатиру за х****в топить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1731511/#24474470",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-03",
+      "time": "23:25",
+      "account": "SuperOzma",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user], ага, так и есть, не я же на х********х сайтах усираюсь, ты же сюда тарасик прискакал, там, кстати, кастрюль с политоты изгоняют, иди ещё там поскули, или уже забанили?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1731511/#24475703",
+      "archive": ""
+    }
+  ]
+}

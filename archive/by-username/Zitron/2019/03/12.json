@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-12",
+      "time": "08:25",
+      "account": "Zitron",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], Ах, какая досада!\nИ кстати, вот поговорка же \"пиздеть, как политотошный\".\nКарму сливают боты, в моём случае — х*******ы.\nНе представляю, кто этого может не знать и на голубом глазу вещать про карму.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1750887/#24716847",
+      "archive": ""
+    }
+  ]
+}

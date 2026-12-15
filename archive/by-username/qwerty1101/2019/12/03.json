@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-03",
+      "time": "07:24",
+      "account": "qwerty1101",
+      "community": "proza",
+      "kind": "comment",
+      "quote": "[user], Прям так цель была у русских предков спасти е****в. Русскую империю они спасали. А е***и \"под руку попались\". А сколько е****в погубили когда КА драпала от немцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1887145/#26226392",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-03",
+      "time": "13:45",
+      "account": "qwerty1101",
+      "community": "proza",
+      "kind": "comment",
+      "quote": "[user], Все немцы замарались. Кто–то расстреливал, кто–то служил в армии, кто–то получил имущество е****в, кто–то получил рабов с Востока, кто–то распевал Хорста Весселя...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1881427/#26228097",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-25",
+      "time": "14:45",
+      "account": "atlakatl",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], вощет я чухонец.\nА тебя в натуре оскорбляет \"х***ы\"?\nХудожник пытался оскорбить россиян, приписывая им зряшные термины. Мало, видно, общается с народом. Но попытка тоже карается. Ненавидь про себя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1743962/#24617709",
+      "archive": ""
+    }
+  ]
+}

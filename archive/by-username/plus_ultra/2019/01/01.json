@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-01",
+      "time": "19:08",
+      "account": "plus_ultra",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], У тебя х******а головного мозга, дружок. Пей меньше боярышника.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1714822/#24254766",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-01",
+      "time": "20:43",
+      "account": "plus_ultra",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], Бедняга. Мало того что ты алкаш и заболел х*******й, так тебе ещё и Петросян нравится. Давно это у тебя?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1714822/#24255315",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-01",
+      "time": "23:28",
+      "account": "plus_ultra",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], Зачем эти сложные теории заговора, если объяснение одно и простое: карма у тебя такая, потому что ты — убогий отброс. Точка.\n\nТы можешь сколько угодно строить теории своим жалким умишком, но люди то видят тебя–идиота. Видеть, что ты болен х*******й и тебе везде х***ы мерещатся. Видят, что ты глупо и неумело врешь на каждом шагу.\nЛюдей не обманешь — жизнь то твоя никчемна и бесполезна. Все, что ты можешь — лишь тявкать на других.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1714822/#24256003",
+      "archive": ""
+    }
+  ]
+}

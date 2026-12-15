@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-03",
+      "time": "17:12",
+      "account": "adv",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], \" \"Отечественная Война\" вошло в оборот в 1942 году \"\n1812 уже не? Что–то беляки совсем охенели в атаке, уже и Кутузова с Н1 готовы в ж************и записать. А всё потому что антисоветчик — всегда русофоб.\nhttps://www.prlib.ru/item/434743",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1795818/#25226603",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-03",
+      "time": "20:19",
+      "account": "adv",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], \" русский народ породил советский народ \"\nКак так? Разве не ж**ы из пломбированного вагона?\n\n\" и он же его похоронил \"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1795818/#25227622",
+      "archive": ""
+    }
+  ]
+}

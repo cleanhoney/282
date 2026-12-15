@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-16",
+      "time": "12:13",
+      "account": "target-b",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], это как–то отменяет идиотизм происходящего на видео? Х***ы в принципе ни к чему неспособны кроме как пиздить, проебывать и проебывать спижженое. Господь создал х****в, чтобы нам было над кем смеяться. Иного смысла в существовании этого стада нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1803232/#25293194",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-16",
+      "time": "12:22",
+      "account": "target-b",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], дело не в моих словах, а в той глубокой жопе, которую х********о само себе устроило. Остается за них порадоваться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1803232/#25293217",
+      "archive": ""
+    }
+  ]
+}

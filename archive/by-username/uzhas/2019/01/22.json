@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-22",
+      "time": "21:02",
+      "account": "uzhas",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], опять х*******ч во главе с ровером.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1724640/#24388850",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-22",
+      "time": "22:03",
+      "account": "uzhas",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], как беспристрастный наблюдатель не соглашусь. Пока от тебя сдесь сплошные быгыгы, х*******ч и переход на личности. Ваще у тебя последнее время позорное какое–то поведение. Особенно для человека, который достаточно большие группы людей считает ниже себя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1724640/#24389289",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-30",
+      "time": "01:29",
+      "account": "Ezhich",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Подождем это из х********х песен, неинтересно. Пусть уж дети ебашат кокс бодяжный, перетопчемся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1809478/#25367207",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-30",
+      "time": "21:24",
+      "account": "Ezhich",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Перекрестись и закатай свою консерву обратно, бог х****в в другом посте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1810154/#25370492",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-05",
+      "time": "14:00",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], самое главное что это домашние разборки. А вот х***ы здесь не нужны. Иди отсюда, х***л, ты уже всех заебал, и политикс, и политоту.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1731776/#24487670",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-05",
+      "time": "21:11",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "Don–Drakon, (голосом Дроздова) перед нами типичный боевой х***л под прикрытием. Он домысливает за собеседника и пытается быть святее папы Римского.\nДурачок, себя в бандеровцы запиши!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1732807/#24490845",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-05",
+      "time": "21:23",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], обязательно! Как только х***л в очередной раз соврёт, не премину ткнуть его носом в лужу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1732807/#24490936",
+      "archive": ""
+    }
+  ]
+}

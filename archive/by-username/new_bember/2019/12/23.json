@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-23",
+      "time": "19:21",
+      "account": "new_bember",
+      "community": "ethnolang",
+      "kind": "comment",
+      "quote": "[user], они прочитают ваш заголовок как \"святий миколай\"\nм******м, це мало би бути нецікаво.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1898491/#26345755",
+      "archive": ""
+    }
+  ]
+}

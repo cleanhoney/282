@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-21",
+      "time": "03:02",
+      "account": "gomnol",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "starush, вот посрал в инетике часок и уже на водку и закусь хватает. А что ещё делать людям, у которых больше ничего нет, и им остаётся только вспоминать былые времена, когда их со всех сторон уничтожали, а они считают это чем–то святым. И за это надо упрекать не х****в, а своего больного на голову чекиста, который помазан с ОПГ, кормит чеченцев, прощает долги другим странам, а своё население держит как скотину и расходный материал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1723627/#24376543",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-21",
+      "time": "15:24",
+      "account": "gomnol",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], всрался, м*****ь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1723627/#24379556",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-31",
+      "time": "05:54",
+      "account": "SlafFIG",
+      "community": "polit-action",
+      "kind": "comment",
+      "quote": "[user], Как там ваш бывший главсвиняка, патриот великого Х********а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1824338/#25534915",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-31",
+      "time": "10:16",
+      "account": "SlafFIG",
+      "community": "polit-action",
+      "kind": "comment",
+      "quote": "[user], см. 3:44\nстреляют в спины, а силовики впереди и от них закрываются щитами.\n***но тебе же хуй чего докажешь, да, наш упоротый х*******к?\n(лидеры–пидеры конечно были! ктожы в американское посольство бегал, техзадания получал?)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1824740/#25535702",
+      "archive": ""
+    }
+  ]
+}

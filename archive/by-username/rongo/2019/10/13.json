@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-13",
+      "time": "23:34",
+      "account": "rongo",
+      "community": "riffleks",
+      "kind": "comment",
+      "quote": "[user], ну это же не ваша тупая очередь х****в в кассу за грантами, тут важна подача.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1860587/#25952776",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-13",
+      "time": "23:55",
+      "account": "rongo",
+      "community": "riffleks",
+      "kind": "comment",
+      "quote": "[user], да очередь на подсос просто огромная и нашим либерастам х***ы постоянно по ушам дают, аж даже как–то заступиться за вас, убогих, хочется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1860587/#25952862",
+      "archive": ""
+    }
+  ]
+}

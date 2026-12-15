@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-26",
+      "time": "16:47",
+      "account": "Queee",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], Привет, дядь Жень. Ну во–первых мы любим этот сайт и к нему привыкли. Во–вторых, нас заебал этот праздник непослушания и засилия х****в. В–третьих, это просто весело, ибо что еще нам остается делать тут. А юмор и хорошее настроение продлевают жизнь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1744569/#24626205",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-26",
+      "time": "17:23",
+      "account": "Queee",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], вот–вот. У них как в планах — разогнать ватников, а потом российских либералов. Тогда и заживут. Но потом еще враги найдутся, ж**ы, дети коммунистов и тд. Все же очевидно сейчас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1744569/#24626520",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-15",
+      "time": "08:00",
+      "account": "Ezhich",
+      "community": "facts",
+      "kind": "comment",
+      "quote": "[user], Послушай, бот, х***л и дерьмо — ты уже просто напросто надоел. Читать куцые мыслишки дурачков до определенного момента смешно, но пора и честь знать. Мне даже не жаль тебя, мелкую псинку — недостаток образования и слабый характер сделали свое дело. Сколько тебе еще тявкать и вцепляться в штанину?.. Наверное долго, но это лишь твои проблемы, жить с пустой головой. В игнор, надоело подавать нищим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1802260/#25288130",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-15",
+      "time": "15:32",
+      "account": "Ezhich",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Го за х****в? Благо у серба их дофигища. 10 лет и змерзнут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1802929/#25289942",
+      "archive": ""
+    }
+  ]
+}

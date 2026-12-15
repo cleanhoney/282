@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-15",
+      "time": "13:22",
+      "account": "greenkey",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], это называется, вопрос на вопрос, вы таки е***й? я не знаю, я спрашиваю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1720746/#24338347",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-15",
+      "time": "13:26",
+      "account": "greenkey",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], да, именно. из–за бороды, поэтому и отсылка к козлам. а почему х***л — оскорбительно? и все ли так считают? это как негр... ниггер. Интересная история этого слова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1720746/#24338382",
+      "archive": ""
+    }
+  ]
+}

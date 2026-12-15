@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-26",
+      "time": "11:35",
+      "account": "Ezhich",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], Я очень доволен этим ответом. Вот так вот, дорогая политота и любимые х***ы! Даже такой истеричный пидорас как бари, смог вас постричь, овечки мои хорошие. Неудивительно появление всяких \"лидеров оппозиции\", такое непаханое поле идиотов грех не окучить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1836800/#25686745",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-26",
+      "time": "18:28",
+      "account": "Ezhich",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], Ну sly2m, как может старается, но... Подсайт популярный, потому так или иначе это х********о его должно было \"зохватить\". За 28 лет аж двигло прожгли! Ух, прорыв!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1836890/#25689933",
+      "archive": ""
+    }
+  ]
+}

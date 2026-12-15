@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-24",
+      "time": "18:40",
+      "account": "brainick",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], тибе шо, х*********ы и политикса не хватает?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1743466/#24612715",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-24",
+      "time": "19:32",
+      "account": "brainick",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], речь именно о тебе и о подобных тебе. Вам нет там места. Смирись с этим. Ты пишешь мерзости на х*********е и думаешь, что тебя будут пускать куда–то?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1743466/#24613077",
+      "archive": ""
+    }
+  ]
+}

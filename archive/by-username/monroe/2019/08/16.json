@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-16",
+      "time": "16:10",
+      "account": "monroe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "бля, во у людей проблемы — что–то доказывать х****м и кукарине, придуманным члениным и сралиным...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1832667/#25635141",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-16",
+      "time": "16:54",
+      "account": "monroe",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], каклов и кукарину я презираю, пожалуй, даже что и поменьше чем совков, но посмотри на пикабу посты (недавно была \"волна постов\" про это) — россияне охуевают от \"турпоездок\" в Крым. Можно, конечно, сказать, что эти посты пишут х***ы, но подавляющее количество комментаторов с согласны с ТСом. А пикабу — мегаватный и ультрасовковый ресурс и поэтому довольно репрезентативен. Так что не надо ля–ля...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1832667/#25635407",
+      "archive": ""
+    }
+  ]
+}

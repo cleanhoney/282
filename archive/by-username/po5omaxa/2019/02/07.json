@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-07",
+      "time": "14:03",
+      "account": "po5omaxa",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "Неплохая аналитика прямиком из Нью–Йорка\nКрайне рекомендуется к просмотру либерде и х******м скакунам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1733833/",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-07",
+      "time": "15:07",
+      "account": "po5omaxa",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], прекрасно. По–вашему, хромакей — яркое доказательство ошибочности его взглядов? Х******ю логику вижу я. Ваши слова — ярчайшее доказательство вашей тупости. Спасибо вам за это!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1733833/#24503679",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-07",
+      "time": "15:20",
+      "account": "po5omaxa",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], все сходится, ваша тупость не оставляет мне вариантов — вы действительно тупой х**л и не можете в логику.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1733833/#24503773",
+      "archive": ""
+    }
+  ]
+}

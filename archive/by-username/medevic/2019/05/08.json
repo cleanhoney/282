@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-08",
+      "time": "09:48",
+      "account": "medevic",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "Russian Democration\nТолько это не Russian. Это подсайт, на котором х***ы обсуждают авиацию России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1783969/#25076564",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-08",
+      "time": "10:08",
+      "account": "medevic",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], да там по профилям владельца, президента и других всё видно.\nУкры по поводу катастрофы суперджета устроили набег с плясками. Видимо посчитали, что это хороший повод для набега, смешно да и вообще праздник, ведь м*****и погибли. Были перебанены. На что они обиделись, ведь укродемократия — это когда любой укр может скакать в связи с гибелью м******й. И запилили свой подсайтик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1783969/#25076697",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-08",
+      "time": "15:26",
+      "account": "medevic",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], х***л, у тебя Украину распилили. Пока ты тут агрессора развлекаешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1784118/#25079040",
+      "archive": ""
+    }
+  ]
+}

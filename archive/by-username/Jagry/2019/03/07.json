@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-07",
+      "time": "11:54",
+      "account": "Jagry",
+      "community": "baraholka",
+      "kind": "comment",
+      "quote": "[user], а вы таки угальский ж*******й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1749424/#24687525",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-07",
+      "time": "17:00",
+      "account": "Jagry",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], у бездарного и бесталантного ж******а, страдающего одиночеством, сегодня день \"она утонула\". поймите его, пожалейте и простите",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1749644/#24689537",
+      "archive": ""
+    }
+  ]
+}

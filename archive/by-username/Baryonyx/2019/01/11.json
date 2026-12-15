@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-11",
+      "time": "13:07",
+      "account": "Baryonyx",
+      "community": "architects",
+      "kind": "comment",
+      "quote": "[user], завидуешь белой завистью белого е***я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1718628/#24312339",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-11",
+      "time": "19:01",
+      "account": "Baryonyx",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], ч***и какие–то поебались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1717697/#24315043",
+      "archive": ""
+    }
+  ]
+}

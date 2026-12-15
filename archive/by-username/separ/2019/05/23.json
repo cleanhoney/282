@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-23",
+      "time": "14:30",
+      "account": "separ",
+      "community": "sky",
+      "kind": "comment",
+      "quote": "А почему бы х****м не начать хвастаться своими перемогами? как там потужнейжий танк–навозец поживает? Запустили ли баржи с гарбузами? Распилили ли на иголки очередной Южмаш с Антоновским бюро? Не томите, смелее!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1791639/#25166644",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-23",
+      "time": "19:52",
+      "account": "separ",
+      "community": "story_from_life",
+      "kind": "comment",
+      "quote": "[user], говорят, у Ирана ядерная бомба появилась. Значит, подрихтуют е******м их чутье. Скоро по телику будем смотреть и смеяться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1791727/#25168487",
+      "archive": ""
+    }
+  ]
+}

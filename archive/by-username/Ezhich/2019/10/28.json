@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-28",
+      "time": "10:42",
+      "account": "Ezhich",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Х****м опять что–то не понравилось, это радует.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1867829/#26030272",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-28",
+      "time": "11:46",
+      "account": "Ezhich",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Бгг. Тупое х*****е. Еще раз — ты, валенок, будешь тут, на этом бложеке, соблюдать законы РФ. Гражданин неньки, ты будешь это делать! И это так прекрасно. А твою поганую ненькцу, с ее унитарностью и территориальной целостностью, мы тут будем хуесосисть сколько влезет, хуй клав на ее законы. Потому что футурико не на другой планете сидит, а в Москве. Таки дела, кусок ты дерьма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1867544/#26030618",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-18",
+      "time": "03:00",
+      "account": "Cyprian_Norwid",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], а ж**ы?! Они — что, по–вашему, не виноваты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1786322/#25134351",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-18",
+      "time": "03:39",
+      "account": "Cyprian_Norwid",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], да что там обосновывать, ж**ы же ж!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1786322/#25134413",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-21",
+      "time": "15:28",
+      "account": "Zianovietrusiki",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Ну да, больше чем х****м, мы разве что таджикам завидуем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1775431/#24980232",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-21",
+      "time": "16:11",
+      "account": "Zianovietrusiki",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], Ну может кто–то и завидует, люди разные бывают, но думаю, таких совсем немного. Смешно другое: х***ы постоянно заглядывают в рот русским, ловят каждую их реакцию на свои действия, все время сравнивают себя с Россией. По факту, на уровне глубинной самоидентификации они так и остались придатком России. Говорить об Украине, как о самостоятельном государстве не приходится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1775431/#24980368",
+      "archive": ""
+    }
+  ]
+}

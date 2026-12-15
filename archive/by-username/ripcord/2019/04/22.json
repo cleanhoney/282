@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-22",
+      "time": "17:20",
+      "account": "ripcord",
+      "community": "citatio",
+      "kind": "post",
+      "quote": "Пора валить, граждане х***ы, пора валить!\n[user] [user] [user] [user] [user] [user] [user]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1776099/",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-22",
+      "time": "18:26",
+      "account": "ripcord",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], Я опубликовал цитаты честных х****в, у всех Украина в профиле. Кроме andygray с пустым местоположением, но по нему сразу видно откуда он.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1776099/#24988600",
+      "archive": ""
+    }
+  ]
+}

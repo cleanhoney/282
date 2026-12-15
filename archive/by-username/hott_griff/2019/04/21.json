@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-21",
+      "time": "10:48",
+      "account": "hott_griff",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], шёл пятый год международных санкций и трибунала... х***ы продолжали скакать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1774528/#24979130",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-21",
+      "time": "11:59",
+      "account": "hott_griff",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], вам бургерных и маков с шоколадницами понастроили, а вы продолжаете срать за гаражами. Вот х***а вывезли в сибирь, а в душе он так и остался х****м, срущим за гаражами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1774886/#24979433",
+      "archive": ""
+    }
+  ]
+}

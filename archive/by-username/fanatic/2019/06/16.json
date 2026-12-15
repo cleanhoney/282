@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-16",
+      "time": "11:12",
+      "account": "fanatic",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], у либерасика справжно пригорело так, что смешались в кучу х*************ь и российская кинокомедия. Вот, собственно, и глубина х***********а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1803232/#25293018",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-16",
+      "time": "11:14",
+      "account": "fanatic",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Это простые х***ы, патриоты своей убогой краины. Кто живет на Окраине, тот в цирке не смеется, ибо у них там все один цирк с самого начала и до бесславного конца.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1803232/#25293025",
+      "archive": ""
+    }
+  ]
+}

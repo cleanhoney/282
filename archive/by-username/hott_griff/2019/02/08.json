@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-08",
+      "time": "10:55",
+      "account": "hott_griff",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], это х***********п. Что с убогого взять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1734268/#24508923",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-08",
+      "time": "15:47",
+      "account": "hott_griff",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/d6/1b/1549630069-d61b21aee4764894ed0f7c84237979ce.jpeg]\nЯ думаю, что это просто наши, е*******е страхи, перекочевали в сознание пиндосов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1734291/#24510923",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-18",
+      "time": "12:45",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], опять х***ы какую–то хуйню наснимали. Актерское мастерство на уровне каловдутия зашкаливает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1878813/#26144937",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-18",
+      "time": "12:59",
+      "account": "paraom",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ой все. Умыл ты меня.\nГрозный ебака в одиночку ведёт неравную борьбу с м*******и. Перемога за перемогой у залупоголового свиноеба.\nНе сдерживай себя, х****я, радуй нас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1878813/#26145017",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-13",
+      "time": "16:48",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], сначала х****м хуем по губам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1892761/#26287799",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-13",
+      "time": "19:17",
+      "account": "hott_griff",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], филолог блеать, свиноебный.\nЕщё раз,, для особо одарённых, казак это не национальность. Современная Украина не имеет отношения к т.н. Киевской Руси. Х***ы не украинцы.\nУкраинцы это русские малоросы. Это Хмельницкий,Кошка, Поддубный, Кожедуб, Ковпак.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1892935/#26288708",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-18",
+      "time": "08:39",
+      "account": "SlafFIG",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Эталонный х**********т, укровоины бдят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1788562/#25134926",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-18",
+      "time": "11:51",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Ох уж эти х***ы, только безвиз им дали так сразу полстраны съебнуло и ведь наверняка работают или бизнес свой х********й там мутят...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1788348/#25135584",
+      "archive": ""
+    }
+  ]
+}

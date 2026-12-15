@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-20",
+      "time": "03:24",
+      "account": "erohov",
+      "community": "erohov",
+      "kind": "comment",
+      "quote": "[user], Мой покойный отец говорил, что три свойства — е***й, генерал, идиот — всегда могут совмещаться в человеке только парами, а Рохлин был единственный на свете человек, который совмещал все три.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1863658/#25985305",
+      "archive": ""
+    }
+  ]
+}

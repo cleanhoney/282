@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-17",
+      "time": "01:58",
+      "account": "Ezhich",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Очередное х********о, с бота заползло. Смотри там, товарищ вертухай может твой акк пробить, по просьбе трудящихся. Навалимся дружно и хуй ты потом на сраных полках и юкрейнах писать сможешь. Хех.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1862072/#25969522",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-17",
+      "time": "21:20",
+      "account": "Ezhich",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Бедные х***ы. Но ведь кто только о них ноги не вытирал еще... Эх. Приютишь может у себя пару тройку х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1862271/#25973731",
+      "archive": ""
+    }
+  ]
+}

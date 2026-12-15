@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-19",
+      "time": "21:05",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], е****к править Россией?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1804710/#25312007",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-19",
+      "time": "22:11",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], м*****я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1804736/#25312336",
+      "archive": ""
+    }
+  ]
+}

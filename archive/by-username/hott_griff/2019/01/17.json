@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-17",
+      "time": "16:13",
+      "account": "hott_griff",
+      "community": "shestakov",
+      "kind": "comment",
+      "quote": "[user], я презираю таких как ты, х****в — фашистов, которые убивают своих сограждан только за то, что у них другой взгляд на будущее своей страны.\nА про шовиниста — это ты на политотошных подсайтиках рассуждай. Вот уж где поле непаханое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721833/#24354202",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-17",
+      "time": "16:19",
+      "account": "hott_griff",
+      "community": "shestakov",
+      "kind": "comment",
+      "quote": "[user], То есть на Донбассе х***ы–бандеровцы не убивают граждан Украины ежедневно? Они им 152мм марципаны отправляют, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721833/#24354249",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-17",
+      "time": "20:26",
+      "account": "hott_griff",
+      "community": "shestakov",
+      "kind": "comment",
+      "quote": "[user], такая же как ты, хуйня.\nПодобные тебе и х***ы, всегда ссылаются на кум моего брата слышал что....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721833/#24355741",
+      "archive": ""
+    }
+  ]
+}

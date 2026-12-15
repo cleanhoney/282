@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-28",
+      "time": "07:45",
+      "account": "NigilistNeo",
+      "community": "fantru",
+      "kind": "comment",
+      "quote": "[user], а Вы из е****в будете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1837473/#25699433",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-28",
+      "time": "13:59",
+      "account": "NigilistNeo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], эта медаль хранится в Мюнхенском музее.\nБыло выпущено 11 штук.\nИ вообще, сионизм до 1982–го был приравнен к фашизму.\nИ да, как еще е****в можно было выгнать из славной Европы в пустыню к арабам?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1835891/#25701412",
+      "archive": ""
+    }
+  ]
+}

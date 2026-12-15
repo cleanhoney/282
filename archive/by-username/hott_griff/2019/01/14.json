@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-14",
+      "time": "15:45",
+      "account": "hott_griff",
+      "community": "astronautics",
+      "kind": "comment",
+      "quote": "[user], те посмотрели как китай кинул Ан и решили отжать последнее ценное у х******в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1720210/#24332610",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-14",
+      "time": "20:04",
+      "account": "hott_griff",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], Нет, милок. Это вы так скакали и орали про м****************у/бандерашухуйхевичгерои, что вас крымчане, посмотрев на это, послали нахуй. Ну а вы именно туда сейчас и пиздуете бодрой рысью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1720455/#24333523",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-26",
+      "time": "10:38",
+      "account": "KOLKA_DALBO",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], так он и есть изначально х*ч, или я слабо в народностях разбираюсь и вы там все изначально русские?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1866961/#26021044",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-26",
+      "time": "11:50",
+      "account": "KOLKA_DALBO",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], больше похоже, что вы все изначально х**и, а под нигеров косите",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1866961/#26021291",
+      "archive": ""
+    }
+  ]
+}

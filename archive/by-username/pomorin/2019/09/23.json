@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-23",
+      "time": "19:13",
+      "account": "pomorin",
+      "community": "pizdets",
+      "kind": "comment",
+      "quote": "[user], Я и говорю, афигительная речь! Прям как будто Соловьева или Киселева слушаешь. А потом, раз, — и концепция поменялась.\n\nПримерно как \"Где было правительство Украины, когда Российская Армия взяла под защиту Крым и спасла русскоязычное и не только, население от уничтожения и эксплуатации враждебными ж***************и олигархами?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1849916/#25845702",
+      "archive": ""
+    }
+  ]
+}

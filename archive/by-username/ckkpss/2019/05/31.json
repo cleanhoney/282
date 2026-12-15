@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-31",
+      "time": "10:18",
+      "account": "ckkpss",
+      "community": "crocodile",
+      "kind": "comment",
+      "quote": "[user], иностранцы вообще нежные. Мне рассказывали про одного француза — он по привычке воду из–под крана здесь у нас пил. Не сырую, кипятил конечно. Потом бац и умер. Ж****я нация.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1795632/#25210082",
+      "archive": ""
+    }
+  ]
+}

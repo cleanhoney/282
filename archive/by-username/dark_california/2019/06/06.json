@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-06",
+      "time": "08:11",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], > Политотошность юзернейма определяется не подсайтами, на которых он чаще пишет, а тем, что именно он там пишет. Как и политиксность, впрочем.\n\nт.е. ты видишь мир черно–белым без других цветов и оттенков? Не находишь что такое узкое мышление — крайне тревожный симптом :–(\n\n> Угу. Е***й Сталинист — типичный фашист–великоросс. Так и запишем.\n\nну наконец то дошло :–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1796804/#25240748",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-06",
+      "time": "17:36",
+      "account": "dark_california",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], это логическое заключение а не проекция: фашиствующий е***й ненавидящий израиль и топящий за сталина наверняка незауряден в чем то еще.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1796804/#25243472",
+      "archive": ""
+    }
+  ]
+}

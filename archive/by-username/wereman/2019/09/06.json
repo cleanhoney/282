@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-06",
+      "time": "10:11",
+      "account": "wereman",
+      "community": "georgia",
+      "kind": "comment",
+      "quote": "Это какому такому х**у, Ларису Ивановну? С чего вдруг?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1841780/#25753120",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-06",
+      "time": "13:25",
+      "account": "wereman",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], судя по тому, что, только и исключительно, российские патриоты постоянно трындят про мытье унитазов, то они — х*****а, чтобы это не значило. Отчего вам так важны унитазы? Вы хотите поговорить об этом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1841617/#25754515",
+      "archive": ""
+    }
+  ]
+}

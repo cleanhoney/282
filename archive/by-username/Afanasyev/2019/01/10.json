@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-10",
+      "time": "10:48",
+      "account": "Afanasyev",
+      "community": "cinema",
+      "kind": "comment",
+      "quote": "[user], это вообще отдельная грустная история. Я не против экспериментов. По поводу Крейга в виде Бонда тоже возмущались, но потом все увидели, что нормальный Бонд получился. Возможно с Крофт тоже самое произойдёт. Хотя ж********я она какая–то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1718225/#24303589",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-10",
+      "time": "13:54",
+      "account": "Afanasyev",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "Ч*****и колотые",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1718330/#24304899",
+      "archive": ""
+    }
+  ]
+}

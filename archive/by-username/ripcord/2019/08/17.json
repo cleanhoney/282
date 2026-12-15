@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-17",
+      "time": "18:48",
+      "account": "ripcord",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "hi–hi–hi, Тююю, м*******у! Тут ти и спалився! Правiльне говорiтi: \"вчи мойву\"!\nИ да, порохосиси.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1833169/#25641116",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-17",
+      "time": "18:52",
+      "account": "ripcord",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "hi–hi–hi, клятi м*****i!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1833169/#25641131",
+      "archive": ""
+    }
+  ]
+}

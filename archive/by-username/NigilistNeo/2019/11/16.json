@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-16",
+      "time": "08:49",
+      "account": "NigilistNeo",
+      "community": "ruidea",
+      "kind": "comment",
+      "quote": "[user], как только результат неприятный, то сразу все врут!\nЧувак, это не х*********е, которые вчера из сортира вылезли на трибуну.\nЭто — соцслужба с мировым именем!\nСпрашивали, ес–но, вначале на местном языке.\n\nИ да, за 10 лет этнический состав населения какой–то территории может сильно измениться или из–за геноцида, или из–за массовой миграции/эмиграции. Что из этого было на Украине с 2008–го по 2019–й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1877667/#26134068",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-16",
+      "time": "12:58",
+      "account": "NigilistNeo",
+      "community": "ruidea",
+      "kind": "comment",
+      "quote": "[user], и Сталин и Ленин столкнулись с проблемой восстановления страны.\nНе от любви к х****м они давали бабки на украинизацию.\nА потому что больше нечем было воссоздать страну.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1877667/#26134954",
+      "archive": ""
+    }
+  ]
+}

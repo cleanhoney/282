@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-30",
+      "time": "14:01",
+      "account": "psy_iCe",
+      "community": "svoboda",
+      "kind": "comment",
+      "quote": "[user], Мне даже и ответить толково не получится. А про державу...\n\n\" Украинские степи... На околице небольшого села сидят на завалинке два х***а. Сало, горилка, разговоры за жизнь... Кругом тишина... Вдруг раздается странный чихающий звук, из–за облака вываливается старый \"кукурузник\".\n Шасси нет, крылья погнуты, кое–как дотягивает до села и падает в полуразвалившийся амбар на окраине. Столб пыли и тишина...\n Один х***л другому:\n — Ну а шо? Яка страна — таки теракты...\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1779861/#25034109",
+      "archive": ""
+    }
+  ]
+}

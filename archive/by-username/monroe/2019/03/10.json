@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-10",
+      "time": "19:13",
+      "account": "monroe",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], да мне как–то похуй, что именно он собрался русским и прочим народам России устраивать — ЗОГ или Холокост.\nА так забавно ты порвался — прям по Фрейду: очкериец собрался работать чечено–рептилоидом над \"рабскими\" народами России, заменяя \"этих тварей\" (е****в), а фашист — всё равно я, бгг...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1750798/#24707573",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-10",
+      "time": "19:16",
+      "account": "monroe",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], да мне без разницы что именно он собрался устраивать \"рабским\" народам России — ЗОГ (заменяя, кстати \"этих тварей\" (то есть е****в он имеет ввиду) или Холокост. И чего бы не поржать над таким долбоёбом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1750798/#24707601",
+      "archive": ""
+    }
+  ]
+}

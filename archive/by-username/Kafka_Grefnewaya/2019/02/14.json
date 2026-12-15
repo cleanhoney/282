@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-14",
+      "time": "12:39",
+      "account": "Kafka_Grefnewaya",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Дык это х*******я киберсотня. Война у них.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1737888/#24548300",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-14",
+      "time": "15:48",
+      "account": "Kafka_Grefnewaya",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], беды это у х****в, у нас так — мелкие неурядицы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1737888/#24549837",
+      "archive": ""
+    }
+  ]
+}

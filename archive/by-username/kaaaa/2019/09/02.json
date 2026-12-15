@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-02",
+      "time": "23:16",
+      "account": "kaaaa",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], ну жечь обычным огнем это полбеды, а вот кремлевское радио тысячи холмов разожгло не только Одессу... Да и про сорта это тоже к вашим кукареколам про \"укров\" и \"х****в\", это они палятся своим нациковским лексиконом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1837822/#25732550",
+      "archive": ""
+    }
+  ]
+}

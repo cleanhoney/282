@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-01",
+      "time": "20:17",
+      "account": "NigilistNeo",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], видно подлинное настроение зомбанутых на всю бошку х****в.\nКогда они перестанут пользоваться языком агрессора?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1714766/#24255174",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-01",
+      "time": "22:01",
+      "account": "NigilistNeo",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], если реально в России так много убивают — даже больше чем в Таджикистане и на Украине, че тогда х***ы и таджики сюда едут?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1714822/#24255657",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-01",
+      "time": "22:03",
+      "account": "NigilistNeo",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], х***л — это русский с прочищенными мозгами.\nОбитают, преимущественно, на Украине.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1714766/#24255666",
+      "archive": ""
+    }
+  ]
+}

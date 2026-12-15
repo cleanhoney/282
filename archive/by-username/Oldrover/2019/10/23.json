@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-23",
+      "time": "17:47",
+      "account": "Oldrover",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], ты как сюда х****в умудрился приплести, родной?\nЛибо ты сейчас объясняешь, либо извиняешься, что попутал берега, либо вылетаешь с диагнозом \"х******а головного мозга\". Выбирай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1865403/#26004707",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-23",
+      "time": "17:48",
+      "account": "Oldrover",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], А что там у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1865403/#26004719",
+      "archive": ""
+    }
+  ]
+}

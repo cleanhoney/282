@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-30",
+      "time": "04:23",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Ну шо, х******е, бомбит бомбардувальник?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1885087/#26210938",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-30",
+      "time": "15:00",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "Эуропа з нымы или европейское признание х***********о захысныка\nКаратель В.Маркив признан виновным в убийстве итальянского фоторепортёра А. Роккелли и его российского переводчика в мае 2014 г. в Донбассе и приговорён к 24 годам тюремного заключения",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1885567/",
+      "archive": ""
+    }
+  ]
+}

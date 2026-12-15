@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-20",
+      "time": "23:00",
+      "account": "xenon",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], главное, до последнего момента все шло хорошо!\n\n(Кстати, знаете ли вы, что в firefox и chrome гифка почему–то обрезана, как... у е***я. Последние фреймы не видятся. Похоже, криворукие авторы сделали с нарушением стандартов. Пришлось Амиго расчехлять, чтобы полностью проиграть ее).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1897021/#26332213",
+      "archive": ""
+    }
+  ]
+}

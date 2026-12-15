@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-17",
+      "time": "11:48",
+      "account": "NigilistNeo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "проект anekdot.ru принадлежит е*******у из Одессы. Он ненавидит Россию и русских. И топит за незалежность и бандеровцев. Вся х*********а удаляется. Все пророссийское банится.\nтак что расходимся. anekdot.ru — голимая ж**************я заказуха.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721662/#24352174",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-17",
+      "time": "13:30",
+      "account": "NigilistNeo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну Кентукский е***й из Одессы. Какая разница?\nА Вы попробуйте на anekdot.ru про х****в анекдот разместить!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721662/#24352906",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-09",
+      "time": "10:49",
+      "account": "DJGlooM",
+      "community": "r10o",
+      "kind": "comment",
+      "quote": "[user], не, просто клоуны несмешные оказались и я ушел восвояси.\nРома а ты истинный х***л, минусить в своем же посте — до этого не каждый опускается :D",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1890510/#26261115",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-09",
+      "time": "16:03",
+      "account": "DJGlooM",
+      "community": "orda_mordora",
+      "kind": "comment",
+      "quote": "[user], извини я на утырко–х******м наречии не разговариваю, не мог бы по–русски, на крайняк по–английски?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1890791/#26263303",
+      "archive": ""
+    }
+  ]
+}

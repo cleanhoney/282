@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-04",
+      "time": "13:38",
+      "account": "ninorover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "aa–dav, так и у х****в для творога отдельного слова нет, он «сир»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1765745/#24870047",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-04",
+      "time": "14:22",
+      "account": "ninorover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ух ты, х***л ещё кукарекает в интернетике",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1765745/#24870425",
+      "archive": ""
+    }
+  ]
+}

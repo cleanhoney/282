@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-12",
+      "time": "10:29",
+      "account": "doctorwho",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Пускай меня назовут расистом, но мне кажется, что этой ч***е не место среди белых людей. Разумеется, такое же быдло с точно таким же успехом могло иметь любой цвет, и белые пинатели мяча ничем не лучше, но каким дебилом надо быть, чтобы на камеру избивать пешехода, когда неподалеку судят мамаево побоище!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1770257/#24922730",
+      "archive": ""
+    }
+  ]
+}

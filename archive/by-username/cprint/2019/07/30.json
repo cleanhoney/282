@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-30",
+      "time": "09:00",
+      "account": "cprint",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "текст по второй ссылке прекрасен с самого начала!\n\n \"Можно ли отмечать годовщину освобождения немецкого нацистского концентрационного лагеря Аушвиц–Биркенау за его пределами? Премьер–министр Израиля доказывает, что можно. Политика оказалась для него важнее истории, а вместо прибытия в Польшу, где не хотели видеть Путина, организует праздник у себя. С Путиным как с почетным гостем.\"\n\nУ поляков опять е***и виноваты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1824316/#25528592",
+      "archive": ""
+    }
+  ]
+}

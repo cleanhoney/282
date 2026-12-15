@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-26",
+      "time": "14:13",
+      "account": "beegoist",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user], \"чо там у х****в\", classic\nТы на смене похоже, не вижу смысла перед ботом распинаться, что есть \"уровень жизни\".\nИ почему россиянину неимоверно сложно (невозможно?) получить чернорабочую визу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1808211/#25347934",
+      "archive": ""
+    }
+  ]
+}

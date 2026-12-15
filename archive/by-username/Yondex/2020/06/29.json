@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2020-06-29",
+      "time": "01:10",
+      "account": "Yondex",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], как в той песне:\nТы — начальник, я — дурак,\nТы — москвич, я — сибиряк,\nА я взял да отделился — сам начальник, сам дурак!\nТы — ботинок, я — сапог,\nТы — е***й, а я не смог,\nМы с тобою суверенны, не садись на мой горшок!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1752791/#27501264",
+      "archive": ""
+    }
+  ]
+}

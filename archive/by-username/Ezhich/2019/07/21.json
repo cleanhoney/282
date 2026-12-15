@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-21",
+      "time": "01:41",
+      "account": "Ezhich",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Дядька уже кучу х*****ы раскатал, хехе. И что–то х*****а в ответ на логические конструкции — кричит, нервничает и наверное пьяна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1819858/#25474757",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-21",
+      "time": "02:59",
+      "account": "Ezhich",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Куда уж фантазеру без совка в новости из Франции где негр ебнул е****у.\nА в посте о гусином паштете смогешь про совок вспомнить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1819807/#25474860",
+      "archive": ""
+    }
+  ]
+}

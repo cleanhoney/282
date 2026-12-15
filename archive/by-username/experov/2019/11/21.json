@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-21",
+      "time": "18:34",
+      "account": "experov",
+      "community": "experov",
+      "kind": "post",
+      "quote": "Плачь и убивай е****в\nКлиент \"Сбербанка\" получил сообщение с предложением по кредиту с паролем, который нужно было назвать в офисе банка и звучавшим как CRYVKILLJEWS — \"плачь и убивай е****в\".\n\n.....\n\nКак объяснили в финансовой организации, банк генерирует приблизительно 13 миллиардов паролей в год путем случайного перебора символов. Сам механизм генерации кода не подразумевает вмешательства человека. \"Мы приносим свои извинения и в ближайшее время пересмотрим процесс формирования кода участника\", — добавили в \"Сбербанке\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1880906/",
+      "archive": ""
+    }
+  ]
+}

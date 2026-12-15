@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-01",
+      "time": "11:41",
+      "account": "po5omaxa",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "Сатанизм №6. Макс Бужанский ft. Дмитрий Джангиров\nХ***л глупее вороны, а хитрее черта. пословица",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1746165/",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-01",
+      "time": "16:13",
+      "account": "po5omaxa",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да ты еще тупее, чем я думал... зачем ты юлишь, дупло шароварное? Чувствуется х***л во всей красе. Сначала достройте мост, а потом радуйтесь, дебилы бля! Вы и так 27 лет радовались, а толку чуть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1745073/#24647192",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-01",
+      "time": "17:05",
+      "account": "po5omaxa",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], это пиздец! Ты или реально конченный долбоеб или мегациничное говно, разницы нет. Если ты дебил, то тебе ничего не объяснить, а если ты циничный высерок, то ты и так все понимаешь, но никогда не признаешь правду. И я знаю причину всего этого пиздеца. Ты — х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1745073/#24647575",
+      "archive": ""
+    }
+  ]
+}

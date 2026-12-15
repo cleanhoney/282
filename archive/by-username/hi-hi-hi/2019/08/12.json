@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-12",
+      "time": "18:01",
+      "account": "hi-hi-hi",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "Вот и в Эстонии такая же хуйня, жадные барыги считают, что проще набрать толпу бесправных х****в за три копейки, эсплуатировать их по 14 часов в сутки и кидать на бабки, чем платить нормальную зарплату своим работягам. При этом х***ы стараются закрепиться в Эстонии, в результате чего страна постепенно загадится и превратится в помойку–украину из которой эти самые х***ы сбежали не ведая своего майданного счастья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1830696/#25609421",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-12",
+      "time": "18:26",
+      "account": "hi-hi-hi",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "[user], чо–чо — беда, серьезная беда, ибо х***ы зачумленной толпой лезут и лезут, лезут и лезут, хотя у них по их же словам перемога и Европа. А я не хочу жить в их помойке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1830696/#25609583",
+      "archive": ""
+    }
+  ]
+}

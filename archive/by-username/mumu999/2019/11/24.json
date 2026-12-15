@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-24",
+      "time": "20:38",
+      "account": "mumu999",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], закусывайте.\n\nЯ не е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1880447/#26180915",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-24",
+      "time": "23:13",
+      "account": "mumu999",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], а что надо обязательно тору прочитать, чтоб определить антисемита? Вы после каждой рюмки чая, а иногда и на трезвую голову е****в поминаете недобрым словом, явно к ним неравнодушны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1880447/#26181732",
+      "archive": ""
+    }
+  ]
+}

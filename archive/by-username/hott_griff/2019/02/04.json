@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-04",
+      "time": "11:23",
+      "account": "hott_griff",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а у х****в всегда виноваты в их проблемах все вокруг, только не они.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1731776/#24478596",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-04",
+      "time": "14:33",
+      "account": "hott_griff",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], это х***л–скакунец кастрюлька.\nОдин из тех, кто на майдан таскал прокладки женские в качестве стелек для обуви.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1731947/#24480224",
+      "archive": ""
+    }
+  ]
+}

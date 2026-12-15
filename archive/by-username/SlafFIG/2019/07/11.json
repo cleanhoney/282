@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-11",
+      "time": "08:37",
+      "account": "SlafFIG",
+      "community": "marketingporn",
+      "kind": "comment",
+      "quote": "[user], Зато темка — \"как всё хуёво в Рашке\", будет жить вееееечно! Ога? Особливо у х****в, коим аффтор и является...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1814998/#25422675",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-11",
+      "time": "08:47",
+      "account": "SlafFIG",
+      "community": "marketingporn",
+      "kind": "comment",
+      "quote": "[user], Тухлятина для х****в и либерашек как говно для мух...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1814998/#25422706",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-11",
+      "time": "09:54",
+      "account": "SlafFIG",
+      "community": "marketingporn",
+      "kind": "comment",
+      "quote": "[user], Вот точно, Онубис, были у тебя е***и в предках...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1814998/#25422958",
+      "archive": ""
+    }
+  ]
+}

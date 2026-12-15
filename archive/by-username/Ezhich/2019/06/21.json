@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-21",
+      "time": "00:05",
+      "account": "Ezhich",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user], Х***л тут репу чешет — брать не брать. Конечно брать! Так понятнее, Пашенька?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1805493/#25318947",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-21",
+      "time": "00:22",
+      "account": "Ezhich",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user], Плешивый пес вам товарищ. ТС унылый очередной х******т, тут вроде спорить не о чем. Стих дерьмо — мое мнение. Все.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1788288/#25319021",
+      "archive": ""
+    }
+  ]
+}

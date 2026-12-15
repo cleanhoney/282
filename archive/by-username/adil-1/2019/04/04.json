@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-04",
+      "time": "11:43",
+      "account": "adil-1",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], приходит, как только где–то дорогу перейдешь. Сразу вспоминают и ч****й объявляют. А когда выгодно — \"братья навек\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1765439/#24869151",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-04",
+      "time": "21:45",
+      "account": "adil-1",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], больше прав тот, кто посередине между теми кто гипертрофирует и теми кто совсем отрицает. А если иметь в виду взаимную неприязнь и бытовую ксенофобию, процветающие в среде обычных людей разных наций (типо все ч***и овцеебы, а р***я — быдло и алкашня), то многое встает на свои места.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1765439/#24873304",
+      "archive": ""
+    }
+  ]
+}

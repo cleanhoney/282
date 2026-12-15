@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-29",
+      "time": "12:28",
+      "account": "Ezhich",
+      "community": "anob",
+      "kind": "comment",
+      "quote": "[user], Не делал он. Ответив другому человеку как мне а потом пытаясь оправдываться –\"проверкой\". И мне похуй кто и что ты. Гнусное тупое х****е. Вам негде больше пиздеть кроме как на российских бложеках, потому что своих нет. Украина самая распоганая страна на свете и за пять лет гнилые люди сформировались, хуй отмоетесь теперь. Три поколения должно смениться, но не сменится. Уебаны тухлые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1760682/#24831360",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-29",
+      "time": "13:25",
+      "account": "Ezhich",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], Прямая обязанность х***а — страдать. Смысл его жизни.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1762396/#24831715",
+      "archive": ""
+    }
+  ]
+}

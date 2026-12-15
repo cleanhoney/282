@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-07",
+      "time": "11:44",
+      "account": "cudubak",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], украинцы устроили Армянску и ряду свои поселений экологическую катастрофу, а ты радуешься? Да ты же йобнутый нацик )\n\np.s. не, катастрофу устроили х***ы, а украинцы пострадали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1716900/#24283862",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-07",
+      "time": "12:34",
+      "account": "cudubak",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], тот, кто устроил, тот и виноват. Устроили — х***ы. Ты ебанутый?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1716900/#24284116",
+      "archive": ""
+    }
+  ]
+}

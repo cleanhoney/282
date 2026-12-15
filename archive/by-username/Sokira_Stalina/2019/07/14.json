@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-14",
+      "time": "11:50",
+      "account": "Sokira_Stalina",
+      "community": "picture",
+      "kind": "comment",
+      "quote": "На пакете с головами е****в эти люди тиснули бы что–нибудь про б–гоизбранность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1813858/#25437952",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-14",
+      "time": "16:34",
+      "account": "Sokira_Stalina",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "[user], видно, конечно.\nКак тебе креатив Стругацких \"Ж**ы города Питера\"?\n\nЗнатно от моего простого и естественного вопроса завыли недоумки, даже и не ожидал такой показательной реакции.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1816448/#25439106",
+      "archive": ""
+    }
+  ]
+}

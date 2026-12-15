@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-21",
+      "time": "11:08",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "Если рагуль умнеет, он становится русским\nНо, как говорили спартанцы: \"если\"!\nМораль — не будь рагулем! Работай над собой, ежедневно выдавливай из себя х***а. Потужно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1805730/",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-21",
+      "time": "13:13",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], в том смысле, что наваляли грызунам по полной программе. А надо будет х****м наваляют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1805784/#25321618",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-21",
+      "time": "13:32",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], расслабся, х***л, у вас уже ничОго не будет, вы, дебилы, все давно на майдане проскакали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1805784/#25321767",
+      "archive": ""
+    }
+  ]
+}

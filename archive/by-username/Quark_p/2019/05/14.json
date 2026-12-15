@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-14",
+      "time": "00:37",
+      "account": "Quark_p",
+      "community": "svoboda",
+      "kind": "comment",
+      "quote": "[user], Погромы? Ты шо с дуба впав? Половина Рады е***и, правительство на 2\\3, у Порошенко погоняло было Вальцман (правда никто так и не доказал), Беня и Зеля иврейские мальчики. Скоро Раду в Кнессет переименуют такими темпами. При этом Цахал тренирует укр.военных, Израиль снабжает оружием, лечит раненых.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1786706/#25108018",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-14",
+      "time": "01:17",
+      "account": "Quark_p",
+      "community": "svoboda",
+      "kind": "comment",
+      "quote": "[user], э не, ты на Гитлера вскормленого советами не переезжай. Было сказано про е*******е погромы в Украине. Мы внимательно слушаем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1786706/#25108140",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-14",
+      "time": "08:10",
+      "account": "Quark_p",
+      "community": "svoboda",
+      "kind": "comment",
+      "quote": "[user], Учитывая колл. е****в в НКВД в довоенное время можно с уверенностью говорить, что они организовывали и принимали активное участие в уничтожении жителей СССР. А поляки пусть вспомнят свои прегрешения перед украинцами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1786706/#25108676",
+      "archive": ""
+    }
+  ]
+}

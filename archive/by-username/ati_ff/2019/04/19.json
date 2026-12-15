@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-19",
+      "time": "11:02",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], да, высокое звание ж*******й морды ещё нужно заслужить!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1774092/#24968073",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-19",
+      "time": "12:34",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], основная масса сравнивающие мечтают по–х******и — вот бы получать четыре тысячи евро, а цены чтобы были как на Украине.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1771087/#24968570",
+      "archive": ""
+    }
+  ]
+}

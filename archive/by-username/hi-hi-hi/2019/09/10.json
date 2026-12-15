@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-10",
+      "time": "10:38",
+      "account": "hi-hi-hi",
+      "community": "english",
+      "kind": "comment",
+      "quote": "[user], ааа, ну да, ага, какой–то ч***а будет мне вопросы задавать )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1843294/#25773791",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-10",
+      "time": "10:45",
+      "account": "hi-hi-hi",
+      "community": "english",
+      "kind": "comment",
+      "quote": "[user], о, я рад, что насчет картавого ч***и мы с вами пришли к единодушию. Непонятно только, что вы сами тут делаете? Но, боюсь, на это вопрос у вас силенок ответить не хватит)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1843294/#25773833",
+      "archive": ""
+    }
+  ]
+}

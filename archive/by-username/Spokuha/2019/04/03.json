@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-03",
+      "time": "22:24",
+      "account": "Spokuha",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], К сожалению, ты самая обычная русская ч***а. В профиле все сказано.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1765439/#24866504",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-03",
+      "time": "22:45",
+      "account": "Spokuha",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], Я не разделяю взглядов политикса, как и в той же мере политоты, ты высказал что ч***а нерусская и кого то там с рождения ебут? Так вот, поясняю, ты самая настоящая русская ч***а, хоть и татарская. Или ты отрицаешь свой коммент?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1765439/#24866672",
+      "archive": ""
+    }
+  ]
+}

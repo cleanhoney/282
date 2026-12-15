@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-21",
+      "time": "21:07",
+      "account": "dark_california",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "[user], сирийцы кстати продвигают эту тему, что в этот раз хитрые е***и напали когда пассажирский самолет садился в аэропорту дамаска.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1723949/#24381974",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-21",
+      "time": "21:11",
+      "account": "dark_california",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "[user], на аэроспейсе уже давно обьяснили, хитрые е***и воюют не по правилам, наносят удары с воздушного пространства Ливана",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1723949/#24382005",
+      "archive": ""
+    }
+  ]
+}

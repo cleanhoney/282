@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-03",
+      "time": "07:44",
+      "account": "Mauop_Buxpb",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], х*****к пшикнул — 2.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1886518/#26226426",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-03",
+      "time": "09:13",
+      "account": "Mauop_Buxpb",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], вообще–то это истеричная е*******я бабёнка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1885049/#26226694",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-17",
+      "time": "21:15",
+      "account": "an_tosha",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Вы в этом посте всего раз десять упомянули его национальность. Вас в детстве е***й покусал? У вас 10 дней на поплакать в уголке по поводу этой детской травмы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1773165/#24957873",
+      "archive": ""
+    }
+  ]
+}

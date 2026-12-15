@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-01",
+      "time": "02:32",
+      "account": "PryamoKrokodil",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "ОПРОС\n\nКоверкание названия стран с добавлением этнофолизмов — \"х*******я\", \"кацапия\", \"м*********н\", \"укропия\" и т.п. в неироничном и нецитируемом контексте.\n\n • за такие слова нужен бан 1–3 дня — ставьте плюс этому комментарию\n• за такие слова достаточно предупреждение — ставьте минус этому комментарию\n\n Если в течении двух суток комментарий наберет рейтинг больше 0, тогда за эти слова будем давать бан. В противном случае за эти слова будем давать предупреждение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1744420/#24643309",
+      "archive": ""
+    }
+  ]
+}

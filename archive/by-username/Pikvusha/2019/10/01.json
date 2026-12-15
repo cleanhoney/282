@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-01",
+      "time": "14:53",
+      "account": "Pikvusha",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/a7/12/1569930736-a71280f08ecc6674157b79a2a5eadb63.jpeg]\nЯ тут с работы шла, нашла любительницу х*****ы и леопардов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1854388/#25887173",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-01",
+      "time": "15:31",
+      "account": "Pikvusha",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user], если скрестить х*****у и леопарда получается редкий длинношерстный вид с начесом. За селекцию в родном колхозе. (почти тост)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1854388/#25887364",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-01",
+      "time": "19:02",
+      "account": "Pikvusha",
+      "community": "strangers",
+      "kind": "post",
+      "quote": "Стиль х*******д или леохох",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1854570/",
+      "archive": ""
+    }
+  ]
+}

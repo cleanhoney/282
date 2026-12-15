@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-01",
+      "time": "09:41",
+      "account": "Gerassum",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], нацист призывающий е****в в тред, чего только не встретишь в интернете",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1763900/#24848609",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-01",
+      "time": "09:51",
+      "account": "Gerassum",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], 1. нафантазировал себе за что я выступаю и теперь мокро течешь.\n2. вот я и говорю, е****м помог Гитлер, и ты хочешь как Гитлер помочь рагулям, но ты очень стесняешся этого, будь мужиком, признай что ты нацист",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1763900/#24848671",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-14",
+      "time": "11:05",
+      "account": "hi-hi-hi",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], любите вы, либерасты, говном перебрасываться. Может вернемся к сути диалога? Я напомню, суть такова, что в Эстонии самые дешевые бляди — х******и. А самые дешевые рабы — х************и. У тебя ведь за х****в пригорело, да? :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1860168/#25954424",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-14",
+      "time": "23:27",
+      "account": "hi-hi-hi",
+      "community": "animals",
+      "kind": "comment",
+      "quote": "[user], как думаете, кому–то интересно, что кажется х***у?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1861076/#25958190",
+      "archive": ""
+    }
+  ]
+}

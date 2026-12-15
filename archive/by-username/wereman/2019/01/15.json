@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-15",
+      "time": "20:08",
+      "account": "wereman",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], я ни разу никого не называл \"м******м\" или \"кацапом\" на полном серьезе. Если такие слова и проскакивали, то в адрес конкретных людей, которые прекрасно понимали, что это шутка. Про методички не в курсе. Как и мелочную ненависть.\nНо меня регулярно называют \"вышиватой\". Может, все таки, подкорректируете свое определение?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1720746/#24341265",
+      "archive": ""
+    }
+  ]
+}

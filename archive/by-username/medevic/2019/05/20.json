@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-20",
+      "time": "09:06",
+      "account": "medevic",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], просто там самые лучшие люди х*******и. Концентрация швали. Где срут, там и жрут, плюс бухают по–чёрному. Половина симптомов как у похмелья. Видимо, когда до них доходит, что они не бояркой траванулись, а подцепили инфекцию, становится уже поздно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1789082/#25144811",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-20",
+      "time": "18:04",
+      "account": "medevic",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], зачем? Великие х**********ы читать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1790020/#25148236",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-20",
+      "time": "18:14",
+      "account": "medevic",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], опять х***ы со своим \"а нас за що?\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1789917/#25148296",
+      "archive": ""
+    }
+  ]
+}

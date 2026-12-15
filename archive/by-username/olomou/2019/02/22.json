@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-22",
+      "time": "11:28",
+      "account": "olomou",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "Этот рассказ хорошо бы разместить в каком–нибудь сообществе любителей СССР. Не поверят, правда. Скажут, как можно верить американскому е***ю с украинскими корнями?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1742094/#24598529",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-22",
+      "time": "15:42",
+      "account": "olomou",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], Это вы так думаете. Белорусы — братья нам, а те кто клевещет на наше историческое прошлое и настоящее — как минимум х***ы. Телевизор врать не будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1742094/#24600241",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-06",
+      "time": "21:31",
+      "account": "doctorwho",
+      "community": "interesting",
+      "kind": "comment",
+      "quote": "[user], дорогой мой, все, абсолютно все, что я здесь написал за все годы, все это красненьким. Только сарказм, ирония, издевка, и ни одного серьезного слова. Пожалуйста, не принимайте меня всерьез.\nА е***и, это же вообще космополиты безродные, перекати–поле, так что бывших польских можно смело считать бывшими белорусскими, ну а это уже почти русские.\nДа, и чтобы два раза не вставать, Зворыкин и Сикорский тоже. Хоть они, вроде бы, и не е***и. Но фамилии подозрительные. И Бродский с Барышниковым тоже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1798837/#25244485",
+      "archive": ""
+    }
+  ]
+}

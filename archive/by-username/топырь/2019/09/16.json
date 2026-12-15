@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-16",
+      "time": "13:28",
+      "account": "топырь",
+      "community": "shefanovskaya_ploschad",
+      "kind": "comment",
+      "quote": "hi–hi–hi, семитов до хера, и не все они е***и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1846202/#25806341",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-16",
+      "time": "13:37",
+      "account": "топырь",
+      "community": "shefanovskaya_ploschad",
+      "kind": "comment",
+      "quote": "[user], как вы можете одним и тем же органом мышления выдавать и умные слова, и вот эти ваши х**************е сентенции?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1846202/#25806392",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-16",
+      "time": "19:40",
+      "account": "топырь",
+      "community": "shefanovskaya_ploschad",
+      "kind": "comment",
+      "quote": "[user], нет однозначного ответа. Де–факто и де–юре — субъект Российской Федерации. Только вот российскую юрисдикцию не все признают. Но вопрос такой с душком. Ответа про мою х****************ь видимо не ждать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1846202/#25808345",
+      "archive": ""
+    }
+  ]
+}

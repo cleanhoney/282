@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-03",
+      "time": "10:23",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Давно заметил, что у х****в какая–то болезненная фиксация на рабстве. Возможно у вас какие–то исторические травмы в башке засели, слышал, поляки вас сильно унижали в свое время, может это сказалось. Мы в России не задумываемся о таких вещах, нам сложно вас понять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1811231/#25382596",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-03",
+      "time": "16:29",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], И правильно. У нас, м******й, даже поговорка есть: помолчишь — за умного сойдешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1811231/#25384742",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-21",
+      "time": "18:06",
+      "account": "doctorwho",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "Я так и подумал, что это была многоходовочка. Сначала погрести город под снегом, переломать пять тысяч конечностей, а потом, дождавшись потепления, убрать снег (дать ему растаять!).\nКак в классическом е*******м анекдоте, \"вывести козу\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1758004/#24780378",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-21",
+      "time": "19:07",
+      "account": "doctorwho",
+      "community": "rabinovich",
+      "kind": "comment",
+      "quote": "[user], не надо быть догматиком, надо читать последние труды в тайном журнале Совета Е*******х Мудрецов. Оказывается, при нехватке христианских младенцев, можно забыть о разнице в вероисповедовании и использовать кровь палестинских детишек.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1757107/#24780773",
+      "archive": ""
+    }
+  ]
+}

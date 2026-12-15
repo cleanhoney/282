@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-28",
+      "time": "20:49",
+      "account": "SuperOzma",
+      "community": "mil_history",
+      "kind": "comment",
+      "quote": "[user], как там в х*******и? Вконтактик разрешили самым свободолюбивым селюкам?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1852824/#25873772",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-28",
+      "time": "22:38",
+      "account": "SuperOzma",
+      "community": "mil_history",
+      "kind": "comment",
+      "quote": "[user], [user], ваышиватник пришёл в пост со своим вышиваным скулежом и мечет стрелы про четамухохлов. Х***ы не там сынку, х***ы здесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1852824/#25874217",
+      "archive": ""
+    }
+  ]
+}

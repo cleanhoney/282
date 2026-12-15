@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-04",
+      "time": "20:22",
+      "account": "RIX",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user],\n\"Дискуссия\" это, \"что у вас за низкопоклонство перед Западом?\"\nВы что, украинец, что ждёте от меня ответа типа \"ты что это по русски пишешь?\".\nТак нет, это не мой, а ваш стиль.\nЕщё раз, прекратите прыгать, это скюшно уже, это никакая не \"дискуссия\", а нудный нынче х*******ч.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1884912/#26236337",
+      "archive": ""
+    }
+  ]
+}

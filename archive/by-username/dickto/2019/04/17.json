@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-17",
+      "time": "13:34",
+      "account": "dickto",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], нет проблем. Срочно нужна база выявленных, генетически подтверждённых е****в :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1773191/#24954657",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-17",
+      "time": "14:55",
+      "account": "dickto",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], тогда русских нацистов не бывает и для Бей ж***в спасай Россию надо другой термин придумать. Вот его и подставляйте мысленно вместо моего ошибочного \"нацизм\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1773191/#24955174",
+      "archive": ""
+    }
+  ]
+}

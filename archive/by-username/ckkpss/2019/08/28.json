@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-28",
+      "time": "13:35",
+      "account": "ckkpss",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], за е*******й чечевичный суп можно и маму родную продать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1837780/#25701257",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-28",
+      "time": "14:30",
+      "account": "ckkpss",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], ну то есть это классический гарум. Который сегодня nam–pla и так далее. Но он же ж****й, бро! А что насчет орехов, бобов и грибов?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1837805/#25701652",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-28",
+      "time": "15:43",
+      "account": "ckkpss",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], тоже ж****й.\n\nхотя если под бобами имеется в виду тамаринд... то тогда блять всё сходится!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1837805/#25702238",
+      "archive": ""
+    }
+  ]
+}

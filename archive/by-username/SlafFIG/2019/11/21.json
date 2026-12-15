@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-21",
+      "time": "14:59",
+      "account": "SlafFIG",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Катались, да. Потому как власти–то как таковой там не было и жили они там как душе хотелось, а когда власть пришла и стала заставлять жить #непосовести, так сразу и херово стало...\nНо ничего, скоро отвыкнут от х********х замашек и всё наладится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1880704/#26162443",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-21",
+      "time": "19:48",
+      "account": "SlafFIG",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Рубасики которые получают меняют на кучу гривнав и тарятся на них? И получается и дешевле чем на месте купить и выгоднее на курсе? Нууу...х***а из себя сложно вытравить, но повторюсь, придет время и...\nДаже Москва говорят не сразу строилась.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1880704/#26164504",
+      "archive": ""
+    }
+  ]
+}

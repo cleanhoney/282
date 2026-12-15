@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-26",
+      "time": "00:15",
+      "account": "Issues",
+      "community": "universe",
+      "kind": "comment",
+      "quote": "[user], ага, что бы потом опять м******й обвинили, что вам не того выбрали, нет уж, давай–ка Тарасик сам. Или казацького духу не хватает, ех, блядь а еще #нерабы, не можешь озвучить свой выбор, мол завидуй, ватка, вот мой выбор — галочка напротив такой–то фамилии и эта как и миллионы галочек будут как гвозди в крышку гроба вашей империи. А так — тьфу, блядь, жалкие трусы и ничтожества и вот лично ты яркий их представитель.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1743696/#24621433",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-26",
+      "time": "00:29",
+      "account": "Issues",
+      "community": "universe",
+      "kind": "comment",
+      "quote": "[user], вислоухий, сколько раз повторять, что потешаться над долбоебами и чего–то там рвет — это совершенно разные действа.\nТы ж трус не можешь озвучить свой выбор, опять \"назло м******м буду срать себе в шаровары, смотрите, смотрите как их от этого рвет!\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1743696/#24621516",
+      "archive": ""
+    }
+  ]
+}

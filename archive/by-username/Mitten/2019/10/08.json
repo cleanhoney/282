@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-08",
+      "time": "10:25",
+      "account": "Mitten",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], нигаварика. Я за национальное и расовое разнообразие, равные права граждан росии, независимо от их национальностей, толерантность, поэтому с удовольствием посмотрю, сойдёт ли с рук е***ю оскорбление татар.\n\nЭтот е***й ведь только по нику предположил, что ему написал татарин. И начал оскорблять весь татарский народ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1857777/#25923267",
+      "archive": ""
+    }
+  ]
+}

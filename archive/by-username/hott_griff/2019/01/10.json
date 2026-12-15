@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-10",
+      "time": "11:50",
+      "account": "hott_griff",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], у вас ложное представление о том, как живут в РФ. Как раз большинство украинцев мечтаю о том, чтобы жить как в РФ. Иначе почему по 250–300к украинцев в год подают на гражданство РФ и около 150к ежегодно его получают. Пока именно украинцы живут под гнетом х****в, в эдакой смеси КНДР и Сомали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1718209/#24304011",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-10",
+      "time": "16:19",
+      "account": "hott_griff",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Забавно видеть как х***ы стрыбают при такой новости.\nВидишь ли, тарасю, фигня в том, что у нас заводят дела, расследуют и наказывают.\nВ вашей говностране, вернее в том, во что превратили мою Украину, закон отсутствует напрочь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1718381/#24305995",
+      "archive": ""
+    }
+  ]
+}

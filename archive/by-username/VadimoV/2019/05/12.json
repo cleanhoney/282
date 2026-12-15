@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-12",
+      "time": "10:42",
+      "account": "VadimoV",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], он такой же х***л как я китаец, он е***й и потомок оставшихся в Одессе бывших жителей РСФСР. Хотя мозгами он да, х***л ещё тот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1785874/#25098670",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-12",
+      "time": "18:42",
+      "account": "VadimoV",
+      "community": "autotravel",
+      "kind": "comment",
+      "quote": "[user], амирикосы вообще все прожжённые патриоты, но продолжают толпами ездить в Китай, Россию, и многие другие «не очень дружественные страны», х***ы толпами валят отдыхать в Крым «оккупированный агрессором», а то и в самое сердце «страны агрессора» Москву, на заработки. Ты если нищеброд ебаный, и не можешь дальше своей деревни выехать, то учись зарабатывать а не ной тут, лузер.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1786020/#25100466",
+      "archive": ""
+    }
+  ]
+}

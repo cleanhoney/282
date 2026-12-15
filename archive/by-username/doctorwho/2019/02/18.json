@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-18",
+      "time": "17:40",
+      "account": "doctorwho",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "[user], может, потому что они не такие агрессивные, и не требуют сбросить Израиль в море, или хотя бы выселить в Штаты?\nВ Китае, кстати, мусульман всего 1–2% (правда, это будет 20–30 миллионов!), к тому же, правительство их постоянно щемит.\nА в наших султанатах вообще ислам чрезвычайно мягок. Разумеется, у них тоже слово е***й является ругательством, но очень слабым.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1740088/#24575088",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-18",
+      "time": "21:52",
+      "account": "doctorwho",
+      "community": "eidman",
+      "kind": "comment",
+      "quote": "[user], он х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1740234/#24576329",
+      "archive": ""
+    }
+  ]
+}

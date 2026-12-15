@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-12",
+      "time": "14:30",
+      "account": "wereman",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "На политоте такой пост убрали. Наверное радуются, что теперь \"х***ы\" их не будут обижать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1736752/#24535007",
+      "archive": ""
+    }
+  ]
+}

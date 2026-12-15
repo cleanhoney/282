@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-05",
+      "time": "23:31",
+      "account": "kirlir",
+      "community": "anekdot",
+      "kind": "post",
+      "quote": "Нет, ну, а вдруг?\n— Я не поняла, почему ты на диване лежишь, ничего не делаешь. Я же просила навести в комнате порядок!\n — Так ведь суббота.\n — Боишься согрешить? Ты что – е***й?\n — С большой вероятностью нет. Но рисковать не стоит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1748771/",
+      "archive": ""
+    }
+  ]
+}

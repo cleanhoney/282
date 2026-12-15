@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-21",
+      "time": "04:41",
+      "account": "Sokira_Stalina",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], гадить м******м в шаровары — вы таки об этом?\n[image: https://cdn.jpg.wtf/futurico/6f/36/1550713310-6f36aec451f8857368a991215116bbe4.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1741305/#24590672",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-21",
+      "time": "12:58",
+      "account": "Sokira_Stalina",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], это ты мне рассказываешь, польскому ж**у?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1741507/#24592437",
+      "archive": ""
+    }
+  ]
+}

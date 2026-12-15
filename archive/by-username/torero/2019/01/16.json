@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-16",
+      "time": "16:45",
+      "account": "torero",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], Да можно даже не пытаться. Х***ы очередную \"легенду\" себе придумывают на ходу. Причем в НХЛ реально было несколько достойных игроков из мигрантов с Украины. Но хочется же все самое лучшее под себя подгрести :).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721383/#24347213",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-16",
+      "time": "19:46",
+      "account": "torero",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], Поняли, х***ы ебаные! Он вообще белорус!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1721383/#24348417",
+      "archive": ""
+    }
+  ]
+}

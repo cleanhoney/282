@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-13",
+      "time": "15:06",
+      "account": "inox",
+      "community": "unussr",
+      "kind": "comment",
+      "quote": "[user],\nЗато интересно почитать его комменты в профиле.\n[user]\nПрямо–таки фильм ужасов.\nГрязноротые х***ы, мерзкие чехи, пархатые либералы, за террор против геев, смерть пиндосам и так далее.\nА начинал более, чем скромно:\n[image: https://cdn.jpg.wtf/futurico/75/0c/1550058726-750c32de17f99ae562263c0a56915131.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1737294/#24542273",
+      "archive": ""
+    }
+  ]
+}

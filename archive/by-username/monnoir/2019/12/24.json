@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-24",
+      "time": "15:47",
+      "account": "monnoir",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "дай угадаю. х***ы виноваты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1898921/#26350354",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-24",
+      "time": "17:41",
+      "account": "monnoir",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "hi–hi–hi, дядя, ты общаешься на русском)\nчто это по–твоему?) это как–то по другому называется? не русскоязычность?\nокстись, тибла. не пей бояру, м******м станешь)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1898921/#26351094",
+      "archive": ""
+    }
+  ]
+}

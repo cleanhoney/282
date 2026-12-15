@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-15",
+      "time": "01:30",
+      "account": "DJGlooM",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну значит обознатушки, звыняй хлопец, потому как просто подзаебли пользователи с украинскими флажками, которые активно обсуждают \"как там у м******й\", когда у самих полные шаровары, пример ниже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1831746/#25625722",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-15",
+      "time": "01:49",
+      "account": "DJGlooM",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], я думаю это в любом случае лучше, чем тупой х***л, не правда ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1831746/#25625767",
+      "archive": ""
+    }
+  ]
+}

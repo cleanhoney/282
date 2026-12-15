@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-08",
+      "time": "12:49",
+      "account": "monnoir",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], так це ж М*****ь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1873261/#26091759",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-08",
+      "time": "17:54",
+      "account": "monnoir",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], хорошу людину м******м не назвуть)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1873261/#26093700",
+      "archive": ""
+    }
+  ]
+}

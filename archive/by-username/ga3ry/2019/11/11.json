@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-11",
+      "time": "06:20",
+      "account": "ga3ry",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], ну, наконец–то нормальное название, а то — влагалище, влагалище... ПИХВА!!!11!\nИнтуитивно понятно же. Х***ы — красавы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1874986/#26105855",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-11",
+      "time": "18:38",
+      "account": "ga3ry",
+      "community": "tetrischallenge",
+      "kind": "comment",
+      "quote": "[user], зашел это написать. Понятно, е***и экономны, но настолько... Как же они у вас войны выигрывали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1875444/#26109023",
+      "archive": ""
+    }
+  ]
+}

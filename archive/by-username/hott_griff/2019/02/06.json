@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-06",
+      "time": "18:50",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], нихера подобного. Эта блядь — Януковощь, считали, что если он как сосед–Батька, жёпой будет круть–верть, то и проскочит между каплями.\nТипичная логика хитрожепого х***а. Просто его кинули как лоха.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1733421/#24497923",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-06",
+      "time": "22:56",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], была Радяньська Украина, а не это бандеровско–х*******е недоразумение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1733421/#24499759",
+      "archive": ""
+    }
+  ]
+}

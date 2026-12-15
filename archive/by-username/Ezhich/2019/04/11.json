@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-11",
+      "time": "18:59",
+      "account": "Ezhich",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Х*****а уж точно. Хотя она не знает ничего о Ассанже, но на всякий случай похлопает на сраном д3 в ладошки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1769688/#24918624",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-11",
+      "time": "19:10",
+      "account": "Ezhich",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Филиал цензор.нет'а же. Х*****а сама в себе варится не может, вот на дётичке \"царствует\" ахаха.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1769688/#24918715",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-20",
+      "time": "11:17",
+      "account": "Andreich",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], На самом деле, это х***ы не могут жить без создания новостей о себе. Хиреют.\nА когда под боком буйно–помешанный, к любому шороху станешь прислушиваться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1723209/#24371137",
+      "archive": ""
+    }
+  ]
+}

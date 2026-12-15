@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-07",
+      "time": "20:31",
+      "account": "hott_griff",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], а большинство на дётичке, в х**********е тогда что?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1733847/#24505904",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-07",
+      "time": "20:48",
+      "account": "hott_griff",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user], как е***й е***ю — Мойша, ви шо? Чи ви хумусу объелись?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1733952/#24506011",
+      "archive": ""
+    }
+  ]
+}

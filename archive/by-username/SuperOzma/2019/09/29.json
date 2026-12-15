@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-29",
+      "time": "17:46",
+      "account": "SuperOzma",
+      "community": "mil_history",
+      "kind": "comment",
+      "quote": "[user], а на западе как всегда зарево, горит пукан лютого страшного х***а поморина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1852824/#25877532",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-29",
+      "time": "21:13",
+      "account": "SuperOzma",
+      "community": "mil_history",
+      "kind": "comment",
+      "quote": "[user], молодец, наконец–то твой утлый умишко связал воедино твою персону, х****в и вышиватников в единое целое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1852824/#25878474",
+      "archive": ""
+    }
+  ]
+}

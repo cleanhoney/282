@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-08",
+      "time": "20:38",
+      "account": "NigilistNeo",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "romaklimenko, там целая война идет. Эх, нужно сюда пост заделать про насильственную украинизацию подсайта cosmos. Слай пока держится, но х***ы наседают!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1716002/#24292808",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-08",
+      "time": "22:50",
+      "account": "NigilistNeo",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Причем сейчас все х***ы топят за свободу моряков. Так же, как топили недавно за Надю.\nВо тупые!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1717518/#24293919",
+      "archive": ""
+    }
+  ]
+}

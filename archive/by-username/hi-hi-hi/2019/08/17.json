@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-17",
+      "time": "11:58",
+      "account": "hi-hi-hi",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "Пиндосам можнотм. А теперь представим такое в РФ и визг либерды на Эхе Мацы и вопли х*****ы на политоте, полке, полит сатире и других сортах говна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1833045/#25639364",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-17",
+      "time": "20:07",
+      "account": "hi-hi-hi",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user], а вот если бы они х***а завалили, ты бы как отреагировал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1833045/#25641393",
+      "archive": ""
+    }
+  ]
+}

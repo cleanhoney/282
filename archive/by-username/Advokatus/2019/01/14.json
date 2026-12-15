@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-14",
+      "time": "12:12",
+      "account": "Advokatus",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], как в анекдоте, — я наполовину русский, наполовину украинец, ну и еще немного е***й. — Вот же ж эти е***и, все равно втиснулись, даже когда все две половины заняты!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1720010/#24331201",
+      "archive": ""
+    }
+  ]
+}

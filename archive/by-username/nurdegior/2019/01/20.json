@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-20",
+      "time": "15:27",
+      "account": "nurdegior",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], я не х*****а, а е***й, который живёт в Украине. И не вам, русским свиньям, мне указывать, как думать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1723552/#24372549",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-20",
+      "time": "16:11",
+      "account": "nurdegior",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну надо же с чего–то начинать экспансию рашки. Вот интернет захватываем, потом экономику, а потом и каждую р******ю тварь уничтожим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1723552/#24372891",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-26",
+      "time": "00:22",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], молодцы какие. Люблю х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1898534/#26358935",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-26",
+      "time": "00:24",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Что там у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1899789/#26358941",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-26",
+      "time": "02:17",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], маленький фактик: в Эстонии подскочили цены на съемное жилье. А почему? Х***ы. Они живут толпами в квартирах, но площадей все равно не хватает. То есть они бросают свою огромную страну с черноземом, лесами, отличным климатом, двумя теплыми морями и полезными ископаемыми и едут за копейки батрачить в маленькую Эстонию, где о таких природных богатствах остается только мечтать. А почему? Они тупые. Они все проебали. Им насрать на свою родину, они не хотят, чтобы там было лучше, они не хотят ее строить, они хотят съебать в Европу и батрачить там за копейки и терпеть унижения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1899763/#26359305",
+      "archive": ""
+    }
+  ]
+}

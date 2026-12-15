@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-17",
+      "time": "06:41",
+      "account": "CottonHead",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], и узнать чё там у х****в, чтобы сказать: глянь–ка, Мань, хорошо что у нас Путин и не допустил такого!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1755301/#24749611",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-17",
+      "time": "07:37",
+      "account": "CottonHead",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], о, вот и чё там у х****в! оперативненько!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1755301/#24749705",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-17",
+      "time": "07:40",
+      "account": "CottonHead",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], и при этом ты радуешься (сам виде кинул) что у вас не как у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1755301/#24749710",
+      "archive": ""
+    }
+  ]
+}

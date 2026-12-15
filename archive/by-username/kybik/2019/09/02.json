@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-02",
+      "time": "06:53",
+      "account": "kybik",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], это охуенно, когда е***и цитируют русских писателей, к сожалению практически все время невпопад",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1837191/#25727861",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-02",
+      "time": "10:22",
+      "account": "kybik",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], в израиле есть 8 миллионов е****в, которые на американские деньги заебывают арабов, другой цели у этого образования нет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1839281/#25728452",
+      "archive": ""
+    }
+  ]
+}

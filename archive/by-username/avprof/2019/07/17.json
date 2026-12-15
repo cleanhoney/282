@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-17",
+      "time": "11:18",
+      "account": "avprof",
+      "community": "newperec",
+      "kind": "comment",
+      "quote": "[user], дякую. Закон почав діяти тільки вчора.\nЄ власна думка про х*********у? — висловлюйте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1817901/#25454007",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-17",
+      "time": "11:47",
+      "account": "avprof",
+      "community": "newperec",
+      "kind": "comment",
+      "quote": "[user], після першого пострілу, очикую конрольній. Але і зараз бачу, що половину 73% треба прямісенько помістити у х********р. А нам жити поруч ними, іноді дуже поруч...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1817901/#25454155",
+      "archive": ""
+    }
+  ]
+}

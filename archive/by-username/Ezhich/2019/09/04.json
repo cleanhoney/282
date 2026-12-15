@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-09-04",
+      "time": "21:12",
+      "account": "Ezhich",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\nСидит х***л на берегу Днепра, ловит рыбу. Вдруг поймал он рыбку, да не простую а золотую, и говорит ему рыбка:\n — Слушай Мыкола, отпусти меня, я для тебе все что хочешь сделаю!\n Задумался Мыкола и говорит:\n — Слушай, рыбка, хочу попасть на такой майдан, после которого в стране людям жить стало лучше!\n И закинула его рыбка в далекий 1989–й год, в далекую восточную страну, на площадь со странным названием Тяньаньмэнь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1841118/#25744335",
+      "archive": ""
+    },
+    {
+      "date": "2019-09-04",
+      "time": "21:45",
+      "account": "Ezhich",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\nХорошо х****м: из двух извечных вопросов — \"Что делать?\" и \"Кто виноват?\" — по крайней мере на второй они уже для себя ответили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1841118/#25744520",
+      "archive": ""
+    }
+  ]
+}

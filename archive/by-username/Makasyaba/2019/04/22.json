@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-22",
+      "time": "18:19",
+      "account": "Makasyaba",
+      "community": "rabinovich",
+      "kind": "comment",
+      "quote": "[user], но вот бегали ли е***и за этими шлимазлами по пустыне или их торговали более прошаренные прибрежные нигги? Я думаю — второе. И компот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1776039/#24988542",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-22",
+      "time": "21:51",
+      "account": "Makasyaba",
+      "community": "rabinovich",
+      "kind": "comment",
+      "quote": "[user], \"слышь ч***а, ты не дрова везёшь, воды принеси!\" )))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1776039/#24989942",
+      "archive": ""
+    }
+  ]
+}

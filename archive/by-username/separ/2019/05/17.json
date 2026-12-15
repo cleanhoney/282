@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-17",
+      "time": "19:49",
+      "account": "separ",
+      "community": "sky",
+      "kind": "comment",
+      "quote": "Что–то пиндосы совсем как х***ы к старому хламу слабость питают, ибо этот хлам старинный аж с 1955–го года на вооружении состоит. Самолету уже 65 лет, этим металлоломом в принципе стыдно пользоваться, а на вооружении держать так полный зашквар, неужели у пиндосов ничегошеньки поновее нету?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1788694/#25132367",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-17",
+      "time": "19:53",
+      "account": "separ",
+      "community": "litpolukrbrig",
+      "kind": "comment",
+      "quote": "Это не румыны, это х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1788727/#25132387",
+      "archive": ""
+    }
+  ]
+}

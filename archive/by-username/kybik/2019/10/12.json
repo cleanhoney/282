@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-12",
+      "time": "01:26",
+      "account": "kybik",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "так хотят выпустить, что аж менять не хотят. она кстати американка по рождению\nщас за тобой прийдет е********й актив из израель.д3",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1859782/#25943837",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-12",
+      "time": "04:55",
+      "account": "kybik",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], из за таких мудаков как ты ты е****в и терпеть не могут",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1859782/#25944101",
+      "archive": ""
+    }
+  ]
+}

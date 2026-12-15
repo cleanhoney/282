@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-20",
+      "time": "00:46",
+      "account": "rezoner_s",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], для сознательных белорусов я понаехавший м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1774561/#24973069",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-20",
+      "time": "09:42",
+      "account": "rezoner_s",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], м*****ь у меня включается, когда начинают во всех бедах винить русских, а так, я самый что ни на есть патриот Беларуси и Витебска в частности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1774561/#24974331",
+      "archive": ""
+    }
+  ]
+}

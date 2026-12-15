@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-24",
+      "time": "10:28",
+      "account": "gambler",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Неее, почему х***ы так же не могли? Да и сейчас не могут, только если на колени вставать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1775750/#24998339",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-24",
+      "time": "18:56",
+      "account": "gambler",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Так недавно было видео, где они на колени встают.\nТак а что по поводу того что х***ы не смогли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1775750/#25001758",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-24",
+      "time": "19:50",
+      "account": "gambler",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Я то тут причем, у меня английское гражданство и в России никогда не жил.\nЧто значит какая разница? Почему х***ы не смогли построить империю?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1775750/#25002135",
+      "archive": ""
+    }
+  ]
+}

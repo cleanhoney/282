@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-24",
+      "time": "10:32",
+      "account": "Ragero",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], казалось–бы, при чем здесь е***и, когда виноваты м*****и? Но ведь мыслить шире — сложно, зачем? Главное — правильно расставить акценты и считать, что аудитория такая–же как в уютном загончике — недотыкомки. Нет, мой юный друг, здесь эта клоунада мало кого веселит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1835891/#25676985",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-24",
+      "time": "12:38",
+      "account": "Ragero",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], если ты у меня спрашиваешь, то — в сортах я разбираться не намерен. По мне что украинские фашисты, что русские, что монгольские — все голубцы с одной и той–же начинкой из дерьма. Но это не отменяет х*******ю — м******й на ножи. Ставшей, внезапно, госидеей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1835891/#25677512",
+      "archive": ""
+    }
+  ]
+}

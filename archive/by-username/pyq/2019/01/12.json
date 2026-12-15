@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-12",
+      "time": "21:00",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], украинские ж**ы это потомки полицаев.\nГлавный вокзал в Инсбруке, 1939 год. Эсэсовцы гонят несколько е****в к поезду. У вокзала стоят два человека в тирольских кожаных штанах и куртках. Один из них обра­щается ко второму с тирольским акцентом:\n— Ну, чистые идиоты, эти е***и! Надели бы кожаные штаны и куртки, как мы с вами, и никто на свете не дога­дался бы, что они е***и.\nВторой отвечает ему на идише:\n— Нашли кому говорить!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1719406/#24322134",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-12",
+      "time": "21:12",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], у армян и е****в даже генетические болезни общие. Они долгое время рядом жили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1719406/#24322190",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-12",
+      "time": "21:12",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], а вот ваши рассуждения отдают нацизмом. Е*******м нацизмом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1719406/#24322195",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-12",
+      "time": "22:17",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], е***и до сих пор живут кланами и проталкивают друг дружку. Берут не качеством, а количеством своих представителей в определенных областях. Блат и коррупция — секрет успеха. Тот же Быков стал знаменит не из–за своего таланта, а из–за доступа к административному ресурсу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1719406/#24322571",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-12",
+      "time": "12:04",
+      "account": "Postojannaya_Junga",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user], это были фейковые е***и, как наш Забойца ;))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1785916/#25098976",
+      "archive": ""
+    },
+    {
+      "date": "2019-05-12",
+      "time": "18:04",
+      "account": "Postojannaya_Junga",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user], так вот только что и записал. Прямым текстом ;))\nХотя, кажется, ты подвираешь, поскольку на е***я абсолютно не похож.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1785916/#25100298",
+      "archive": ""
+    }
+  ]
+}

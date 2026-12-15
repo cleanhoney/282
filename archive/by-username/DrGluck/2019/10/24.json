@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-24",
+      "time": "14:19",
+      "account": "DrGluck",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], а нахуя ч***и лезут играть в игры нормальных людей?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1865778/#26009305",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-24",
+      "time": "17:00",
+      "account": "DrGluck",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], дружище, я вот одно не могу понять, тебе–то зачем нужно их защищать?\nЯ был таким лет 20 назад. Тоже топил за мультипульти и прочую толерантность. Но эти годы постепенно изменили моё мнение, ну так уж получилось.\nПричём не я один такой. Вот буквально только что слышал разговор в коридоре. Краткое содержание \"Может в Сочи уехать? Не, там ч***и\". Видимо всё–таки есть какая–то проблема, раз люди об этом говорят?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1865778/#26010335",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-03",
+      "time": "08:19",
+      "account": "Zitron",
+      "community": "vorchuchelo",
+      "kind": "comment",
+      "quote": "[user],\nСпасибо напомнил ещё пункт:\n\"х***ы не могут ни в логику, ни в полемику, ходячее хамство\"\n\nДа, много ещё фактов, только поискать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1730461/#24469824",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-03",
+      "time": "08:48",
+      "account": "Zitron",
+      "community": "vorchuchelo",
+      "kind": "comment",
+      "quote": "Проще поискать, куда здесь х***ы ещё не насрали, если честно.\nНу, и понятно, отчего все такие стеснительные насчёт страны обитания.\nИначе \"Украина=Хамство\" просто общее место стало бы через неделю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1730461/#24469917",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-03",
+      "time": "11:01",
+      "account": "Zitron",
+      "community": "vorchuchelo",
+      "kind": "comment",
+      "quote": "[user],\nЧего напряжённый такой, опять навалить кучу вздумал?\nА говоришь, не х***л...\nТы ж должен понимать, это только тебе не сильно пахнет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1730461/#24470497",
+      "archive": ""
+    }
+  ]
+}

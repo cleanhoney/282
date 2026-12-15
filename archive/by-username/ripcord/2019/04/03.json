@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-03",
+      "time": "21:10",
+      "account": "ripcord",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], Вы ошибаетесь, это какой–то галимый х***л, почитайте его твиты. Или это либеральный дурачок, вроде завсегдатаев подсайтов, которые Вы любите тут посещать. И пусть Вас не смущают буквы \"spb\" в его имени, это не обязательно говорит о месте его жительства, хотя и у нас в Питере встречаются подобные идиоты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1765391/#24865840",
+      "archive": ""
+    }
+  ]
+}

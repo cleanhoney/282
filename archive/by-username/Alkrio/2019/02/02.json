@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-02",
+      "time": "00:04",
+      "account": "Alkrio",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], призвать х****в к ответу, а то распоясались. Чувствуют себя на политоте как у себя дома! Обижают российских либералов!\nПредвыборную программу Жартуна не читал, что–ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1730495/#24461203",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-02",
+      "time": "17:02",
+      "account": "Alkrio",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], у меня в \"отметках пользователей\" разные люди написали что я \"вата\", \"вышивата\" и \"подмоскаленный ж*д\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1730495/#24465259",
+      "archive": ""
+    }
+  ]
+}

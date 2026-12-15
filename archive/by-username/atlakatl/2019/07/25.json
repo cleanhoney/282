@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-25",
+      "time": "15:25",
+      "account": "atlakatl",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Быки по Киеву гуляют.\nИ даже не заметим мы,\nЧто украинцы потребляют\nМ********у мову: СО страны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1822154/#25501825",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-25",
+      "time": "16:57",
+      "account": "atlakatl",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], нет., пусть остаётся. За то от вас. х****в.. народ ломится. Вести себя не умеете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1822154/#25502467",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-31",
+      "time": "11:17",
+      "account": "farberadio",
+      "community": "leprosorium",
+      "kind": "post",
+      "quote": "Обратная связь\nПацаны, а нахера  вы мне это пишете в той узкой графе — долбоебический долбоеб, хуй с бугра, пидар–клоун, деревенский дурачок, вагина твоя палатка, ебал лося, Кобзон не хуй, порченный анус (есть видимо и не порченный), патологическая не идентичность, самочка?\nНахера?\nЯ же это все равно не читаю.\n\nЕсть, правда, у меня только одно желание, узнать кто написал \"х**************ь\".\n Это, безусловно, бинго!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1729414/",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-31",
+      "time": "16:36",
+      "account": "farberadio",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], Видишь, помимо всего прочего, оказалась у нас с тобой точка соприкосновения. Ну здравствуй, брат х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1729414/#24450232",
+      "archive": ""
+    }
+  ]
+}

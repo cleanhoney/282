@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-06",
+      "time": "01:58",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Вы наверное в Великой Х******и живете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1888839/#26242922",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-06",
+      "time": "02:06",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], вы настолько тупы, что даже в элементарный троллинг неспособны. Уезжайте в эту самую Х******ю, уверен, вам там понравится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1888839/#26242949",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-19",
+      "time": "15:27",
+      "account": "quietPlace",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], A вот за это вот высказывание придется ответить! А е***и, рок–шмок... Неужели непонятно, что это мы, е***и, и организовали бизинесс. Поэтому пусть на сценах гои пляшут (то есть работают), а гои в залах хлопают и денюшки несут. Денюшки–то собирают уже наши люди. Но об этом не принято говорить вслух, так что я вам ничего не рассказывал...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1756746/#24764662",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-19",
+      "time": "23:02",
+      "account": "quietPlace",
+      "community": "jews",
+      "kind": "post",
+      "quote": "У е****в проблемы с финансами. Только в Крыму это возможно\nВ.В.Путин\n\nУ е****в проблемы с финансами. Давайте же быстрее перечислим проблемы В.В Путина!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1757020/",
+      "archive": ""
+    }
+  ]
+}

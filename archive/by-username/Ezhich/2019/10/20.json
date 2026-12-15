@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-20",
+      "time": "16:45",
+      "account": "Ezhich",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], И sudo бы топил за вхождение Грузии в состав России и хуесосил х*******у, бгг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1863755/#25987280",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-20",
+      "time": "17:49",
+      "account": "Ezhich",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Эй! Чу сразу Ленинград? Это москвичи с х*****и на дётичке и не только ноют 24\\7)\nБудешь на нас, простых тружеников, гнать — возьмем и отделимся! И Карелию с собой заберем. Ну и финнов тоже прицепим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1863755/#25987457",
+      "archive": ""
+    }
+  ]
+}

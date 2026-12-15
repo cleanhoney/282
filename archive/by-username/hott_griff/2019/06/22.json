@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-06-22",
+      "time": "00:17",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], всё–таки грузины дибилы. Ну ладно х***ы, скачут на своих граблях. На скакать на своих и пританцовывать на чужих одновременно — это пиздец, товарищи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1806011/#25325211",
+      "archive": ""
+    },
+    {
+      "date": "2019-06-22",
+      "time": "13:57",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], не милок. Когда в Иране орали пиндосяку на Гиляку, пиндосне запретили посещение Ирана.\nТут аналогичная ситуация и х***о–либерастни тут же трёт о кровавом мордоре.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1806195/#25327335",
+      "archive": ""
+    }
+  ]
+}

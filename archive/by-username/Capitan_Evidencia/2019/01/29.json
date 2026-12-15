@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-29",
+      "time": "20:17",
+      "account": "Capitan_Evidencia",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], так везде, не только в Дании, были нацисты и полиция, было сопротивление и партизаны.\n она была какое то время толерантна к е****м\nВсегда была\nно на славян это никак не распространялось\nМожет потому, что славян не было?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1727989/#24437375",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-29",
+      "time": "20:53",
+      "account": "Capitan_Evidencia",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ловко вы спрыгиваете, с е****в на славян, с Дании на Гитлера. Аплодирую, чё. Это же Дания с Германией Швецию поделили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1727989/#24437623",
+      "archive": ""
+    }
+  ]
+}

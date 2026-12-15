@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-31",
+      "time": "10:00",
+      "account": "platoon",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user],\nГде же эти безвизовые х***ы? Почему в Марселе, Лионе, Страсбурге, Мюнхене я слышал только русский и ни разу не слышал говорящих по украински? Почему в кафешках Марселя сидят русские, амеры, немцы, китайцы, но нет безвизовых украинцев.\nДля взбрело и полетел бабки нужны, а х*********з это в основном работа гастарбайтером в Польше. И лавочку эту вам как приоткрыли, так и прикроют, как беженцам из африки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1824596/#25535610",
+      "archive": ""
+    }
+  ]
+}

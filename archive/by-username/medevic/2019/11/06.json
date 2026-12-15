@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-06",
+      "time": "14:42",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Почти 30 лет прошло с развала СССР. Итоги: Россия более–менее восстановилась, имеет авторитет во всём мире, а х***ы сложили самый большой в мире трызубец из сала.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1872687/#26080443",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-06",
+      "time": "14:44",
+      "account": "medevic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], х***ы даже сайтик уровня d3 запилить не могут. Приходится к кацапам ходить побираться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1872687/#26080455",
+      "archive": ""
+    }
+  ]
+}

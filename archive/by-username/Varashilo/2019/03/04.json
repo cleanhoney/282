@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-04",
+      "time": "15:14",
+      "account": "Varashilo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], зачем? Мы газ продаем европейцы процентик имеют, украинцы вон газ в ЕС покупают, всем хорошо, кроме х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1747791/#24666776",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-04",
+      "time": "16:14",
+      "account": "Varashilo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], \"если в кране нет воды значит выпили её ж**ы!\"(с)\n\nНу конечно виноват кто–то там, а не ты здесь, это же очевидно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1747791/#24667275",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-04",
+      "time": "16:37",
+      "account": "Varashilo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], боюсь иначе я буду виноват, а не ж**ы и руководство страны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1747791/#24667440",
+      "archive": ""
+    }
+  ]
+}

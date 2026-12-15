@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-13",
+      "time": "11:39",
+      "account": "uboot",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], х****в не спрашивали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1815411/#25434096",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-13",
+      "time": "13:50",
+      "account": "uboot",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], то, что тебя, х***а–предателя, пустили в нашу великую и славную страну из излишней человеколювости, ещё не делает тебя сарказмирующим ватником.\n\nХ****м ты не боец, нам — не гражданин, так что сиди тихо и молись, что бы наш могучий черноморский флот защитил тебя от шестого флота США.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1815411/#25434497",
+      "archive": ""
+    }
+  ]
+}

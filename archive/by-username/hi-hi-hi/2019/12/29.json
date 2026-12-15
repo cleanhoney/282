@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-29",
+      "time": "02:39",
+      "account": "hi-hi-hi",
+      "community": "hockey",
+      "kind": "comment",
+      "quote": "ч***к надо бить. Они по–другоиу не понимеют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1901490/#26374860",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-29",
+      "time": "07:03",
+      "account": "hi-hi-hi",
+      "community": "hockey",
+      "kind": "comment",
+      "quote": "[user], попробуй, х******й, сначала попробуй, потом говори.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1901490/#26375160",
+      "archive": ""
+    }
+  ]
+}

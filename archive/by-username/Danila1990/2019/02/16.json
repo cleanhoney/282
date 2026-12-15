@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-16",
+      "time": "11:33",
+      "account": "Danila1990",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], приятно смотреть, как х********в от фактов корежит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1738997/#24562484",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-16",
+      "time": "11:35",
+      "account": "Danila1990",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "Как же х********в от фактов корежит, просто приятно смотреть. Счет 126 : 215000 в пользу России, и никак этот факт не опровергнуть, но можно повизжать. Визжите громче, скакуны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1738997/#24562495",
+      "archive": ""
+    }
+  ]
+}

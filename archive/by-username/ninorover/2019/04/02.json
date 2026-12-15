@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-04-02",
+      "time": "00:53",
+      "account": "ninorover",
+      "community": "picture",
+      "kind": "comment",
+      "quote": "Странно, х***ы пишут ровно то же самое, но почему–то минусуют",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1764320/#24853598",
+      "archive": ""
+    },
+    {
+      "date": "2019-04-02",
+      "time": "13:08",
+      "account": "ninorover",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], пусть в Польшу едет, там сейчас х****в много. Правда, язык учить придётся и работать много. Но это не смертельно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1764615/#24855878",
+      "archive": ""
+    }
+  ]
+}

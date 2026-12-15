@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-19",
+      "time": "17:10",
+      "account": "Kosta_3G",
+      "community": "thebest",
+      "kind": "comment",
+      "quote": "[user], ну, ты же пишешь ник справа налево, ты точно не е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1878539/#26151409",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-19",
+      "time": "17:15",
+      "account": "Kosta_3G",
+      "community": "thebest",
+      "kind": "comment",
+      "quote": "[user], хм, а пишешь, как е***й... Может прабабка е*****а была, ты проверь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1878539/#26151435",
+      "archive": ""
+    }
+  ]
+}

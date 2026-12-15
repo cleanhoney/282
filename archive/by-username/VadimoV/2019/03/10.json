@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-10",
+      "time": "20:17",
+      "account": "VadimoV",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], кто, и за что? Слышь х***л, пиздуй на цензор там тупи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1751533/#24708044",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-10",
+      "time": "23:01",
+      "account": "VadimoV",
+      "community": "retrospectiva",
+      "kind": "comment",
+      "quote": "[user], хуйню морозишь, это навальнята будут вонять из камеры, а я их туда буду законно упаковывать. А х***ы сами себя скоро перебьют, осталось меньше месяца.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1751533/#24709239",
+      "archive": ""
+    }
+  ]
+}

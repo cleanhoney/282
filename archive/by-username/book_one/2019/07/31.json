@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-31",
+      "time": "13:05",
+      "account": "book_one",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], такими темпами\nпоследних друзей е****в и украинцев растеряеете и некого будет задирать на детичке, глядя на Средиземное море с израильского берега.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1824408/#25536734",
+      "archive": ""
+    }
+  ]
+}

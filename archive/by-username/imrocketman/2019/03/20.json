@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-20",
+      "time": "03:55",
+      "account": "imrocketman",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ж****й, ага. Ржу чот. Братан, ты пчелу дикую с дерева с дедом снимал? Иди покури плиз.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1757077/#24768477",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-20",
+      "time": "04:00",
+      "account": "imrocketman",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], верно и ж****м он априори быть не может, точнее может, но топленный, и тогда тут дохера вопросов сразу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1757077/#24768484",
+      "archive": ""
+    }
+  ]
+}

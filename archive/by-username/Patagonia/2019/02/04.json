@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-04",
+      "time": "18:55",
+      "account": "Patagonia",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "jovan–pedik, а с чего вдруг вна–срач активировался? На лепре тоже вон тоже аж два поста. Какое–то поветрие, х******й грипп?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1731776/#24482333",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-04",
+      "time": "21:41",
+      "account": "Patagonia",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], [user]\nЕбучаяя портянка, тупорылый слоупок, ебанашка, х************а–ссыкун, долбоёб припизднутый, дегенерат и говноед, житель замка из хуёв, и просто клоун — урожай со всего четырёх комментариев.\n\nВы удовольствие хоть получаете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1731776/#24483510",
+      "archive": ""
+    }
+  ]
+}

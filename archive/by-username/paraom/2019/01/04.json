@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-04",
+      "time": "03:37",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], в самом Львовеоуновцы во многих местах города открывали с крыш и окон домов автоматный и пулемётный огонь по частям 8–го механизированного корпуса, который форсированным маршем передислоцировался в район боевых действий.\nМ*******у, ты шо, обыдився?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1715568/#24266102",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-04",
+      "time": "03:41",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], разница между недобитой бандервой и русскими в том, что мы своих коллаборационистов и изменников перестреляли, повесили и прокляли в веках. В отличие от вас, уродов.\nВпрочем, х***л и изменник — синонимы, таково мазепинское отродье.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1715568/#24266113",
+      "archive": ""
+    }
+  ]
+}

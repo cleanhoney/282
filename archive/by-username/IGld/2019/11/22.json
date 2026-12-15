@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-11-22",
+      "time": "12:50",
+      "account": "IGld",
+      "community": "rarebooks",
+      "kind": "comment",
+      "quote": "[user], конечно, нужно верить в заговор ж**********в, которые заставляют тысячи ученых фальсифицировать науку, чтобы все поверили в глобальное потепление.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1880996/#26168204",
+      "archive": ""
+    },
+    {
+      "date": "2019-11-22",
+      "time": "15:09",
+      "account": "IGld",
+      "community": "rarebooks",
+      "kind": "comment",
+      "quote": "[user], кем требуется, ж***********и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1880996/#26169180",
+      "archive": ""
+    }
+  ]
+}

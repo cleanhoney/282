@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-16",
+      "time": "02:59",
+      "account": "Gubanoff",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], да ты, дурачок, шуток не понимаешь. А, казалось бы, е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1861622/#25964020",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-16",
+      "time": "05:08",
+      "account": "Gubanoff",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], смишной обидчивый е***й. Детские комплексы.\nМама с гоями не разрешала общаться, ну и вот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1861622/#25964147",
+      "archive": ""
+    }
+  ]
+}

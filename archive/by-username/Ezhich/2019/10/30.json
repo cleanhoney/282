@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-10-30",
+      "time": "19:34",
+      "account": "Ezhich",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Странные люди. Это ведь давно написано во всяких умных книгах. Ну вот не всем повезло е*****и родиться, кто не родился — иди лесом товарищ, ты и твоя жизнь лишь шум и топливо. А если ты е***й и правоверный иудей, то может и повезет, проскочишь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1869248/#26045405",
+      "archive": ""
+    },
+    {
+      "date": "2019-10-30",
+      "time": "23:33",
+      "account": "Ezhich",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Не, от сыкливых х********в не интересно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1869248/#26046554",
+      "archive": ""
+    }
+  ]
+}

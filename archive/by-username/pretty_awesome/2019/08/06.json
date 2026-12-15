@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-06",
+      "time": "07:52",
+      "account": "pretty_awesome",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user],\nСижу в Зеленограде на бутылке,\nСижу так в отделении полиции,\nИ думаю — зачем, ну зачем х***ы срут\nВ штаны нашей системной оппозиции?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1827474/#25570234",
+      "archive": ""
+    }
+  ]
+}

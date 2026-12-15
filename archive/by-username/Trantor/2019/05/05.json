@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-05-05",
+      "time": "14:01",
+      "account": "Trantor",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "В посте на политиксе Вихрь и Вадимов изо всех сил пытаются всех уверить, что это очень–очень авторитетная организация. А кто с этим не согласен, тот ожидаемо х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1782545/#25060154",
+      "archive": ""
+    }
+  ]
+}

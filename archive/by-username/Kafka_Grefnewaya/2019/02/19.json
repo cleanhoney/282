@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-02-19",
+      "time": "00:29",
+      "account": "Kafka_Grefnewaya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], шо, неужто м*****и опять х****м в шаровары насрали, или само насралося?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1740255/#24577054",
+      "archive": ""
+    },
+    {
+      "date": "2019-02-19",
+      "time": "00:44",
+      "account": "Kafka_Grefnewaya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], да, не жалеют совсем м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1740255/#24577086",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-08-21",
+      "time": "11:12",
+      "account": "shlakoblock",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], ты меня ещё поучи что мне делать, долбоёб.\n\nх***л? х******а? назовись, демон..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1830661/#25659831",
+      "archive": ""
+    },
+    {
+      "date": "2019-08-21",
+      "time": "23:06",
+      "account": "shlakoblock",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], ничего. похуй. просто перечислил гендерные варианты чтобы даже если ты х***л, не смог юлить. а так..похуй на тебя.\n\nэто типично для х****в — доебаться до посторонних мужчин со своей попоболью на тему крыма, голодомора, статуса южнорусского диалекта русского языка в пользу великих укров и т.п.\n\nно тут увы..мне похуй на ваши проблемы. меня это не интересует.\nне в огорчение..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1830661/#25663394",
+      "archive": ""
+    }
+  ]
+}

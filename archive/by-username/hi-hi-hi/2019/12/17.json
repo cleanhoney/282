@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-12-17",
+      "time": "15:34",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], ну почему вы, х***ы, такие тупые, а? Истории своей не знаете, пока вас мордой в нее не ткнешь, страну свою просрали как лохи последние... давайте уже новый майдан. Посмеяться дуже хочется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1895011/#26309484",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-17",
+      "time": "22:25",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], молодец, высоко задрал планку, настоящий х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1895139/#26312271",
+      "archive": ""
+    },
+    {
+      "date": "2019-12-17",
+      "time": "23:57",
+      "account": "hi-hi-hi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], я смотрю, ты звание х***а несешь с высоко поднятой головой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1895011/#26312817",
+      "archive": ""
+    }
+  ]
+}

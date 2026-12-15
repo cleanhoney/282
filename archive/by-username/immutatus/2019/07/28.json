@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-07-28",
+      "time": "14:35",
+      "account": "immutatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], а я — за. Сажать надо. Слишком легко это всё прокатывает. Хиханьки да хаханьки. Т.п. с како–то видео говорит \"Я считаю, надо делать вооружённое восстание, хи–хи–хи\". Судить её и журналистов, сажать или штрафовать на европейский образец, чтобы пол–жизни на штраф работали.\nС этими хиханьками людей убивали и жгли в Х*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1823356/#25518178",
+      "archive": ""
+    },
+    {
+      "date": "2019-07-28",
+      "time": "14:42",
+      "account": "immutatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], да, ты там в Х*******и живи со своим достоинством и не грусти о народе России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1823356/#25518213",
+      "archive": ""
+    }
+  ]
+}

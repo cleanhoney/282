@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-03-30",
+      "time": "17:49",
+      "account": "Tek_Glittering_Spear",
+      "community": "rabinovich",
+      "kind": "comment",
+      "quote": "[user], так кто другой вам правду скажет? Или другие е***и, или нацисты. Первым родиться мне не свезло. Буду косплеить вторых.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1763079/#24839533",
+      "archive": ""
+    },
+    {
+      "date": "2019-03-30",
+      "time": "18:00",
+      "account": "Tek_Glittering_Spear",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], ну не то чтоб, но разницу между укропом и х****м точно не понимает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1763031/#24839580",
+      "archive": ""
+    }
+  ]
+}

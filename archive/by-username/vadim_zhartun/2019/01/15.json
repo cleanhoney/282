@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-15",
+      "time": "12:30",
+      "account": "vadim_zhartun",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Да нет, всё там правильно написано. Я же пишу про то, что меня лично интересует в первую очередь. Если обсуждается что–то другое — не проблема. Ровно до тех пор, пока мне не мешают спокойно и конструктивно обсуждать интересные мне темы. Вот когда с обсуждения Навального начинается х*******ч — это уже не нормально.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1720746/#24337861",
+      "archive": ""
+    }
+  ]
+}
