@@ -18,6 +18,9 @@ function pluralForm(n, forms){
   return forms[2];
 }
 
+// A count with thousands separators, "50 889"
+const fmt = n => Number(n).toLocaleString("ru-RU");
+
 // Offenders with at least one record as [name, count], most records first, then by name
 function rankOffenders(usernames){
   return Object.entries(usernames || {})
@@ -63,7 +66,7 @@ const communityUrl = name => name === MAIN_COMMUNITY ? "https://d3.ru/" : `https
 
 // The community's d3.ru page as a list entry, marked as an external link
 const communityListLink = name =>
-  `<a class="ext-link" href="${esc(communityUrl(name))}" target="_blank" rel="noopener" title="Сообщество на d3.ru">`
+  `<a class="ext-link" href="${esc(communityUrl(name))}" title="Сообщество на d3.ru">`
   + `${esc(name)}<span class="ext" aria-label="внешняя ссылка">↗</span></a>`;
 
 // The journal focused on one author
@@ -186,14 +189,14 @@ function offenderTag(name, usernames){
 function authorLink(name, usernames){
   if(!name || name === "[unknown]") return `<span class="acct">${esc(name || "[unknown]")}</span>`;
   const url = `https://d3.ru/user/${encodeURIComponent(name)}/`;
-  return `${offenderTag(name, usernames)}<a class="acct" href="${esc(url)}" target="_blank" rel="noopener" title="Профиль на d3.ru">`
+  return `${offenderTag(name, usernames)}<a class="acct" href="${esc(url)}" title="Профиль на d3.ru">`
     + `<img class="d3-icon" src="d3-ru.ico" alt="" width="16" height="16">${esc(name)}<span class="ext" aria-label="внешняя ссылка">↗</span></a>`;
 }
 
 // The community's d3.ru page, marked as an external link
 function communityLink(name){
   const url = communityUrl(name);
-  return `<a class="tag comm" href="${esc(url)}" target="_blank" rel="noopener" title="Сообщество на d3.ru">`
+  return `<a class="tag comm" href="${esc(url)}" title="Сообщество на d3.ru">`
     + `${esc(name)}<span class="ext" aria-label="внешняя ссылка">↗</span></a>`;
 }
 
@@ -236,8 +239,8 @@ const LOADER_CYCLE = 7;
 function loaderHtml(){
   const delay = `animation-delay:-${(performance.now() / 1000 % LOADER_CYCLE).toFixed(2)}s`;
   return `<div class="loader" role="status"><span class="loader-bird" style="${delay}">`
-    + `<img class="to-right" src="logo-loader.svg?v=0b7d7b50-bb01-4e73-bd3e-f12d106100c7" alt="" width="57" height="49" style="${delay}">`
-    + `<img class="to-left" src="logo-loader-left.svg?v=0b7d7b50-bb01-4e73-bd3e-f12d106100c7" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-right" src="logo-loader.svg?v=713cd478-9335-45da-9f29-93af158b70da" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-left" src="logo-loader-left.svg?v=713cd478-9335-45da-9f29-93af158b70da" alt="" width="57" height="49" style="${delay}">`
     + `</span><span class="visually-hidden">Загрузка…</span></div>`;
 }
 
@@ -245,24 +248,26 @@ function loaderHtml(){
 // flaps in place with a message, any other error is named as it is
 function errorHtml(err){
   if(err instanceof TypeError)
-    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=0b7d7b50-bb01-4e73-bd3e-f12d106100c7" alt="" width="57" height="49">`
+    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=713cd478-9335-45da-9f29-93af158b70da" alt="" width="57" height="49">`
       + `<p>Твой интернет пропал username!<br />Не пора ли протереть модемчик спиртиком?</p></div>`;
   return `<div class="empty-msg">Ошибка: ${esc(String(err))}.</div>`;
 }
+
+const STATS_ICON = `<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14.5h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="3" y="8" width="2.5" height="5" rx=".5" fill="currentColor"/><rect x="6.75" y="3" width="2.5" height="10" rx=".5" fill="currentColor"/><rect x="10.5" y="6" width="2.5" height="7" rx=".5" fill="currentColor"/></svg>`;
 
 // The author's chart on stats.html, as a small icon that previews the author's offences in the record's month on
 // hover; nothing for an unknown author
 const statsLinkHtml = (name, date) => !name || name === "[unknown]" ? ""
   : `<a class="stats-link" href="stats.html#user=${esc(encodeURIComponent(name))}" data-user="${esc(name)}"`
     + ` data-date="${esc(date || "")}" aria-label="Бесполезная статистика автора">`
-    + `<span aria-hidden="true">📊</span></a>`;
+    + `${STATS_ICON}</a>`;
 
 // The author's total number of offences, as on the offenders list, linked to all the author's offences; nothing when
 // the authors are not given or the author has none
 function offenceTotalHtml(name, usernames){
   if(!name || !usernames || !Object.prototype.hasOwnProperty.call(usernames, name)) return "";
   const total = Number(usernames[name] && usernames[name].count) || 0;
-  return total ? `<a class="n rec-total" href="${esc(offencesLink(name))}" title="Все нарушения">${total}</a>` : "";
+  return total ? `<a class="n rec-total" href="${esc(offencesLink(name))}" title="Все нарушения ${esc(name)}">${fmt(total)}</a>` : "";
 }
 
 const MONTHS_PREP = ["январе","феврале","марте","апреле","мае","июне","июле",
@@ -315,9 +320,9 @@ function statsPreviewHtml(name, date, days){
     + `<svg width="${width}" height="${height + 4}" viewBox="0 0 ${width} ${height + 4}" aria-hidden="true">`
     + `${grid.join("")}${ticks}${bars}</svg>`
     + `<div class="stats-pop-axis" style="padding-left:${left}px"><span>1</span><span>${dim}</span></div>`
-    + `<div class="stats-pop-sum">${total.toLocaleString("ru-RU")} ${pluralForm(total, ["нарушение","нарушения","нарушений"])}`
+    + `<div class="stats-pop-sum">${fmt(total)} ${pluralForm(total, ["нарушение","нарушения","нарушений"])}`
     + ` в ${MONTHS_PREP[m-1]} ${y}-го</div>`
-    + `<div class="stats-pop-legend"><span><i class="day"></i>по дням</span><span><i class="cur"></i>день записи</span>`
+    + `<div class="stats-pop-legend"><span><i class="day"></i>по дням</span><span><i class="cur"></i>день нарушения</span>`
     + `<span><i class="week"></i>начало недели</span></div>`;
 }
 
@@ -373,11 +378,86 @@ function recordHtml(r, usernames, withTotal = true){
       </div>
       ${r.quote?`<div class="quote">${esc(r.quote)}</div>`:""}
       <div class="links">
-        ${r.original?`<a class="original-link" href="${esc(r.original)}" target="_blank" rel="noopener"><img src="d3-ru.ico" alt="" width="16" height="16">оригинал ↗</a>${copyLinkHtml(r.original)}`:""}
-        ${r.archive?`${r.original?`<span class="links-sep" aria-hidden="true">|</span>`:""}<a class="archive-link" href="${esc(r.archive)}" target="_blank" rel="noopener" title="Архивная копия в Wayback Machine"><img src="archive-org.ico" alt="" width="16" height="16">архив ↗</a>`:""}
+        ${r.original?`<a class="original-link" href="${esc(r.original)}"><img src="d3-ru.ico" alt="" width="16" height="16">оригинал ↗</a>${copyLinkHtml(r.original)}`:""}
+        ${r.archive?`${r.original?`<span class="links-sep" aria-hidden="true">|</span>`:""}<a class="archive-link" href="${esc(r.archive)}" title="Архивная копия в Wayback Machine"><img src="archive-org.ico" alt="" width="16" height="16">архив ↗</a>`:""}
       </div>
     </article>`;
 }
+
+// A quote taller than its limit (style.css .quote, ten lines) is cut at the last word that still fits with
+// "читать далее >>>" right after it, inside the quote; that opens the whole quote, ending in "<<< свернуть"
+const QUOTE_TEXT = new WeakMap();   // quote element -> its full text
+
+const quoteButton = (label, open) =>
+  `<button type="button" class="quote-more" aria-expanded="${open}">${label}</button>`;
+
+function foldQuote(quote){
+  const text = QUOTE_TEXT.get(quote) ?? quote.textContent;
+  QUOTE_TEXT.set(quote, text);
+  quote.classList.remove("open", "folded");
+  quote.textContent = text;
+  if(quote.scrollHeight <= quote.clientHeight + 1) return;
+  const more = quoteButton("читать далее &gt;&gt;&gt;", false);
+  const fits = n => {
+    quote.innerHTML = `${esc(text.slice(0, n).trimEnd())}…    ${more}`;
+    return quote.scrollHeight <= quote.clientHeight + 1;
+  };
+  // the longest start of the text that fits, by halving, then back to the end of its last word
+  let lo = 0, hi = text.length;
+  while(lo < hi){
+    const mid = Math.ceil((lo + hi) / 2);
+    if(fits(mid)) lo = mid; else hi = mid - 1;
+  }
+  const space = text.slice(0, lo).search(/\s\S*$/);
+  fits(space > lo / 2 ? space : lo);
+  quote.classList.add("folded");
+}
+
+function unfoldQuote(quote){
+  quote.classList.remove("folded");
+  quote.classList.add("open");
+  quote.innerHTML = `${esc(QUOTE_TEXT.get(quote).trimEnd())}    ${quoteButton("&lt;&lt;&lt; свернуть", true)}`;
+}
+
+// Fold the long quotes in root that are not open
+function foldQuotes(root){
+  for(const quote of root.querySelectorAll(".quote:not(.open)")) foldQuote(quote);
+}
+
+// The button at the end of a quote opens or folds it
+document.addEventListener("click", e=>{
+  const more = e.target.closest(".quote-more");
+  if(!more) return;
+  const quote = more.closest(".quote");
+  if(quote.classList.contains("open")) foldQuote(quote); else unfoldQuote(quote);
+});
+
+// Another width puts the cut elsewhere: the folded quotes are cut again once the resizing stops
+{
+  let width = window.innerWidth, timer = null;
+  window.addEventListener("resize", ()=>{
+    if(window.innerWidth === width) return;
+    width = window.innerWidth;
+    clearTimeout(timer);
+    timer = setTimeout(()=>foldQuotes(document), 200);
+  });
+}
+
+// On phones the intro under the site's title shows its first lines only, with a button to read the rest
+// (style.css .why-more)
+(()=>{
+  const why = document.querySelector("header p.why");
+  if(!why) return;
+  const more = document.createElement("button");
+  Object.assign(more, {type: "button", className: "why-more", textContent: "читать далее"});
+  more.setAttribute("aria-expanded", "false");
+  why.after(more);
+  more.addEventListener("click", ()=>{
+    const open = why.classList.toggle("open");
+    more.setAttribute("aria-expanded", String(open));
+    more.textContent = open ? "свернуть" : "читать далее";
+  });
+})();
 
 // The admin's address from config.json in the footer note, as a mailto link; nothing when it is not set
 function renderAdminContact(){

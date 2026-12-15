@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=0b7d7b50-bb01-4e73-bd3e-f12d106100c7">
+<link rel="stylesheet" href="style.css?v=713cd478-9335-45da-9f29-93af158b70da">
 </head>
 <body>
 <header>
@@ -41,7 +41,7 @@
   </div>
   <div class="list-panel">
     <h3 class="panel-title">Тролльбат Виртуально-Диванных Войск</h3>
-    <ol class="offenders" id="offenders"><li class="loading"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=0b7d7b50-bb01-4e73-bd3e-f12d106100c7" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=0b7d7b50-bb01-4e73-bd3e-f12d106100c7" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></li></ol>
+    <ol class="offenders" id="offenders"><li class="loading"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=713cd478-9335-45da-9f29-93af158b70da" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=713cd478-9335-45da-9f29-93af158b70da" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></li></ol>
     <p class="list-note" id="listNote" hidden></p>
     <img class="page-pic" src="proofs.jpg" alt="«Где пруфы, Билли? Нам нужны пруфы!»" width="600" height="452" loading="lazy">
   </div>
@@ -54,7 +54,7 @@
   <p>Независимый архив, не связан с администрацией d3.ru.</p>
 </footer>
 
-<script src="common.js?v=0b7d7b50-bb01-4e73-bd3e-f12d106100c7"></script>
+<script src="common.js?v=713cd478-9335-45da-9f29-93af158b70da"></script>
 <script>
 let USERS = null;     // username -> {count, months}
 let RANKED = [];      // [name, count], most records first
@@ -97,7 +97,7 @@ function renderList(query = ""){
         `<li style="counter-set:rank ${rank}" data-name="${esc(name)}" class="${classes(name, rank)}">`
         + `${offenderTag(name, USERS)}<a href="${esc(userLink(name))}" title="${esc(name)}">${esc(name)}</a>`
         + anchorHtml(name)
-        + `<a class="n" href="${esc(offencesLink(name))}" title="Все нарушения">${n}</a>`
+        + `<a class="n" href="${esc(offencesLink(name))}" title="Все нарушения ${esc(name)}">${fmt(n)}</a>`
         + `${statsLinkHtml(name)}</li>`).join("")
     : `<li class="empty-msg">${LISTED.length ? "Никого не найдено." : "Нарушителей пока нет."}</li>`;
 }
@@ -134,11 +134,13 @@ function renderOffenders(usernames){
   LISTED = enlisted(RANKED, MIN);
   const note = document.getElementById("listNote");
   note.innerHTML = `Скромные авторы, не дотянувшие до ${MIN} ${pluralForm(MIN, ["нарушения","нарушений","нарушений"])}, в список пока не попали — им ещё есть к чему стремиться.<br>`
-    + `Показаны ${LISTED.length.toLocaleString("ru-RU")} из ${RANKED.length.toLocaleString("ru-RU")} ${pluralForm(RANKED.length, ["нарушителя","нарушителей","нарушителей"])}, в надежде на то, что они не обижены.`;
+    + `Показаны ${fmt(LISTED.length)} из ${fmt(RANKED.length)} ${pluralForm(RANKED.length, ["нарушителя","нарушителей","нарушителей"])}, в надежде на то, что они не обижены.`;
   note.hidden = MIN <= 1;
   const total = RANKED.reduce((sum, [, n])=>sum+n, 0);
   document.getElementById("summary").textContent =
-    `Всего разносчиков: ${RANKED.length.toLocaleString("ru-RU")} · их выявленных публикаций: ${total.toLocaleString("ru-RU")}`;
+    `Всего разносчиков: ${fmt(RANKED.length)}`
+    + (MIN > 1 ? `, в списке — ${fmt(LISTED.length)} (от ${fmt(MIN)} ${pluralForm(MIN, ["нарушения","нарушений","нарушений"])})` : "")
+    + ` · их выявленных нарушений: ${fmt(total)}`;
   document.getElementById("userOptions").innerHTML = offenderOptions(LISTED);
   document.getElementById("userFilter").disabled = !LISTED.length;
   renderList();
