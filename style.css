@@ -65,8 +65,12 @@ footer p{margin:0}
   padding:10px 8px 0 0}  /* the number sits a little left of and below the centre, clear of the count badge */
 .day.empty{background:transparent;cursor:default}
 .day.has{background:var(--panel);border-color:var(--line)}
-.day.has .cnt{position:absolute;top:2px;right:2px;font-size:9px;line-height:1;font-weight:700;
+.day.has .cnt,.cal-total .cnt{font-size:9px;line-height:1;font-weight:700;
   color:#fff;background:var(--mark);border-radius:6px;padding:1px 3px;min-width:12px;text-align:center}
+.day.has .cnt{position:absolute;top:2px;right:2px}
+.cal-total{display:flex;align-items:center;gap:6px;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);
+  color:var(--faint);font-size:12px}
+.cal-total .cnt{font-size:11px;border-radius:7px;padding:2px 5px}
 .day:hover{border-color:var(--accent)}
 .day.sel{background:var(--accent);color:#fff;border-color:var(--accent)}
 .day.sel .cnt{color:var(--accent);background:#fff}

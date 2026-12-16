@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=a9de5555-39f2-46f0-8232-5ed66deef88c">
+<link rel="stylesheet" href="style.css?v=082499c7-8db7-408e-8343-4ec6d3a7028a">
 </head>
 <body>
 <header>
@@ -45,6 +45,7 @@
     </div>
     <div class="grid" id="dow"></div>
     <div class="grid" id="days"></div>
+    <div class="cal-total" id="calTotal" aria-live="polite"></div>
   </aside>
   <aside class="top total">
     <a class="total-period" id="totalPeriod" href="stats.html" title="Бесполезная статистика" hidden></a>
@@ -70,7 +71,7 @@
   </aside>
   <div class="side-art">
     <img class="side-pic" src="bender.webp" alt="" loading="lazy">
-    <a class="logo side-logo" href="https://base.garant.ru/10108000/34cf1a95f263311c1d1e79d6d700631d/" title="Статья 282 УК РФ" aria-label="Статья 282 УК РФ"><img src="logo-animated.svg?v=a9de5555-39f2-46f0-8232-5ed66deef88c" alt="" width="66" height="56"><span aria-hidden="true">282</span></a>
+    <a class="logo side-logo" href="https://base.garant.ru/10108000/34cf1a95f263311c1d1e79d6d700631d/" title="Статья 282 УК РФ" aria-label="Статья 282 УК РФ"><img src="logo-animated.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="66" height="56"><span aria-hidden="true">282</span></a>
   </div>
   </div>
 
@@ -87,7 +88,7 @@
         <datalist id="userOptions"></datalist>
       </div>
     </div>
-    <div id="recList"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=a9de5555-39f2-46f0-8232-5ed66deef88c" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=a9de5555-39f2-46f0-8232-5ed66deef88c" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+    <div id="recList"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
   </section>
 </div>
 
@@ -98,7 +99,7 @@
   <p>Независимый архив, не связан с администрацией d3.ru.</p>
 </footer>
 
-<script src="common.js?v=a9de5555-39f2-46f0-8232-5ed66deef88c"></script>
+<script src="common.js?v=082499c7-8db7-408e-8343-4ec6d3a7028a"></script>
 <script>
 const MONTHS = ["январь","февраль","март","апрель","май","июнь","июль",
   "август","сентябрь","октябрь","ноябрь","декабрь"];
@@ -130,9 +131,11 @@ function renderCalendar(){
     // The month's index is still loading: the bird flies where the days will be, keeping the grid's height
     grid.style.minHeight = grid.offsetHeight + "px";
     grid.innerHTML = loaderHtml();
+    renderMonthTotal(null);
     return;
   }
   grid.style.minHeight = "";
+  renderMonthTotal(daysOfMonth(ym).reduce((sum, d)=>sum + COUNTS[d], 0));
   const first = new Date(y,m,1);
   const lead = (first.getDay()+6)%7;          // Monday-first
   const dim = new Date(y,m+1,0).getDate();
@@ -152,6 +155,17 @@ function renderCalendar(){
       + `</button>`;
   }
   grid.innerHTML = cells;
+}
+
+// The month's offence count under the calendar as a legend: the count in the same red oval as the day counts, then its caption; null while the month loads
+function renderMonthTotal(n){
+  const total = document.getElementById("calTotal");
+  if(n === null){ total.style.visibility = "hidden"; return; }
+  total.style.visibility = "";
+  total.setAttribute("aria-label", `За месяц: ${n ? `${fmt(n)} ${plural(n)}` : "нарушений нет"}`);
+  total.innerHTML = n
+    ? `<span class="cnt" aria-hidden="true">${fmt(n)}</span><span aria-hidden="true">— нарушений за месяц</span>`
+    : `<span aria-hidden="true">нарушений за месяц нет</span>`;
 }
 
 // A click on a day selects it; on a phone the records, which sit under the calendar, are then scrolled into view
