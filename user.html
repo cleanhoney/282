@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="logo.png" type="image/png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<title>Разносчик нацизма · Доказательства нарушений по статье 282 УК РФ на сайте d3.ru</title>
+<title>d3.ru 282 - Разносчик нацизма · Доказательства нарушений по статье 282 УК РФ на сайте d3.ru</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
@@ -337,7 +337,7 @@ function openView(){
   const months = known ? monthsOf(state.user) : [];
   BOUNDS = months.length ? {min: `${months[0]}-01`, max: monthEnd(months[months.length-1])} : null;
   renderDates();
-  document.title = `${state.user === null ? "Все нарушения" : `${state.user} · Разносчик нацизма`}`
+  document.title = `d3.ru 282 - ${state.user === null ? "Все нарушения" : `${state.user} · Разносчик нацизма`}`
     + ` · Доказательства нарушений по статье 282 УК РФ на сайте d3.ru`;
   PAGE = state.page;
   const view = `${state.user ?? ""}|${state.from ?? ""}|${state.to ?? ""}`;
