@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-07-26",
+      "time": "20:10",
+      "account": "OriS",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], у Вас, кажется, острое воспаление мозговых оболочек, иначе причём тут Украина и к****ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1416617/#21095760",
+      "archive": ""
+    },
+    {
+      "date": "2017-07-26",
+      "time": "21:58",
+      "account": "OriS",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], то есть любой, кто пошутил про самолёт из дерева (хотя, тащемта, та же дельта–древесина вполне себе композит) — к***п или х***л?\n\nСерьёзно, Вам следует показаться врачу, если в каждой шутке Вы видите х****в и к*****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1416617/#21096621",
+      "archive": ""
+    }
+  ]
+}

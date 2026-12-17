@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-08",
+      "time": "13:13",
+      "account": "tulkas",
+      "community": "movies",
+      "kind": "comment",
+      "quote": "У нас Хабенский — синоним серьёзного кино?\nОчень жду рассказа от том, как \"бедному е********у юноше, удалось разрушить крупнейшую в мире империю\". Не совсем понятно, какая империя имеется ввиду, видимо, Британская. Мне кажется, это будет эпическое зрелище.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1304927/#19914389",
+      "archive": ""
+    }
+  ]
+}

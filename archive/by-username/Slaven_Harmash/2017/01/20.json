@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-20",
+      "time": "21:07",
+      "account": "Slaven_Harmash",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Но ведь, государственный переворот и последующая гражданская война это плохо?\nИли когда в \"гражданской\" войне участвуют пришлые \"заблудившиеся\" десантники, \"уволенные\" грушники, добровольцы казаки, чечены, мильчаковы, гиркины и прочие буряты, то это \"х***ы\" убивают своих, а во всех других случаях — защитим и недопустим?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1290626/#19750862",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-20",
+      "time": "23:18",
+      "account": "Slaven_Harmash",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: В этом парадокс русских, они хотят империю, но без ч***к!\nБайрамы плата за \"широка страна моя родная\", решение — сжаться до границ золотого кольца и не терпеть байрамы.\nНо, тут я о другом, патриотизм у русских это милитаризм, а не любовь к деревянному зодчеству.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1290575/#19752064",
+      "archive": ""
+    }
+  ]
+}

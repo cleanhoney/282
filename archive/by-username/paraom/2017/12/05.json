@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-12-05",
+      "time": "22:39",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], наш гидрокортизон оригинальный, прошедший клинические испытания и сурово оплаченный бигфармой. А у вас, кляты м*****и, гидрокортизон контрафактный. Ишь чо удумали, мировой капитализм нагнуть? Не пойдет. К ногтю, унтерменьшей!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1500077/#21878278",
+      "archive": ""
+    },
+    {
+      "date": "2017-12-05",
+      "time": "22:59",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], к бабушке не ходи. Сдохнет ведь.\nА виноват будет опять Бог х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1500077/#21878520",
+      "archive": ""
+    }
+  ]
+}

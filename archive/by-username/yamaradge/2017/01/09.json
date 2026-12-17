@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-09",
+      "time": "14:59",
+      "account": "yamaradge",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: К***п от тюркского мясник, не льсти себе муфлон.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1278783/#19634324",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-09",
+      "time": "15:52",
+      "account": "yamaradge",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: бавовна ти певно гадаєшь що від цап — козел (рус) так ви б цапами і були, тим паче українською \"как\" не існує, тільки \"як\". К***п був би якцап, або за твєю тупою версією каКцап, але це зайве навантаження ви були б просто цапами, а так є нормальна тюркська мова і ми перейняли значення м'ясник або душогуб, по суті серійний вбивця.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1278783/#19634861",
+      "archive": ""
+    }
+  ]
+}

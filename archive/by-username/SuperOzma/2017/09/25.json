@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-25",
+      "time": "21:11",
+      "account": "SuperOzma",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], то есть парень из Новосибирска не может интерисоваться, что там у х****в, но х***ы не хотят вылазить из российского сегмента интернета(только не надо говорить, что интернет общий, реднеков из Айовы я здесь не видел), логика уровень: \"Кличко\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1453691/#21454998",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-25",
+      "time": "21:13",
+      "account": "SuperOzma",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], давай с тобой поспорим, но ты же сольешся, как твои х**********ы, когда флот из Крыма не вышел.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1453691/#21455008",
+      "archive": ""
+    }
+  ]
+}

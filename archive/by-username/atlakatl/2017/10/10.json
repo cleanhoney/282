@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-10",
+      "time": "17:33",
+      "account": "atlakatl",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user],\nПесни, пляски на Ukraine:\nМ*****и хуже зверей.\nКиевлянин им налог\nСочинить отважно смог.\nПляшет блоггер наш вприсядку:\nУ нас свині без податку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1462438/#21540436",
+      "archive": ""
+    }
+  ]
+}

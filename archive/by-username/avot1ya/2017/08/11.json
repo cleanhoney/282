@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-11",
+      "time": "00:04",
+      "account": "avot1ya",
+      "community": "realusa",
+      "kind": "comment",
+      "quote": "[user], ты таки е***й. и таки за штаты. гыгы. лузер.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1427410/#21186181",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-11",
+      "time": "00:24",
+      "account": "avot1ya",
+      "community": "realusa",
+      "kind": "comment",
+      "quote": "[user], все правильно понял. кто за штаты, тот лузер. Даже ты, е***й. И в этом ничего плохого нет, это прекрасно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1427410/#21186308",
+      "archive": ""
+    }
+  ]
+}

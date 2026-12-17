@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-06-09",
+      "time": "11:35",
+      "account": "lolman",
+      "community": "cyberpunk",
+      "kind": "comment",
+      "quote": "[user], вот вам анекдот про \"фонетически транскрибировать\" (только не нужно политизировать):\nНа улице к мужику подходит другой и говорит:\n — Пробачте, а де тут останiвка?\nНа что получает ответ:\n — Зупинка за кутом, а ти, м*******у, вже приїхав...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1388118/#20798583",
+      "archive": ""
+    }
+  ]
+}

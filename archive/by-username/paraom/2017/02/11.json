@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-11",
+      "time": "13:34",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Пост будет не полным без иллюстрации поведения х***********в вульгарис.\n[image: https://cdn.jpg.wtf/futurico/b7/99/1486809255-b79954530b5ff3b39f7c61ef77f60503.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1306905/#19941216",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-11",
+      "time": "13:58",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Макака, нежащаяся в горячем источнике смотрит на х**********а,  как на говно.\n[image: https://cdn.jpg.wtf/futurico/ef/a2/1486810694-efa2a0c00169dd355dbff44a6b27ad4e.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1306905/#19941343",
+      "archive": ""
+    }
+  ]
+}

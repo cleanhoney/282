@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-11-02",
+      "time": "00:23",
+      "account": "8лад",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Это из–за лишней хромосомы что–ли? Как бы ваш ответ не хуже вопроса о госдолге с такими рассуждениями о лекраствах для белорусов и для е****в и для негров.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1477028/#21679427",
+      "archive": ""
+    }
+  ]
+}

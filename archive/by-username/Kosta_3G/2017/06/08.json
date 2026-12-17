@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-06-08",
+      "time": "02:38",
+      "account": "Kosta_3G",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а вы думали, что е****в изгнали марсиане?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1386814/#20789813",
+      "archive": ""
+    },
+    {
+      "date": "2017-06-08",
+      "time": "20:50",
+      "account": "Kosta_3G",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], и мы будем стараться, чтобы процент е****в неуклонно повышался. Тебя что–то не устраивает?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1386814/#20795327",
+      "archive": ""
+    }
+  ]
+}

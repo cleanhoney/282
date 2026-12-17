@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-02",
+      "time": "18:11",
+      "account": "Meerkatov",
+      "community": "1941-1945",
+      "kind": "comment",
+      "quote": "[user]: Тут беседуют. А не топорщат х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1299887/#19866524",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-02",
+      "time": "23:39",
+      "account": "Meerkatov",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: у тебя же клеймо на лбу стоит, даже вопрос задавать не нужно — \"свербожопый х*****к\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1300130/#19869131",
+      "archive": ""
+    }
+  ]
+}

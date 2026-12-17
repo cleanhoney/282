@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-13",
+      "time": "08:08",
+      "account": "ripcord",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "Не понимаю, почему столько минусов от х****в, это же их разработка!\n\n20 дней за укросрач. uzhas.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1446042/#21384412",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-13",
+      "time": "11:32",
+      "account": "ripcord",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user], Не х****в, а украинцев.\n\nНашелся тут еще очередной учитель.\nЕсли кто–то отращивает себе хвост на башке и гордится этим хвостом–х******м как своей отличительной особенностью, значит справедливо его называть \"х****м\", все честно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1446042/#21385579",
+      "archive": ""
+    }
+  ]
+}

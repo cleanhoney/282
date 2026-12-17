@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-07-14",
+      "time": "00:16",
+      "account": "rongo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user], ото ж! И мы этого не стыдимся. Так как в массе своей тож на какую–то часть х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1403382/#21019175",
+      "archive": ""
+    },
+    {
+      "date": "2017-07-14",
+      "time": "02:23",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], только Пожарские. Котлеты по–киевски новодел, которые придумали м*****и, чтобы над х****м поиздеваться — там не свинины вообще.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1408938/#21019554",
+      "archive": ""
+    }
+  ]
+}

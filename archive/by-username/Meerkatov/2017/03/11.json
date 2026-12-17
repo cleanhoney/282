@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-11",
+      "time": "20:58",
+      "account": "Meerkatov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вы слушайте меня, не придётся краснеть потом. Слушайте и мотайте на ус. Кто из трёх богатырей галахический е***й? Ну?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1327063/#20176564",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-11",
+      "time": "22:00",
+      "account": "Meerkatov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Про меня и раки молчат в кибуцах. У меня есть в предках е***и, в весьма остаточных количествах, а так я х***л по всем статьям. Хотя ж******м как–то в девяностые называли некоторые барышни. Видимо, как–то они чуют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1327063/#20177085",
+      "archive": ""
+    }
+  ]
+}

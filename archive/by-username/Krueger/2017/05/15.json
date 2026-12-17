@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-15",
+      "time": "01:18",
+      "account": "Krueger",
+      "community": "ave-atheism",
+      "kind": "comment",
+      "quote": "[user], да мне–то вообще пох, я ни одной конфессии не придерживаюсь. Просто нравится быть ж***м — это стольких долбоёбов злит...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1371695/#20621968",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-15",
+      "time": "02:47",
+      "account": "Krueger",
+      "community": "toska",
+      "kind": "comment",
+      "quote": "[user], как чем? Тем, что не м*****ь гнусный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1371909/#20622168",
+      "archive": ""
+    }
+  ]
+}

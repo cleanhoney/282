@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-12",
+      "time": "20:34",
+      "account": "TotSamyiStalinist",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], тоже фальшивые цитаты?\n\nЯ ненавижу индийцев. Это звериный народ со звериной религией.\n\nЯ не считаю, что собака на сене имеет какое–либо право на сено, даже если она очень долго на нём лежала. Я не признаю за ней такого права. Я не признаю, например, что большая несправедливость была совершена по отношению к красным индейцам Америки или ч****м аборигенам Австралии. Я не признаю, что несправедливость была совершена по отношению к этим людям, потому что более сильная раса, более высокоразвитая раса, более мудрая раса, скажем так, пришла и заняла их место.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1445121/#21382357",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-12",
+      "time": "20:39",
+      "account": "TotSamyiStalinist",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], и Холокоста не было — е***и безответственно относились к своему здоровью и не закаляли тело, поэтому часто простужались в душевых лагерей отдыха, куда их привезли заботливые немцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1445121/#21382383",
+      "archive": ""
+    }
+  ]
+}

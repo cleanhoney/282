@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-01",
+      "time": "19:38",
+      "account": "ripcord",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user],\n\n — Я клятим м******м за Крым на Красной площади насрал!\n — И шо, они тебе ничего не сделали?\n — А я по–тихому, не снимая шаровары!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1421832/#21130840",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-26",
+      "time": "08:24",
+      "account": "watchee",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user], если к этому анекдоту добавить \"и звали этого е***я...\", то он, однозначно, удался бы.\n\"И звали этого е***я Адольф Алоизович Шикльгрубер\" (ну это для большей абсурдности)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1473218/#21635938",
+      "archive": ""
+    }
+  ]
+}

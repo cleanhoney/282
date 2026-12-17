@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-22",
+      "time": "09:36",
+      "account": "CottonHead",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], тарелки чтобы срочно узнать чё там у х****в и посмотреть как Солнцеликий помогает девочке Маше с котёнком?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1432939/#21251872",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-22",
+      "time": "12:09",
+      "account": "CottonHead",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], собственники смотрели какой беспредел творится у х****в и радовались что у них Путин, Стабильность и Законность.\n\n[user], старайтесь, по возможности, использовать корректные названия стран, народов и мест. Спасибо! [user]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1433060/#21252992",
+      "archive": ""
+    }
+  ]
+}

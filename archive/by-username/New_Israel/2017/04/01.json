@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-04-01",
+      "time": "06:45",
+      "account": "New_Israel",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "По што е*****у мучаешь, гад?\nШиксу для этого не мог найти?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1342389/#20337412",
+      "archive": ""
+    },
+    {
+      "date": "2017-04-01",
+      "time": "10:22",
+      "account": "New_Israel",
+      "community": "zionism",
+      "kind": "comment",
+      "quote": "[user], а я знаю, почему \"твои\" е***и хотят жить в РФ, только там можно безнаказанно красть, воровать и мошенничать.\nМожешь это своим ватным хуйлушам и передать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1337659/#20338155",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-17",
+      "time": "09:23",
+      "account": "SergKz",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "Только не рассказывайте х****м, что БИУС «Требование–М» фрегатов проекта 11356 (\"Адмиральская\" серия — Григорович, Эссен, Макаров и т.д.), которые нынче базируются на Севастополе, сопровождает единовременно до 256 целей... каждый!\nА уж про крейсер \"Москва\" я помолчу...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1466870/#21580729",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-17",
+      "time": "12:23",
+      "account": "SergKz",
+      "community": "vse_moe",
+      "kind": "comment",
+      "quote": "[user], х*******ч неминуем и с черно–красной свастикой, как на КДПВ, благо х***ы сделали всё для того, чтобы жовтно–блакитный ассоциировался в одной строке с красно–ч****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1467019/#21581554",
+      "archive": ""
+    }
+  ]
+}

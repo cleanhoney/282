@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-25",
+      "time": "13:05",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Отлично. Нирошка как всегда в своем стиле ж******о обделался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1317282/#20059865",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-25",
+      "time": "17:46",
+      "account": "Zianovietrusiki",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Вроде Парасюк дебил–дебилом, а ведь неплохо устроился. Вот это в рагулях и интересно — гармоничное сочетание дебилизма с хитрожопостью. Прямо х*******й Инь–Ян.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1317215/#20061406",
+      "archive": ""
+    }
+  ]
+}

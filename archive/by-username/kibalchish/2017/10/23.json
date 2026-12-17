@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-23",
+      "time": "12:18",
+      "account": "kibalchish",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], я за чужие пряники не воюю. Это ваша задача. Твоя задача, как ж*************а — срать в комментах, с чем ты справляешься не очень хорошо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1469162/#21616258",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-23",
+      "time": "17:40",
+      "account": "kibalchish",
+      "community": "1941-1945",
+      "kind": "comment",
+      "quote": "[user], или просто замаскировался. Кормил салом и хлебом м******й, так сказать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1471217/#21618712",
+      "archive": ""
+    }
+  ]
+}

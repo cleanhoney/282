@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-13",
+      "time": "00:41",
+      "account": "furser",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: Вы ж сами, наверняка, всё знаете про е*******й заговор!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1284617/#19671356",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-13",
+      "time": "00:53",
+      "account": "furser",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: Вот уж удивили! \"Антисионизм\" — это синоним \"антисемитизма\" в любого рода подобных обсуждениях!\nИдея собрать е****в на исторической родине (сионизм), разумеется, отвратительна и революционна до такой степени, что существование шифов и варбургов в России того времени тянет на революционную ситуацию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1284617/#19671484",
+      "archive": ""
+    }
+  ]
+}

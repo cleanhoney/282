@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-21",
+      "time": "16:15",
+      "account": "ninorover",
+      "community": "ukrainiannews",
+      "kind": "comment",
+      "quote": "[user], дорогой ты наш х**********к. Даже если допустить, что Россия напала на одну страну не–члена, это не даёт никакого права ссыкунишкам–гопникам паскудить людям, которые заведомо никакого отношения к тому нападению не имеют\nэ–э–э... предупреждение за \"х**********а\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1376119/#20666793",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-21",
+      "time": "22:41",
+      "account": "ninorover",
+      "community": "ukrainiannews",
+      "kind": "comment",
+      "quote": "[user], и когда же тебя россияне обидели за то, что ты х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1376119/#20669230",
+      "archive": ""
+    }
+  ]
+}

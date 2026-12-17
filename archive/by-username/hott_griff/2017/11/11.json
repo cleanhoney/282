@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-11-11",
+      "time": "20:20",
+      "account": "hott_griff",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Каждый раз мне делается смешно, когда укры пытаются доказать, что их Галицийских–Польская версия русского языка в виде мовы и есть правильная, расово чистая, версия.\nЭто как если бы мне е***ю, начали бы доказывать, что идиш и есть более правильный чем иврит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1480488/#21733419",
+      "archive": ""
+    },
+    {
+      "date": "2017-11-11",
+      "time": "23:30",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], товарищ пытается приписать задорнову, якобы шутку о боинге, хотя это была ирония над словами Псаки, когда госдеп и х*********и через15 минут после падения самолёта уже знали виновных и приготовили виновным кары.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1482825/#21734423",
+      "archive": ""
+    }
+  ]
+}

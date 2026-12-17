@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-28",
+      "time": "14:12",
+      "account": "ABB21",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], Та брехня. Кристалл рубина с того лазера к*******е космонавты давно сменяли на горилку у американцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1339579/#20306392",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-28",
+      "time": "14:19",
+      "account": "ABB21",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], Не, х*******т Кабыбздошко вроде до сих пор на Луне. Это ведь его не забрал Гагарин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1339579/#20306433",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-04",
+      "time": "13:46",
+      "account": "zloybot",
+      "community": "qwerty",
+      "kind": "comment",
+      "quote": "так це ж на іноземній мові написано, к****и ніц не зрозуміють!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1440912/#21331556",
+      "archive": ""
+    }
+  ]
+}

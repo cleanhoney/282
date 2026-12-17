@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-23",
+      "time": "16:52",
+      "account": "paraom",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user], нам х********х факапов хватает. Там интереснее. То миномёт пизданет вместе с расчетом, то побратимы друг друга гранатами выпиливают. Эпичности меньше, лулзов больше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1452420/#21443712",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-23",
+      "time": "19:13",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], и пройдет ли к*******я железяка под мостом, которого нет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1452740/#21444248",
+      "archive": ""
+    }
+  ]
+}

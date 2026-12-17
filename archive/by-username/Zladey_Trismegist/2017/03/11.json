@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-11",
+      "time": "20:31",
+      "account": "Zladey_Trismegist",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user]: Кто о чем, а х***л как обычно о говне. Терпи, киевлянин, вы свое говно теперь никогда не разгребете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1326914/#20176334",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-11",
+      "time": "21:41",
+      "account": "Zladey_Trismegist",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user]: Опять х***л со своим говном. Уйди уже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1326914/#20176899",
+      "archive": ""
+    }
+  ]
+}

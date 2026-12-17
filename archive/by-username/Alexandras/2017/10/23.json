@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-23",
+      "time": "16:24",
+      "account": "Alexandras",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Вы считаете е***й не может быть тупой ватой? Очень просто: тупой е***й может быть тупой ватой. От этого он не перестает быть е****м, но делает всем другим е****м стыдно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1471709/#21618161",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-23",
+      "time": "22:05",
+      "account": "Alexandras",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], нет. В этом виноват тупой е***й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1471709/#21620180",
+      "archive": ""
+    }
+  ]
+}

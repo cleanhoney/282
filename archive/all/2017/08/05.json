@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-05",
+      "time": "01:21",
+      "account": "Alek86",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "Чтоб старый е***й, да и сказал \"уедите\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1423819/#21152878",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-05",
+      "time": "18:23",
+      "account": "NigilistNeo",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user], Я ж говорю — Гитлер чехов за своих держал.\nПочти что арийцы.\nСтранно что СССР с чехов репарации не взял.\n\nЕсли я — нацик, то какой нации? Е*******й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1423188/#21155594",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-05",
+      "time": "20:59",
+      "account": "loxankin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], народ ж****й концентрированный 86%.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1424137/#21156190",
+      "archive": ""
+    }
+  ]
+}

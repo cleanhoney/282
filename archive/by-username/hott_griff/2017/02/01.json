@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-01",
+      "time": "18:06",
+      "account": "hott_griff",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: У меня почти все мои работяги–х***ы получили гражданство. Вместе с семьями. Всего получается 38 душ. Имели, говорят, в виду этих бандеровцев. И рады были бы жить вна, да ужится с этим сбродом не получается. 2 семьи поехали жить на ДВ, три поедут на вахтовку в Х***о–Мансийский АО.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1299674/#19857198",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-01",
+      "time": "19:41",
+      "account": "hott_griff",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Они же с транспондерами летают. Ну, х************м виднее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1299984/#19857977",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-01",
+      "time": "22:30",
+      "account": "hott_griff",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "Справедливости ради, такие повреждения лЫтак мог получить, проходя на облёте с большим креном.\nНо меня возмущает тот факт, что его обстреляли. Из стрелкового оружия. Негуманно. Надо было Иглой ебануть, а потом всё свалить на самих х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1300068/#19859496",
+      "archive": ""
+    }
+  ]
+}

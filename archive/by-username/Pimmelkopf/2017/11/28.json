@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-11-28",
+      "time": "03:21",
+      "account": "Pimmelkopf",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "А разве расовому е***ю (тем более когда он говорит с Б–гом) не пофиг на эту гойскую движку с какой то их политической картой мира?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1495078/#21831244",
+      "archive": ""
+    },
+    {
+      "date": "2017-11-28",
+      "time": "08:49",
+      "account": "Pimmelkopf",
+      "community": "story",
+      "kind": "comment",
+      "quote": "Я одного понять не могу (а автор интригующе не раскрывает) отчего эти прекрасные люди, «чем то похожие на скандинавов» и не носящие лаптей, слили голожопым, совершенно диким и отрицающим демократические ценности м******м? Кто был более успешен в плане борьбы за выживание и чьи методы были более эффективными?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1494786/#21831599",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-23",
+      "time": "19:59",
+      "account": "glaznoy_muskul",
+      "community": "1941-1945",
+      "kind": "comment",
+      "quote": "[user], ты еще и е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1452946/#21444447",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-23",
+      "time": "21:18",
+      "account": "glaznoy_muskul",
+      "community": "1941-1945",
+      "kind": "comment",
+      "quote": "[user], Тарас живет где то между Киевом и польским Львовом. Вот этот пятачок его, если будет себя хорошо вести. Все остальное — русские, е***и и поляки.\n\nУкрали, мля... Иди копай себе новое море.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1452946/#21444736",
+      "archive": ""
+    }
+  ]
+}

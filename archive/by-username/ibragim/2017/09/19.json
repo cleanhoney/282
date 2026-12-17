@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-19",
+      "time": "14:13",
+      "account": "ibragim",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "Идеальный вариант, эти все, а может быть и большее количество пунктов\nх) без м******й.\n\nостальное, мы уже как нибудь сами, спасибо за помощь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1450638/#21420494",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-19",
+      "time": "14:30",
+      "account": "ibragim",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], Если м******й, то да, а если русских, без бубы в голове, то ласкаво прошу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1450638/#21420617",
+      "archive": ""
+    }
+  ]
+}

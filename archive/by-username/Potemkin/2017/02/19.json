@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-19",
+      "time": "12:52",
+      "account": "Potemkin",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Очень старый анекдот\nЕдут е***й и х***л в купе. Х***л достает курицу и начинает  с аппетитом её есть, а е***й достает соленую тараньку и начинает ее посасывать. Х***л спрашивает: что это ты ешь такое? \nЕ***й ему отвечает: это таранька, в ней много фосфора, поем и еще умней стану. \nПодумал х***л и говорит слушай давай меняться, я тебе курицу, а ты мне свою рыбку?\nПоменялись, х***л попробовал тараньку и говорит: ты меня обманул!\nА е***й ему в отвечает: нет, ты вот еще всю рыбу не съел, а уже умнеть начал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1313020/",
+      "archive": ""
+    }
+  ]
+}

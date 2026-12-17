@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-28",
+      "time": "14:15",
+      "account": "ripcord",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], Откуда у американских астронавтов горилка может быть? Сменяли у львовских х*********в в украинском сегменте МКС.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1339579/#20306408",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-28",
+      "time": "14:59",
+      "account": "ripcord",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], Клятi м*****i!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1339579/#20306801",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-28",
+      "time": "18:13",
+      "account": "ripcord",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user], Вполне допускаю, но там же не только ракеты, но и тупо снаряды для гаубиц. Вроде тех, на которой х***ы с соседнего подсайта \"приветы\" в Донецк отправляли. И где гарантия, учитывая общую бедность и врожденную жадность/вороватость этой публики, что они не продали это все в Л/ДНР, тем более, Захарченко давно уже рассказывал, как ему х***ы продают оружие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1339579/#20308187",
+      "archive": ""
+    }
+  ]
+}

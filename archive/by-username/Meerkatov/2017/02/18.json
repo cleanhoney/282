@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-18",
+      "time": "17:35",
+      "account": "Meerkatov",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: М*******у на гиляку! К****ы в к*******н! Бандера прийде — порядок наведе!\n\nАх он, Киселёв такой, плохой Киселёв. Нарочно подговаривал щирых украинцев кричать такое.\nНегодяй, ты посмотри–ка на него. Ненависть к украинцам разжигал, нехороший Киселёв.\n\nЯ тебе, блядина, разойдусь. Ты у меня разойдёшься. Год на мякиши не присядешь филейные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1312258/#20003187",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-18",
+      "time": "20:05",
+      "account": "Meerkatov",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: Если я вижу говно, так прямо и говорю — говно. А пидора называю пидором. И не моя вина, что сюда сбежалось столько говнарей. Ты обосрался, ж******о, со своими прогнозами. Так обтекай молча, осознай уже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1312258/#20004229",
+      "archive": ""
+    }
+  ]
+}

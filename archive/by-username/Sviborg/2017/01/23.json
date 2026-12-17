@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-23",
+      "time": "15:10",
+      "account": "Sviborg",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "А так и было, хоть верьте, хоть нет. На майдане были миллионы людей, с разными взглядами, которые решили что так жить нельзя, и надо что–то менять в стране.\nНо когда за выгнанной бандой януковоща, свиным рылом вылезла ваша Рашистская Педерастия, стала захватывать территории, устраивать \"руззкую весну\", и когда всё это поддержал русский народ, и даже \"оппозиция\"... Конечно на обычных украинцев это сильно подействовало, многие обандерились, и взненавидели м******й. Надо быть идиотом, чтобы считать, что война ни на что не влияет в сознании людей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1292803/#19775502",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-23",
+      "time": "15:34",
+      "account": "Sviborg",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Так эта группа небольшая, она что, не права была? М******к, которые потом напали, их не стоило сразу перевешать на гыляках?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1292803/#19775703",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-06-07",
+      "time": "14:34",
+      "account": "RadioLoky",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user], это Вы, видимо, не в курсе какие фашистэ сами ч****е. Гитлер от зависти бы сдох.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1386999/#20785596",
+      "archive": ""
+    },
+    {
+      "date": "2017-06-07",
+      "time": "22:34",
+      "account": "RadioLoky",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user], всё правильно делаешь — общаешься в своём круге, где, видимо, нет нелюбителей \"р***и\". Могу только порадоваться что не доводилось сталкиваться с проявлениями :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1386999/#20788610",
+      "archive": ""
+    }
+  ]
+}

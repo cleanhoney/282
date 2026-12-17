@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-03",
+      "time": "13:08",
+      "account": "mercaptan",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], ыыы. Не галлюцинируй. Х***ы ломают памятники ровно по одной причине: потому что всему происходящему может быть противопоставлен лишь социализм, а памятники Ленину в таком разрезе — это средство наглядной агитации. Не ровен час х***ы, наскакавшись, начнут вспоминать рецепты получившегося \"майдана\" — это же страшно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1421433/#21141931",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-03",
+      "time": "17:10",
+      "account": "mercaptan",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], да, считающих себя отдельной общностью людей — не нужно. Крохотная Чечня оказалась в состоянии предоставить немало террористов, так зачем провоцировать куда более сложно идентифицируемых х****в, коих в случае чего будет во многие разы больше? Ты ещё славян–поляков присоедини.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1421433/#21143558",
+      "archive": ""
+    }
+  ]
+}

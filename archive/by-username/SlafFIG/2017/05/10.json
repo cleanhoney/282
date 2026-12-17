@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-10",
+      "time": "13:42",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Ой, да тут у нас яркий представитель дурдома нарисовался. Жаба душит? А ведь там люди просто идут и никто не орет \"Слава России! России Слава!\", а только один еблан, такой же как и ты х********к свою мантру блажит))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1368864/#20593142",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-10",
+      "time": "14:35",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], А украинцы и так наши друзья, а вот такие х*********и как ты нам даже не враги, вы мрази смрадные. Иди своих хозяев обхаживай салоёб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1368864/#20593493",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-04",
+      "time": "01:42",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: как причём? Х***ы им сало солют, а потом м******й со свету сживают — я всякий раз сам по себе про гиляку думать начинаю от обжорки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1301613/#19878773",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-04",
+      "time": "14:58",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: кста, а где гарантии, что какой–нить особо патриотичный х***л не сольёт кассу на подгузники киборгам или какой–нить особо выдающийся либеральный ебанат на поддержку какой–нить голодающей эргил?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1301613/#19881724",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-25",
+      "time": "00:57",
+      "account": "bitl",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: ну, понятно, что можно. Когда я ещё интересовался комментами на ленте.вру, например, то заметил, что с определенного времени обсуждение любой новости начиналось с темы \"о х****х\".  В том числе новости науки. Астрофизики нашли экзо–планету? \"Гыгыгы, отправим туда х****в )))\",   В Австралии нашли скелет динозавра \"Гыгы, нашли протоукров!)))\"  и т.п.  Ольгинцы трудились не покладая рук.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1316669/#20057424",
+      "archive": ""
+    }
+  ]
+}

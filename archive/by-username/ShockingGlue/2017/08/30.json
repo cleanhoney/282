@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-30",
+      "time": "09:11",
+      "account": "ShockingGlue",
+      "community": "erohov",
+      "kind": "comment",
+      "quote": "Так в ж********е больше всех отличились как раз Александр III и Николай II, развитие капитализма для которых было одним из первых пунктов в повестке правления.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1437144/#21299080",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-30",
+      "time": "10:06",
+      "account": "ShockingGlue",
+      "community": "erohov",
+      "kind": "comment",
+      "quote": "Но почему за убийство Александра II мстить е****м, а не папуасам или антарктическим пингвинам, например?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1437144/#21299372",
+      "archive": ""
+    }
+  ]
+}

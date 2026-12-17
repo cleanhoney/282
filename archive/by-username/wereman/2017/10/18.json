@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-18",
+      "time": "13:52",
+      "account": "wereman",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Где есть свет, там есть и тьма, где есть инь, есть и янь, где есть к****ы, там есть и х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1467509/#21588128",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-18",
+      "time": "14:49",
+      "account": "wereman",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], значит и к*****в не было. Никого не было. Только дух летал над волнами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1467509/#21588505",
+      "archive": ""
+    }
+  ]
+}

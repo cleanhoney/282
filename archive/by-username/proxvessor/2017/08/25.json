@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-25",
+      "time": "21:28",
+      "account": "proxvessor",
+      "community": "movies",
+      "kind": "comment",
+      "quote": "[user], да, виноват, понял комментарий неправильно.\nПро \"ж*******ю морду\" не нужно жути нагонять; сколько лет живу, куча друзей–е****в есть, с реальными проявлениями антисемитизма в современной России, ну, кроме кухонного, идиотского — не сталкивался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1435164/#21274305",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-25",
+      "time": "23:37",
+      "account": "proxvessor",
+      "community": "movies",
+      "kind": "comment",
+      "quote": "[user], не стоит благодарности.\nНасчет \"много\", может, и маху дал, но трое–четверо есть.\n\nИли ваш пассаж следует расценивать как \"какие тебе е***и друзья\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1435164/#21274906",
+      "archive": ""
+    }
+  ]
+}

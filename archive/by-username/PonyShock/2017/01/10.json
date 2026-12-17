@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-10",
+      "time": "15:44",
+      "account": "PonyShock",
+      "community": "picture",
+      "kind": "comment",
+      "quote": "[user]: Это из–за подписей на картинке. Есть такое в российском дискурсе \"сраные ч***и заполоняют\". Поэтому на картинке сравнивают не \"страшную\" и \"красивую\", а \"понаехавшую\" и \"коренную\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1282370/#19644251",
+      "archive": ""
+    }
+  ]
+}

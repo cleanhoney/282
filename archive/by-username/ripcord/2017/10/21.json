@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-21",
+      "time": "07:06",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Перемога Космiчная!\nУкроиньци продолжают перемогать м******й на местах!\nСлава Укроини! Космiнавтiм — слава!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1469906/",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-21",
+      "time": "16:17",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], Это древние укроиньци выкопали кiсмiс, а м*****и теперь туда летают без разрешення!\nЦе м*********а оккупация укроинського кiсмiсу!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1469906/#21606598",
+      "archive": ""
+    }
+  ]
+}

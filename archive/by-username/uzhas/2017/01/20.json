@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-20",
+      "time": "23:20",
+      "account": "uzhas",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "какие классические е***и на картинке, любо–дорого поглядеть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1290969/#19752076",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-20",
+      "time": "23:26",
+      "account": "uzhas",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: но генерируют этот ёбаный стыд все–таки е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1290969/#19752126",
+      "archive": ""
+    }
+  ]
+}

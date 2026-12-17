@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-05",
+      "time": "09:06",
+      "account": "Zianovietrusiki",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Лишний раз убеждаюсь — х***л может иногда казаться приличным человеком, но это лишь вопрос времени, когда из х***а вылезет его говносущность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1322451/#20124141",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-05",
+      "time": "13:11",
+      "account": "Zianovietrusiki",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: В СССР загадка была такая: Чем отличается украинец от х***а? И ответ: Украинец живет на Украине, а х***л — везде.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1322451/#20125459",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-05",
+      "time": "15:20",
+      "account": "Zianovietrusiki",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Х***л синоним здравомыслящего? Хорошая шутка.\nПлоды х********о здравомыслия невозможно не заметить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1322451/#20126226",
+      "archive": ""
+    }
+  ]
+}

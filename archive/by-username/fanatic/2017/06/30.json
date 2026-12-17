@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-06-30",
+      "time": "14:17",
+      "account": "fanatic",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "Вывсеврети, это к*******й фотошоп!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1400997/#20936164",
+      "archive": ""
+    },
+    {
+      "date": "2017-06-30",
+      "time": "14:47",
+      "account": "fanatic",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], осторожней, а то у х*****ы–либерды пукан порвется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1400997/#20936388",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-06",
+      "time": "20:53",
+      "account": "avot1ya",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "То есть 39+12+50=100. У х****в все через жопу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1442565/#21346339",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-06",
+      "time": "20:58",
+      "account": "avot1ya",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "[user], а есть такое понятие \"антижид\"? Бо семит и ж*д это как украинец и х***л, разные вещи",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1442565/#21346383",
+      "archive": ""
+    }
+  ]
+}

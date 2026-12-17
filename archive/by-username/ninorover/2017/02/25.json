@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-25",
+      "time": "20:02",
+      "account": "ninorover",
+      "community": "occasio",
+      "kind": "comment",
+      "quote": "Или:\n\nВ Театре эстрады работал рабочий Сёма, по национальности е***й. Сокольский его спрашивает:\n\n— Сёма, ты почему задника не прибиваешь?\n— Николай Петрович, нет гвоздей.\n— Когда надо было распять Иисуса Христа, то гвозди нашли…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1317539/#20062373",
+      "archive": ""
+    }
+  ]
+}

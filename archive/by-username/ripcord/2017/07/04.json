@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-07-04",
+      "time": "01:07",
+      "account": "ripcord",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], Не. Это спятившие х***ы. Они не способны к самоиронии, да и времени у них нет на такие мелочи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1403015/#20955711",
+      "archive": ""
+    },
+    {
+      "date": "2017-07-04",
+      "time": "05:11",
+      "account": "ripcord",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], это только м*****и ржут над этой картинкой. А чубатые искренне не понимают и не видят тут никакого зашквара. Я серьезно, спрашивал. Они реально не понимают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1403015/#20956055",
+      "archive": ""
+    }
+  ]
+}

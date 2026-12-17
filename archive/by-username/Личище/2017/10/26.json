@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-26",
+      "time": "01:23",
+      "account": "Личище",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], вы так говорите, будто это я плюю в прошлое или призываю это делать. Нет, не я. Я был бы рад, если бы мы в своё время смогли бы из кризиса социализма выйти без потоков чернухи, но нет — так вышло, что нынешняя власть вынуждена одного из дедов держать или за дурачка, которым англогерманские ж************и крутили, как хотели, или за кровавого упыря.\nДеды всё, между ними конфликта нет. Есть конфликт между в массе смутно–левым народом и всё более правой властью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1472990/#21635392",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-26",
+      "time": "18:56",
+      "account": "Личище",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], и на застрявшей в тушке пуле вырезаны три м*********е буквы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1473311/#21640031",
+      "archive": ""
+    }
+  ]
+}

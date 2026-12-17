@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-11-07",
+      "time": "19:33",
+      "account": "alpa",
+      "community": "red_heat",
+      "kind": "comment",
+      "quote": "Интересно как восприняли бы в Германии появление подобного плаката с текстом:\nЭй, врача, скорей врача!\nВоскресите Алоизыча!\nПусть он вешает е****в,\nинфернально хохоча!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1480445/#21710551",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-04-07",
+      "time": "11:22",
+      "account": "cudu",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], е****в от арабов в мире никто не отличает — для всех вы папуасы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1346328/#20380599",
+      "archive": ""
+    },
+    {
+      "date": "2017-04-07",
+      "time": "11:36",
+      "account": "cudu",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], не уважаемый [user], судя по вашим избирательным минусам — антисемитов убивать — благо, а вот не различать арабов и е****в — хорошо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1346328/#20380728",
+      "archive": ""
+    },
+    {
+      "date": "2017-04-07",
+      "time": "12:41",
+      "account": "cudu",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Изя, застирай штанишки. Никого хуже националистов, чем семитов — в мире нет. Все это прекрасно знают, потому делить семитов (арабов, е****в и т.д.) на антисемитов и е****в — никто не собирается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1346328/#20381448",
+      "archive": ""
+    }
+  ]
+}

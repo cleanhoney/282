@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-14",
+      "time": "01:49",
+      "account": "zadrottenfuhrer",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: Ага, они там сначала поржут а потом на кол его посадят. Как там у них — \"м*******у на гиляку\"? Не бери грех на душу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1328725/#20194477",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-14",
+      "time": "01:56",
+      "account": "zadrottenfuhrer",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: Цеж такие же м*******и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1328725/#20194510",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-04-07",
+      "time": "02:15",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Вот и ответ. Нищий х***л из Киева ноет, что у него нет денег панувать в Москве, что ему дорого покупать продукты и квартиру, но в этом виновата, разумеется, Россия.\n\nНу так поскачи на майдане под \"Щеневмэрлу\", кастрюля, авось гроши зробишь или транш получишь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1345934/#20378234",
+      "archive": ""
+    }
+  ]
+}

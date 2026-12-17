@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-12",
+      "time": "19:15",
+      "account": "acidass",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Кстати достаточно распространённая фамилия у х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1327648/#20183183",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-12",
+      "time": "19:35",
+      "account": "acidass",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Что значит обсуждающих? Тебя задело что я констатировал факт распространенности фамилии у х****в? А я не только в интернете обсуждают фамилии людей, но еще и вживую... А твой комментарий как раз похож на какой–то крик души обидевшегося школьника...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1327648/#20183333",
+      "archive": ""
+    }
+  ]
+}

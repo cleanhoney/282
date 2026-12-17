@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-20",
+      "time": "11:29",
+      "account": "alekkiev",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], это потому шо, вы россияне — богатые.\nВот нам, нищим х****м и бендеровцам, под Хунтой, подключение стоит 25 тыщ рублей, а проект 3 тыщи рублей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1450626/#21426076",
+      "archive": ""
+    }
+  ]
+}

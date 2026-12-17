@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-07-16",
+      "time": "10:30",
+      "account": "s320",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], ещё раз напоминаю, что негры не просто ч****е",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1409474/#21031248",
+      "archive": ""
+    },
+    {
+      "date": "2017-07-16",
+      "time": "10:31",
+      "account": "s320",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], Лиаму пора уже внуков воспитывать, а не ч****х в кино мочить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1408916/#21031255",
+      "archive": ""
+    }
+  ]
+}

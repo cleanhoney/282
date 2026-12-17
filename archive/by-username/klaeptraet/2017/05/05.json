@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-05",
+      "time": "11:38",
+      "account": "klaeptraet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Мне доверили изготавливать и выпекать подарки для е****в служащих в ВМФ США\nТы с таким предыханием это написал, что возникло ощущение того, что \"Белый сагиб допустил тебя до работы по дому\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1365564/#20565540",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-05",
+      "time": "11:41",
+      "account": "klaeptraet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], новообращенные \"е***и\", зачастую, более шовинисты и расисты, чем немцы в 30–х 40–х прошлого века.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1365564/#20565565",
+      "archive": ""
+    }
+  ]
+}

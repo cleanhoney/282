@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-12-07",
+      "time": "04:16",
+      "account": "leve",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], // Я иллюзий по поводу поляков (и всех других народов, включая е****в)\n\nПравильно. Е***и сами себя громили..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1500671/#21886687",
+      "archive": ""
+    },
+    {
+      "date": "2017-12-07",
+      "time": "16:34",
+      "account": "leve",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Х***ы такие смешные. Надо было запрещать русские школы. И все были бы счастливы. А венгры, чукчи и т.п. пусть хоть эсперанто, хоть идиш.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1501124/#21889806",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-12-09",
+      "time": "00:34",
+      "account": "nevmer",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "Ха, про контрреволюцию в Украине пишет очередной либеральный м******к. Говна поешь, автор.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1502123/#21900020",
+      "archive": ""
+    },
+    {
+      "date": "2017-12-09",
+      "time": "01:20",
+      "account": "nevmer",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], Ха, говноедские м*******и минусуют. Минуйте больше, дебилы ебаные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1502123/#21900260",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-14",
+      "time": "18:56",
+      "account": "cquercus",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], а в чем нюанс? М*****я распознают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1447056/#21394342",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-14",
+      "time": "21:39",
+      "account": "cquercus",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], м*******у",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1447056/#21395297",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-08",
+      "time": "10:53",
+      "account": "cudu",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Потому что они там каждый день у себя чего–то взрывают или убивают. Регион там такой — ч*******ы куют кадры в ИГИЛ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1304804/#19912988",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-08",
+      "time": "16:10",
+      "account": "cudu",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Так то м*******у на гиляку скакали украинцы еще до майдана, а  какими были на самом деле почему стали русские. Удивительное рядом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1304804/#19916422",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-08",
+      "time": "16:55",
+      "account": "cudu",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Я не понимаю по украински. Сколько отправили м******к — я не знаю, посмотри сводки пострадавших.\nОстальную часть вопроса не понял, ибо знаю русский и английский, украинский мне не нужен. Будь добр по русски перепиши вопрос.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1304804/#19916893",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-08",
+      "time": "17:32",
+      "account": "cudu",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Дружище, а тебе ссылку привел на твоих же школьников, которые м******к вешали. Успокойся уже — обосрался, так молча дальше минусуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1304804/#19917247",
+      "archive": ""
+    }
+  ]
+}

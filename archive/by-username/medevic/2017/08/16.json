@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-16",
+      "time": "15:00",
+      "account": "medevic",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], они были там. В Грузии х***ы воевали против России. И в Чечне тоже. Вот такие вот братья, а теперь орут \"а нас за шо?\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1430085/#21216664",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-16",
+      "time": "15:04",
+      "account": "medevic",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], а х***ы не купились, и стали убивать этих граждан. Ведь где–то за ними Путин и фашисты! Только третий год найти не могут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1430085/#21216706",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-16",
+      "time": "16:09",
+      "account": "medevic",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], за кондиционер ответьте. А потом про террористов тявкай.\nДаже жирный ублюдок признался, что это сделали х***ы. Но упоротым хоть ссы в глаза.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1430085/#21217303",
+      "archive": ""
+    }
+  ]
+}

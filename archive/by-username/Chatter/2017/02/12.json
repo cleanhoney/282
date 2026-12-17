@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-12",
+      "time": "01:08",
+      "account": "Chatter",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Я неоднократно отмечал этот занятный факт, что м*******и не знают не только ни одного языка союзных республик, но и свой собственный. Не позортесь. Просто молчите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1307477/#19945631",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-12",
+      "time": "01:24",
+      "account": "Chatter",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Вау, какая наивная, подростковая речь! Это не мы расползлись, это вы уползли в свои пещеры.  Петру I скажи, какую речь ему учить. Умный человек гордится знанием языков и только м*****ь выпячивает свою недалекость.  Борщ научитесь варить, для начала.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1307477/#19945719",
+      "archive": ""
+    }
+  ]
+}

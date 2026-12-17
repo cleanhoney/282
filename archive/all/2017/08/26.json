@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-26",
+      "time": "01:02",
+      "account": "bobrokrol",
+      "community": "music",
+      "kind": "comment",
+      "quote": "[user], вот жеж х***ы! Не только газ пиздят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1435325/#21275320",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-26",
+      "time": "02:01",
+      "account": "R-725",
+      "community": "dovlatov",
+      "kind": "comment",
+      "quote": "Он, е***й хотя бы? Безруков–то?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1435093/#21275477",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-26",
+      "time": "20:44",
+      "account": "brother_lui",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user],А какие такие Украинцы?\n Может новороссы, или малоросы, а может галичане, греки, или е***и проживающие за четой оседлости?\nНе играй в эту игру, а то от твоей Украины, ничего не останется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1431303/#21278661",
+      "archive": ""
+    }
+  ]
+}

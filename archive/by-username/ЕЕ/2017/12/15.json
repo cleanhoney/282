@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-12-15",
+      "time": "16:04",
+      "account": "ЕЕ",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Х***л, почему ты постоянно пиздишь? Только рот раззявил, сразу поток пиздежа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1505697/#21939782",
+      "archive": ""
+    },
+    {
+      "date": "2017-12-15",
+      "time": "16:40",
+      "account": "ЕЕ",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Х***л, где ты разрыв увидел? Не обольщайся, я давно в курсе, что постоянный пиздёж по поводу и без это национальная х******я черта, с чего бы мне тут рваться. Тут больше любопытство, зачем оно вам нужно, постоянно пиздеть, при этом даже самому себе? Может быть это как то связанно с недостатком йода на западэнщине?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1505697/#21939998",
+      "archive": ""
+    }
+  ]
+}

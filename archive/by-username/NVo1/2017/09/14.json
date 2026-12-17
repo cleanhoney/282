@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-14",
+      "time": "19:24",
+      "account": "NVo1",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], зато вот, побывав в Нижнем Новгороде в 13 лет, услышал от какой–то бабки такую реакцию на свой акцент (я тогда на русском очень гэкал и шокал): \"х*******я ебаная\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1446249/#21394522",
+      "archive": ""
+    }
+  ]
+}

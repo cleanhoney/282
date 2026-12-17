@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-08",
+      "time": "11:27",
+      "account": "Zitron",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user], Посмотрел, у кого потужно бомбит при виде молодого успешного русского — так и есть: х***ы и бульбаш.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1443489/#21355944",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-08",
+      "time": "11:48",
+      "account": "Zitron",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user], Ха–ха–ха, е***й.\nДа вы жжёте, не сговариваясь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1443489/#21356074",
+      "archive": ""
+    }
+  ]
+}

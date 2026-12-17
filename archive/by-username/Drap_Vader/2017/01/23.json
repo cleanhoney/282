@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-23",
+      "time": "16:40",
+      "account": "Drap_Vader",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Младшая сестренка на отдыхе в ОАЭ встретила Баскова, попросила автограф. Он был очень пьяный и написал \"Ваш е***й, Коля Басков\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1292849/#19776357",
+      "archive": ""
+    }
+  ]
+}

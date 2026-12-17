@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-07",
+      "time": "00:19",
+      "account": "rezdm",
+      "community": "dg",
+      "kind": "comment",
+      "quote": "Помнится, в начале 90–ых, после распада совка был такой анекдот:\nУкраинский парламент (ещё не рада, по–моему тогда):\n — Сегодня говорим за экологию. Никаких разговоров о м******х.\nВыступающий депутат:\n — Вот я и говорю, если мы реки и леса изведём, где ж бы будем клятей м******й топить и вешать?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1277821/#19613952",
+      "archive": ""
+    }
+  ]
+}

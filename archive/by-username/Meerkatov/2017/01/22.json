@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-22",
+      "time": "17:23",
+      "account": "Meerkatov",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "Какой прекрасный пост.\nВся мразь во всей красе.\n\nМодератор правит комментарии пишущих туда.\nПоследний писк бессильной х*************и пополам с либерастией.\n\nЭто всё, что вам нужно знать про выпиливаемых с подсайта личностей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1291335/#19766135",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-22",
+      "time": "19:41",
+      "account": "Meerkatov",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Тот самый неудачный день, когда собрался всех затроллить, спровоцировать, но в итоге ж***о обверзался. Бедный фонтазёр.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1292098/#19767389",
+      "archive": ""
+    }
+  ]
+}

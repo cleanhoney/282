@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-13",
+      "time": "14:31",
+      "account": "ripcord",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "Клятi м*****i!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1328357/#20189395",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-13",
+      "time": "22:55",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Когда у х***а нет перемог и достижений, когда он все просрал — х***у остается только радоваться санкциям, наложенным третьей стороной на Россию. Но х***л же самый хитрый, сам–то продолжает торговать с ахрэссором и ездить к ахрэссору на заработки, при этом везде жалуется на ахрэссора–Россию, за счет которого живет, и который за прошлый год сделал 40% от всех иностранных инвестиций в экономику Украины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1328370/#20193362",
+      "archive": ""
+    }
+  ]
+}

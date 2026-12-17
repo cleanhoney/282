@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-06-13",
+      "time": "10:39",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "post",
+      "quote": "Меня тут в антисемитизме обвинили\nВот антисемитизм — знакомьтесь: глава отделения партии \"Свобода\" в Фастове Юрий Горбинко сожалеет о том, что Гитлер не успел закончить уничтожение е****в: \"Киевская ж_два против украинского генерала Романа Шухевича. А я вспомнил того дядьку с коротенькими усами, который к большому сожалению не закончил своё дело!\"...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1390596/",
+      "archive": ""
+    },
+    {
+      "date": "2017-06-13",
+      "time": "17:36",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user], ты удивишься, но большинству россиян глубоко пох на Украину, что бы х******и не говорили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1389142/#20825148",
+      "archive": ""
+    }
+  ]
+}

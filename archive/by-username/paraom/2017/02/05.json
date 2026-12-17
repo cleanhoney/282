@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-05",
+      "time": "03:17",
+      "account": "paraom",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: К*****и? Рузькемир?\nПрощай,  не братик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1302186/#19887250",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-05",
+      "time": "10:27",
+      "account": "paraom",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: Правила транспортировки боеприпасов — цэ м********а лженаука.\n[image: https://cdn.jpg.wtf/futurico/74/83/1486279631-74838eae385835e9f74727d66f8a6389.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1302186/#19888112",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-05",
+      "time": "11:18",
+      "account": "paraom",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: Кляты м*****и опять все сало сожрали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1302581/#19888380",
+      "archive": ""
+    }
+  ]
+}

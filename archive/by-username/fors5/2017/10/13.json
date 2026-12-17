@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-13",
+      "time": "08:47",
+      "account": "fors5",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "И ни одного м*****я между прочим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1464243/#21556711",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-13",
+      "time": "23:00",
+      "account": "fors5",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], и ведь не скакали тогда школьники. Просто ходили и спрашивали друг друга как по украински галстук. Если не знал, что краватка, то значит м*****ь и на ему в рыло! Революция на граните!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1464243/#21561916",
+      "archive": ""
+    }
+  ]
+}

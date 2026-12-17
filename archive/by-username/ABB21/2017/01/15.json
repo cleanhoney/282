@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-15",
+      "time": "18:09",
+      "account": "ABB21",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Ты предлагаешь по украинскому автопрому пройтись? О мертвых плохо не говорят. А вот \"Нивы\" вполне себе закупаете.\nПодскажи, \"до м******й\" — это когда? Когда Черное море копали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1285488/#19695879",
+      "archive": ""
+    }
+  ]
+}

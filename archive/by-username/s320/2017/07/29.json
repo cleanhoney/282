@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-07-29",
+      "time": "12:33",
+      "account": "s320",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], давайте я в вашем стиле отвечу — вы е***й что ли?\n\nа если серьёзно, убийства вообще норм? вам наверно лет пятнадцать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1419495/#21112240",
+      "archive": ""
+    },
+    {
+      "date": "2017-07-29",
+      "time": "15:23",
+      "account": "s320",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], старая ж***********я затея\n\nмочить другдружку у кривичей было в тренде задолго до появления первых змееголовых",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1419495/#21112927",
+      "archive": ""
+    }
+  ]
+}

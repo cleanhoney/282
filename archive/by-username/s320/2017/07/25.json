@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-07-25",
+      "time": "14:55",
+      "account": "s320",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], а чё там у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1416109/#21086804",
+      "archive": ""
+    },
+    {
+      "date": "2017-07-25",
+      "time": "16:48",
+      "account": "s320",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "чё там у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1416136/#21087711",
+      "archive": ""
+    },
+    {
+      "date": "2017-07-25",
+      "time": "17:38",
+      "account": "s320",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], какой ещё трамп–шмамп? Давно доказано что х***ы сбили боинг, значит и клинтоншу они тоже того и Обаму.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1416136/#21088022",
+      "archive": ""
+    },
+    {
+      "date": "2017-07-25",
+      "time": "18:55",
+      "account": "s320",
+      "community": "unussr",
+      "kind": "comment",
+      "quote": "— Чё там у х****в, Илья?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1416276/#21088549",
+      "archive": ""
+    }
+  ]
+}

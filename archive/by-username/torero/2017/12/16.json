@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-12-16",
+      "time": "19:42",
+      "account": "torero",
+      "community": "teletype",
+      "kind": "comment",
+      "quote": "[user], Есть такое явление как гей–лобби, так вот с е*****и примерно так же. За это их и не любят нигде.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1506553/#21945219",
+      "archive": ""
+    },
+    {
+      "date": "2017-12-16",
+      "time": "19:57",
+      "account": "torero",
+      "community": "teletype",
+      "kind": "comment",
+      "quote": "[user], Без понятия. Просто есть нации которых все уважают за ум и трудолюбие — японцы, корейцы и т.д. Е****в же не любят за наглость, беспринципность и то что у них самих называется хуцпа. Вот именно так е***и обычно и достигают более высокой социальной ступеньки. За это их периодически и геноцидят все подряд.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1506553/#21945280",
+      "archive": ""
+    }
+  ]
+}

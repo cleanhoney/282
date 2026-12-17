@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-06-19",
+      "time": "13:20",
+      "account": "striker",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user], Контрактова, ну Поштова куди не йшло, але \"Красная\", в 2017? От ти м*******у й приїхав ^_^",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1393802/#20864338",
+      "archive": ""
+    },
+    {
+      "date": "2017-06-19",
+      "time": "13:57",
+      "account": "striker",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user], мені в Чехію візу тільки на місяць давали, мабуть кляті м*****і в візовому центрі :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1393802/#20864529",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-10",
+      "time": "10:21",
+      "account": "ylka",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: Ага. И вообще, они просто шутили по–братски. Че эти м*******и обидчивые такие..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1306182/#19931499",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-10",
+      "time": "11:42",
+      "account": "ylka",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: У них железная отмазка — м*******и с сепарами сами первые начали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1306182/#19932199",
+      "archive": ""
+    }
+  ]
+}

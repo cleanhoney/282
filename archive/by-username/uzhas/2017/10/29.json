@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-29",
+      "time": "05:11",
+      "account": "uzhas",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Люди, которые ненавидят х****в, пиндосов, пидоров, либерастов стонут, когда ненавидят их. Это очень мило.\n\nА, и да: лоялисты — это не вся Россия. Поэтому хорош себя отождествлять с ней. Лоялисты — всего–лишь фракция.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1475438/#21654971",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-29",
+      "time": "05:32",
+      "account": "uzhas",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], зачем ими заниматься, когда я могу взять в пример лоялистов и обвинить во всех наших бедах е****в, китайцев, индусов и папуасов?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1475438/#21654988",
+      "archive": ""
+    }
+  ]
+}

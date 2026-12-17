@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-29",
+      "time": "11:55",
+      "account": "melee",
+      "community": "rightmusicvideo",
+      "kind": "comment",
+      "quote": "[user]: х***ы по указке вскарабкавшихся на верх помойной кучи, под названием украинское государство, ж***в — убивают русских.\nДа, расплата придёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1297372/#19828041",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-29",
+      "time": "21:12",
+      "account": "melee",
+      "community": "rightmusicvideo",
+      "kind": "comment",
+      "quote": "перепись бляжьей ж*******й петушни в минусах",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1297372/#19831972",
+      "archive": ""
+    }
+  ]
+}

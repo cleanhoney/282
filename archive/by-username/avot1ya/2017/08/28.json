@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-28",
+      "time": "17:52",
+      "account": "avot1ya",
+      "community": "it",
+      "kind": "comment",
+      "quote": "[user], тебя кто учил строить такие нелепые словарные конструкции? Русский не твой родной? Ты реально шведский ч****н штоле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1435270/#21288493",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-28",
+      "time": "20:17",
+      "account": "avot1ya",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], целку строить не нужно, ты прав. Целку нужно рвать. А в чем эта бабенция зашкварилась? И почему х***ы любят зашквар?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1436643/#21289232",
+      "archive": ""
+    }
+  ]
+}

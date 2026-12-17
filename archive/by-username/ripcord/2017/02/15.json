@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-15",
+      "time": "13:40",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Это так! Майдан работает! Не зря кровавую панду прогнали, и м*****и теперь завидуют украинцам!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1309924/#19974192",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-15",
+      "time": "20:12",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Ты ждешь, чтоб мы за х********е СМИ тут начали отвечать? Ссылка работает? Украинская? Тогда все вопросы туда!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1310160/#19977428",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-15",
+      "time": "20:37",
+      "account": "ripcord",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: Каноничного х***а узнаю. Ему м*****и сделали хорошее, но чубатому все мало, чужое считает и снова винит м*****я, что тот не додал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1310270/#19977653",
+      "archive": ""
+    }
+  ]
+}

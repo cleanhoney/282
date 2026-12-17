@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-04-13",
+      "time": "07:53",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Я все жду, когда там начнут как в раде мордобои устраивать...\n\nНу мы же не х***ы, чтоб так себя вести.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1350445/#20421889",
+      "archive": ""
+    },
+    {
+      "date": "2017-04-13",
+      "time": "09:31",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Зачем великим украм какой–то дотационно–убыточный к*******й уголь, если есть экологичне кизяк, солома и львовский мусор, которые тоже можно жечь для перемоги?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1350729/#20422256",
+      "archive": ""
+    }
+  ]
+}

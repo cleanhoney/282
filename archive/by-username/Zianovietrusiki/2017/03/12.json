@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-12",
+      "time": "13:31",
+      "account": "Zianovietrusiki",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "Все верно, выбор из х****в — суть выбор из сортов дерьма.\nДа я украинофоб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1327515/#20180925",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-12",
+      "time": "14:47",
+      "account": "Zianovietrusiki",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "В ближайшие три года стране предстоит выплатить 12,5 млрд долларов по внешним займам\n\nУверен, х***ы придумают обоснование, как не платить.\nНадо быть безумным, чтобы давать х***у взаймы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1327587/#20181399",
+      "archive": ""
+    }
+  ]
+}

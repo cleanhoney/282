@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-20",
+      "time": "03:00",
+      "account": "Zadunaysky",
+      "community": "pic",
+      "kind": "comment",
+      "quote": "[user]: а тебя приебет кто я?\nну русскокосноязычный — это ты, а вот сайт–то британский островно–виргинский.\nмогло бы и запомнить, а то каждый раз одно и тоже, ч***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1288839/#19743495",
+      "archive": ""
+    }
+  ]
+}

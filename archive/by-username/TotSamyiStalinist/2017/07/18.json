@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-07-18",
+      "time": "13:52",
+      "account": "TotSamyiStalinist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], чувак раскрылся полностью. Вот кто мог раньше подумать, что е***й может быть агрессивным расистом и не скрывать этого?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1411628/#21044182",
+      "archive": ""
+    },
+    {
+      "date": "2017-07-18",
+      "time": "15:26",
+      "account": "TotSamyiStalinist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Вы твари неблагодарные, сколько для вас не делаешь всего мало.  Да вы без е****в не в состоянии ничего путного сделать, кроме как водку жрать и е****в ругать.\nВсе, этот расист порвался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1411628/#21044876",
+      "archive": ""
+    }
+  ]
+}

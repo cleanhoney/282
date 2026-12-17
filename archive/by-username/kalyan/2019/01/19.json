@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2019-01-19",
+      "time": "08:41",
+      "account": "kalyan",
+      "community": "hardcore-techno",
+      "kind": "comment",
+      "quote": "[user], предательхеров! как у тебя только пальцы повернулись на м*********м эти богомерзкие знаки выколачивать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1506264/#24365321",
+      "archive": ""
+    },
+    {
+      "date": "2019-01-19",
+      "time": "19:35",
+      "account": "kalyan",
+      "community": "hardcore-techno",
+      "kind": "comment",
+      "quote": "[user], музыку–е****м, землю–татарам, власть–народу, а тебе ХУЙ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1506264/#24368164",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-31",
+      "time": "18:51",
+      "account": "Ivan_IM",
+      "community": "history",
+      "kind": "comment",
+      "quote": "[user]: Ну так могилизуйся на АТО, х***л. Сколько там таких ненавистников уже удобрило черноземы Новороссии. Урожаи лучше будут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1275188/#19848632",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-31",
+      "time": "18:53",
+      "account": "Ivan_IM",
+      "community": "history",
+      "kind": "comment",
+      "quote": "[user]: А портом х***л недоумевает за что русские его ненавидят и желают украине скорейшей погибели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1275188/#19848644",
+      "archive": ""
+    }
+  ]
+}

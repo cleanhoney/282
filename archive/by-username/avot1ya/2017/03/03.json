@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-03",
+      "time": "11:44",
+      "account": "avot1ya",
+      "community": "desp",
+      "kind": "comment",
+      "quote": "[user]: Ах ты русских защищаешь, м*****ь ватный! Ату его!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1321370/#20108557",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-03",
+      "time": "11:50",
+      "account": "avot1ya",
+      "community": "desp",
+      "kind": "comment",
+      "quote": "[user]: Ну в моей стране 86% украинцев, но их вполне можно назвать русскими, м******к. Вата недобитая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1321370/#20108637",
+      "archive": ""
+    }
+  ]
+}

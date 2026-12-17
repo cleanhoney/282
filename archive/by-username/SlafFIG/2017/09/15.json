@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-15",
+      "time": "11:21",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Ага, затаривайтесь в Италии или Германии назло проклятым к*****м)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1447453/#21398116",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-15",
+      "time": "13:13",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], А по моему хуй у простых украинцев, но тебе х***у этого не понять)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1447453/#21398897",
+      "archive": ""
+    }
+  ]
+}

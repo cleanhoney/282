@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-17",
+      "time": "23:50",
+      "account": "zumwalt",
+      "community": "uznai",
+      "kind": "comment",
+      "quote": "Х***ы и либерасты — пиздуйте нахуй отсюда. Вам будет только хуже. А лучше сразу заводите трактор и валите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1331395/#20229712",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-17",
+      "time": "23:51",
+      "account": "zumwalt",
+      "community": "uznai",
+      "kind": "comment",
+      "quote": "[user]: Х****м здесь не место.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1331395/#20229730",
+      "archive": ""
+    }
+  ]
+}

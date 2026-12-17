@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-11",
+      "time": "12:34",
+      "account": "Sturm88",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user], Вы из России? Я помню когда в середине 90х к нам попал парень из Ленинабада. Русский парень Дима, для всех был \"ч****й\" и погоняло \"дух\" получил.\nИ в чечне русские для нас были \"ч*****и\", разве что к старикам мягче относились и после того как они уезжали из чечни в Россию, для россиян они были ч*****и. И Чечня в армии Ч****я называлась.\nНе рассказывайте сказки про похуизм на географической почве в РФ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1462957/#21544787",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-28",
+      "time": "23:14",
+      "account": "Xobbit-T-2CH4-3CO-H2S",
+      "community": "kalambur",
+      "kind": "comment",
+      "quote": "Уважаемый [user]!\nВот только не надо тут разжигать\nмежнациональную ненависть!\nВы что, хотите сказать,\nчто х*****и — это весёлые украинцы?\nТак что следите за своей речью, пожалуйста.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1475390/#21654142",
+      "archive": ""
+    }
+  ]
+}

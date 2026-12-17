@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-01",
+      "time": "15:10",
+      "account": "nomade999",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Вот теперь забойчик ты понял, почему русские не любят е****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1298986/#19855602",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-01",
+      "time": "17:08",
+      "account": "nomade999",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Так вот для чего Забойца в е*****ы подался: наё@ывать под личиной е***я, что бы на белорусов бочку не катили.\nЗабойчик, какой ты е***й в каку, ты же и в шаббат в сети сидишь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1299870/#19856716",
+      "archive": ""
+    }
+  ]
+}

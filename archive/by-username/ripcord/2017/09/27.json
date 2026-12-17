@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-27",
+      "time": "09:05",
+      "account": "ripcord",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Кляти м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1454863/#21463514",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-27",
+      "time": "09:41",
+      "account": "ripcord",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Х***ы же. У них возможно все.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1454863/#21463652",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-27",
+      "time": "10:24",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Смотрю сейчас х********л, говорят, это была диверсия \"российско–террористических сил\"!\n\nКляти м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1454781/#21463845",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-27",
+      "time": "11:45",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Сейчас по укроканалам говорят, что это прилетел \"русский беспилотник\" и поджег военный склад!\n\nКляти м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1454781/#21464274",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-27",
+      "time": "12:31",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user], Кляти м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1454781/#21464543",
+      "archive": ""
+    }
+  ]
+}

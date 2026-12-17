@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-13",
+      "time": "04:58",
+      "account": "experov",
+      "community": "experov",
+      "kind": "post",
+      "quote": "Анекдот\n— Наум Аронович, и почему вы такой грустный?\n — Сын женится.\n — Зачем грустить, у других тоже сыновья женятся. И какое имя невесты?\n — Степан.\n — Да, действительно, не е*******е имя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1428481/",
+      "archive": ""
+    }
+  ]
+}

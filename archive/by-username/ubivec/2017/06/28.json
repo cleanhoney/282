@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-06-28",
+      "time": "17:18",
+      "account": "ubivec",
+      "community": "ruidea",
+      "kind": "comment",
+      "quote": "[user], да ты прямо по ролику. Родился 3 килограмма украинца, а вырос — х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1399836/#20924690",
+      "archive": ""
+    },
+    {
+      "date": "2017-06-28",
+      "time": "21:09",
+      "account": "ubivec",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], ненавистник украинцев. Украинцы это те, которые не согласны на роль лизателей жопы титульной нации со столицей в Москве. Те кто согласны это не украины, это х***ы. Их презирают украинцы и русские тоже их презирают и не считают за равных. Вот такие \"украинцы\", которые х***ы, те Пучкова устраивают. Имперское сознание как оно есть. Братья, как же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1399870/#20925884",
+      "archive": ""
+    }
+  ]
+}

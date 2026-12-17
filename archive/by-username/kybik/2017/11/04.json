@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-11-04",
+      "time": "06:51",
+      "account": "kybik",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], вон х***ы тоже на умных щах рассуждали о сменяемости власти, и что выберут другого если чо, результат на лице",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1478664/#21693093",
+      "archive": ""
+    },
+    {
+      "date": "2017-11-04",
+      "time": "21:22",
+      "account": "kybik",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Спасибо за Русское Нет\nПамятник Виталию Ч*****у в Сербии",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1478929/",
+      "archive": ""
+    }
+  ]
+}

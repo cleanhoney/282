@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-25",
+      "time": "17:00",
+      "account": "locpell",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: как и все нормальные люди, посмотрел описание к патенту. Я даже ссылку дам. Только пожалуйста, на начинайте за ж*************в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1290124/#19794735",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-25",
+      "time": "18:06",
+      "account": "locpell",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: я всегда предостерегаю собеседника от упоминания ж*************в, когда речь заходит об истинной природе вещей.\nИ нет, не мог бы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1290124/#19795289",
+      "archive": ""
+    }
+  ]
+}

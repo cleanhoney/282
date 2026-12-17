@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-16",
+      "time": "21:53",
+      "account": "IGld",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], не самообстрелы, а уничтожение террористов. Правда они, как обычно, за спинами женщин и детей. Так еще и возмущаются, как же так приехали мочить х****в, а тут такое:",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1430085/#21219242",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-16",
+      "time": "22:04",
+      "account": "IGld",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "В ООН так же не спешат комментировать заговор ж*************в, египетские пирамиды, построенные аннунаками и другой подобный бред.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1430308/#21219305",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-16",
+      "time": "14:14",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Всей эти опросы фейк... Тем более на х******и... Я бы еще поверил в опросы международных организаций, но не фейкометов аля Сегодня...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1286047/#19703520",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-16",
+      "time": "14:59",
+      "account": "DonAnton",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Старый баянистый анекдот.\nСобрание бандеровцев в Ивано–Франковске:\n — М*****i є?\n — Нi, не немає.\n — Тогда переходим на русский, так привычнее.﻿",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1287286/",
+      "archive": ""
+    }
+  ]
+}

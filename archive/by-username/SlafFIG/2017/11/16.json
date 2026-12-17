@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-11-16",
+      "time": "09:36",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Ну что поделать? Бог терпел и х****м велел...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1484757/#21759466",
+      "archive": ""
+    },
+    {
+      "date": "2017-11-16",
+      "time": "11:52",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Х***ы жалуются своему Дереву, что они тупые как дерево...[image: https://cdn.jpg.wtf/futurico/f9/17/1510822323-f917eaf29c37ab71eb2edd2f42052e0d.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1484757/#21760290",
+      "archive": ""
+    }
+  ]
+}

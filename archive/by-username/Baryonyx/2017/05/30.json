@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-30",
+      "time": "19:54",
+      "account": "Baryonyx",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1380891/#20733947",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-30",
+      "time": "21:46",
+      "account": "Baryonyx",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], качественные х***ы закончились, а новых не завезли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1380891/#20734667",
+      "archive": ""
+    }
+  ]
+}

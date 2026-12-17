@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-06-26",
+      "time": "19:37",
+      "account": "politiksonavt",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], чо там у м******й, не?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1397767/#20912064",
+      "archive": ""
+    },
+    {
+      "date": "2017-06-26",
+      "time": "23:17",
+      "account": "politiksonavt",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], так мой первый к вам вопрос — чё там у м******й? — я ведь прав оказался, да? Вы у себя под носом ничего не видите, не желаете видеть, и роетесь в чужом глазу бревном, да? Так я же правильно указал посыл вашей дискуссии — чё там у м******й? — а вы начали отнекиваться. Нехорошо–с.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1397767/#20913601",
+      "archive": ""
+    }
+  ]
+}

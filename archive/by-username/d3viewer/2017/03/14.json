@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-14",
+      "time": "10:33",
+      "account": "d3viewer",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: как–то раз остановил мент и начал вымогать денег за отсутствие документов, подтверждающих личность. При обсуждении суммы взноса он обмолвился что \"х***л\" (©). Я ему,  мол чтож как  дерёшь с зёмы, я сам из черкасского р–н... А он грит, что Черкассы — это не Украина, это так... Так Украина или нет?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1328725/#20196083",
+      "archive": ""
+    }
+  ]
+}

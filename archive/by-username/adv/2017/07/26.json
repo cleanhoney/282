@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-07-26",
+      "time": "14:04",
+      "account": "adv",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], Конечно! Гы–гы–гы, тупые к****ы! Слава Украине!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1416617/#21093157",
+      "archive": ""
+    },
+    {
+      "date": "2017-07-26",
+      "time": "20:44",
+      "account": "adv",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], У меня по крайней мере есть эти самые оболочки. А к****ы при уровне шуток юмора.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1416617/#21095998",
+      "archive": ""
+    }
+  ]
+}

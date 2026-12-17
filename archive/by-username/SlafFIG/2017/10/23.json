@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-23",
+      "time": "08:17",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Всё, не заёбывай, иди лучше про грузинское вече постиг накатай. Чо вы там с самый честным грузохохлом напридумывали? Тут идейка проскочила, пригласить на пост президента России фрау Меркель, х***ы одобрят, как думаешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1469162/#21615031",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-23",
+      "time": "08:21",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], \"х***ы шутят\" — весь мир в ахуе...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1471384/#21615042",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-23",
+      "time": "13:15",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Дурачог, мозгов–то совсем нет и по этому скумекать не можешь, что Кадыров первым делом х********ю выкосит чтобы не смердела под боком...\n***красиво про концлагеря поёшь, дедушка из недобитков похоже был...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1469162/#21616679",
+      "archive": ""
+    }
+  ]
+}

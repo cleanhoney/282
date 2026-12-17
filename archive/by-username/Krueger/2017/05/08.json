@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-08",
+      "time": "14:21",
+      "account": "Krueger",
+      "community": "football",
+      "kind": "comment",
+      "quote": "[user], не помнишь его частушки, что ли?\n\nА \"Спартак\" — команда так...\nОдин е***й — и тот мудак.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1367510/#20582255",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-08",
+      "time": "19:23",
+      "account": "Krueger",
+      "community": "kushavera",
+      "kind": "comment",
+      "quote": "Слабенько, Жень, слабенько. До \"ебаной ж***********й ваты\" (да, с одной \"с\") один хер не дотягиваешь. Говорю же — стареешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1368030/#20583753",
+      "archive": ""
+    }
+  ]
+}

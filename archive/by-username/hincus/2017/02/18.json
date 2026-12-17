@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-18",
+      "time": "20:08",
+      "account": "hincus",
+      "community": "anekdot",
+      "kind": "post",
+      "quote": "Старый–старый анекдот.\nСтарый е***й выходит из синагоги, поднимает глаза вверх. А там радуга во всё небо, яркая–яркая.\n — Ну конечно! На это у них деньги есть!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1312612/",
+      "archive": ""
+    }
+  ]
+}

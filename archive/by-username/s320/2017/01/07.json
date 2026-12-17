@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-07",
+      "time": "11:41",
+      "account": "s320",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]:  «Владимир Ильич, Вы жалеете людей? –Это смотря каких, умных жалею. Но только..только среди русских мало умных. Если найдёшь какого–нибудь годного человека. То непременно или е***й, или с примесью е*******й крови»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1278384/#19616326",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-07",
+      "time": "16:01",
+      "account": "s320",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]:...и вообще про х****в....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1277774/#19618339",
+      "archive": ""
+    }
+  ]
+}

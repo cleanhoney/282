@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-12",
+      "time": "12:02",
+      "account": "cudu",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], дружище, ты совсем недавно негодовал по поводу нацистов и х****в. Да как же так, где ж твой праведный гнев сейчас?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1463802/#21551123",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-12",
+      "time": "12:26",
+      "account": "cudu",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], совершенно логичное заявление от человека, который называет нацистами тех, кто употребляет в своей речи х****в ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1463802/#21551274",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-12",
+      "time": "12:31",
+      "account": "cudu",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], как бе ситуация почти аналогичная, более того, меня м*****и х****м каждый раз называли, хотя я из Ростова. Но сей господин назвал меня нацистом за х***а...а тут не постеснялся выразить свою позицию относительно национальности в уничижительной форме.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1463802/#21551314",
+      "archive": ""
+    }
+  ]
+}

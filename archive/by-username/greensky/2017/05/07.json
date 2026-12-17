@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-07",
+      "time": "20:45",
+      "account": "greensky",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user],\nоскорбить чувства верующего в атеизм можно\nДа, это очень интересная тема сама по себе. Церковники утверждают, что мол, раз человек ни в кого не верит, то и оскорбить его чувства нельзя. Но ведь оскорбляют не бога, оскорбляют убеждения... Меня например, глубоко оскорбляет одурманивание масс старыми е********и сказками.\n\nА вообще именно с целью привлечения \"истинно верующих\" к ответу в таких ситуациях, в частности, и было придумано пастафарианство и невидимый розовый единорог.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1366790/#20578905",
+      "archive": ""
+    }
+  ]
+}

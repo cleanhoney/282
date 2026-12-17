@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-30",
+      "time": "18:59",
+      "account": "DJGlooM",
+      "community": "economics",
+      "kind": "comment",
+      "quote": "Третий год смеюсь с х****в, которые упорно рассказывают мне, как плохо живётся мне же в моей стране. Спасибо за бесплатный цирк и за прирастание России новыми землями и новыми гражданами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1456901/#21484611",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-30",
+      "time": "22:58",
+      "account": "DJGlooM",
+      "community": "economics",
+      "kind": "comment",
+      "quote": "[user], именно, только х***ы думают, что США это пуп земли и ждут от них подачек и поглажек по голове, нормальные страны занимаются своими интересами, а не обслуживанием чужих.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1456901/#21485867",
+      "archive": ""
+    }
+  ]
+}

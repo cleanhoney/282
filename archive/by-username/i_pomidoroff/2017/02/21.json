@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-21",
+      "time": "20:24",
+      "account": "i_pomidoroff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Да, Ч****н — супер гной.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1314508/#20030339",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-21",
+      "time": "22:07",
+      "account": "i_pomidoroff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Великорусская мандавошка непатриот. Не то шо Ч*************а.\n[image: https://cdn.jpg.wtf/futurico/9a/93/1487703681-9a931b6ee4fdfdbe692f18ee5d41524c.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1314508/#20031300",
+      "archive": ""
+    }
+  ]
+}

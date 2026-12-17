@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-06-16",
+      "time": "03:04",
+      "account": "SergKz",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Вот е***и и расчехлились — они себя белыми всё же не считают...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1391845/#20845270",
+      "archive": ""
+    },
+    {
+      "date": "2017-06-16",
+      "time": "18:28",
+      "account": "SergKz",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], не, если е****м ассимилироваться — то судя по ветхому завету чуть другое : лопату с собой таскать, испражнённое закапывать...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1386814/#20850010",
+      "archive": ""
+    }
+  ]
+}

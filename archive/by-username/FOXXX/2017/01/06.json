@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-06",
+      "time": "20:37",
+      "account": "FOXXX",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "[user]: Мы х***ы, нам можно. А Вас пиздить за это надо. Розгами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1277734/#19611969",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-06",
+      "time": "20:48",
+      "account": "FOXXX",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "[user]: Два месяца? Ты 32 года среди ж*************в поживи если сам с Донбасса... ВотЪ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1277734/#19612119",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-02",
+      "time": "14:09",
+      "account": "OldHer",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: Вы не совсем правы. Полно иммигрантов с портретом Путина на стене. Которые клянут страну, в которой живут и если бы не стрела в колене плоскостопие уже давно бы мочили х****в в Донбассе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1320666/#20100814",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-02",
+      "time": "17:57",
+      "account": "OldHer",
+      "community": "facts",
+      "kind": "comment",
+      "quote": "А продавали устриц е***и? Интересно, это кашерная пища?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1320841/#20102818",
+      "archive": ""
+    }
+  ]
+}

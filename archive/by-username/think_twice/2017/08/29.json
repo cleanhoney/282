@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-29",
+      "time": "23:00",
+      "account": "think_twice",
+      "community": "erohov",
+      "kind": "comment",
+      "quote": "Е***и были слабыми и разрозненными. Чем, конечно же, пользовались, все кто хотел показать силушку богатырскую. На слабом это всегда легче сделать. Но это не первопричина. Это повод. А причина в том, что они всегда сами позиционировали себя как чужаки. Не опасные, не враги, но чужие по духу, по крови, по истории, по культуре. Очень удобная мишень.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1437144/#21297455",
+      "archive": ""
+    },
+    {
+      "date": "2017-08-29",
+      "time": "23:05",
+      "account": "think_twice",
+      "community": "erohov",
+      "kind": "comment",
+      "quote": "[user], мусульмане сила. Должны были бы истребить, но силенок не хватало. Кавказские войны бесконечны, а с татарским ханством Россию объединяет долгая история добрососедских отношений. С е*****и легче, они слабей, разрозненней и на них легче выпускать пар ненависти к чужакам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1437144/#21297482",
+      "archive": ""
+    }
+  ]
+}

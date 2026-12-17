@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-21",
+      "time": "16:46",
+      "account": "gerik",
+      "community": "ukrainiannews",
+      "kind": "comment",
+      "quote": "х**********к\"?\nв украине\"?\nпрекрасный день,\nсдохните и хуй вам\nэ–э–э... предупреждение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1376119/#20666928",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-21",
+      "time": "16:51",
+      "account": "gerik",
+      "community": "ukrainiannews",
+      "kind": "comment",
+      "quote": "[user], пропущено слово — ж*д",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1376119/#20666939",
+      "archive": ""
+    }
+  ]
+}

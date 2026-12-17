@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-13",
+      "time": "16:56",
+      "account": "samopavel",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Е***и в стране закончились, по ходу дела.\n«В связи с необходимостью выполнения планов партии и правительства по выполнению продовольственной программы прошу обменять меня на мешок канадской пшеницы»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1308579/#19957865",
+      "archive": ""
+    }
+  ]
+}

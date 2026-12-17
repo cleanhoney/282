@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-01",
+      "time": "23:24",
+      "account": "donaldson",
+      "community": "history",
+      "kind": "comment",
+      "quote": "[user]: а что, х***ы хуже чеченов, что им ничего не прощается? или не простить чеченов ссыкотно? мне вот непонятно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1275188/#19575647",
+      "archive": ""
+    }
+  ]
+}

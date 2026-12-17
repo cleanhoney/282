@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-02",
+      "time": "18:22",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], х****в могут нанять? Тем не впервой. Опыт есть по расхуячиванию своих городов, а тут вообще чужие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1457784/#21494949",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-02",
+      "time": "18:35",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ой не пизди еще раз.\n\nНаверное, кляты м*****и Сашеньке автоматик дали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1457784/#21495014",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-02",
+      "time": "18:42",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/53/9d/1506958926-539db88edaf9ccf8b6c14a6b352731e6.jpeg][user], бгооооо. Когда Китай заселит своими согражданами половину Сибири.\n\nПока твоих красунь негры ебут, х***л мриет о китайском реванше под жовто–блакитным.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1457784/#21495054",
+      "archive": ""
+    }
+  ]
+}

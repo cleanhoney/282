@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-19",
+      "time": "08:21",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user], жаль, что ты это ему не можешь рассказать — он был поляком, шляхтичем. И быдло х****в бросал на амбразуры без жалости. Явно не украинцем, нацию, которую выдумали в 20 веком. Потому что великорос — звучит, белорус — звучит, а вот малорос — как пришибленный, но все они русские из Руси вышедшие... Кстати это одна из причин, почему сейчас кому не лень себя украинцем кликают — нет такой национальности. Грузин, чечен, цыган — называют себя украинцами, на подобии американцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1463889/#21593041",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-19",
+      "time": "11:10",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user], х***ы <> украинцы. У меня каши в голове нет, а в твоей она похоже изрядная русскоговорящая женщина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1463889/#21593743",
+      "archive": ""
+    }
+  ]
+}

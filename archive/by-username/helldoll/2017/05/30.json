@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-30",
+      "time": "00:47",
+      "account": "helldoll",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], самая писечка в том, что когда говорят о российском Яндексе в положительном ключе, тут же находится куча деятелей, начинающих вопить о том, что мол, хер с два он российский и вовсе даже зарегистрирован в Нидерландах. Но как–то только речь заходит о том, что, мол, Яндекс это филиал ФСБ, единственным назначением которого является слежка за свободолюбивыми х*****и и занавальными донаторами, вся его европейскость тут же забывается и он превращается в механизм имперского доминирования кровавого путинского режыма. А с учетом того, что зачастую пишут это одни и те же люди, это очень забавно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1381230/#20727526",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-30",
+      "time": "20:14",
+      "account": "helldoll",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], если х***л думает и говорит по–русски это какой–то некачественный х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1380891/#20734076",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-30",
+      "time": "20:15",
+      "account": "helldoll",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], там вон х****в еще предлагают. Wait, oh shi~",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1380891/#20734082",
+      "archive": ""
+    }
+  ]
+}

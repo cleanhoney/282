@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-30",
+      "time": "15:34",
+      "account": "reznikua",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "Милый ботик [user]! Если Вы обращаетесь ко мне, то будьте так добры писать с большой буквы \"Вы\", а то от вашей (м********о–ботовской своры) показной вежливости уже тошнить начинает.\n\nТак а чего ты не смог достичь в постсоветский период по жилищному вопросу, болезный ты наш?* Куда разговор увести хочешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1475899/#21663029",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-30",
+      "time": "23:17",
+      "account": "reznikua",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], ты по м********о–ботовской классике разжигаешь очередной срач.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1475899/#21666267",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-11-22",
+      "time": "23:22",
+      "account": "Baryonyx",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], эта история называется \"Технический прогресс\". Чем боле прогрессивно человечество, тем менее оно заинтересовано в сказках про Великого Ж**а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1490438/#21801281",
+      "archive": ""
+    }
+  ]
+}

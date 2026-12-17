@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-04-01",
+      "time": "13:05",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Sher–Khan, среднестатистический х–хол, хоть и живет среди институтов, школ и заводов, построенных проклятыми ж**************и, но зачастую безграмотен до умопомрачения и ограничивает свою жизнь зигованием в вышиванке на факельных шествиях. И всевозможным общением, то бишь, собирательством баек и слухов о европейских пенсиях после бисфиза, полчищах подбитых армат, защите всей Европы от кровавого Путина и прочем подобном бреде йододефицитных.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1342098/#20338983",
+      "archive": ""
+    }
+  ]
+}

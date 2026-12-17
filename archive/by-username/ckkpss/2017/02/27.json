@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-27",
+      "time": "09:03",
+      "account": "ckkpss",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: тайно захоронили на секретном кладбище. Но по сообщениям врачей, ч****н стремительно идёт на поправку — и уже в самое ближайшее время он вот–вот почти полностью неотвратимо выздоровеет, — как авторитетно заявили эксперты",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1318379/#20072506",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-27",
+      "time": "09:05",
+      "account": "ckkpss",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: клеится не клеится, а ч****н ласты склеил",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1318379/#20072518",
+      "archive": ""
+    }
+  ]
+}

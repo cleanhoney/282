@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-04-15",
+      "time": "11:34",
+      "account": "brother_lui",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Это вы еще драки НХЛ не видели. Вот где ч***к рассадник ч***к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1352178/#20437750",
+      "archive": ""
+    },
+    {
+      "date": "2017-04-15",
+      "time": "12:05",
+      "account": "brother_lui",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Х***ы в интернете легкоузнаваемы по своей исключительной манере общения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1352178/#20437869",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-31",
+      "time": "10:48",
+      "account": "avprof",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "— Доктор, а Иванов в меня стулом бросил.\n — И вы в него бросьте.\n — Я не могу, он у меня ж****й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1476634/#21668157",
+      "archive": ""
+    }
+  ]
+}

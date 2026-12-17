@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-17",
+      "time": "15:11",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], бгоооо, вот сейчас обидно было. Шобы х***л не насрал себе в шаровары, так день бездарно прожит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1449383/#21409061",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-17",
+      "time": "18:51",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], развитой социализм состоял в том числе и в неограниченном кормлении \"лимитрофов\" за счёт РСФСР.\nСравним производство и потребление по республикам?\nПроще, пока русский Саша давился пересоленой треской в Диксоне, тот же русский Саша, по прихоти интернационализма ставший Олександром, в Киеве жрал докторскую. Чем он очень пышался, бо считал, что кормит клятых м******в.\nСпасибо, блять, мудрой политике партии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1449383/#21409945",
+      "archive": ""
+    }
+  ]
+}

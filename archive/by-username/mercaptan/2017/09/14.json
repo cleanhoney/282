@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-14",
+      "time": "12:15",
+      "account": "mercaptan",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], а, е*******е казачество?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1446202/#21391978",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-14",
+      "time": "12:22",
+      "account": "mercaptan",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Sher–Khan, да уж не гениталиями, как самки обезьян.\nВпрочем, и самцы успешно осваивают те же методы. Сколько патриотiв ненавидят м******й с диванов московских же баб... ууу...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1444944/#21392017",
+      "archive": ""
+    }
+  ]
+}

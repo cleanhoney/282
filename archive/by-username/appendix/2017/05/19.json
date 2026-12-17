@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-19",
+      "time": "17:59",
+      "account": "appendix",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Забавно наблюдать, как в любой теме появляется х***л и тащит Украину. Внимания хочется",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1374959/#20657030",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-19",
+      "time": "18:06",
+      "account": "appendix",
+      "community": "it",
+      "kind": "comment",
+      "quote": "Забавно наблюдать, как в любой теме появляется х***л и тащит Украину. Внимания хочется",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1374914/#20657077",
+      "archive": ""
+    }
+  ]
+}

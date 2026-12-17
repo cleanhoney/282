@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-06-26",
+      "time": "16:59",
+      "account": "fact_checking",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "Е***и сдулись, и это ещё мягко сказано.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1396497/#20910956",
+      "archive": ""
+    },
+    {
+      "date": "2017-06-26",
+      "time": "17:01",
+      "account": "fact_checking",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "[user], Е***и сдулись, и это ещё мягко сказано.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1396497/#20910965",
+      "archive": ""
+    },
+    {
+      "date": "2017-06-26",
+      "time": "19:12",
+      "account": "fact_checking",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "До сего момента я был о е****х лучшего мнения. Мнение изменилось.\nИзмельчал сионист, ох измельчал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1396497/#20911898",
+      "archive": ""
+    }
+  ]
+}

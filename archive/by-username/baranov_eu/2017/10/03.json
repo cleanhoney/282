@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-03",
+      "time": "23:14",
+      "account": "baranov_eu",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], вполне очевидно по манере общения. Но вообщем то это все достаточно безобидно — не первое поколение готово колебаться вместе с линией партии и ненавидеть кого надо. Обама, Трамп, Эрдоган, прибалты, пендосы, ч***и, украина, е***и, рептилойды — и так далее, кто на повестке дня — тот и чмо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1457291/#21503163",
+      "archive": ""
+    }
+  ]
+}

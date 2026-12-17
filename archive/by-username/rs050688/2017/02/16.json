@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-16",
+      "time": "19:10",
+      "account": "rs050688",
+      "community": "ukrainianlanguage",
+      "kind": "comment",
+      "quote": "[user]: Засланный к******к. По–російськи?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1310954/#19986355",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-16",
+      "time": "19:45",
+      "account": "rs050688",
+      "community": "wordakadabra",
+      "kind": "comment",
+      "quote": "Кацтовари — к*******і товари.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1311029/#19986654",
+      "archive": ""
+    }
+  ]
+}

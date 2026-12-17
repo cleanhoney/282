@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-24",
+      "time": "21:44",
+      "account": "StrayLight",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]:\nХ***л останется х****м\nХоть ты пусти ЕГО в Европу\nГде надо действовать умом,\nОн напрягает только ж*пу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1291628/#19787787",
+      "archive": ""
+    },
+    {
+      "date": "2017-01-24",
+      "time": "22:50",
+      "account": "StrayLight",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Слышь, укропчик. А причем тут фиксация, если это у вас там думают и делают не тем чем надо?\n\nБугагашеньки:\n\" — Вон какие славные избы у туляков... — невольно сравнила старуха туляцкую постройку со своей х*******й. — Наши х***ы ленивые да пьянчуги... о, что им пусто было!... Вон тулянки уже печки истопили, а наши х******и только ещё поднимаются... \"\n \"Три конца\", Д.Н.Мамин–Сибиряк",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1291628/#19788351",
+      "archive": ""
+    }
+  ]
+}

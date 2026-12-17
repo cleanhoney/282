@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-06-18",
+      "time": "23:07",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], не, классическая басня про жадного и глупого х***а — соль в мешке, естествование всем племенем и деньги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1393433/#20861938",
+      "archive": ""
+    },
+    {
+      "date": "2017-06-18",
+      "time": "23:33",
+      "account": "rongo",
+      "community": "announcements",
+      "kind": "comment",
+      "quote": "[user], дык и мигрируй туда, где вата в гетто. joyreactor.cc не мог послать Роскомнадзор, так как он cc и хозяева в новой х*****е в канаде. Если там начнётся беспредел, его просто заблокируют у нас, делов то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1392022/#20862054",
+      "archive": ""
+    }
+  ]
+}

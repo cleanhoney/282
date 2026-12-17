@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-20",
+      "time": "01:13",
+      "account": "Loridae",
+      "community": "dorogi",
+      "kind": "comment",
+      "quote": "[user], Учитывая еще что русские собирающиеся загранице в среду это е***и то вы наверняка много кого слышали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1450738/#21424643",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-20",
+      "time": "13:16",
+      "account": "Loridae",
+      "community": "dorogi",
+      "kind": "comment",
+      "quote": "[user], Вы уже про Швецию обасрадись ж***о может вы воспользуетесь бесплатным средним образованием в США и подучитесь с начало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1450738/#21426732",
+      "archive": ""
+    }
+  ]
+}

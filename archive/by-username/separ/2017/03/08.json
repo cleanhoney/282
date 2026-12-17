@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-08",
+      "time": "14:59",
+      "account": "separ",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: Оппа, у х*****и полыхалого случилось. Анус береги, х***л, а то порвешь на скачках.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1324916/#20149864",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-08",
+      "time": "15:00",
+      "account": "separ",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: По–ходу, у тебя батхерт, х***л. И это здорово.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1324916/#20149873",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-08",
+      "time": "15:02",
+      "account": "separ",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: Как тебе в родном х********е барахтается?\nБан",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1324916/#20149891",
+      "archive": ""
+    }
+  ]
+}

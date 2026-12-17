@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-12-21",
+      "time": "03:20",
+      "account": "Zmee_love",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "«Не брат ты мне, ч***а черножопая». Ой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1508957/#21969229",
+      "archive": ""
+    },
+    {
+      "date": "2017-12-21",
+      "time": "06:49",
+      "account": "Zmee_love",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], Гнида же, не ч***а, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1508957/#21969474",
+      "archive": ""
+    }
+  ]
+}

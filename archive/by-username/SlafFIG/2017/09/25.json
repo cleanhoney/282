@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-25",
+      "time": "12:36",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Это ты посоветуй своим х**********м которые старательно минусят пост)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1453691/#21452121",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-25",
+      "time": "12:46",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], А мне нравится х****м их тупую х********ю сущность показывать, они от этого дюже злятся и еще больше себя тупыми обсосками выставляют)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1453691/#21452176",
+      "archive": ""
+    }
+  ]
+}

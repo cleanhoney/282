@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-05",
+      "time": "03:10",
+      "account": "Remotespace",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: По статистике вроде как 80% народа. Иван имя не русское, Иохан, Иоган, Джон,Хуан, Ян, Жан, Айвен являются производными е********о имени Иоан. Это имя появилось после крещения огнём и мечом во время христианизации непокорного народа.\n\nМинусуют наверно потому, что это остальные 20% по статистике.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1320954/#20123568",
+      "archive": ""
+    }
+  ]
+}

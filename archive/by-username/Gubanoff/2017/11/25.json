@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-11-25",
+      "time": "01:14",
+      "account": "Gubanoff",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], Мелкий, ты ж***о обделался, зарыдал и ссылаешься на красненькое, так что тест провалил ты. У тебя есть вопрос по сути? Не заметил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1492417/#21815114",
+      "archive": ""
+    },
+    {
+      "date": "2017-11-25",
+      "time": "11:44",
+      "account": "Gubanoff",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "А теперь хотелось бы послушать наших братьев х****в. Про «На независимость Украины».\nНаверняка, у них найдутся более сочные выражения, нежели чем у Бобкова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1493271/#21816431",
+      "archive": ""
+    }
+  ]
+}

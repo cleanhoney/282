@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-09",
+      "time": "12:15",
+      "account": "Sviborg",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Расскажи–ка как вы, со всеми вашими калибрами — справились с пастухами и овцеёбами? Назови мне хоть одного Героя чеченских войн? Кроме тех Героев России, что лично резали бошки вашим солдатам, и призывали \"убивать столько р***и, сколько можете\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1301815/#19923646",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-09",
+      "time": "14:34",
+      "account": "Sviborg",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Я бы понял, если б своей \"политикой–экономикой\" мне тут хвастался какой–нибудь американец, китаец, японец, финн, или норвег. Но когда это делает к***п, лепящий петухов с говна... это сюр.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1301815/#19924826",
+      "archive": ""
+    }
+  ]
+}

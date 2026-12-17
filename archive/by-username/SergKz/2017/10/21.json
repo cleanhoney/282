@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-21",
+      "time": "14:03",
+      "account": "SergKz",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "Какой–то вы неправильный е***й: \"Бог\" пишете через дефис, а \"Божьи\" целиком.\nБ–Г вас таки покарает!\n:–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1470038/#21606045",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-21",
+      "time": "17:34",
+      "account": "SergKz",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], тут возникает вопрос: а что, Бог настолько глуп, что не поймёт, что замена буквы чёрточкой все равно означает Его имя? Плохо же е***и о своём боге думают....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1470038/#21606913",
+      "archive": ""
+    }
+  ]
+}

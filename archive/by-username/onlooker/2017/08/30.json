@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-08-30",
+      "time": "19:58",
+      "account": "onlooker",
+      "community": "erohov",
+      "kind": "comment",
+      "quote": "[user], \"Мы\" это те, кто говорит по–русски, верит правильно, любит царя–батюшку, и всем всыпет \"если нам не покоритесь, пропадете как трава\". Остальные — либо немцы, смешные уроды, либо дикари.\nИ тут среди этого благолепия — е***и. Как же их не бить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1437144/#21302764",
+      "archive": ""
+    }
+  ]
+}

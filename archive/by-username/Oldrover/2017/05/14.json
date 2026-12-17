@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-14",
+      "time": "18:06",
+      "account": "Oldrover",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user], что, 2011 год? Боюсь, это не х***ы тупые, а комментаторы на дёрти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1371565/#20619732",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-14",
+      "time": "21:27",
+      "account": "Oldrover",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user], Для нас окно в Европу, а жопой светит х***л. Вот как так–то?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1371565/#20620753",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-14",
+      "time": "22:52",
+      "account": "Oldrover",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user], Позволь напомнить тебе, что пост, в который я пришёл, содержит в себе несмешную фейковую картинку. Голые жопы в больших количествах принесли в комментарии всё те же х***ы. Видимо, по своей привычке они пытаются победить в споре, демонстрируя афедроны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1371565/#20621275",
+      "archive": ""
+    }
+  ]
+}

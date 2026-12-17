@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-11-13",
+      "time": "05:55",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Перемога кулинарная\nВыдавливать из себя русского по капле. Декоммунизация на марше, м*****и опять соснули.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1483406/",
+      "archive": ""
+    },
+    {
+      "date": "2017-11-13",
+      "time": "06:40",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], Зато не как у м******й. Мова не для обмена информацией, она для идентификации.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1483406/#21740842",
+      "archive": ""
+    }
+  ]
+}

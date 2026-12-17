@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-01-23",
+      "time": "18:10",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Стоит прибалтийскому быдлу почувствовать тевтонский кнут на спине — так оно тут же превращается в антисемитов и с удовольствием примеряет побитый молью китель дедушки–эсэсмана. Плавали,  знаем.\nИ какого хера Петр Первый это говно из лифляндских болот вытащил,  совершенно непонятно. Впрочем,  великие копатели морей,  и польское панове, как ни странно, тоже в охотку мочили е****в. И тоже под дудку немца.\nА так,  не рабы,  да. Биомусор ебаный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1292814/#19777162",
+      "archive": ""
+    }
+  ]
+}

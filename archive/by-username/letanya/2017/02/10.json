@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-10",
+      "time": "12:20",
+      "account": "letanya",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: Армию на Донбасс кто отправил? М*******и?\nА скакал на Майдане кто? Тоже м*******и?\nА их предупреждали — страну проскачете нафиг. Не поверили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1306182/#19932501",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-10",
+      "time": "12:59",
+      "account": "letanya",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Или к \"Р***е\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1300640/#19932887",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-10",
+      "time": "13:44",
+      "account": "letanya",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Русское население огромно, но инертно. А украинствующее меньшинство пассионарно и слишком агрессивно.\nВы верили до 2 мая, что протестующих просто запрут и сожгут? Не троих–четверых, а несколько десятков?\nВот и сейчас Вы не верите, а они именно это и сделают. Потому что обещают регулярно. А это как в той истории про е*******ю бабушку, прошедшую концлагеря — \"Если кто–то обещает вас убить, просто поверьте им\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1300640/#19933302",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-21",
+      "time": "20:07",
+      "account": "Uzbek",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: в глазах всех представителей в ООН это и так вызывает мягко говоря недоумение. Дикари–с. Даже банально хотя бы на шаг вперед (мы и не мечтаем о двух–трех с их стороны) подумать не смогли. Вот умрет не Ч****н, а очередной безымянный представитель Украины (а люди смертны, и внезапно, как сказал классик), и что? О себе бы хоть подумали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1313978/#20030158",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-21",
+      "time": "22:09",
+      "account": "Uzbek",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: естественно. Но среди русских людей полно дураков, это нормально. Х****в нет, это медийная австро–венгерская иллюзия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1313978/#20031310",
+      "archive": ""
+    }
+  ]
+}

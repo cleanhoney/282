@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-31",
+      "time": "08:05",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], https://familysearch.org/photos/artifacts/30120685\n\nВот тебе пожалуйста. Так пишется история.\nАнна Киевская. Известная также как Анна Русская, Анна Украинская, Анна Славянка.\nТысячу лет была Анной Русской и неожиданно стала х*******й. И то форсят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1382313/#20736526",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-31",
+      "time": "10:11",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], и безвиз тогда был. Но кляты м*****ы укралы його...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1382313/#20737070",
+      "archive": ""
+    }
+  ]
+}

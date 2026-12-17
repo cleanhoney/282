@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-12-05",
+      "time": "19:04",
+      "account": "Cyprian_Norwid",
+      "community": "interesting",
+      "kind": "comment",
+      "quote": "[user], Ну да, об этом и сказал: такой поступок никак не характеризует е****в, но его самого — исчерпывающе.\n\nС другой стороны, возможно, не имею морального права бросать в него камни т. к. сам с марта 2014 г. перестал говорить незнакомым, что являюсь этническим русским. Просто потому, что ни в одном из трёх наиболее часто используемых мною языков ( нидерландском, чешском, английском ) невозможно одним словом передать разницу значений русский и россиянин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1500003/#21876777",
+      "archive": ""
+    }
+  ]
+}

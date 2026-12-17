@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-03",
+      "time": "13:22",
+      "account": "Volodimir",
+      "community": "movies",
+      "kind": "comment",
+      "quote": "[user]: Ні, не їсу я м'яса принципово. Я тільки випить іноді люблю, бо ми народ широкий і гостинний і випити ми можем дохуя, намного більше інших інородців, ж***в та басурман.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1320939/#20109581",
+      "archive": ""
+    }
+  ]
+}

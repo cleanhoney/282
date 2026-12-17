@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-26",
+      "time": "07:52",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "post",
+      "quote": "Новая перемога над ненавистными \"м*******и\" или полнейшая зрада?\nСогласно информации сайта http://www.marinetraffic.com, балкер \"Ocean Ambitious\", разгрузив в одесском порту \"Южный\" партию в 62 тысячи тонн \"угля из Пенсильвании\", 20 сентября ушел в российский порт Новороссийск. А почему не обратно в США? А куда он потом пойдет? Опять в Одессу? Порожняком гнать пароход никто не будет, поэтому заход в Новороссийск вполне объясним...\nОпять же, реверсный газ из Европы уже был? А почему бы теперь еще и реверсному угольку из Америки не быть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1454254/",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-26",
+      "time": "09:26",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Я хоть и тупой ватник, но денежку считать умею, а вот вумненькие х*********ы похоже нихуя)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1454254/#21457133",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-26",
+      "time": "13:14",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], А ты сразу и не понял? Особливо мне нравится вот это — \"х***ы... уважают людей и место куда приехали, не пытаются все вокруг обосрать и сломать..\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1447453/#21458287",
+      "archive": ""
+    }
+  ]
+}

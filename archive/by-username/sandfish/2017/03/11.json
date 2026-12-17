@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-11",
+      "time": "18:39",
+      "account": "sandfish",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: У вас, х****в, странные шутки какие–то, не понимаю я их. Да и язык смешной. Вроде, похож на русский, а ничего не разобрать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1326482/#20175472",
+      "archive": ""
+    }
+  ]
+}

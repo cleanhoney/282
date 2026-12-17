@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-24",
+      "time": "22:51",
+      "account": "Krueger",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], а у мусора какая ещё может быть? Понятно, не ч****я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1377903/#20691003",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-24",
+      "time": "23:13",
+      "account": "Krueger",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], да у всех мусоров одна и та же Вселенная — красная. Основанная на принципах \"не пущать, запрещать, отбирать у слабых и забирать себе\". Потому МЛС, где царит мусорское движение, и называются красными — в отличие от нормальных пацанских ч****х.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1377903/#20691190",
+      "archive": ""
+    }
+  ]
+}

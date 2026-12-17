@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-05-17",
+      "time": "17:18",
+      "account": "Qouqoucapole",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Что–то много х*********й в последнее время, как бы не переняли практику соседей по мораториям. Вангую что пост выпилят через n–минут.\nПост нет, а вас, если продолжите обсуждение модерации — могут. [user].",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1373641/#20641271",
+      "archive": ""
+    },
+    {
+      "date": "2017-05-17",
+      "time": "23:48",
+      "account": "Qouqoucapole",
+      "community": "it",
+      "kind": "comment",
+      "quote": "[user], Сколько раз тебя ещё послать, болезный? Иди на х*********у поспрашивай, я подаю только по субботам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1373739/#20644304",
+      "archive": ""
+    }
+  ]
+}

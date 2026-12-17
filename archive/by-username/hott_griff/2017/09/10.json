@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-10",
+      "time": "10:24",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], х*********а на марше: набредите не можем, так хоть напакостим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1444481/#21366939",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-10",
+      "time": "21:52",
+      "account": "hott_griff",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Я так понимаю, такое понятие как мозг, у х****в высосан был через коктейльную трубочку при рождении.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1444818/#21370099",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-10",
+      "time": "21:57",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], планы. Да. В отличии от х****в, мы планируем и прогнозируем. Вы же как абизяны — бабуины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1444693/#21370132",
+      "archive": ""
+    }
+  ]
+}

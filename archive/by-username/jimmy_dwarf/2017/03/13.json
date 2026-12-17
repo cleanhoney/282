@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-13",
+      "time": "14:29",
+      "account": "jimmy_dwarf",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "В любой непонятной ситуации указывай на м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1328357/#20189377",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-13",
+      "time": "14:39",
+      "account": "jimmy_dwarf",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Не капец, а к***п!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1328357/#20189462",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-13",
+      "time": "22:04",
+      "account": "jimmy_dwarf",
+      "community": "electro",
+      "kind": "comment",
+      "quote": "[user]: Не, он им скажет \"х***ы, а деньги есть?\" а они \"бля, денег нет, Путин отнял, давай ты нам станцию, а мы гопака спляшем и пообещаем отдать деньги потом\", а он такой \"ну раз Путин отнял, то это меняет дело! Вот вам бесплатная стена, а также новый космодром и каждому по иноземной колеснице с электромотором, ковром и телевизором, гулять так гулять!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1328593/#20192938",
+      "archive": ""
+    }
+  ]
+}

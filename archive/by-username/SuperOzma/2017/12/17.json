@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-12-17",
+      "time": "13:58",
+      "account": "SuperOzma",
+      "community": "showerthoughts",
+      "kind": "comment",
+      "quote": "[user], хм, как это похоже на обиженного х***а, покопаться в грязном белье. Тема про космос. И да, х***ы гордятся американцами больше чем сами американцы, подстилки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1506908/#21948432",
+      "archive": ""
+    },
+    {
+      "date": "2017-12-17",
+      "time": "14:36",
+      "account": "SuperOzma",
+      "community": "showerthoughts",
+      "kind": "comment",
+      "quote": "[user], точно, х********е пуканы горят более всего на просторах российского сегмента интернета.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1506908/#21948589",
+      "archive": ""
+    },
+    {
+      "date": "2017-12-17",
+      "time": "18:04",
+      "account": "SuperOzma",
+      "community": "showerthoughts",
+      "kind": "comment",
+      "quote": "[user], согласен, х***ы выть заебали, всё хуево, сами все завалили, а потом лишь бы съебать на все готовое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1506908/#21949424",
+      "archive": ""
+    }
+  ]
+}

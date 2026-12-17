@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-07-21",
+      "time": "13:54",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], эти персонажи уже триста лет борются с ненавистнымм к******и. Не только с Советами, но и Николаем, Екатериной и Петром.\nДоборолись до генсеков, отжимания Крыма и самых лакомых кусков Империи, плюс собственного ядерного оружия и космических ракет.\nА потом подлые к****ы перестали за так давать газ и почалася боротьба знову.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1413329/#21064243",
+      "archive": ""
+    },
+    {
+      "date": "2017-07-21",
+      "time": "14:03",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], российский вариант Руты ты пропустил. Реабилитация и осуждение прошли при Хрущеве. В качестве охуенного бонуча территории Дикого поля м*****и оставили с атомными электростанциями и крупнейшими металлургическими комплексами.\nЧто тебе еще надо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1413329/#21064304",
+      "archive": ""
+    }
+  ]
+}

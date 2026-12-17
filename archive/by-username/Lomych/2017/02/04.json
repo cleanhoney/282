@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-02-04",
+      "time": "00:50",
+      "account": "Lomych",
+      "community": "abuse",
+      "kind": "post",
+      "quote": "А почему Политота с х*********ю на Д3 всегда в топе??!\nПросто интересуюсь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1301815/",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-04",
+      "time": "00:53",
+      "account": "Lomych",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "Вот и Главная х********ь нарисовалась — [user]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1301815/#19878445",
+      "archive": ""
+    },
+    {
+      "date": "2017-02-04",
+      "time": "10:04",
+      "account": "Lomych",
+      "community": "abuse",
+      "kind": "post",
+      "quote": "Странно, а почему политота и полка больше не в Топе за неделю?\nНеужели Йован этих х***********х свидолиберастов всё же нагнул?\n\nЭто я так просто, интересуюсь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1301943/",
+      "archive": ""
+    }
+  ]
+}

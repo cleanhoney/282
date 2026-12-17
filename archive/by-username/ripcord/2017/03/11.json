@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-11",
+      "time": "02:14",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Завидуй, вата!\nВ твоей Москве, вата, есть Международная Агенция Работы, откуда вас заберут работать в Гугл, Эпл и Боинг? Нет? Вот и выкуси! А в европейском Куiве есть! М*****и опять соснули! Не зря скакал Майдан!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1326790/",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-11",
+      "time": "04:38",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Грусть и зависть сжирают душу.\n\nВот оно! М*****и не только всегда угнетали, но и всегда завидовали свободным европейским укроинцам! А почему? А потому что м*****и все рабы! А укроинцы нерабы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1326790/#20171406",
+      "archive": ""
+    }
+  ]
+}

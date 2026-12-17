@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-26",
+      "time": "17:46",
+      "account": "acidass",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Обезьяны тупоролые, даже своего ничего придумать не смогли...такие же ущербные как х********и, у которых сейчас лучшая жизнь...наше мудачье того же самого хочет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1338325/#20292544",
+      "archive": ""
+    },
+    {
+      "date": "2017-03-26",
+      "time": "20:53",
+      "account": "acidass",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "а ведь х********д в этот бред будет верить...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1336936/#20294096",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-04-07",
+      "time": "05:19",
+      "account": "Zadunaysky",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user], а тебе зачем? таки гей? унитаз мыть?\nты еще и х***л што ле?? майдаун, пошел нах скакать отсюда!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1346117/#20378504",
+      "archive": ""
+    },
+    {
+      "date": "2017-04-07",
+      "time": "05:20",
+      "account": "Zadunaysky",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user], вот так внезапно всея–ватан, перекрасился в х***а и бегом в гейропу...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1346117/#20378509",
+      "archive": ""
+    }
+  ]
+}

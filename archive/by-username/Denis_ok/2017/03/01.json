@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-03-01",
+      "time": "09:44",
+      "account": "Denis_ok",
+      "community": "afflatus",
+      "kind": "comment",
+      "quote": "Эм...судя по биографии, человек без образования, из е*******й семьи, по–русски писал с трудом. Таких после этнического переворота в России было много. Реально полагали, что смогут занять место русских в русской же литературе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1319450/#20089764",
+      "archive": ""
+    }
+  ]
+}

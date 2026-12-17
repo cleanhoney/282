@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-11-04",
+      "time": "08:43",
+      "account": "Mihail2706",
+      "community": "warhistorypics",
+      "kind": "comment",
+      "quote": "[user], а сидели бы тихо, никто бы не пострадал, да?\nНу, не считая е****в? Под честное–фашистское слово.\n( и это, ты читал хоть? Местная она)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1478670/#21693232",
+      "archive": ""
+    },
+    {
+      "date": "2017-11-04",
+      "time": "09:15",
+      "account": "Mihail2706",
+      "community": "warhistorypics",
+      "kind": "comment",
+      "quote": "[user], ну, и вывод? Надо было выдать е****в и сидеть тихо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1478670/#21693311",
+      "archive": ""
+    }
+  ]
+}

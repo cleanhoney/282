@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-20",
+      "time": "12:25",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], Расово чистые должны возмутиться — вече это же у р***и было, в Новгороде, в диком улусе.\n Еврохохлам по статусу положены симпозиумы, конференции, брифинги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1469162/#21599704",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-20",
+      "time": "13:58",
+      "account": "SlafFIG",
+      "community": "zerkalo",
+      "kind": "comment",
+      "quote": "[user], \"бомбит\", \"подгорает\" — чувствуется опытный и прожженный диванный х*******н))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1469162/#21600357",
+      "archive": ""
+    }
+  ]
+}

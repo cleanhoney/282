@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-09-07",
+      "time": "14:15",
+      "account": "avot1ya",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "[user], вот и х***л нет. Всегда в Союзе их х*****и называли просто так короче, и никогда никто не обижался. Это разделение на х****в и украинцев прискакала вместе с западенцами. Они стали культивировать обиду к слову и ненависть к русским.,)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1442565/#21350701",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-07",
+      "time": "15:27",
+      "account": "avot1ya",
+      "community": "bestiarius",
+      "kind": "comment",
+      "quote": "[user], в современном дискурсе разные. Сегодня х***л это скакун майданутый, а украинец нормальный житель Украины. В СССР слово х***л не носило негативной коннотации",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1442565/#21351226",
+      "archive": ""
+    },
+    {
+      "date": "2017-09-07",
+      "time": "23:07",
+      "account": "avot1ya",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user], и сирийцы будут воевать с американцами до последнего х***а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1443251/#21353995",
+      "archive": ""
+    }
+  ]
+}

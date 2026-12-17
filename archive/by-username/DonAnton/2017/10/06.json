@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-06",
+      "time": "13:30",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user], разруха похоже у тебя в голове, как следствие частого поглощения информации из х******и. Я этого не замечаю в Донецке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1457909/#21518185",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-06",
+      "time": "14:49",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user], РФ принимает с ЛДНР паспортами, потому что руина не обслуживает эти территории — ведь удобно объявить их оккупированными и забить на их гражданские права. Копанки существуют с 90х они были и при Ющенко, ЛДНР тут не причем. Комендантский час существует, но не вижу в нем в условиях гражданской войны, когда \"доблестные\" ВСУ обстреливают мой город, а \"х***********ы\" устраивают терракты, ни каких проблем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1457909/#21518672",
+      "archive": ""
+    }
+  ]
+}

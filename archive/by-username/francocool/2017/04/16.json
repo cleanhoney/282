@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-04-16",
+      "time": "21:02",
+      "account": "francocool",
+      "community": "travel",
+      "kind": "comment",
+      "quote": "[user], Да мне похуй вообще, что ты там будешь делать, м******к, в твоей воображаемой вселенной.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1353005/#20445575",
+      "archive": ""
+    },
+    {
+      "date": "2017-04-16",
+      "time": "21:30",
+      "account": "francocool",
+      "community": "travel",
+      "kind": "comment",
+      "quote": "[user], Бессвязность твоих ответов и комментариев, на которые ты отвечаешь — это твой конек. Я это уже понял, м******к ))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1353005/#20445716",
+      "archive": ""
+    }
+  ]
+}

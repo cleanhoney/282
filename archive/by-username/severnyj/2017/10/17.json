@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2017-10-17",
+      "time": "14:49",
+      "account": "severnyj",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], пшел под юбку, ж****а — альфонс!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1466517/#21582274",
+      "archive": ""
+    },
+    {
+      "date": "2017-10-17",
+      "time": "22:11",
+      "account": "severnyj",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Блять. Я второй раз это посмотрел до конца. В первый с Гнойным. Ну вот гадость же. А посмотрел. Хоть и не хотел изначально, отключить не смог. Извращенство какое–то.\nЗы: я за Оксюморона. Е***й, сука, везде пролезет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1467436/#21584648",
+      "archive": ""
+    }
+  ]
+}
