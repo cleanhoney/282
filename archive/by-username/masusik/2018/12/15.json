@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-15",
+      "time": "19:01",
+      "account": "masusik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "ЕПУПЦ учреждена! СУГС! Как думаете, х****м в их новой церкви будут обрезание делать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1706445/#24155498",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-15",
+      "time": "21:38",
+      "account": "masusik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Через год будут ныть, что им томос злой м*********й хан подсунул, чтоб всех рассорить. Запомните этот твит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1706445/#24156256",
+      "archive": ""
+    }
+  ]
+}

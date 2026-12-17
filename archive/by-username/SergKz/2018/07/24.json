@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-24",
+      "time": "03:58",
+      "account": "SergKz",
+      "community": "news",
+      "kind": "comment",
+      "quote": "И что, никто таки не подумал про Волю Божью?\nЕ***и, вы меня разочаровываете!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1631395/#23270961",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-24",
+      "time": "05:06",
+      "account": "SergKz",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Справа прямо классический ж************ц, судя по шнобелю...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1631450/#23271052",
+      "archive": ""
+    }
+  ]
+}

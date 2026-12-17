@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-28",
+      "time": "09:55",
+      "account": "god_sr",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], мне не стыдно общаться на любом из 4 языков которыми я владею. Иногда приходится опускаться до уровня оппонента, потому что он может только выдавить из своей головы \"Лец ми спик фром май харт ин инглиш»\nЯзык страны агрессора — это воровской жаргон, пришедшим в Россию из питерских подворотен. А так же олигиновский со своими характерными майдаунами, х*****и, пиндосами и.т.д\nК счастью этот язык мне мало знаком и я им не пользуюсь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1712228/#24233235",
+      "archive": ""
+    }
+  ]
+}

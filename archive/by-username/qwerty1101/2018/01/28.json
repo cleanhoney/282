@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-28",
+      "time": "17:44",
+      "account": "qwerty1101",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], А \"таки Евгений\" знает, что он ж*д махровый. Он правда гордится, что он ж*д?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1530307/#22192922",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-28",
+      "time": "20:30",
+      "account": "qwerty1101",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "Вопрос был о том знает–ли Евгений, что Вы за глаза его ж***м называете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1530307/#22193825",
+      "archive": ""
+    }
+  ]
+}

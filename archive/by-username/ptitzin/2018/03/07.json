@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-07",
+      "time": "11:16",
+      "account": "ptitzin",
+      "community": "marketingporn",
+      "kind": "comment",
+      "quote": "[user], да, 10 лет — это они еще при Путине начинали, до крымнаша. Тоесть это х***ы–гастарбайтеры, разваливается их легенда",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1553942/#22439038",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-07",
+      "time": "12:41",
+      "account": "ptitzin",
+      "community": "marketingporn",
+      "kind": "comment",
+      "quote": "[user], да ты прям проник в суть. Но нет. Начинали как х***ы, а после крымнаша — освобожденные от х****в братушки, а остальные равшаны",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1553942/#22439530",
+      "archive": ""
+    }
+  ]
+}

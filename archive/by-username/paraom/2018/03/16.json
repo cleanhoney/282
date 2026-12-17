@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-16",
+      "time": "14:26",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], с чего вы взяли, что я организатор скачек? Здесь абсолютно адекватные, с лёгким флером цинизма, люди. Не скачут, бо м*****и и ватники. У нас прошивка другая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1559376/#22499634",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-16",
+      "time": "15:10",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ваш министр иностранных дел Дещица вообще скакал и бога х****в призывал, но то такое.\nМы к клеткам, в которых беснуются шимпанзе и стараются докинуть до нас говно, не подходим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1559543/#22500003",
+      "archive": ""
+    }
+  ]
+}

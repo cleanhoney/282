@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-16",
+      "time": "12:07",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], не х***ы, не х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1627034/#23227114",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-16",
+      "time": "22:17",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "В таких постах самое прикольное — х*****а, яростно минусующая свои же фоточки и видео. Непонятно, то ли стыдно, то ли правда глаза колет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1627711/#23230677",
+      "archive": ""
+    }
+  ]
+}

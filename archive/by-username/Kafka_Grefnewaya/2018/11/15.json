@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-15",
+      "time": "13:07",
+      "account": "Kafka_Grefnewaya",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], совсем дурак чтоле? В Москве чуть получше чем на Украине? Совсем уже х*******ы ебанулись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1690381/#23965139",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-15",
+      "time": "22:08",
+      "account": "Kafka_Grefnewaya",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], а, понятно. Ментов не любишь. А еще кого? У самого–то лицо видимо хорошее? А по поводу того, что ты мудило, — это так и есть. Назвать благодатнейший, красивейший, курортный, стратегический, исторический, винодельческий, торговый, портовый регион гирей, может только полный обмудок, или х******т на зарплате. Это такая же гиря как Прованс для Франции.х",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1690381/#23968458",
+      "archive": ""
+    }
+  ]
+}

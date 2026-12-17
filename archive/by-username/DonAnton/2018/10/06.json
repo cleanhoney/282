@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-06",
+      "time": "12:05",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "post",
+      "quote": "Бедный араб, псевдоукраинец...\nКрутится, как уж на сковородке. Для примера простой вопрос — где на государственном уровне объявлена война и идет война с РФ. А он бедный на ж****е исходится, но не дает прямой ответ на такой простой вопрос.\nPS: В целом замечательное интервью показывающий, что за чмо мальчик вНайом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1668952/",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-06",
+      "time": "15:46",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user], есть понятие южные славяне — украинцы, так называемые. А вНайем ч***а. Он даже не рожден на территории так называемой \"Украины\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1668952/#23724953",
+      "archive": ""
+    }
+  ]
+}

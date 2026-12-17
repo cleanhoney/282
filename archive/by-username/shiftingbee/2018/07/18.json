@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-18",
+      "time": "15:36",
+      "account": "shiftingbee",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], опять е***я косплеить пытаешься с расово верным представителем на моем конце? Ты сам скажи, что с ним не так по твоему мнению. Я ж про это спрашиваю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1628416/#23240413",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-18",
+      "time": "16:34",
+      "account": "shiftingbee",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], я знаю, как \"русский е***й\" звучит, но таки да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1628416/#23240846",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-09",
+      "time": "11:52",
+      "account": "ingermanland",
+      "community": "informburo",
+      "kind": "comment",
+      "quote": "[user], а ты х***к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1703088/#24113677",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-09",
+      "time": "15:37",
+      "account": "ingermanland",
+      "community": "uaz",
+      "kind": "comment",
+      "quote": "hi–hi–hi, тут где–то. Внизу, где \"отправить комментарий\", есть \"смайлы\". только х****м не говорите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1703073/#24114705",
+      "archive": ""
+    }
+  ]
+}

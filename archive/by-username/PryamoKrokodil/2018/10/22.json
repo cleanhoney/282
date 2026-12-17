@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-22",
+      "time": "08:36",
+      "account": "PryamoKrokodil",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], \"ч***и\" — этнофолизм, применять в неироничном контексте не нужно.\nпервое предупреждение (п 4.4.2, легкая ксенофобия)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1677344/#23822852",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-22",
+      "time": "10:22",
+      "account": "PryamoKrokodil",
+      "community": "crocodile-report",
+      "kind": "comment",
+      "quote": "kabanista, предупреждение за \"ч***и\", (п. 4.4.2, легкая ксенофобия)\nMG0, первое и второе предупреждение (п 4.2 переход на личности)\nGebo, предупреждение (п. 4.2, переход на личности)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1663911/#23823261",
+      "archive": ""
+    }
+  ]
+}

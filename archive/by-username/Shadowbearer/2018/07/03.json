@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-03",
+      "time": "11:16",
+      "account": "Shadowbearer",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "[user], а если в море заведутся е***и, оно высохнет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1621101/#23149288",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-03",
+      "time": "11:19",
+      "account": "Shadowbearer",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "Любая философия согласна,\nЧто в мире от е****в нет спасенья.\nНауке только до конца не ясно,\nКак делают они землетрясенья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1621101/#23149305",
+      "archive": ""
+    }
+  ]
+}

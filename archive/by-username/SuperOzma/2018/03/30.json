@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-30",
+      "time": "17:24",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], м*****и полезли у вас шавок последнее отбирать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1567246/#22595292",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-30",
+      "time": "17:27",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], что там с оплотом х*********й пидорас?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1567246/#22595315",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-30",
+      "time": "23:20",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], да–да, у х****в всегда проблемы были с переводом и восприятием мира.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1567246/#22597294",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-30",
+      "time": "23:25",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], все, сломался х***л, оплот у него походу как бэтмобиль.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1567246/#22597317",
+      "archive": ""
+    }
+  ]
+}

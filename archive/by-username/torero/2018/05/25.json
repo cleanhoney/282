@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-25",
+      "time": "14:31",
+      "account": "torero",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Ты ж х***л. Употребляя слово \"наших\", ты реально палишь всю порошенковскую конторку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1602087/#22933558",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-25",
+      "time": "14:34",
+      "account": "torero",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Поскорее бы уже достроили вторую ветку СП. Чтобы этот блядский х*******к уже вымер раз и навсегда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1602087/#22933580",
+      "archive": ""
+    }
+  ]
+}

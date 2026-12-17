@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-09",
+      "time": "16:09",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], х***ы созданы господом нашим именно для того, чтобы над ними смеяться. Иного предназначения у х****в нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1703313/#24114844",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-09",
+      "time": "16:11",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], при чем тут рознь? Украину захватило оголтелое х********о, взяв в заложники нормальных украинцев. Смеяться над долбоебами не только можно, но и нужно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1703313/#24114857",
+      "archive": ""
+    }
+  ]
+}

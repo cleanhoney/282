@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-25",
+      "time": "16:48",
+      "account": "kudejar",
+      "community": "ivendar",
+      "kind": "comment",
+      "quote": "Стёб если только за блатные аккорды. Остальное обычная ж*******я романтика.\nНа вот стёб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1602166/#22934499",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-25",
+      "time": "17:04",
+      "account": "kudejar",
+      "community": "ivendar",
+      "kind": "comment",
+      "quote": "[user], в инкубаторах, биореакторах и прочих лепрозориях. Ж*******я романтика это шансон так то, ну да чуток куртуазен как и позволено ж***м, вечным скитальцам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1602166/#22934571",
+      "archive": ""
+    }
+  ]
+}

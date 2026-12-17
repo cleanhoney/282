@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-15",
+      "time": "17:06",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], в тот то всё и дело, что тс, не видит разницы. У х****в пропагандируется ненависть конкретно к русским и всему русскому. Юнармия не ставит целью воспитания ненависти к кому–либо. Там учат просто любить Родину и принеобходимлсти защитить её.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1690871/#23966706",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-15",
+      "time": "17:18",
+      "account": "hott_griff",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], ну да. Для всяких «не наших» типо пшеков и х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1690880/#23966802",
+      "archive": ""
+    }
+  ]
+}

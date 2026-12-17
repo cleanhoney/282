@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-29",
+      "time": "07:11",
+      "account": "NigilistNeo",
+      "community": "stihi-polit",
+      "kind": "comment",
+      "quote": "[user], ты совсем ничего не знаешь про е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1633831/#23301644",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-29",
+      "time": "13:50",
+      "account": "NigilistNeo",
+      "community": "stihi-polit",
+      "kind": "comment",
+      "quote": "[user], чтобы уехать в Израиловку, нужно доказать, что ты е***й.\nДоказательства принимают только по матери.\nТак что не пизди.\nТочнее говоря, прикрути хуцпу. Здесь не только ты умеешь хуцпить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1633831/#23302898",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-29",
+      "time": "19:31",
+      "account": "NigilistNeo",
+      "community": "stihi-polit",
+      "kind": "comment",
+      "quote": "[user], ты не е***й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1633831/#23304278",
+      "archive": ""
+    }
+  ]
+}

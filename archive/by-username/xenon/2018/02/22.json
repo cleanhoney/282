@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-22",
+      "time": "10:01",
+      "account": "xenon",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], Я вот про Старикова не уверен. Может быть он в плену своих желаний (ну ведь приятно верить в то, что у нас сама лучшая страна, а все остальные страны нам просто завидуют, это, мне кажется, очень сильная ловшка), а может быть — просо работает. У него есть свое имя–бренд, есть своя платежеспособная аудитория–покупатели. Он может выпустить для нее максимум 1 книжку \"Как я вам наврал\" или еще сто тысяч книжек \"Как ж********ы погубили Россию\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1546360/#22356729",
+      "archive": ""
+    }
+  ]
+}

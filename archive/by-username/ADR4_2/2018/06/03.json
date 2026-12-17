@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-03",
+      "time": "13:33",
+      "account": "ADR4_2",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], Я не сильно следил за ситуацией, поэтому и спросил. Вы же в первом же комментарии \"пёрнуть в лужу\", в следующем — \"коричневая субстанция в шароварах\", \"х***л\".\n\nМожет стоит сначала разговаривать на человеческом начать, а потом уже, в белом плаще, рассуждать об уважении альтернативного мнения?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1606695/#22984198",
+      "archive": ""
+    }
+  ]
+}

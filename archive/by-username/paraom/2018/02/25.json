@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-25",
+      "time": "21:02",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], зачем вы их тГавите? Шумеры уже десять раз перемогли монголо–кацапов, взяли Кубань, утопили Мост и похоронили Бога х****в. Не мешайте мриям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1548139/#22376898",
+      "archive": ""
+    },
+    {
+      "date": "2018-02-25",
+      "time": "23:03",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], сейчас набегут кастрюли и начнут ныть об обещаниях клятых м******й дойти за три дня до Кукуева.\nЧто характерно, посыл кастрюль будет дуалистическим. С одной стороны, обещали, с другой стороны, не пошли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1548180/#22377593",
+      "archive": ""
+    }
+  ]
+}

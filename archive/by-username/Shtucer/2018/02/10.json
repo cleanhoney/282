@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-10",
+      "time": "22:52",
+      "account": "Shtucer",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], давай уж и этих:\n\"Не понять вам, живущим в квартирах:\n Пидорасам, студентам, ж***м\n Красоту настоящего мира,\n Где бродить только нам мужикам\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1538070/#22284719",
+      "archive": ""
+    }
+  ]
+}

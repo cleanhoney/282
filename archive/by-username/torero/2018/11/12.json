@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-12",
+      "time": "09:06",
+      "account": "torero",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Путин –170см, Макрон –173см. Прям гигант на фоне карлика. Ну понятно, что еще х**********м обсуждать, не жалобный же щенячий взгляд х*********а при виде американского хозяина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1689190/#23945058",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-12",
+      "time": "14:24",
+      "account": "torero",
+      "community": "teletype",
+      "kind": "comment",
+      "quote": "[user], Я даже не знаю, какой ты по счету х***л, который полностью подтверждает тотальную интеллектуальную деградацию на Окраине.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1688803/#23946673",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-12",
+      "time": "21:20",
+      "account": "torero",
+      "community": "teletype",
+      "kind": "comment",
+      "quote": "[user], Странно, х***ы вроде не замерзают, но зачем–то требуют включить отопление.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1688803/#23949069",
+      "archive": ""
+    }
+  ]
+}

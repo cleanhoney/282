@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-07",
+      "time": "12:36",
+      "account": "nevmer",
+      "community": "marketingporn",
+      "kind": "comment",
+      "quote": "[user], Ну да, это удобно. Как, что–то не нравится, так жители оккупированного Крыма — х***ы, как надо чем–то срочно гордиться — так свои братушки, которых надо защищать путем оккупации.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1553942/#22439500",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-07",
+      "time": "12:47",
+      "account": "nevmer",
+      "community": "marketingporn",
+      "kind": "comment",
+      "quote": "[user], Х***ы превращаются в братушек? Интересный поворот. С другой стороны, на россии, согласно многим свидетельствам крымские братушки часто в глазах смотрящих россиян превращаются в х****в и обратно. Такая вот незавидная доля крымнашевцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1553942/#22439579",
+      "archive": ""
+    }
+  ]
+}

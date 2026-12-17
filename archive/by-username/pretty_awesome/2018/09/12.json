@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-12",
+      "time": "20:03",
+      "account": "pretty_awesome",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], надо дольше в потолок плевать, когда какое–то чмо начинает здесь про \"х****в\" срать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1656273/#23577294",
+      "archive": ""
+    }
+  ]
+}

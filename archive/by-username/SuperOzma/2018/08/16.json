@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-16",
+      "time": "15:34",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], и без Крыма ты был бы таким же х**********м и свонотой, пшёл на хуй жопал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1639278/#23406804",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-16",
+      "time": "18:19",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], так ты дебил в глаза долбишься, я никого не защищаю, я тебя уёбка х***а обсираю, съеби отсюда шавка жалкая, опустили вас гандонов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1639278/#23407696",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-16",
+      "time": "23:04",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], хуй ты х********й лижешь уебан, а не гражданин РФ, таких граждан как ты надо ссаными тряпками в шумерию загонять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1639278/#23409302",
+      "archive": ""
+    }
+  ]
+}

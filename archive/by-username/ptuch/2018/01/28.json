@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-28",
+      "time": "12:46",
+      "account": "ptuch",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "У меня заказчик есть — таки Евгений.\nЖ*д махровый, не стесняется этого, а наоборот даже.\n\nОн в армии в танковых войсках служил, ну и танк — перевернул.\nВ общем ему НАТО медаль должно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1530307/#22191634",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-28",
+      "time": "13:19",
+      "account": "ptuch",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], Картриджи к принтеру покупали. Обзвонил кучу магазинов и выдал:\n\n — Блять! Кругом одни е***и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1530307/#22191739",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-28",
+      "time": "19:13",
+      "account": "ptuch",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], На 100% не скажу, но на 99% — уверен что знает.\n\nТем более у него присказка — \"Блять, кругом одни е***и!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1530307/#22193390",
+      "archive": ""
+    }
+  ]
+}

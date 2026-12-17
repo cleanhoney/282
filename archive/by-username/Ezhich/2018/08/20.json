@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-20",
+      "time": "00:18",
+      "account": "Ezhich",
+      "community": "anob",
+      "kind": "comment",
+      "quote": "[user], Что х*****а минусишь? Это твой журналист сказал. При том это все фактаж. Бугага. Но ты минуси, так победим!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1643910/#23424693",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-20",
+      "time": "23:47",
+      "account": "Ezhich",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Здесь тебе докажут что холодная вода на Украине горячая! Ведь у щирого х***а кровь — кипяток! А градусник покажет 36.6. Значит 15 градусов из под крана это и есть как раз горячая водица. Все просто.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1644657/#23431050",
+      "archive": ""
+    }
+  ]
+}

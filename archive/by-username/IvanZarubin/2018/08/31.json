@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-31",
+      "time": "17:23",
+      "account": "IvanZarubin",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], Зато х***ы бесстрашно поскуливают из–за натовских спин, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1650561/#23501223",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-31",
+      "time": "17:43",
+      "account": "IvanZarubin",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "Вот это атака ботов! Х***ы явились минусовать всей бригадой. Охренеть, сколько на Д3 этого дерьма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1650561/#23501355",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-12",
+      "time": "12:52",
+      "account": "TIMONYA",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Ну охуеть теперь! Новость дня! Теперь все запутинцы обосуться от счастья, а все \"х***ы\" нагадят в штаны от горя. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1689247/#23946097",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-12",
+      "time": "13:24",
+      "account": "TIMONYA",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], С хуяли ты мне указываешь что делать, ч***а ты иракская. :) Что за кретины то с Ирака то с Сомали... блять неужели вы живете в такой жопе, что вам стыдно написать свое местоположение.?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1689247/#23946294",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-03",
+      "time": "01:49",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], \"Не черта ли этой национальной ментальности?\"\nХаляву любят все. Но никто не любит ее так, как х***ы. Собственно, само слово \"халява\" — украинское.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1551232/#22411563",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-03",
+      "time": "02:18",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Как это без рунета? А где же тогда гоняться за м*******и с криками \"Отъебитесь от нас\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1551232/#22411606",
+      "archive": ""
+    }
+  ]
+}

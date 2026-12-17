@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-29",
+      "time": "08:10",
+      "account": "Voen47",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], зря смеёшься, этого ж**а в конце расстреляли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1681341/#23864794",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-29",
+      "time": "09:58",
+      "account": "Voen47",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], а тебе самому не надоело над ж****и смеяться?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1681341/#23865217",
+      "archive": ""
+    }
+  ]
+}

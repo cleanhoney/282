@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-27",
+      "time": "08:53",
+      "account": "torero",
+      "community": "cinema",
+      "kind": "comment",
+      "quote": "[user], О, кастрюльки как возбудились! Молодцы! Теперь всем х****м, рагулям и прочему быдлу дружно минусовать этот коммент.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1527802/#22186322",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-27",
+      "time": "08:54",
+      "account": "torero",
+      "community": "cinema",
+      "kind": "comment",
+      "quote": "[user], Ты то что тут забыл? И, кстати, почему на русском мне пишешь. Типичная шизофрения по–х******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1527802/#22186327",
+      "archive": ""
+    }
+  ]
+}

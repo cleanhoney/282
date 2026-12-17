@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-13",
+      "time": "21:53",
+      "account": "Beo",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], может даже от ч***к–геев",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1626360/#23213819",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-13",
+      "time": "22:49",
+      "account": "Beo",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], то есть ч***и и голубые — это люди ненормальные?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1626360/#23214250",
+      "archive": ""
+    }
+  ]
+}

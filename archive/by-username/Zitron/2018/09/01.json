@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-01",
+      "time": "09:09",
+      "account": "Zitron",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "Воюют х***ы с русскими пятый год.\nУбили украинца.\nПеремога.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1650712/#23505202",
+      "archive": ""
+    }
+  ]
+}

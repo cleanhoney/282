@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-01",
+      "time": "11:33",
+      "account": "porokh",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Только что был в Ставрополе и встретил знакомого. Попросил не говорить о политике и хоккее да и вообще хотел помолчать и прогуляться, но\n\"Олимпиада — хоккей — мы победили! — а че там у х****в? — ты сраный либерал\"\nТак что, на юге все в порядке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1549657/#22398660",
+      "archive": ""
+    }
+  ]
+}

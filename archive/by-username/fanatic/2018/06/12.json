@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-12",
+      "time": "12:54",
+      "account": "fanatic",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], вау, перед нами не особо упертый х***л! Откроем шампанское, господа!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1611097/#23030385",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-12",
+      "time": "14:16",
+      "account": "fanatic",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], ох, как мощно горит х********н! Заглядение! А как с группировкой украинских спутников дела обстоят? Не подскажешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1611097/#23030675",
+      "archive": ""
+    }
+  ]
+}

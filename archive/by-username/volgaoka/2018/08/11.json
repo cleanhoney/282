@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-11",
+      "time": "11:17",
+      "account": "volgaoka",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user], да какой из него е***й, он в синагоге небось ни разу не был\n\n[image: https://cdn.jpg.wtf/futurico/ec/52/1533975465-ec521beddb1d19be93ab476549f7b801.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1640091/#23377235",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-11",
+      "time": "15:19",
+      "account": "volgaoka",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], вообще–то это называется коллаборационист и, таки да, можно. Вот, например, западенские х***ы — коллаборационисты Вашингтона, которые хотят быть коллаборационистами на неродном Донбассе",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1640215/#23378064",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-11",
+      "time": "17:45",
+      "account": "volgaoka",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], да потому что из него е***й как из говна пуля",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1640255/#23378600",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-17",
+      "time": "00:09",
+      "account": "separ",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], иди с х*****и поплачь, а то они себе от горя за пиндосского летуна всю шерсть на жопе выдрали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1674851/#23788193",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-17",
+      "time": "00:28",
+      "account": "separ",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], а х****в никто не считает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1674851/#23788288",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-17",
+      "time": "09:59",
+      "account": "separ",
+      "community": "transport",
+      "kind": "comment",
+      "quote": "Ого, х*****а и маскодрочеры тут как тут!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1674946/#23789699",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-17",
+      "time": "10:36",
+      "account": "separ",
+      "community": "transport",
+      "kind": "comment",
+      "quote": "[user], х**********р тупых х****в это всегда весело. А самим х****м не привыкать, утрутся и всех делов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1674946/#23789973",
+      "archive": ""
+    }
+  ]
+}

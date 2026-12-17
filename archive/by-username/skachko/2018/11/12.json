@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-12",
+      "time": "09:23",
+      "account": "skachko",
+      "community": "shestakov",
+      "kind": "comment",
+      "quote": "[user], х*****е швайне, почему ты пытаешься говорить на запрещенном языке? Тебе не идет, хрюкай на своей (или в своей, не знаю, как у вас сейчас мода велит).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1689044/#23945119",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-12",
+      "time": "16:13",
+      "account": "skachko",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], тот и главнее. Тут же все просто. Кто ниже — тот стоит на коленях перед тем, кто выше. Какие еще варианты могут быть? У них там четыре градации роста — четвереньки, мослы, м*****ь, немоскаль.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1689190/#23947233",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-12",
+      "time": "16:14",
+      "account": "skachko",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], да, кстати, это несправедливое обвинение. Навальный же сказал, что Крым — бутерброд. И хуй х***ы его получат. Может еще и Харьков у них отберет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1689190/#23947237",
+      "archive": ""
+    }
+  ]
+}

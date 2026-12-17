@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-07",
+      "time": "12:14",
+      "account": "Kafka_Grefnewaya",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], кастрюлька, ты всё еще крышкой гремишь? Не сорвало еще? Могу газку добавить, чтобы посильнее припекло. А болезнь да, согласен. Но она не опасная и смешная, сродни легкой зависимости — х*********я называется. Я заядлый х*******б, если что.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1685444/#23918284",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-07",
+      "time": "19:12",
+      "account": "Kafka_Grefnewaya",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], х***л он и в Гондурасе х***л — вечный повод для стёба! Вот смотри, украинские депутаты пишут матерное письмо Путину. Разве не смешно?[image: https://cdn.jpg.wtf/futurico/7f/95/1541607122-7f955f198b59ce9c3caaaf302b4b1f3e.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1685444/#23921015",
+      "archive": ""
+    }
+  ]
+}

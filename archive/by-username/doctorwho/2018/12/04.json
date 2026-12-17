@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-04",
+      "time": "12:04",
+      "account": "doctorwho",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], толя, скорее, белорус. А ты как, тоже, как тот вонючий козел, ж***в по запаху узнаешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1700556/#24082985",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-04",
+      "time": "17:55",
+      "account": "doctorwho",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], ну ладно, не возмущайтесь. Потом, когда успокоитесь, расскажите, какие у вас был неприятные эпизоды, связанные с е*****и, как у вас создалась такая психологическая установка, как развилась подозрительность, заставляющая видеть в каждом рассказе, где отрицательный герой не той национальности, а положительный, о ужас! — е***й, видеть в этом пропаганду е*******й исключительности.\nВедь просто так это не могло развиться.\nДа, и непременно разыщите в сети и почитайте гениальный рассказ Аксенова Победа.\nПравда, по арийским законам он е***й, но все считают его русским писателем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1700556/#24084984",
+      "archive": ""
+    }
+  ]
+}

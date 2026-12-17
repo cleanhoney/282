@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-25",
+      "time": "01:27",
+      "account": "Tkiss33",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "А еще у них Марка Твена запрещают (линчуют}. А что там у х****в? Иарка Твега не запрещают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1662866/#23653004",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-25",
+      "time": "09:59",
+      "account": "Tkiss33",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "Ходят слухи, что гиркин таки е***й и все это хабадский заговор, для взаимного самоуничтожения славян, и освождения места под новую хазарию",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1662892/#23654020",
+      "archive": ""
+    }
+  ]
+}

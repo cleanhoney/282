@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-17",
+      "time": "18:17",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "Бесит, когда х*****а и этот подсайт захватила, а ведь хорошо всё начиналось. Пидор [user] тебя в первую очередь касается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1628175/#23235339",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-17",
+      "time": "18:34",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], невмер это лютый х***л. Религия для всех и каждый волен к ней относиться как сам хочет, критиковать конечно можно, но критиковать всё подряд глупо, хочется людям ходить на крестные ходы пожалуйста. Я ещё могу понять местных критикующих, которым крестный ход непосредственно мешает жить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1628175/#23235445",
+      "archive": ""
+    }
+  ]
+}

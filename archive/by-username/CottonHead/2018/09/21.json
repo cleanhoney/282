@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-21",
+      "time": "10:50",
+      "account": "CottonHead",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], надо это рассказать екатеринбуржцам, которые массово едут \"мочить х****в\" на Донбасс.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1660595/#23632209",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-21",
+      "time": "14:33",
+      "account": "CottonHead",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], местные украинцы позиционируют себя как \"х****в\", коими, скорее всего, и являются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1660595/#23633831",
+      "archive": ""
+    }
+  ]
+}

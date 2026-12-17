@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-21",
+      "time": "18:12",
+      "account": "Surge",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], из статьи в посте:\n« эксперт на основании материалов следствия сделала вывод о том, что лозунги «Россия для русских» и «Убивай х**а», которые выкрикивали нападавшие, не были направлены на разжигание межнациональной розни.»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1644857/#23435977",
+      "archive": ""
+    }
+  ]
+}

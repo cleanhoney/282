@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-10",
+      "time": "11:20",
+      "account": "Issues",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], предсказуемо появление х****в с язвительными комментариями в темах, до которых самим не то, что до Луны — до Нептуна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1518681/#22072908",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-10",
+      "time": "18:45",
+      "account": "Issues",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], здешних комментаторов–х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1518681/#22075673",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-10",
+      "time": "23:46",
+      "account": "Issues",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], х***ы это что такие нигеры? Только х****м себя так позволено называть?\nТак какое отношение х***ы–комментаторы тут имеют отношение к ракете–то?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1518681/#22077764",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-28",
+      "time": "00:29",
+      "account": "voldemarGGG",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], так в том и мякотка, что подавляющее большинство комментаторов среагировали только на второй камент стандартным набором \"Чо там у х****в\". Это говорит о таком же уровне, как и аналитиков с КДПВ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1549362/#22389978",
+      "archive": ""
+    },
+    {
+      "date": "2018-02-28",
+      "time": "01:23",
+      "account": "voldemarGGG",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], заплюсованные — это больше нуля. Раньше частенько заглядывал в уголок Эксперова. Сейчас всё реже и реже. Какая–то калька союза т.п. загонов в каментах. Если.ы здесь собрались поржать то люто поручили бы мудаков со \"скакунами, свинособаками, х************и, рашкованами, и т.п.\"\n\nИ ушел в закат, завернувшись в чёрный плащ с кровавым подбоем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1549362/#22390206",
+      "archive": ""
+    }
+  ]
+}

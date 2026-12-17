@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-03",
+      "time": "14:39",
+      "account": "suriya",
+      "community": "img",
+      "kind": "comment",
+      "quote": "Вывеска на входе в украинский магазин на идише: \"Ж***м в 10 раз дороже\".\n\n[user]: Это дискриминация!\n [user]: Обратитесь к продавцу — вам продадут хоть арбуз, хоть кавун, хоть watermelon по одной цене. Относитесь к жизни с юмором!\n\nНа Украине нацизма нет! (на самом деле есть, наимахровейший причем).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1606725/#22984485",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-03",
+      "time": "15:16",
+      "account": "suriya",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user],\n\nЧто ты виляешь? Е****м на их языке пишут ценник дороже.\n\nКакова твоя реакция в 1939 году и сейчас?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1606725/#22984636",
+      "archive": ""
+    }
+  ]
+}

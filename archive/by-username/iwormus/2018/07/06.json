@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-06",
+      "time": "22:38",
+      "account": "iwormus",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Незначительные телесные повреждения и свобода всего\nНу так, чисто по европейски.\nМ******й на ножжжи, до сих пор. Иди и попробуй, чучело.\nМного чего написал, но стер.\nУдачи в эуропэцкам саузе и нате. Порошенко и Трамп спасут Францию.\nМякушка с 06.35\nд.б.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1623087/",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-06",
+      "time": "23:08",
+      "account": "iwormus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user],\nА это не с Украины. Это про м******й и Европу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1623087/#23173794",
+      "archive": ""
+    }
+  ]
+}

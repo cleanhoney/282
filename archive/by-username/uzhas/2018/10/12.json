@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-12",
+      "time": "18:52",
+      "account": "uzhas",
+      "community": "citatio",
+      "kind": "post",
+      "quote": "Хорошие новости. К черту лицемерие!\nСкачет на своем подсайте Олдровер, радуясь разрушению авиабазы во Флориде. В комментах он необычайно остроумно и оригинально нагибает х****в(казалось бы, при чем здесь х***ы?) При этом как бы не замечая, что ведет себя и скачет он абсолютно так же.\n\nК черту лицемерие, кричит лицемер.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1672720/",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-12",
+      "time": "19:01",
+      "account": "uzhas",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], а зачем вести себя как х***л и что–то там рассказывать про лицемерие?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1672720/#23762917",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-12",
+      "time": "19:05",
+      "account": "uzhas",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], так и х*****а ведет себя так же. Чем ты отличаешься?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1672720/#23762939",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-12",
+      "time": "19:07",
+      "account": "uzhas",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], х*****е не место на Аэроспейце потому, что она ведет себя точно так же, как ты? Ну какой же ты лицемер.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1672720/#23762957",
+      "archive": ""
+    }
+  ]
+}

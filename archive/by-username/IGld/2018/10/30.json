@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-30",
+      "time": "08:38",
+      "account": "IGld",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], по–вашему рашка и х*******я, это симметрично? Тогда уж кацапия. Если банить, то за кацапию и х*******ю, потому как это шовинизм, а вот рашка вполне нормально.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1679951/#23871627",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-30",
+      "time": "10:59",
+      "account": "IGld",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], нет, вы ошибаетесь. М*****ь, это вообще не национальность (как х***л или кацап), не синоним русского. Это скорее ближе к ватнику. М*****и, это такие себе россияне–имперцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1679951/#23872263",
+      "archive": ""
+    }
+  ]
+}

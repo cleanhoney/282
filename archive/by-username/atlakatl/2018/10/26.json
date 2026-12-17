@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-26",
+      "time": "08:06",
+      "account": "atlakatl",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], ты задаёшь идиотские вопросы и сам на них отвечаешь. Прибалтийский е***й это клиника. Особенно фрейдовское \"изгой\" порадовало. Отшила в кабаке пышнотелая латышка?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1679631/#23848063",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-26",
+      "time": "08:32",
+      "account": "atlakatl",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], прописка это ты знаешь. Гражданин или рылом не вышел?\nА е***й это именно самоощущение. Гены морщатся в недоумении и редукцируются у особо упёртых националистов. Короче, член стоять не будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1679631/#23848155",
+      "archive": ""
+    }
+  ]
+}

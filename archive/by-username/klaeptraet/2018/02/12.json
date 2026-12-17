@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-12",
+      "time": "14:24",
+      "account": "klaeptraet",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Украинство сиречь х*****м, во всей красе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1539281/#22293870",
+      "archive": ""
+    },
+    {
+      "date": "2018-02-12",
+      "time": "19:59",
+      "account": "klaeptraet",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], Похоже, что все, кто попадает в сегодняшнюю вна404, теряют человеческий облик. Вот обитающий нонче вна Х*****д АркашаБабченко на мордокниге.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1539281/#22295582",
+      "archive": ""
+    }
+  ]
+}

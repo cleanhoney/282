@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-06",
+      "time": "14:28",
+      "account": "einherjar",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], в твоих мечтах разве что.\nЗачем нам меряться с х*****и? У них же нет ничего. Как видишь — даже первый (он же единственный) национальный спутник до сих пор не на орбите из–за того, что всё спиздили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1701745/#24096230",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-06",
+      "time": "14:53",
+      "account": "einherjar",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], беги туши пердачелло, х******к ты наш космический. Ждём продолжения великой саги:\n[image: https://cdn.jpg.wtf/futurico/4e/87/1544097221-4e87fa71835170c78120b2fb0b12ac0a.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1701745/#24096418",
+      "archive": ""
+    }
+  ]
+}

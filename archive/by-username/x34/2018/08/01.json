@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-01",
+      "time": "14:00",
+      "account": "x34",
+      "community": "cinema",
+      "kind": "comment",
+      "quote": "[user],\nВстречаются два е***я.\n — Слушал я \"Битлз\", не понравилось. Картавят,\nфальшивят, сто только в них находят?\n — А где же ты их слышал?\n — Мне Мойша напел.\n\nВообщем я примеры дал, а смотреть или нет — то уже дело ваше :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1635205/#23319072",
+      "archive": ""
+    }
+  ]
+}

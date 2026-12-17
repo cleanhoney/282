@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-04-21",
+      "time": "04:30",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Кто о чем, а х***ы про \"висьсвитзнамы\". Попуститесь, вашу карту уже в отбой скинули, сейчас другая игра пошла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1581196/#22731471",
+      "archive": ""
+    },
+    {
+      "date": "2018-04-21",
+      "time": "16:18",
+      "account": "Zianovietrusiki",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], Советским союзом управляет х***л с кукурузными мозгами, Украина под шумок отжимает российский Крым.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1581867/#22734038",
+      "archive": ""
+    }
+  ]
+}

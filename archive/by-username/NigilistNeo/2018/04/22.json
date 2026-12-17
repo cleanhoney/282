@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-04-22",
+      "time": "09:27",
+      "account": "NigilistNeo",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], ну ты дебил.\nА на видео \"м*******у на гиляку\" из Львова прививают любовь к другим нациям?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1582058/#22737247",
+      "archive": ""
+    },
+    {
+      "date": "2018-04-22",
+      "time": "21:12",
+      "account": "NigilistNeo",
+      "community": "it",
+      "kind": "comment",
+      "quote": "[user], и с точки зрения погибших в Питере в теракте и их родственников тоже.\nОн покрывал террористов. Под лозунгами про свободу.\nКак эсесовцы в 1942–м шли освобождать русских людей от тирании ж*************в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1582570/#22741048",
+      "archive": ""
+    }
+  ]
+}

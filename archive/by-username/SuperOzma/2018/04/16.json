@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-04-16",
+      "time": "10:06",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], не может х***л за Путина голосовать, не гони.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1575812/#22697210",
+      "archive": ""
+    },
+    {
+      "date": "2018-04-16",
+      "time": "16:48",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], не–а, лол, бывает, что русские голосуют за Путина или за Собчак, а х***ы ни за кого не могут, лол.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1575812/#22699549",
+      "archive": ""
+    }
+  ]
+}

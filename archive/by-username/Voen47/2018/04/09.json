@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-04-09",
+      "time": "09:25",
+      "account": "Voen47",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], зачем нам искать точный эквивалент чужому ненужному слову, если мы имеем десятки своих?\n\nМеня умиляет когда безродные непойми кто пытаются учить русских людей жизни. Е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1573723/#22652256",
+      "archive": ""
+    },
+    {
+      "date": "2018-04-09",
+      "time": "21:18",
+      "account": "Voen47",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], поясните свою мысль.\nУбийц можно убивать? А если убийцы — е***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1573723/#22655948",
+      "archive": ""
+    }
+  ]
+}

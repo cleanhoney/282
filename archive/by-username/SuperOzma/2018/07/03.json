@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-03",
+      "time": "11:13",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], по нику видно, что вы любитель сосать хуи, я быдаже сказал, что вы профессионал сосать хуи. Пшёл прочь подстилка х********я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1620696/#23149258",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-03",
+      "time": "16:44",
+      "account": "SuperOzma",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], тем хуже, ты в статусе москвич подстилка у х***а, позорище ебаное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1620696/#23151374",
+      "archive": ""
+    }
+  ]
+}

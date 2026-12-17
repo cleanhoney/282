@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-09",
+      "time": "17:55",
+      "account": "Zitron",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\nМожешь не продолжать.\nДля х***а последняя надежда, что русские с вилами на виллы подымутся.\nТогда то уже запануете, правда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1703027/#24115433",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-09",
+      "time": "18:34",
+      "account": "Zitron",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\n\nНу, с таким хамлом общаться — себя не уважать.\nПшло нахуй, чмо х********е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1703027/#24115611",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-09",
+      "time": "18:49",
+      "account": "Zitron",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\n\nШо, опять? На мирного украиньского бота напали злобные м*****и?\nХлеборезку фильтруй для начала, хамло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1703027/#24115687",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-09",
+      "time": "18:57",
+      "account": "Zitron",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\n\nУвага, увага, х*******а нахуй послали.\nСрочно звонок в ОБСЕ и заседание ООН!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1703027/#24115721",
+      "archive": ""
+    }
+  ]
+}

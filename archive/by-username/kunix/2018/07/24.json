@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-24",
+      "time": "01:41",
+      "account": "kunix",
+      "community": "loony_song",
+      "kind": "comment",
+      "quote": "Х******и клевые :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1631368/#23270733",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-24",
+      "time": "12:17",
+      "account": "kunix",
+      "community": "loony_song",
+      "kind": "comment",
+      "quote": "[user],\n>х***ы генетически неполноценные\nгде–то там на небесах умилился Гитлер...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1631368/#23272632",
+      "archive": ""
+    }
+  ]
+}

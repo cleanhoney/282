@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-30",
+      "time": "12:58",
+      "account": "NigilistNeo",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user], польских е****в, как и белорусских, Гитлеру разрешили убивать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1530121/#22203566",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-30",
+      "time": "23:04",
+      "account": "NigilistNeo",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "[user], а может не надо сюда эту хуйню х********ю тащить про голодомор?\nУкроСМИ на голодоморе помешены. Адекватностью и здравым смыслом там и не пахнет.\nКроме того, не хуй переводить тему разговора.\nТипа \"а у Вас негров линчуют\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1531703/#22207867",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-16",
+      "time": "19:49",
+      "account": "fanatic",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], х***ы правды боятся. Правда глаза колет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1627711/#23229828",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-16",
+      "time": "20:36",
+      "account": "fanatic",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], тупорылый х***л считает количество плюсиков в карме показателем успеха. Ну почему я не удивлен? Вот поэтому вас, как лохов, \"на плюсики\" и развели, а вы, лошье тупорылое, ради \"плюсиков\" свою страну сами расхуячили.\n\nПоделом вам! Долбоебов надо наказывать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1627711/#23230093",
+      "archive": ""
+    }
+  ]
+}

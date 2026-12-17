@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-16",
+      "time": "04:10",
+      "account": "Zianovietrusiki",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Какая разница, как реагируют м*****и? Вы–то ведете себя как дикари. Еще и гордитесь этим, натурально дичь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1597106/#22880043",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-16",
+      "time": "08:55",
+      "account": "Zianovietrusiki",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Это я давно заметил, бегаете по всему рунету за м*******и с криками \"отъебитесь от нас!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1597106/#22880501",
+      "archive": ""
+    }
+  ]
+}

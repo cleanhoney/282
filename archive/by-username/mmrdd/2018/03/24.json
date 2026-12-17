@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-24",
+      "time": "18:13",
+      "account": "mmrdd",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], чё бля, ч***а, только на два пункта хватило?\nПиздабол. Ясно, понятно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1564019/#22553260",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-24",
+      "time": "22:27",
+      "account": "mmrdd",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user], это всё е*******е кучки (с) Мама",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1564503/#22554586",
+      "archive": ""
+    }
+  ]
+}

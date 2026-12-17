@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-05",
+      "time": "14:43",
+      "account": "UncleDre",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], детям х****в. Голубая мечта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1637220/#23340343",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-05",
+      "time": "17:11",
+      "account": "UncleDre",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], меня туда любопытство приглашает, допустим. Как быть в таком случае? Но я не в курсе, нужны ли х****м визы для поездки в РФ. Если нужны, то ответные визы были логичными. А какие–то приглашения — это дичь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1637220/#23341055",
+      "archive": ""
+    }
+  ]
+}

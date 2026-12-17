@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-04",
+      "time": "16:56",
+      "account": "Zadunaysky",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user], этот сайт дот ру только потому, что дяди в америке ему разрешили быть дот ру, а не дот сру. Это сайт британский виргинских островов. Учи мат часть долбоеб.\nЯ не знаю какие там тебе бредни про фашистов ваши натуральные фашисты насвистели. Ничего подобного нет.\nЧо это за новый ватный высер с14? Первый раз слышу.\nТы сука порохобот. Ненавижу х****в и порохоботов. Уебывай нахуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1621664/#23158445",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-04",
+      "time": "23:51",
+      "account": "Zadunaysky",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user], шо х***л, обосрался? Почему не в ато?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1621664/#23161035",
+      "archive": ""
+    }
+  ]
+}

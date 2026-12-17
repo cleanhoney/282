@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-04-09",
+      "time": "09:14",
+      "account": "klaeptraet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], русские хакеры не сдаются!\nБуду отстреливаться и воевать до последнего х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1573786/#22652203",
+      "archive": ""
+    },
+    {
+      "date": "2018-04-09",
+      "time": "13:49",
+      "account": "klaeptraet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], до последнего х***а на диване, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1573786/#22653542",
+      "archive": ""
+    }
+  ]
+}

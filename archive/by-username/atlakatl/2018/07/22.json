@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-22",
+      "time": "18:53",
+      "account": "atlakatl",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user],\nПоследний х***л Севастополь покинул,\nА русский отдал якоря.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1613975/#23262625",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-22",
+      "time": "18:57",
+      "account": "atlakatl",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], это ваши, картавые–курчавые, тогда распоясались. Теперь в России русско–татарско–башкирское иго. Справедливое и надёжное. Грузинов, латышей и е****в накушались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1613975/#23262640",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-20",
+      "time": "08:42",
+      "account": "Zitron",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Х***л с гламурным ёршиком лучший освежитель. Правильно угадал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1676618/#23811777",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-20",
+      "time": "09:46",
+      "account": "Zitron",
+      "community": "musicvideo",
+      "kind": "comment",
+      "quote": "Надо бы и нам такой клип снять.\nХ*******й отец, е*****а мать.\nИ ребёночек у них чтоб не банальный хабиб с поломатыми ушами, а такой в костюмчике, с макбуком, потом дипломный проект на хаскеле и отец с мокрыми глазами дарит ему учебник по квантовой термодинамике, а мать босоногая стирает бельё в реке...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1676575/#23811982",
+      "archive": ""
+    }
+  ]
+}

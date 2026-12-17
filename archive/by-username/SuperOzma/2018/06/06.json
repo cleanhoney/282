@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-06",
+      "time": "18:56",
+      "account": "SuperOzma",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], да нет, не пизданутый. Вы (я обобщаю х****в и либерастов) верите в то, что вам удобно и когда вам удобно. То вы говорите, что россСМИ поголовно пиздят, то верите им, когда они показывают ополченцев на фоне сбитого чего–то там. Вот такие вы двуличные. Весь интернет знает про Бабченко, однако вы только буком интересуетесь, конечно–конечно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1607824/#23002202",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-06",
+      "time": "18:57",
+      "account": "SuperOzma",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], тем хуже, х****в можно понять, они лижут зад высшим (как они считают) существам, а вы лижете зад х****м, продолжайте в том же духе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1607824/#23002209",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-06",
+      "time": "19:18",
+      "account": "SuperOzma",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], америка готова воевать с Россией до последнего х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1607640/#23002295",
+      "archive": ""
+    }
+  ]
+}

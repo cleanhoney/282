@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-13",
+      "time": "02:41",
+      "account": "rongo",
+      "community": "humor",
+      "kind": "comment",
+      "quote": "[user], не смог? Да что ж такое–то. Значит х*****и не твоё, пробуй с другими.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1610862/#23033818",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-13",
+      "time": "13:49",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], а может всё наоборот и я знаю несколько больше, чем эта скачущая школота–х*****а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1608621/#23035350",
+      "archive": ""
+    }
+  ]
+}

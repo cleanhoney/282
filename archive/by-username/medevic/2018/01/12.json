@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-12",
+      "time": "12:45",
+      "account": "medevic",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], х**********ы? Это точно. Как выше в видео Мамчур втирает, что Россия испортила им самолётики. На самом деле всё давно уже сами пробухали, а тут такой удобный случай появился на кого всё можно свалить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1520701/#22089046",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-12",
+      "time": "13:08",
+      "account": "medevic",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], хотя всем известно, что рубль и экономика упала из–за падения цены на нефть. Но х*************ы, похоже, всерьез думают, что из–за Украины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1520701/#22089203",
+      "archive": ""
+    }
+  ]
+}

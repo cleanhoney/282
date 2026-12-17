@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-28",
+      "time": "09:54",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], есть слухи, что вся х************я на эти бабки с комментов и живет вот уже 4–й год.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1678775/#23859409",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-28",
+      "time": "23:24",
+      "account": "NigilistNeo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], просто вопрос — Сталин — человек?\nИли, как Путин — бог х****в, Сталин — демон либерасни?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1517607/#23863563",
+      "archive": ""
+    }
+  ]
+}

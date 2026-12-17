@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-14",
+      "time": "05:06",
+      "account": "snider",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Боинг, очевидно, сбили х***ы.\nЯ вообще не знаю, какой смысл обсуждать эту тему?\nСбили бы росияне — дело бы закрыли 4 года назад. А с Боингом затягивают так же как с расследованием сожжённых заживо нацистами людей в Одессе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1650613/#23770605",
+      "archive": ""
+    }
+  ]
+}

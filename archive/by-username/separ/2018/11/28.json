@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-28",
+      "time": "08:30",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], погодь, х*****к, это же вы скачете в светлое будущее. И да, скажи, чудо шароварное, ты это с окопа чи с дивана пишешь? А то, давай, ебашь, ждем не дождемся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1697176/#24042660",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-28",
+      "time": "08:36",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], в тех переговорах, на что х***ы надрачивают, особенно умиляют чисто ковтунские надрывно–панические нотки во фразе \"надайте допомогу\". Слышится в них типичное \"а нас за що\"?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1697176/#24042680",
+      "archive": ""
+    }
+  ]
+}

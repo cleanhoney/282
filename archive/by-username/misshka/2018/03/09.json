@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-09",
+      "time": "14:58",
+      "account": "misshka",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Е***и, однозначно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1555238/#22452054",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-09",
+      "time": "16:22",
+      "account": "misshka",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], эти Вротшильды самые е***и и есть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1555238/#22452598",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-09",
+      "time": "16:33",
+      "account": "misshka",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], где ж меняется, Буш–Буш, Клинтон–Клинтон, потом ещё чёрного е***я откопали. Вот только сейчас что–то новенькое, да и то вишь как колбасит их.\nИ в Британии — как засели эти упыри под прикрытием короны, так и сидят. Остальная Европа не в счёт — марионетки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1555218/#22452656",
+      "archive": ""
+    }
+  ]
+}

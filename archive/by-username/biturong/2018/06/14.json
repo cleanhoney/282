@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-14",
+      "time": "14:48",
+      "account": "biturong",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], почитал тут, как работает ДЗО. Похоже, фигня действительно произошла на крымской стороне линии, а кубанская лишь автоматически среагировала и разорвала цепь. Тогда приношу извинения нашим энергетикам. Виноваты проклятые х***ы, устроившие свое КЗ в нашем Крыму.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1611724/#23041421",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-14",
+      "time": "18:18",
+      "account": "biturong",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], е***й, почему ты такой х***л? Это же палево.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1611632/#23042779",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-14",
+      "time": "21:37",
+      "account": "biturong",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], еще больше палева. Е***и любят рассказывать про себя сказки, что они самые умные. И тут ты такой. Ладно, колись. Тернопиль чи Кейптаун?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1611632/#23043886",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-12",
+      "time": "22:01",
+      "account": "mcf",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user], кактое бы пиздатое вооружение ни делали в куеве, оно в любом случае оказывается у \"агрессора\", ибо извечная беда 404 это слабый х*****к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1594760/#22861745",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-12",
+      "time": "23:22",
+      "account": "mcf",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user], поржоми е*****и, ваистену!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1595673/#22862199",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-03",
+      "time": "01:11",
+      "account": "OriS",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], знаешь, что бывает, когда люди пишут посты по теме и пишут комменты по теме? Ты не поверишь — становится больше постов и комментов по теме! Вот это поворот, да?\n\nА когда приходят поехавшие и начинают писать про х****в, ватников, политпомойки, кудамыкатимся, надомодерироватьнетак — догадайся, чего становится больше?\n\nТак что идикты, гражданин, опять на лурк, и почитай там статью, в чём состоит основная проблема.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1666711/#23701682",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-03",
+      "time": "08:30",
+      "account": "SkyRzn",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], писали про стоимость запусков, полеты шаттлов, а тут пришел ты и начал писать при ватников и х****в. Внимание вопрос: и кто же принес сюда политическую помойку?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1666711/#23702475",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-03",
+      "time": "13:05",
+      "account": "Transaktion",
+      "community": "iherb",
+      "kind": "comment",
+      "quote": "[user], а это разве не такие? Я думал, они все с ж*******ю внутри. Во крайней мере те, что я видел. Только там не (чистая) вода — вода ж разорвёт их в морозилке, там спиртовой раствор или что–то типа того.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1666968/#23703963",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-03",
+      "time": "17:29",
+      "account": "RattusN",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Ой, ти знаешь, эти е*******е весы постоянно всё преувеличивают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1667347/#23705822",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-03",
+      "time": "17:53",
+      "account": "mrlsd25",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], \"х******й Fallout II под DOS\"\n\"х******й\" — это как–то связано с Кавказом?\nИ что это за версия Fallout2 под DOS?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1667017/#23705979",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-03",
+      "time": "19:59",
+      "account": "in4matiq",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], Хуй с ними с х*****и, но вот слово \"пендосы\" я уже пару лет только от либерашков и слышу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1667338/#23706758",
+      "archive": ""
+    }
+  ]
+}

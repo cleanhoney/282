@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-12",
+      "time": "09:29",
+      "account": "klaeptraet",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "summer–frvr, Во! Х***л –бандеровец как вскрывается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1595350/#22858245",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-12",
+      "time": "16:09",
+      "account": "klaeptraet",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], Кроме дерьма от тебя еще пруфы будут?\nКонечно. Моё большое е*******е православное презрение. Для тебя это как приговор.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1595494/#22859950",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-12",
+      "time": "20:02",
+      "account": "klaeptraet",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], накося–выкуси, подпиндосно–х*******е подпевало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1595494/#22861062",
+      "archive": ""
+    }
+  ]
+}

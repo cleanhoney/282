@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-20",
+      "time": "17:00",
+      "account": "politiksonavt",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], у тебя флажок х*******й. В Швеции он живёт, ты посмотри на него. Дочь офицера шведского.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1525580/#22142544",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-20",
+      "time": "18:39",
+      "account": "politiksonavt",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], подводные лодки ВМФ РФ больше всего волнуют х********е ряды.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1525580/#22142952",
+      "archive": ""
+    }
+  ]
+}

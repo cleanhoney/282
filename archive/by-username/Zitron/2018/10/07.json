@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-07",
+      "time": "18:38",
+      "account": "Zitron",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Только бы х****в не простил на старости лет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1669402/#23730817",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-07",
+      "time": "18:50",
+      "account": "Zitron",
+      "community": "vorchuchelo",
+      "kind": "comment",
+      "quote": "[user],\nЯ лично не заходил в жж персонажа года три уж. Кого там должно \"корчить\", не представляю.\nПродукт для внутреннего потребления больше.\nМне больше интересна позиция украинцев и русских на Украине.\nВот такой карикатурный е***й учит, не стесняясь, жителей Украины ненавидеть Россию и русских.\nИ как это вообще? Ничего не ёкает?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1668997/#23730850",
+      "archive": ""
+    }
+  ]
+}

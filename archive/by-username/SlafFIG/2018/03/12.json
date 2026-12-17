@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-12",
+      "time": "10:06",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Ага, щас прям. Х***ы ленивы больше м******й даже и если не увидит впереди маячащие гроши, то хрен вилы в руки возьмёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1556703/#22469201",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-12",
+      "time": "10:09",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Эммм...не знаете где в х***ы можно записаться? Хотелось бы тоже, на старости лет, небольшой гешефт поиметь...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1556703/#22469219",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-12",
+      "time": "10:14",
+      "account": "SlafFIG",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "\"Помчатся х***ы от звезды до звезды...\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1556710/#22469243",
+      "archive": ""
+    }
+  ]
+}

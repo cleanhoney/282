@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-22",
+      "time": "22:38",
+      "account": "stavanger",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user], \"И кто такие \"вы\"? Из себя русскость вывел?\"\n–?\n–Выводить нечего; дякую Богові, що не м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1526923/#22156198",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-22",
+      "time": "23:32",
+      "account": "stavanger",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user], чтобы тебе, м*****ь, понятно было",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1526923/#22156594",
+      "archive": ""
+    }
+  ]
+}

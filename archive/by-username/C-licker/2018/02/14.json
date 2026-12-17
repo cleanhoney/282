@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-14",
+      "time": "05:41",
+      "account": "C-licker",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user], странно, я знаю кучу русских, которых одного ж********о юношу называют спасителем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1539970/#22305641",
+      "archive": ""
+    },
+    {
+      "date": "2018-02-14",
+      "time": "21:58",
+      "account": "C-licker",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user], так что ж вы от них хотели? Ж*******е же отродье, ничего святого нет.\n\"Оскорбления простить не могу такого и позор желаю смыть с рождества Христова\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1539970/#22310813",
+      "archive": ""
+    }
+  ]
+}

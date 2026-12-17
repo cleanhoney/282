@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-02",
+      "time": "18:17",
+      "account": "Mister_Tim",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], как бомбит у х***а немощного",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1647741/#23512303",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-02",
+      "time": "18:23",
+      "account": "Mister_Tim",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], чего ж так ругаться то и оскорблять. Просто из–за того, что я хочу верить в то, что китай это сделает которые гда нибудь.\nвы же хотите верить, что армия рф слабая и недоразвитая. Я же вас за это умственноотсталым не называю. Просто аргументы привожу. А вы истерите как х***л у которого бомбануло от фразы «на украине»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1647741/#23512325",
+      "archive": ""
+    }
+  ]
+}

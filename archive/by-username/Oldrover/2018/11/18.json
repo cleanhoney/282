@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-18",
+      "time": "11:07",
+      "account": "Oldrover",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], оскорбить украинцев? Дружок, это ты только что оскорбил украинцев, приравняв их к местным шароварным кастрюлькам. Как тебе такое вообще в голову пришло? Отвратительно.\nПодсайт вообще ни при чем: всё зависит от политики администрации. А при нынешней администрации то рукопожометр ломается, то хочется посмотреть, на какое это она солнышко показывает.\n\nПолитота с х******й отжимают подсайты, это не нытьё а констатация факта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1692122/#23981721",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-18",
+      "time": "23:50",
+      "account": "Oldrover",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], а как дысал, как дысал! Петушил х*****к, пыжился, а теперь не знает как съебаться. Вот и вся натура хуторская, мда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1692122/#23985153",
+      "archive": ""
+    }
+  ]
+}

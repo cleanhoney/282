@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-05",
+      "time": "16:12",
+      "account": "separ",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], что, х*****к, ссыкотно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1652892/#23531704",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-05",
+      "time": "16:29",
+      "account": "separ",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], а ну–ка докажи, х******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1652892/#23531825",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-27",
+      "time": "10:17",
+      "account": "torero",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Да пока что везде только х********в как говна (извиняюсь за тафталогию).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1565836/#22569929",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-27",
+      "time": "10:25",
+      "account": "torero",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Проверяю х********в на грамотность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1565836/#22569981",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-27",
+      "time": "14:43",
+      "account": "torero",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Да, во влажных мечтах. Даже амеры этого не подтверждают, а х***ы и либерасты только успевают надрачивать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1565836/#22572005",
+      "archive": ""
+    }
+  ]
+}

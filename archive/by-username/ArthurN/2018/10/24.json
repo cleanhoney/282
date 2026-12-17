@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-24",
+      "time": "14:27",
+      "account": "ArthurN",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Не, х****м ядерную бомбу никто не даст. Если попытаются что–то своё собрать, то правительство просуществует дня три, потом их выпиздят те же американцы с европейцами. Воронеж может спать спокойно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1678775/#23837250",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-24",
+      "time": "21:38",
+      "account": "ArthurN",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Павлуша, пишите в одной ветке, нечего скакать на потеху вашим антироссийским украинским союзникам, всё равно с вас как с м*****я спросят при первой возможности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1678775/#23839885",
+      "archive": ""
+    }
+  ]
+}

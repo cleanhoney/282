@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-26",
+      "time": "03:00",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "https://youtu.be/12jJ1W9etzw\nОсобенно удивляет, как в начале сражения бравый х*********е мовкает про рухание по проливу, но получив пиздюлей тут же переходит на русский и жалобно просит помощи. Чудеса.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1696121/#24026918",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-26",
+      "time": "09:02",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], якась цикава картинка!\nХ****м скоро наступят на самое ценное: гроши, майно и панування.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1696128/#24027471",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-26",
+      "time": "00:14",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "На телеканале Прямий Киселев уже откровенно троллирует х****в. –Вот Украина вывела все остальные корабли в море, а если русские и их тоже захватят? В студии смех.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1695800/#24025969",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-26",
+      "time": "19:25",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "В х**********е уже новая зрада:\n\n[image: https://cdn.jpg.wtf/futurico/8b/f2/1543249514-8bf2b7c059f0d04572b82fe2e4b4a4f8.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1696445/#24031811",
+      "archive": ""
+    }
+  ]
+}

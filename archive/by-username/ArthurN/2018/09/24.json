@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-24",
+      "time": "20:51",
+      "account": "ArthurN",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], Надо было срочно успеть. Первая тысяча зарегистрировавшихся получала право пострелять по е****м в Бабьем Яру.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1662660/#23651612",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-24",
+      "time": "21:01",
+      "account": "ArthurN",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], Золотые времена Киева были, да, Джаззи? М******й, коммунистов и е****в можно было официально гнобить, в Европу работать — даже проезд и пропитание оплачивали, \"понад усе\" на каждом углу орут. Если бы не советские диверсанты — вообще рай земной.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1662660/#23651684",
+      "archive": ""
+    }
+  ]
+}

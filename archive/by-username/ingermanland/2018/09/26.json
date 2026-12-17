@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-26",
+      "time": "04:59",
+      "account": "ingermanland",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], ну а допустим Х*****У НА ГИЛЯКУ и вовсе безобидно. Разве нет? А [user]'у эту самую гиляку в задницу засунуть, он ведь только обрадуется, ведь верно, ведь правильно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1658959/#23659751",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-26",
+      "time": "05:35",
+      "account": "ingermanland",
+      "community": "copypaste",
+      "kind": "comment",
+      "quote": "[user], а по поводу х****в.., угадайте с трёх раз, кому на них не пофиг?)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1663156/#23659789",
+      "archive": ""
+    }
+  ]
+}

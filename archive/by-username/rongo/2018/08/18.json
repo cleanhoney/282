@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-18",
+      "time": "17:57",
+      "account": "rongo",
+      "community": "it",
+      "kind": "comment",
+      "quote": "[user], что, у вас в х*******и как–то по–другому выражают чувство особой досады?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1643667/#23418979",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-18",
+      "time": "19:43",
+      "account": "rongo",
+      "community": "it",
+      "kind": "comment",
+      "quote": "[user], бомбит вас х****в, бомбит. Нет настоящего языка — нет настоящей нации. И даже шумерское прохождение не поможет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1643667/#23419359",
+      "archive": ""
+    }
+  ]
+}

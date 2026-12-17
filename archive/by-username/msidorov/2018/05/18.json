@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-18",
+      "time": "20:05",
+      "account": "msidorov",
+      "community": "erohov",
+      "kind": "comment",
+      "quote": "А в чем новость то?\nну да, средний гражданин из глубинки не любит е****в, фашистов и правительство. А негров считает забавной зверюшкой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1598716/#22896325",
+      "archive": ""
+    }
+  ]
+}

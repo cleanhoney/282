@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-22",
+      "time": "08:14",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Если бы это были \"наши\" уроды, то ты и тебе подобные х**********и по другому бы тут кукарекали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1600355/#22912618",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-22",
+      "time": "08:43",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], А украинцы чем живут? Перемогой над м*******и? Ну да, а чем ещё–то, мозгов–то нету...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1600355/#22912738",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-22",
+      "time": "08:59",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Претензии к х****м пжлста и имущественного характера кстати тоже!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1600355/#22912795",
+      "archive": ""
+    }
+  ]
+}

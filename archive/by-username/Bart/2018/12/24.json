@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-24",
+      "time": "22:49",
+      "account": "Bart",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Пост, где эксперов ж***о обосрался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1711030/#24213348",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-24",
+      "time": "22:51",
+      "account": "Bart",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], х***ы громят елку в краснодаре.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1711030/#24213360",
+      "archive": ""
+    }
+  ]
+}

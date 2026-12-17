@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-21",
+      "time": "09:27",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], чеченские сепаратисты, подослали х**********ю, чтобы гарантировано вывела погулять. Видны уши путена, однозначно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1708764/#24192185",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-21",
+      "time": "18:38",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], кляты м*****ы изобрели шаровари–самосери!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1709514/#24195583",
+      "archive": ""
+    }
+  ]
+}

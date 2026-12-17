@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-19",
+      "time": "11:55",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Украинство это...\n... когда даже в сражении с м*********й дверью умудряешься попасть в котел.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1544956/",
+      "archive": ""
+    },
+    {
+      "date": "2018-02-19",
+      "time": "12:18",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Как украиньские пiтрiоти гибридно м*****я пэрэмогли в Одессе\n[user], а ты там тоже вчера с ними перемогал оккупантiв?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1544966/",
+      "archive": ""
+    }
+  ]
+}

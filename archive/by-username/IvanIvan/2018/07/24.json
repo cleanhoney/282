@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-24",
+      "time": "16:18",
+      "account": "IvanIvan",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/a1/77/1532438310-a177ebc40a3b5a670b848af671a9869e.jpeg][user], Ты с украинскими добробатами не перепутал? Кому в России нужно это говно? Говно нужно нищим х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1631634/#23274256",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-24",
+      "time": "17:30",
+      "account": "IvanIvan",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Сколько радости у х****в. Своей авиации нет, шахтеры посбивали за три месяца, остается хрюкать на соседей из–за плетня.\nНо вот мы–то бандосов дожмем и кому надо, всем хвосты прищемим, а вот х****м только дальше деградировать остается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1631699/#23274754",
+      "archive": ""
+    }
+  ]
+}

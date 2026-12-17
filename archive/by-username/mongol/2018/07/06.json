@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-06",
+      "time": "05:44",
+      "account": "mongol",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Это, конечно, футболобесие, но азарт не отпускает.\nИ мало–ли что мне хочется, моя х*******я кровь мне зудит в ухи: \"Проиграют 1:2\".\nСтыдно быть х****м, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1622668/#23168436",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-06",
+      "time": "05:49",
+      "account": "mongol",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], А если мой х***л проиграет, а Россия выиграет, то затоплю баньку и нахуячусь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1622668/#23168440",
+      "archive": ""
+    }
+  ]
+}

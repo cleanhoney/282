@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-17",
+      "time": "14:21",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user] — этот х***л порвался, вносите следующего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1642235/#23412516",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-17",
+      "time": "14:31",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ты употребляешь х**********у и х************ы. Так что ты х***л. Утиная типизация жестокая штука.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1642235/#23412587",
+      "archive": ""
+    }
+  ]
+}

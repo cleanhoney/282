@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-10",
+      "time": "12:55",
+      "account": "Shtaube",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Собчак умная. Е***и не бывают глупыми практически.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1555562/#22457511",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-10",
+      "time": "18:42",
+      "account": "Shtaube",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], е***и умные, чернокожие быстро бегают, корейцы хорошо играют в старкрафт. Если это расизм — ну и пожалуйста. Глупые е***и это исключение, а не правило.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1555562/#22459546",
+      "archive": ""
+    }
+  ]
+}

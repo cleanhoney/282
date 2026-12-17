@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-16",
+      "time": "13:09",
+      "account": "b100",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], как то вас всех сносит на тему \"что там у х****в\" При чем тут Украина? Про Украину по телевизору все объяснили. А про Россию не объяснили.\nУ меня другой вопрос. Что вы понимаете под социальным государством?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1691072/#23971654",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-16",
+      "time": "16:19",
+      "account": "b100",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], Фашизм — в первую очередь идея социального государства. В потивовес буржуазному всевластию капитала либеральных государств, который в первую очередь отождествляли с е********м капиталом (отсюда преследования е****в).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1691072/#23972926",
+      "archive": ""
+    }
+  ]
+}

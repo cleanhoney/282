@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-13",
+      "time": "08:49",
+      "account": "fanatic",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Радуюсь за х****в. Наскакувалы. Здобулы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1640857/#23385412",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-13",
+      "time": "11:26",
+      "account": "fanatic",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], Запомни, терпила — победителей не судят. Запомни и научись проигрывать, х**л, таким терпилам как вы, это умение пойдет на пользу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1640912/#23386195",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-13",
+      "time": "11:56",
+      "account": "fanatic",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], ахаха, жалкий, жалкий х**л. Желалка у тебя не отросла, х******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1640912/#23386344",
+      "archive": ""
+    }
+  ]
+}

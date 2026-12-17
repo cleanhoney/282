@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-10",
+      "time": "04:47",
+      "account": "alx",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], истинной питерец, где же тебе так х***ы наваляли, что ты так есть не можешь, что на космическом подсайте без них никак обойтись не можешь? Мож к психиатру уже пора?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1519187/#22071676",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-10",
+      "time": "12:02",
+      "account": "alx",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], Канада? Пффф. Там биндеровская уродинастия. Х***ы, одним словом! Все зохватили, сволочи!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1519187/#22073107",
+      "archive": ""
+    }
+  ]
+}

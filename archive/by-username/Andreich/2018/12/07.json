@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-07",
+      "time": "19:34",
+      "account": "Andreich",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Это серьезно. Я ниже привел ссылку мыслей одного укро–фашиста.\nПока они убивают своих сограждан. Делать что–то посерьезнее кишка тонка. Но, дай таким волю, как видно по сожжению людей в Одессе, рука у них не дрогнет, будут жечь и убивать людей второго сорта, коими сейчас они считают так называемых \"м******й\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1702361/#24104770",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-19",
+      "time": "17:56",
+      "account": "vatnye_shtany",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "Ща, х******ы подтянутся. А потом и либерасты картавые. Расскажут, что это все рендер и надо пенсионэрам раздать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1629300/#23247533",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-19",
+      "time": "18:08",
+      "account": "vatnye_shtany",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], а давай мы тебе в карму насрем? Для таких как ты карма дохуя значит. Вот и для х****в карма тоже много значит. Их недавно всей страной как лохов на \"плюсики\" развели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1629300/#23247599",
+      "archive": ""
+    }
+  ]
+}

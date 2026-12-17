@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-02",
+      "time": "12:05",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], да хер с ними, с х*********и. Своих спасём, а эти пусть в Польшу на клубнику пиздуют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1699489/#24070602",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-02",
+      "time": "13:53",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], у х****в всегда виноваты в его пиздеце все вокруг, только не он. Он будет до рвоты доказывать, что ему м*****и насрали в шаровары, только он ни в чем не виноват.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1699489/#24071152",
+      "archive": ""
+    }
+  ]
+}

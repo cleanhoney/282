@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-15",
+      "time": "20:20",
+      "account": "Абаж",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Они точно так же прут в Египет, и встречают такой же отпор, Вы об этом слышали? Вряд ли, когда арабы бьют арабов — это их внутреннее дело. А вот е****м низзя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1596997/#22878104",
+      "archive": ""
+    }
+  ]
+}

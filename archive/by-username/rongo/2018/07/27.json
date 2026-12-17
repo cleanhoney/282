@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-27",
+      "time": "17:45",
+      "account": "rongo",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], да мне одного бомбардувальника хватило, чтобы под стол упасть. Австрияки с поляками придумали язык как можно смешнее, чтобы и тут над бедным х****м поиздеваться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1633252/#23294208",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-27",
+      "time": "17:55",
+      "account": "rongo",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], я про языковые шаблоны с основным принципом \"главное щоб ни как у клятых м******й\". Вот отсюда все эти хмарачосы с гвинтокрилами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1633252/#23294265",
+      "archive": ""
+    }
+  ]
+}

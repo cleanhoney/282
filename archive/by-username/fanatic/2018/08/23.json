@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-23",
+      "time": "00:06",
+      "account": "fanatic",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], х****м пиздеть команды не было!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1646001/#23445395",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-23",
+      "time": "00:09",
+      "account": "fanatic",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], х***ы сами себя наказали своей беспробудной тупостью. Их место в жопе, именно туда они свою страну опустили, именно там они и останутся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1646001/#23445409",
+      "archive": ""
+    }
+  ]
+}

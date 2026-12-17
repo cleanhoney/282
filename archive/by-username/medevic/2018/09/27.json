@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-27",
+      "time": "18:06",
+      "account": "medevic",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Х***ы традиционно осилили только заголовок, а не статью.\nОн был уже почти лысым, не очень похож на это фото, у него открытый взгляд был, а тут как исподлобья. Хотя глаза карие»,— сказала она.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1664175/#23670146",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-27",
+      "time": "18:54",
+      "account": "medevic",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], вся суть х****в и политутов — тупые скачки. Ответить на цитату из это же самой статьи больше нечего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1664175/#23670498",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-27",
+      "time": "19:25",
+      "account": "medevic",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], х***л, тебя не учили не судить других по себе?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1664175/#23670707",
+      "archive": ""
+    }
+  ]
+}

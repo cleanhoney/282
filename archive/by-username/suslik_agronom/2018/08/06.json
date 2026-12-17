@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-06",
+      "time": "08:23",
+      "account": "suslik_agronom",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "Какое забавное слово использовано в заголовке: \"Себия обиделась\".\nСкажите, а е***и тоже обиделись на Гитлера, что он их уничтожал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1637607/#23344151",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-06",
+      "time": "15:23",
+      "account": "suslik_agronom",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "[user], Я просто требую единого справедливого отношения ко всем!\nЕсли тупой автор пишет, что \"Сербия обиделась\", то я про вас, е****в, тоже скажу, что вы, е***и, ходите обиженными на Гитлера.\nА если вам, е****м, такая фраза не нравится — то БЛЯТЬ, ПИШИТЕ ПРИЛИЧНО и про других!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1637607/#23346430",
+      "archive": ""
+    }
+  ]
+}

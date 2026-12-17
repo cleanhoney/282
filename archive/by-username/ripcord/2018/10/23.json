@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-23",
+      "time": "02:00",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], На третьей минуте видео: ЖД Украины ответило, что не виновато, дело в том, что поездам уже полвека, и они постоянно в ремонте.\n\nКляти М*****и и тут навалили в шаровары справжним эуропэйцям, не могли в свое время нормальные поезда построить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1678071/#23828355",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-23",
+      "time": "04:21",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], Польский металлист уже давно уволился, прихватив грошей. Там сейчас рулит х***л Омелян, он и обещал маленьким украинцам гиперлупы, и по два в год новых аэропорта в стране.\nУ селюков был пост на соседнем подсайте, они тогда радостно скакали, можно поискать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1678071/#23828519",
+      "archive": ""
+    }
+  ]
+}

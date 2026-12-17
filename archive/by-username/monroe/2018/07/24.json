@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-24",
+      "time": "12:15",
+      "account": "monroe",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "\"ещё мальчиком я мечтал о шапке–невидимке и уничтожении всех м******й\"\nФ.Э.Дзержинский",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1631255/#23272624",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-24",
+      "time": "17:34",
+      "account": "monroe",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], ну подвернулась возможность отомстить м******м за бесконечно любимую Польшу. Вот человек и оттянулся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1631255/#23274791",
+      "archive": ""
+    }
+  ]
+}

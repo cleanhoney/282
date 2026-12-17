@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-12",
+      "time": "13:00",
+      "account": "Throttle",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], 1) так цеж добре, у цьому випадку одразу відсіються непричетні до теми.\nЧо там у х****в? — А хз, мьі не панимаем. І усьо, проблема вирішена. Нема зайвого конфлікту.\n2) Новина чисто українська, тому їй тут не місце. Трольпартій у світі багато, тому новина не світового рівня, а місцевого масштабу. Видалили звідси новину — теж нема проблеми. А так вона розрахована тільки на українських читачів політоти, тобто не для всіх.\n4) терти іншомовні коменти геть неправильно. А раптом це злодійська бесіда, а ви видалили докази",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1671378/#23760565",
+      "archive": ""
+    }
+  ]
+}

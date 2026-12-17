@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-18",
+      "time": "14:03",
+      "account": "lester2",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], хитрые ж**ы нашли способ сэкономить ракету и воспользовались чужой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1659466/#23613425",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-18",
+      "time": "15:02",
+      "account": "lester2",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], х************й, у тебя блохолет сбили над сосирией, а ты и тут х****в выискиваешь. Таблетки прими, шизик.\n[image: https://cdn.jpg.wtf/futurico/d7/02/1537272133-d702e85d1acf07ecef43a89ac4babbee.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1659466/#23613787",
+      "archive": ""
+    }
+  ]
+}

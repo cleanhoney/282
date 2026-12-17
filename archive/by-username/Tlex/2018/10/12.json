@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-12",
+      "time": "15:45",
+      "account": "Tlex",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], По этому телефону чё–то неразборчивый диалект английского...\nОтвечают \"У тобi, м*****ь морда не трiсне?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1672315/#23761667",
+      "archive": ""
+    }
+  ]
+}

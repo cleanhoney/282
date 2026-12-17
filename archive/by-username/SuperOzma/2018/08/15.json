@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-15",
+      "time": "11:11",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], да я вообще угораю с блядей, которые х****м лижут, убогих х****в ещё можно понять, а вот таких уебанов как ты нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1639278/#23399064",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-15",
+      "time": "12:34",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], с вами х***********и человек [user] вежливо разговаривает, я не такой. Вы уебаны пиздовали бы лучше на цензор или на полку и рассказывали друг другу какие вы охуенные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1639278/#23399498",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-15",
+      "time": "15:13",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], эй х***ы ебаные, и жопализ [user] скажите этому страусу с головой в песке, что он долбоёб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1639278/#23400398",
+      "archive": ""
+    }
+  ]
+}

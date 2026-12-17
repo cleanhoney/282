@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-18",
+      "time": "09:55",
+      "account": "vot_3a4em",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], всё–таки е***и. Вот шакалы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1659333/#23611511",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-18",
+      "time": "11:05",
+      "account": "vot_3a4em",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], е*******е геи подставили наш Ил под сирийские ПВО, когда тот заходил на посадку в Латакии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1659333/#23612041",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-18",
+      "time": "12:06",
+      "account": "vot_3a4em",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], вот как теперь к ж***м относиться?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1659333/#23612506",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-14",
+      "time": "13:35",
+      "account": "monroe",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], так–то неплохо ты е***я макнул, конечно, я даже плюсанул, но, многонационалы, не ссорьтесь! Будете ссориться — \"великодержавных держиморд\" © не победите...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1656651/#23589040",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-14",
+      "time": "13:55",
+      "account": "monroe",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ах–ха–ха! Блестяще! Блестяще! \"р***я, пьянь, рвань, гниль\". Всё с тобой понятно, Шломо Гитлер. Вот такие как ты в юденратах и служили... Или ты из мишлинге и в вермахте служил? Зиг... э–э–э, Тэль Хай, рав!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1656651/#23589173",
+      "archive": ""
+    }
+  ]
+}

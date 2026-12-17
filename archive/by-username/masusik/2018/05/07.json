@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-07",
+      "time": "20:45",
+      "account": "masusik",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Хлопам надоели побои, просят у панов дружбы\nОбъединение футбольных хулиганов Динамо Киев просит польских футбольных хулиганов больше не враждовать с ними. Говорят, это кляти м*****и разжигают ненависть, а бандеривци ни у чому не винны!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1592489/",
+      "archive": ""
+    }
+  ]
+}

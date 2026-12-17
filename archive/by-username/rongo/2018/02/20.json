@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-20",
+      "time": "02:18",
+      "account": "rongo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], я тут целое кино опубликовал про славные европейские перемоги.\nЭто какой–то извращенец и мало похож на хероя — м*****ь, не иначе. Остальные херои в херойских намордниках, как и полагается украинским хероям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1544966/#22342760",
+      "archive": ""
+    }
+  ]
+}

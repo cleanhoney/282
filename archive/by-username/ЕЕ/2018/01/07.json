@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-07",
+      "time": "23:17",
+      "account": "ЕЕ",
+      "community": "ruidea",
+      "kind": "comment",
+      "quote": "[user], Надеваешь вышиванку, заряжешь, что я борюсь с м*******и, устраиваешь пиздец, который никакой вменяемый человек на голову напялить не сможет, верещишь ЗАЩО, едешь в Россию ляпить плитку.\n??????\nСлава Украине!!!\nP.S. У меня, Донецкого быдла, хватает совести не коверкать имена и начинать предложения с большой буквы, понятное дело, украинец из меня не получится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1516387/#22056855",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-07",
+      "time": "23:58",
+      "account": "ЕЕ",
+      "community": "ruidea",
+      "kind": "comment",
+      "quote": "[user], Рагуль, нахуя ты так порвался, приведите мне нового х***а.\nИ да, как быть с тем, что никакого грузинского батальона не было?\nИхтамнет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1516387/#22057097",
+      "archive": ""
+    }
+  ]
+}

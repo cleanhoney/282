@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-01",
+      "time": "07:22",
+      "account": "Parahodoff",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], извините за офтопик, Вы мне анекдот напомнили.:\nДирижер:\n\"Вот вы, Михаил Афанасьевич...что там у вас? Треугольничек? Чудесно! Вот вы на седьмой цифре по нему так тихонечко — \"цзынь!\". Понятненько? Так, а у вас там что, Иван Евстафьевич? Литавра? Замечательно, вот вы по ней на одиннадцатой цифре так палочкой — \"буммм\"... Понятненько? Ну и чудесно. А теперь, с первой цифры вместе с ж****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1698739/#24064445",
+      "archive": ""
+    }
+  ]
+}

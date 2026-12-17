@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-25",
+      "time": "00:25",
+      "account": "mercaptan",
+      "community": "1941-1945",
+      "kind": "comment",
+      "quote": "[user], ну это цитата, а уж почему люди, копающие по войне, не пишут \"неизвестный герой вермахта, павший в боях за спасение Европы от ж**************х орд\" — тут, безусловно, есть место догадкам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1528207/#22171871",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-25",
+      "time": "03:11",
+      "account": "mercaptan",
+      "community": "1941-1945",
+      "kind": "comment",
+      "quote": "[user], я?! Это цитата, а уж почему люди, копающие по войне, не пишут \"неизвестный герой вермахта, павший в боях за спасение Европы от ж**************х орд\" — тут, безусловно, есть место догадкам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1528207/#22172436",
+      "archive": ""
+    }
+  ]
+}

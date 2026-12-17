@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-27",
+      "time": "17:58",
+      "account": "einherjar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], уж в этом вопросе х***а я буду слушать в последнюю очередь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1633085/#23294284",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-27",
+      "time": "21:11",
+      "account": "einherjar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], мои предки на Украине подольше, чем твои живут. Так что кто из нас уёбок кацапский — это ещё посмотреть надо, бгг.\nНу и да — это ты припиздовал в рунет, а не я на х*******т. Так что это тебе лучше отсюда уёбывать. И да, чому не на мове розмовляешь, маруда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1633085/#23295257",
+      "archive": ""
+    }
+  ]
+}

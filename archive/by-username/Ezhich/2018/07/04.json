@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-04",
+      "time": "19:34",
+      "account": "Ezhich",
+      "community": "wtf",
+      "kind": "comment",
+      "quote": "[user], Ты не забывай х*******к что должен законы РФ тут соблюдать, иначе вылетешь моментом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1604826/#23159488",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-04",
+      "time": "20:20",
+      "account": "Ezhich",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], На политоту свою подавай, бот унылый. Х*****а тут вообще все границы переходит регулярно. Хехех.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1621916/#23159816",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-11",
+      "time": "18:49",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], Х***ы радуются, что упал Ан? Воистину, \"господи, выбей мне глаз!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1538802/#22289309",
+      "archive": ""
+    },
+    {
+      "date": "2018-02-11",
+      "time": "19:17",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], Опять мимо. Видишь ли, я не утверждаю, что в России проживают и комментируют ролики на ютубе исключительно высокодуховные люди, однако процент негативных и злорадных комментариев весьма мал, по сравнению с тоннами помоев, которые выливаются х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1538802/#22289465",
+      "archive": ""
+    }
+  ]
+}

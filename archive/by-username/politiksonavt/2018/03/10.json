@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-10",
+      "time": "21:46",
+      "account": "politiksonavt",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], хто не скаче, той м*****ь! М*******у на гиляку! Украина понадусэ! Юбер аллес!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1556009/#22460622",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-10",
+      "time": "23:07",
+      "account": "politiksonavt",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], нет, русские — м*****и — это недонация. Их надо на гиляку. Как завещал Эрих Кох.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1556009/#22461095",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-21",
+      "time": "06:00",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Минусуют грузины штолле? Или оне теперя х*****и называются?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1693372/#23997820",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-21",
+      "time": "14:03",
+      "account": "SlafFIG",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Да! Х***а надо бы в начальники посадить, тада точно порядок бы был...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1693730/#23999709",
+      "archive": ""
+    }
+  ]
+}

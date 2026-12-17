@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-01",
+      "time": "02:07",
+      "account": "volk-kuraga",
+      "community": "crocodile",
+      "kind": "comment",
+      "quote": "[user], Я ответил на комментарий про коммунистов — комментарием про коммунистов. А вы начали \"чо там у х****в\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1697529/#24063967",
+      "archive": ""
+    }
+  ]
+}

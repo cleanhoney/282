@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-21",
+      "time": "17:32",
+      "account": "skachko",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], х***ы–то? Да кто бы сомневался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1693730/#24000793",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-21",
+      "time": "21:09",
+      "account": "skachko",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], а я–то как доволен. Х***ы, радостно улюлюкая, топят против своего и называют это перемогой. Ну это же просто песня. Причем исполняемая так часто, что уже тянет на новый гимн.\nКстати, у вас же юбилей — годовщина первого массового разбивания хлебал онижедетям. Поздравляю. Слава ебеням!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1693730/#24001900",
+      "archive": ""
+    }
+  ]
+}

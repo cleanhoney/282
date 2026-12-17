@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-05",
+      "time": "12:29",
+      "account": "Sirozha",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], Ну раз неочем спорить, то ты для меня будешь \"м******к\". Классная цитата из ссылки \"Але якщо хтось думає, що \"рагулі\" — це українці, а стисліше — галичани з села, той глибоко помиляється. Я зустрічав типових рагулів росіян і євреїв, які все життя мешкали у великих містах.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1683220/#23906487",
+      "archive": ""
+    }
+  ]
+}

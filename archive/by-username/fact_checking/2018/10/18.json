@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-18",
+      "time": "09:40",
+      "account": "fact_checking",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], \" с очень большой вероятностью\", \" Что–то мне подсказывает \". — Однозначных версий я не помню.\nСмешно наблюдать за политиксными. В самом начале через коммент \"с большой долей вероятности\" и т.д., что это \"х***о–бандеровцы\". После того, как выяснилось, что парень был ярым сторонником Новороссии и кумиром у него был гарант в розовых одеждах — как в рот воды набрали.\nП.С.: СК оперативненько так переквалифицировал \"терроризм\" в \"убийство\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1675584/#23797203",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-18",
+      "time": "12:24",
+      "account": "fact_checking",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], Пруфы? \"Вероятно\"? \"Возможно\"? Это \"обвинение х****в\" и \"требуют объявление войны\"?\nЕсли я тебе сейчас выложу два коммента где говорится что \"100% х***ы\" и \" однозначно укро–хунта\", то что скажешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1675584/#23798400",
+      "archive": ""
+    }
+  ]
+}

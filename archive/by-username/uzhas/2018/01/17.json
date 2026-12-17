@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-17",
+      "time": "16:25",
+      "account": "uzhas",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "зашел почитать про прикольного америкоса, почитал х***о–колорадосрачъ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1523819/#22122071",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-17",
+      "time": "17:46",
+      "account": "uzhas",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user], согласен со всем вышесказанным. Единственное, огромное количество полезной информации разбавленно политическим подтекстом. Я в своих постах и комментариях стараюсь от него избавляться. Гораздо интереснее поговорить о конкретных вещах не сваливаясь в х********и. А на очевидную провокацию и выпячивание патриотизма разных сортов можно просто не обращать внимания.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1523314/#22122610",
+      "archive": ""
+    }
+  ]
+}

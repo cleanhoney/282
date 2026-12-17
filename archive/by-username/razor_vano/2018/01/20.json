@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-20",
+      "time": "10:13",
+      "account": "razor_vano",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], Меня зарубежные дела довольно мало интересуют, у меня и в своей стране проблем хватает. Так что вы со своим \"чо там у х****в\" отправляйтесь в Киев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1523225/#22140963",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-20",
+      "time": "17:20",
+      "account": "razor_vano",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], я говорил конкретно про наших, российских, ватриотов, и вы, кстати, невольно собою являете яркий тому пример: когда вате говорят, что вот конкретно она не может в последовательность и честность хотя бы с самой собой, вата заводит привычные песни: \"да везде так\", \"а вот у х****в\" или \"вы посмотрите на госдолг США\".\nНа сем ловите заслуженные два минуса в карму и отправляйтесь... ну вы понимаете, куда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1523225/#22142614",
+      "archive": ""
+    }
+  ]
+}

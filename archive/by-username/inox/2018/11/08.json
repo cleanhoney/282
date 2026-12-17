@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-08",
+      "time": "13:34",
+      "account": "inox",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Вроде кто–то сделал скрипт какой–то, чтобы понять, кто именно что написал.\nЯ, например, хотел бы знать, кто меня считает \"ж**********м\".\nВысочайшая концентрация смыслов: одно слово — два диагноза.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1686830/#23924919",
+      "archive": ""
+    }
+  ]
+}

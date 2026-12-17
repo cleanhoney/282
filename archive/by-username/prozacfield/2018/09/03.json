@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-03",
+      "time": "17:33",
+      "account": "prozacfield",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], я вот е***й и регулярно использую «ж*д» в общении. И даже «ж*******я морда». Но в основном это самоирония. Хотя поговорка «Есть е***и, а есть ж**ы» тоже существует и она, к сожалению, верна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1651764/#23518288",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-03",
+      "time": "17:41",
+      "account": "prozacfield",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], не забудьте ж***в, пожалуйста.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1651764/#23518346",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-03",
+      "time": "18:52",
+      "account": "prozacfield",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], меня тоже, но ватный мудак — это ватный мудак. Ещё и ж*д вдобавок. :)))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1651764/#23518763",
+      "archive": ""
+    }
+  ]
+}

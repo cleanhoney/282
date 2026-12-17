@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-03",
+      "time": "09:35",
+      "account": "futurmultur",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user],\n эээ, нет, ты пишешь по–русски, т.к. это для тебя родной язык. ты на нем думаешь, и сны видишь А суржик ты упорно учишь (наверное и то сомневаюсь), но у тебя не получается — иначе ты на нем тут и писал. Типа — вот я великий х***л,как могу — читайте меня в оригинале — только ты это не сделаешь — ты с ошибками писать будешь и будешь всех смешить — т..к. — см. начало абзаца",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1698405/#24076016",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-03",
+      "time": "09:42",
+      "account": "futurmultur",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user],\nнадо же,х***л пошел на попятную — уже оказывается не \"никто\", а есть перечень стран все–таки. Ты так и пиши,пока еще признан не большим перечнем стран. Не знаю про смешных или нет — сказывается,если ВВП посмотреть и ср.з/п в тех странах — и сравнить с твоей — будет реально смешно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1698405/#24076041",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-03",
+      "time": "09:58",
+      "account": "futurmultur",
+      "community": "crocodile",
+      "kind": "comment",
+      "quote": "volk–kuraga,\n\nвы про жертву начали,я про х****в. коммунистами во обоих случаях — не пахло даже",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1697529/#24076098",
+      "archive": ""
+    }
+  ]
+}

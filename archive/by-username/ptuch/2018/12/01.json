@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-01",
+      "time": "08:18",
+      "account": "ptuch",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], Е***и недошучивают!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1698739/#24064526",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-01",
+      "time": "19:50",
+      "account": "ptuch",
+      "community": "defense",
+      "kind": "comment",
+      "quote": "[user], да ну их х****в, долбоёб национальности не имеет\n\nсобственно и видно, правая улетела к хуям, а следом за ней и вагончики",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1699237/#24067229",
+      "archive": ""
+    }
+  ]
+}

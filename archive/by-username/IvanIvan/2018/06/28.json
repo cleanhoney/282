@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-28",
+      "time": "13:51",
+      "account": "IvanIvan",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], Тут все упоротые.\nДонбасс — Донецкий бассеин.\nКак можно по–русски говорить \"на бассейне\"?!\nХ***ы просто неграмотны — они не знают даже своей искусственной мовы, а уж про русский язык и говорить нечего. И вот неграмотные рагули лезут поправлять грамотных россиян.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1618896/#23120648",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-28",
+      "time": "13:53",
+      "account": "IvanIvan",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], Донбасс — Донецкий бассеин. Как можно по–русски говорить \"на бассейне\"?! Х***ы просто неграмотны — они не знают даже своей искусственной мовы, а уж про русский язык и говорить нечего. И вот неграмотные рагули лезут поправлять грамотных россиян.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1618896/#23120656",
+      "archive": ""
+    }
+  ]
+}

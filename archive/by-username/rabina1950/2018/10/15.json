@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-15",
+      "time": "22:25",
+      "account": "rabina1950",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], смышленный попался ж****д, понимает все с полуслова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1674023/#23780992",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-15",
+      "time": "23:12",
+      "account": "rabina1950",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], как сумасшедший никогда не согласится с тем, что он безумен, так антисемит всегда будет отвергать обвинения в юдофобии. Я наверняка уверен, что вы сейчас вытащите из рукава тещу е*****у, которая на 7 ноября и 9 мая делает вам гефалтефиш.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1674023/#23781313",
+      "archive": ""
+    }
+  ]
+}

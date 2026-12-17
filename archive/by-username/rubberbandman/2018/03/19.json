@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-19",
+      "time": "11:56",
+      "account": "rubberbandman",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], вам не лень было весь этот бред сюда постить? Или без х********а патриоту уже жить скучно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1560399/#22518628",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-19",
+      "time": "13:15",
+      "account": "rubberbandman",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Мне вот интересно — ТС теперь молча радуется тому убогому х********у, который происходит в этой теме? В этом была ваша цель?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1560399/#22519141",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-05",
+      "time": "22:50",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Прикольно, когда [user] из тонущего в канализационных стоках Николаева что–то тут хрюкает про м******й.\n\nАкксель, ты живешь в говне, в богом забытом городишке. Прекрати так делать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1589977/#22820016",
+      "archive": ""
+    }
+  ]
+}

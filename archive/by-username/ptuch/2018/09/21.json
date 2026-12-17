@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-21",
+      "time": "08:39",
+      "account": "ptuch",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], у нас стрелять — себе дороже, если в ч***у какого то выстрелил — себе дороже",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1660873/#23631502",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-21",
+      "time": "08:40",
+      "account": "ptuch",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], ч****м по нам можно, а нам нет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1660873/#23631506",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-21",
+      "time": "08:44",
+      "account": "ptuch",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], если кто–то из ч***к обижается\n\nто это Чечено–Ингушская АССР, автономная угадайте дальше",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1660873/#23631518",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-05",
+      "time": "21:25",
+      "account": "Yfish",
+      "community": "celebrity",
+      "kind": "comment",
+      "quote": "Х***к",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1685454/#23909058",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-05",
+      "time": "21:55",
+      "account": "Yfish",
+      "community": "celebrity",
+      "kind": "comment",
+      "quote": "[user], заглавная буква спровоцирована текстовым редактором.\nТак–то, конечно, х***к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1685454/#23909214",
+      "archive": ""
+    }
+  ]
+}

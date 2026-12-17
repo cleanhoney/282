@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-25",
+      "time": "01:23",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], К тому же, надо долго обучать этих болванов [сирийцев], чтобы они научились пользоваться С–300.\nПодивитесь–ка, е***й–расист!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1662638/#23652990",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-25",
+      "time": "14:12",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], а на самом деле большие заокеанские дяди каждый раз е********о хулигана спасают. То о перемирии договорятся, то войска отвести заставят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1662638/#23655558",
+      "archive": ""
+    }
+  ]
+}

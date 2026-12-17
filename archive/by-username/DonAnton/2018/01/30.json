@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-30",
+      "time": "08:30",
+      "account": "DonAnton",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], я так же вижу в этом беду — но пока это лишь признаки беды. В конце концов это ж х***ы — бабло победит зло )\nВсе то же было в начале 20го века при гражданской войне в Украине или во времена ВОВ",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1530876/#22202044",
+      "archive": ""
+    }
+  ]
+}

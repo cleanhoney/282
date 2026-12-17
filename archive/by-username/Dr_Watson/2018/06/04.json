@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-04",
+      "time": "08:57",
+      "account": "Dr_Watson",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], я вижу, что вата продолжает методику правки чужих комментариев.\nС последующим опровержением того, что сам и наизменял.\nВ оригинале были \"х***ы\" а не \"рагули\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1606909/#22987500",
+      "archive": ""
+    }
+  ]
+}

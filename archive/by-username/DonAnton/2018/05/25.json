@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-25",
+      "time": "15:13",
+      "account": "DonAnton",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], ты считаешь, что ты и твои деменционные х*********е кореша что то решают? Или мнение кому то интересно? Я тебя разочарую ты быдло, которое ничего не решает и от которого ничего не зависит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1602087/#22933869",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-25",
+      "time": "18:19",
+      "account": "DonAnton",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Сейчас набежит х*******а и либеральная тусовка и начнет опровергать, что МО врет и выкручивается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1602230/#22935037",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-25",
+      "time": "21:02",
+      "account": "DonAnton",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], вотЪ вопрос на 100500 — почему имея номер они не говорят, что это х***ы? Если конечно это х***ы... Но с другой стороны может ждут публичного суда и тогда предъявят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1601840/#22935923",
+      "archive": ""
+    }
+  ]
+}

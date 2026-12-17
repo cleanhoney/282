@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-18",
+      "time": "10:29",
+      "account": "einherjar",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], обожаю с утра запах палёных х****т.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1659404/#23611750",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-18",
+      "time": "14:18",
+      "account": "einherjar",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], а вот и очередной палёный х******к прискакал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1659404/#23613511",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-01",
+      "time": "13:25",
+      "account": "SergKz",
+      "community": "zakupki",
+      "kind": "comment",
+      "quote": "Привыкли при х****х к халяве.\nВангую, что кривозащитники скоро подымут этого Молокова \"на щит\" как жертву режима.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1666208/#23690923",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-01",
+      "time": "15:05",
+      "account": "SergKz",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Ха! Ха! Ха!\n\nИ чего, спрашивается, его в Москву понесло? Или его спонсоры уверили, что м*****и поголовно тупые и им хоть ссы в глаза?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1666251/#23691492",
+      "archive": ""
+    }
+  ]
+}

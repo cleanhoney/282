@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-29",
+      "time": "12:03",
+      "account": "kybik",
+      "community": "drawing",
+      "kind": "comment",
+      "quote": "[user], в харькове никаких х****в не было раньше их туда начали завозить из рагульских местностей при кучме, ты видать из них, либо с русской лозовой какой нибудь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1712817/#24239763",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-29",
+      "time": "23:02",
+      "account": "kybik",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], никто так не вписывается за амеров как х***ы, прибалты и оппозиционая демшиза.\nНет страшнее врага для народа, чем его дети, воспитанные оккупантом",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1713260/#24242611",
+      "archive": ""
+    }
+  ]
+}

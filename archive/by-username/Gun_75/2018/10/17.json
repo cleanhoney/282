@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-17",
+      "time": "10:12",
+      "account": "Gun_75",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], этот нехороший человек написал:\n\"[user], сто пудов больше половины минусаторов у него — х***ы.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1674895/#23789800",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-17",
+      "time": "10:58",
+      "account": "Gun_75",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], при чем тут [user]?\n\n [user], сто пудов больше половины минусаторов у него — х***ы.–48 Написал [user] сегодня в 00:50 ответить\n\n[user], точно, там словом \"х***ы\" ранее несколько миллионов украинцев оскорбили. 2 Написал [user] сегодня в 08:47 ответить\n\nКажется, 08:47 как–то попозже будет, чем 00:50. Так что я последователен.\n\nА за то, что некто [user] по другому поводу написал совсем другое — я к тому отношения не имею.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1674895/#23790155",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-17",
+      "time": "12:08",
+      "account": "Gun_75",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user], я как раз дополнил твой комментарий по поводу усиленной модерации. Ты ж почему–то оскорбился, что русских \"странными\" назвали. А как украинцев \"х*****и\" называть — так это нормально.\nДействительно странно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1674895/#23790631",
+      "archive": ""
+    }
+  ]
+}

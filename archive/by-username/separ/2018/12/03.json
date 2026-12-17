@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-03",
+      "time": "17:44",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "post",
+      "quote": "Вони ж діти!\nПрекрасная иллюстрация местного х********а с д3.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1700321/",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-03",
+      "time": "17:46",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], что, х******й, горит пердачок?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1699447/#24078513",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-03",
+      "time": "19:59",
+      "account": "separ",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], понимаю тебя, очень хорошо понимаю, правду тебе смотреть больно. А по сути увиденного есть что сказать? Не ошибусь, если предположу, что правду ты предпочитаешь игнорировать, сознательно прячясь в тепло наперженном х**************м мирке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1700321/#24079304",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-09",
+      "time": "12:53",
+      "account": "doctorwho",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], дьявол кроется в деталях. Греки просто перевели Тору, а вот е***и так отредактировали египетские тексты, что их не узнать. Впрочем, египтяне тоже спиздили идею у язычников и солнцепоклонников. Что Христос, что Осирис, что прочие божества, особенно у племени майя — все упиралось в страх перед голодной зимой и надежду на возрождение с приходом весны. Ну и еще все добавляли идею приношения даров (шаману, жрецам, попам) и послушания вождя племени.\nНо е***и, да, самые хитрые. Или умные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1670464/#23741241",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-09",
+      "time": "12:57",
+      "account": "doctorwho",
+      "community": "kalambur",
+      "kind": "comment",
+      "quote": "А пессемист — е*******я овчарка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1670638/#23741274",
+      "archive": ""
+    }
+  ]
+}

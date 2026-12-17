@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-24",
+      "time": "01:10",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], ишь, разошлись, боевые е*****ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1662014/#23646735",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-24",
+      "time": "23:48",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], забавно, что на поверку у е******в оказывается совсем немного героических эпизодов их борьбы. Да и те изрядно приукрашены и мифологизированы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1662638/#23652578",
+      "archive": ""
+    }
+  ]
+}

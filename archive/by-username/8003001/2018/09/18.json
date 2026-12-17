@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-18",
+      "time": "13:27",
+      "account": "8003001",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], да просто все е***и, (приехавшие, а–ля репатриировавшиемя зачастую)\nебанутые слегка со своим е********м",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1659468/#23613164",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-18",
+      "time": "16:43",
+      "account": "8003001",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user], позволю себе процитировать твоё пох: \"Так какого хуя ты приехал в Израиль, стал гражданином Израиля и живёшь среди ёбнутых е****в.\"\n\nпох – это тишина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1659468/#23614557",
+      "archive": ""
+    }
+  ]
+}

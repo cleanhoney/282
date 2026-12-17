@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-11",
+      "time": "07:31",
+      "account": "CottonHead",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], уже.\nэто была старая модификация, у неё радар не в ту сторону смотрит, и вообще ж**ы поступили нечестно, выпустив ракету, на которую Панцирь не рассчитан.\nсмотрите по всем телеканалам Звезды.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1594051/#22851113",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-11",
+      "time": "09:46",
+      "account": "CottonHead",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], я ж и говорю: нечестно ж**ы воюют, нет чтобы запускать правильной ракетой!\nа лучше — ещё и предупредить заранее!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1594586/#22851622",
+      "archive": ""
+    }
+  ]
+}

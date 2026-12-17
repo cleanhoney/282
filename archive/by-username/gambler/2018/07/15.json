@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-15",
+      "time": "12:12",
+      "account": "gambler",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user],Когда х***ы говорят о толерантности, и в тоже самое время смеются над тем что русские татаромонголы и азиаты, вот это вот смешно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1626705/#23221307",
+      "archive": ""
+    }
+  ]
+}

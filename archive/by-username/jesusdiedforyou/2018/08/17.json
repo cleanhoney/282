@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-17",
+      "time": "11:42",
+      "account": "jesusdiedforyou",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], такой ты грозный, аж смешно. В бессильной злобе мелко пакостить — это так по х******и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1642920/#23411457",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-17",
+      "time": "11:50",
+      "account": "jesusdiedforyou",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], х***ы — это ебанутые украинцы, если ты не знал. В основном они сконцентрированы на территории псевдогосударства Украина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1642920/#23411516",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-17",
+      "time": "12:04",
+      "account": "jesusdiedforyou",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], ты по ходу тоже х***л...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1642920/#23411594",
+      "archive": ""
+    }
+  ]
+}

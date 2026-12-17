@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-09",
+      "time": "16:58",
+      "account": "NigilistNeo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], с чего ты решил, что все данные есть?\nОтветь на простой вопрос — Путин — человек?\nИли верховный бог х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1654673/#23556401",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-09",
+      "time": "22:34",
+      "account": "NigilistNeo",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user], то, что на D3 засилье х****в (у них работы нет, а времени свободного до хуя), не значит, что х***ы — пуп земли. Вот жопа, это да!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1654987/#23558427",
+      "archive": ""
+    }
+  ]
+}

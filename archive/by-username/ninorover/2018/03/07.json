@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-07",
+      "time": "20:36",
+      "account": "ninorover",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], чо совсем башку в АТО пробило? Вандалы — это Древний Рим, нахуй свой убогий х*******н везде суёшь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1554267/#22442401",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-07",
+      "time": "21:09",
+      "account": "ninorover",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], а я не знаю чому у пары х****в так сильно приболело. Я, вроде бы, про них и слова не сказал. Может потому, что больше гордиться нечем?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1554267/#22442658",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-07",
+      "time": "22:44",
+      "account": "ninorover",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], да больше похоже, что ты обкакался со своими х*************и. А ватку в пизде у своей подружки поищи",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1554267/#22443392",
+      "archive": ""
+    }
+  ]
+}

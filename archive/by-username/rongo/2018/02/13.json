@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-13",
+      "time": "00:47",
+      "account": "rongo",
+      "community": "job",
+      "kind": "comment",
+      "quote": "[user], ну РФ слава богу не х*******я, где уровень пиратства ещё в домайданное шкалил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1539182/#22297650",
+      "archive": ""
+    },
+    {
+      "date": "2018-02-13",
+      "time": "01:21",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Любите вы, х***ы, фейки отовсюду тащить.\n\n3 дня отдыха за срачи политота–стайл и разжигание межнациональной розни. Следующий раз будет 30 дней. / [user]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1539712/#22297838",
+      "archive": ""
+    }
+  ]
+}

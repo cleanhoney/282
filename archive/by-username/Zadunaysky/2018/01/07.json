@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-07",
+      "time": "13:45",
+      "account": "Zadunaysky",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user], сука, х***ы везде.\nТем более ты ж х***л, кому ты всрався.*",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1517334/#22053795",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-07",
+      "time": "19:54",
+      "account": "Zadunaysky",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user], да ты шо, а чеченцы или ингуши об этом знают шо они гусские оказываются? Допиздисся ты х***л извиняться придется.\nдавно в трибалтиках появились националсоциалистические партии?\nили ты просто не знаешь значение слова нацизм?\nтупой х***л...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1517334/#22055496",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-07",
+      "time": "22:25",
+      "account": "Zadunaysky",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user], есть только насильственное обрезание клиторов.\nЧе ты х***л волнуесся.* Ты ж не русский. рамзанка не придет.\nв украине и правда нет насильтвенной русификации. уже нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1517334/#22056444",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-07",
+      "time": "23:33",
+      "account": "Zadunaysky",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user], а тебе х***у чем плохо?*\nна роиссе есть насильственная деклиторизация.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1517334/#22056966",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-05",
+      "time": "01:59",
+      "account": "kybik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], х***ы захватили и реддит",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1622170/#23161515",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-05",
+      "time": "03:35",
+      "account": "kybik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], ну у х****в путин во всем виноват.\nа то, что версия очевидная, ну так на дурочке знаешь сколько умных людей сидит, они очевидных версий за вечер могут ого го сколько нагора выдать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1622170/#23161607",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-14",
+      "time": "10:17",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], у многих сложилось впечатление, что цель провокации резко поменялась в процессе её реализации.\nПонятно, что \"намазать бинарную субстанцию БОВ на ручку двери \" без ОЗК мог только \"х****Ъ\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1673284/#23771233",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-14",
+      "time": "10:30",
+      "account": "hott_griff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Содомиты в одном месте, в таком количестве.\nЭх, нет на вас х****в с БУКом.\n* Прости Господи за мысли такие*",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1673341/#23771279",
+      "archive": ""
+    }
+  ]
+}

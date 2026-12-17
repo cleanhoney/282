@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-01",
+      "time": "16:33",
+      "account": "volgaoka",
+      "community": "humor",
+      "kind": "comment",
+      "quote": "Дык х****в и так «мамка загнала». И с футболом загнала, и с экономикой загнала, и с демографией загнала, и с армией загнала, и с … проще сказать с чем не загнала. Хотя нет, не проще, со всем загнала.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1620523/#23139369",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-01",
+      "time": "16:45",
+      "account": "volgaoka",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], кстати, у нас даже х****в не бьют, которые на футбол приехали. Даже не оскорбляют. Удивительно, не правда ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1620509/#23139415",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-27",
+      "time": "13:44",
+      "account": "Issues",
+      "community": "news",
+      "kind": "comment",
+      "quote": "На ютубе в комментах к стримам х***ы недовольны: не хотят видите ли пришедшие громить администрацию и жечь покрышки...\nНу оно и понятно обидно одним так опростоволоситься, мягко говоря.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1565836/#22571549",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-27",
+      "time": "19:21",
+      "account": "Issues",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], так отчаливайте, хули вы все оборачиваетесь и все пытаетесь доказать что вот уже пятый год у вас не так как у м******й — пиздуйте и не оборачивайтесь...\n\nВсе смотрите что там о вас пишут вам не похуй?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1565836/#22574356",
+      "archive": ""
+    }
+  ]
+}

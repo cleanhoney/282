@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-14",
+      "time": "17:35",
+      "account": "NigilistNeo",
+      "community": "1941-1945",
+      "kind": "comment",
+      "quote": "[user], пули, которыми убили поляков — немецкие.\nШпагат, которыми они связаны — немецкий.\nИ впервые об этом заговорил Гэббельс, разоблачая кровавый диктат ж*************в.\nТы ведь веришь Гэббельсу, последователь Гитлера, а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1641529/#23394962",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-14",
+      "time": "19:17",
+      "account": "NigilistNeo",
+      "community": "award",
+      "kind": "comment",
+      "quote": "[user], ну дык кровавый диктатор.\nУкраинцев грыз, татар грыз, чечен грыз, вон, е****в, и тех грыз.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1640024/#23395502",
+      "archive": ""
+    }
+  ]
+}

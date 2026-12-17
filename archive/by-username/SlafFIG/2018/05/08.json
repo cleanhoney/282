@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-08",
+      "time": "05:24",
+      "account": "SlafFIG",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Х***л, он и в Канаде мудак...(народная кацапская мудрость)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1590747/#22833325",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-08",
+      "time": "06:20",
+      "account": "SlafFIG",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], Какие оскорбления, муся? Это простая констатация факта. А насчет толстосумов и воровства...это ещё посчитать надо кто у кого больше украл, я знаете ли ещё тот х***л, которые как всем известно пиздят всё что плохо лежит...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1590747/#22833390",
+      "archive": ""
+    }
+  ]
+}

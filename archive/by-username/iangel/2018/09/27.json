@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-27",
+      "time": "21:45",
+      "account": "iangel",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], ну конечно же вы можете называть себя е****м. Или джедаем. Или рептилоидом. Главное, чтобы вы смогли это подтвердить документально.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1662832/#23671544",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-27",
+      "time": "23:51",
+      "account": "iangel",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], а по паспорту?\nЧто за е*******а? Е*******й автономный округ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1662832/#23672246",
+      "archive": ""
+    }
+  ]
+}

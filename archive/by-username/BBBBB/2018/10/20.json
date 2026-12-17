@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-20",
+      "time": "08:45",
+      "account": "BBBBB",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Кто служил в армии с ч*****и знают, что те храбрые только когда их толпа на одного. Трусливые шакалы.\nКадыренок привёз с собой толпу шакалов (к слову о его \"храбрости\") но ингушей там оказалось больше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1676672/#23811790",
+      "archive": ""
+    },
+    {
+      "date": "2018-10-20",
+      "time": "10:14",
+      "account": "BBBBB",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user], Не чаще, но бывает когда в роте семья физически здоровых ч***к. Сбираясь в стайку, они пиздят одиноких русских, которые не в состоянии объединиться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1676672/#23812088",
+      "archive": ""
+    }
+  ]
+}

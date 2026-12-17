@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-29",
+      "time": "22:26",
+      "account": "Ivan008",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], вот он! Голодомор!\nТак ты Паша, х********р! Тогда все встало на свои места. Больной ребенок х*************ы.\nПонятно почему ты не слышишь никаких доводов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1648021/#23489829",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-29",
+      "time": "22:31",
+      "account": "Ivan008",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user], фашисты так же размышляли. Е***и плохие, эксплуатируют нас истинных арийцев, захватили банки, сосут нашу арийскую кровь! Давайте их всех отпиздохаем, этих носатых гопарей с их мадамами и детишками. Жалко их — нет! Это закономерный результат издевательства порхатых над нами! В топку их!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1648021/#23489864",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-27",
+      "time": "17:03",
+      "account": "Robofly",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Ну да — что торговый центр, что опасное производство — один хрен....\n\nА чо там у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1565870/#22573204",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-27",
+      "time": "18:09",
+      "account": "Robofly",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Держи либераста!\nКакой же ты неразмный. Главеное — это чтобы у х****в было хуже и можно было хоть что–нибудь (не важно насколько соответствующее) найти в штатах. Все, дальше уже неважно что там в воронеже.\n\nВспучившееся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1565870/#22573819",
+      "archive": ""
+    }
+  ]
+}

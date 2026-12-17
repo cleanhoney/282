@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-10",
+      "time": "20:34",
+      "account": "Old Pepper",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user],\n Дирижер перед началом концерта — Иван Иванович, любезный, вы там в четвертом акте, пожалуйста, не подкачайте, ударьте в тарелочки\nтак, чтобы дух захватило, хорошо?\n — Конечно, Сергей Петрович, сделаю!\n — А вы, Сергей Данилович, душка, тоже не подкачайте, после паузы, в литавру ударьте посильнее, помните?\n — Конечно, Сергей Петрович, не волнйтесь...\n — Ну вот и славно. А теперь, друзья мои, вместе с ж****и с третьей цифры...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1538376/#22284067",
+      "archive": ""
+    }
+  ]
+}

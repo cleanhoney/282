@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-16",
+      "time": "19:20",
+      "account": "Ezhich",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], О еще одно ебанько. Крым ваш? А ничего что там референдум прошел? И нахуй х******я не нужна там. Что печально в нищем Херсоне сидеть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1613207/#23053396",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-16",
+      "time": "19:44",
+      "account": "Ezhich",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user], Х********и негодуют",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1613108/#23053503",
+      "archive": ""
+    }
+  ]
+}

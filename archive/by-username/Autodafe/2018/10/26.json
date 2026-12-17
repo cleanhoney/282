@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-10-26",
+      "time": "01:51",
+      "account": "Autodafe",
+      "community": "anekdot",
+      "kind": "post",
+      "quote": "Переговоры\nБолтон и Путин выходят к прессе.\nОдин из журналистов спрашивает:\n — Мистер Болтон, о чём вы таки с господином Путиным разговаривали весь день?\n — Мы планировали третью мировую войну.\n — Оу! И как же она будет выглядеть?\n — Мы убиваем 4 миллиона арабов и одного е***я–стоматолога...\nШум в зале. Публика в полном смятении. Журналист сбиваясь:\n — Но почему стоматолога–то?\nБолтон на ухо Путину:\n — Я же тебе говорил, что никто и не спросит про арабов...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1679731/",
+      "archive": ""
+    }
+  ]
+}

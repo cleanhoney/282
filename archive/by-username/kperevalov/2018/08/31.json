@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-31",
+      "time": "00:08",
+      "account": "kperevalov",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], ты не понимаешь, я вчера пиздатому по скайпу вещал, \"ватаны\" как вы называете меня, к примеру еще бывают и \"х*****и\" к тому же. Я х***л на четверть и против порохоботиков. А ты х***л, кстати? А то ватанский х***л тебя пиздит, а ты например удмурт — это тогда мне неинтересно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1649079/#23497260",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-31",
+      "time": "18:47",
+      "account": "kperevalov",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user], Крым естественно русский — учи историю. Ну и географию не с украинских учебников (где там х***ы вроде Черное море же еще вырыли и шумеры?).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1649079/#23501723",
+      "archive": ""
+    }
+  ]
+}

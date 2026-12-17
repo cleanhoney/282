@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-25",
+      "time": "00:03",
+      "account": "M-1-11",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Вот странно, самолет в очередной раз сбили х***ы, погибло много невинных людей. А стыдно должно быть мне и вечно каяться должен снова я.\nМожет и Скрипалей я отравил?\nА напомните ка мне уважаемый, кто и как приземлил генсека ООН?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1601572/#22930199",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-25",
+      "time": "11:25",
+      "account": "M-1-11",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Ёрничаю? Да Вы, мил человек, в конец охуели, извините за прямоту. Х***********и, пытаются выехать в свой свинячий рай, на чужом горе. Раскидывают говнище в разные стороны. А я по Вашему ёрничаю?\nВы еще слезы слепой, ВИЧ инфицированной негритянки–аутистки, сюда пролейте. Тогда уж и полный анабазис или пиздец, как Вам угодно, настанет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1601572/#22932094",
+      "archive": ""
+    }
+  ]
+}

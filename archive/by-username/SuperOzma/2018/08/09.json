@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-09",
+      "time": "21:08",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], да мне похрен из Украины ты или нет, один хрен ты х***л, это не оскорбление, это твой аватар.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1639278/#23368965",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-09",
+      "time": "21:59",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], да не доказывай ты им ничего, [user] обычный шумерский х*******н, у него всегда все вокруг виноваты, кроме них самих, эльфы сраные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1639278/#23369273",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-09",
+      "time": "22:02",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], ага 10к покойников и футбольная команда, блять какой же ты блять жалкий эльф, пришёл сюда сказать, чтоб от вас х****в отстали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1639278/#23369299",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-09",
+      "time": "22:14",
+      "account": "SuperOzma",
+      "community": "besit",
+      "kind": "comment",
+      "quote": "[user], ну так и иди на хер отсюда, а то как разбираться в украинских и российских проблемат так он первый тут специалист, а как х*****а себя признать так не местный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1639278/#23369364",
+      "archive": ""
+    }
+  ]
+}

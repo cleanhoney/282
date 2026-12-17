@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-15",
+      "time": "11:14",
+      "account": "zumwalt",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], уахахаа, этот х***л порвалсо, несите нового!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1612183/#23046253",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-15",
+      "time": "13:52",
+      "account": "zumwalt",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], главное, не быть похожим на тупого х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1612183/#23047108",
+      "archive": ""
+    }
+  ]
+}

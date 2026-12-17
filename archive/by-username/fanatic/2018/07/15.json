@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-15",
+      "time": "11:45",
+      "account": "fanatic",
+      "community": "armata",
+      "kind": "post",
+      "quote": "Тактическое пузо Турчинова. Гром победы, раздавайся! Веселися, храбрый Укр!\nТурчинов протестировал новое украинское оружие. Кулэмэты, мьиномэты, РПГ с моднейшим прикладом и охуенная квадратная граната, которая не скатывается! М*****и уже в ахуе и уже немножко расхотели ненькиного тела.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1627007/",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-15",
+      "time": "16:14",
+      "account": "fanatic",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], о как! Так что, хваленые х***************ы не ошиблись, сотворив квадратную гранату?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1627007/#23222324",
+      "archive": ""
+    }
+  ]
+}

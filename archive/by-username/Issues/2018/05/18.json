@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-18",
+      "time": "11:02",
+      "account": "Issues",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user], да и народец не тот попался, чуть ли не каждый первый мечтает Раду взорвать, и тут такое — и предали, х***ы, сэр.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1598237/#22893174",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-18",
+      "time": "21:34",
+      "account": "Issues",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], в смысле, я всего лишь озвучиваю что видно невооруженным взглядом.\nА у вас х***ы отсасывают что ли, что вы так за них впрягаетесь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1596839/#22896828",
+      "archive": ""
+    }
+  ]
+}

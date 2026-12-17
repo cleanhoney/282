@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-15",
+      "time": "17:48",
+      "account": "Kolai",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "— Діду!\n — Що!\n — Чули, х****в у Польши от бандеры отречься заставляют?\n — И шо отрекаються?\n — Аякжешь, сортиры то мыть трэба, да панам будынки ставить.\nДумаю вы поняли, что я о вас думаю. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1558884/#22493983",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-15",
+      "time": "17:59",
+      "account": "Kolai",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user], Лень было переводит на х********й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1558884/#22494050",
+      "archive": ""
+    }
+  ]
+}

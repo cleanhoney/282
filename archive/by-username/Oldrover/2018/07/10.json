@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-10",
+      "time": "13:28",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], нет, недостаточно. Это очередная укропская фантазия.\nЗнаешь, что смешно? За прошедшие годы х*****************а остаются одними и теми же — фото на разряженные телефоны, толкование слов и прочее гадание на бараньих кишках.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1624393/#23191451",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-10",
+      "time": "14:15",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], разжигание ненависти? Это мы орали «м*******у на гиляку»? Мы рассуждали про «самок колорада»?\nЭто мы обещаем вырезать жителей Донбасса и Крыма, сочувствующих России?\nДа вы реально больны, ребятки, жители чумной территории.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1624393/#23191725",
+      "archive": ""
+    }
+  ]
+}

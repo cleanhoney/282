@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-03",
+      "time": "22:04",
+      "account": "Robofly",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Гм, да, чувство юмора не взлетело. Но вы не расстраивайтесь, и, главное, не прекращайте попыток, достойный сын татаро–монгол.\n\nЗЫ. Хотя перед чувством юмора придется сначала поработать над обычным пониманием текста. Особенно с диалогами, похоже, плохо.\n\nЗЗЫ. Дарю анекдот:\n — Батюшка, согрешил я, е***я обманул\n — То не грех, отрок, то чудо",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1606502/#22986260",
+      "archive": ""
+    }
+  ]
+}

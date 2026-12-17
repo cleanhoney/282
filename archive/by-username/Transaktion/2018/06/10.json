@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-10",
+      "time": "20:34",
+      "account": "Transaktion",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "... в жопу кактус...\n... здесь до смерти замучали старого е***я...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1610431/#23023755",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-10",
+      "time": "23:19",
+      "account": "Transaktion",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user], анекдот \"по е***я\" — это сразу +40 к юмору.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1610431/#23024333",
+      "archive": ""
+    }
+  ]
+}

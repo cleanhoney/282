@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-20",
+      "time": "01:02",
+      "account": "oleksandr",
+      "community": "guns-n-roses",
+      "kind": "comment",
+      "quote": "[user], а че только повесится? \"м*******у на гілляку\" и всё такое",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1629241/#23249640",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-07",
+      "time": "12:17",
+      "account": "Pavol",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user], на самом деле там все еще смешнее было. Там и про х****в и про японцев, и про ватники, как средство от радиации, и про бесплодных ликвидаторов и их умирающих от рада детей–мутантов. Я очень хохотался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1608650/#23005582",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-07",
+      "time": "15:21",
+      "account": "Pavol",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user], я чувствую, что версия с марсианами не такая уж невероятная. Думаю, вы бы ее приняли, если бы могли доказать, что марсиане были х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1608870/#23006720",
+      "archive": ""
+    }
+  ]
+}

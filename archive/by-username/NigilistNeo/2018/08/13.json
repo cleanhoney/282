@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-13",
+      "time": "15:30",
+      "account": "NigilistNeo",
+      "community": "monuments",
+      "kind": "comment",
+      "quote": "[user], ну да, ибо сепаратизм и враги народа засели в самой неньки.\nКак всегда.\nИбо х*****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1640747/#23387424",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-13",
+      "time": "17:38",
+      "account": "NigilistNeo",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user], не путайте е****в 1970–х (де факто русских после ВОВ) и разнеженных толстозадых современных типа Забойцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1640466/#23388143",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-13",
+      "time": "18:24",
+      "account": "NigilistNeo",
+      "community": "award",
+      "kind": "comment",
+      "quote": "[user], хуцпу прикрути!\nПоследний мой знакомый е***й уехал в Израиль в 2001–м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1640024/#23388400",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-23",
+      "time": "10:07",
+      "account": "hi-hi-hi",
+      "community": "airspace",
+      "kind": "post",
+      "quote": "Воскресный лекторий. У США нет межконтинентальных ракет\nБлеск и нищета ж*************в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1661936/",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-23",
+      "time": "10:52",
+      "account": "hi-hi-hi",
+      "community": "airspace",
+      "kind": "comment",
+      "quote": "[user], ну да, по заголовку–то трудно догадаться. Да и фраза \"блеск и нищета ж*************в\" тоже ни о чем не намекает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1661936/#23642642",
+      "archive": ""
+    }
+  ]
+}

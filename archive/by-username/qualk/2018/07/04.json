@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-04",
+      "time": "07:58",
+      "account": "qualk",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user], все? начали за здравие а кончили за ж***в?\nтак всегда когда с логикой проблемы )\nпридумываем херню и начинаем с ней воевать.\nтрамписты, ж**ы, рептилоиды, да кто угодно — только никак не признать правду. глаза колет...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1620740/#23155061",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-04",
+      "time": "08:00",
+      "account": "qualk",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], высохло все без воды — опять насрали нам ж**ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1621551/#23155067",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-04",
+      "time": "18:15",
+      "account": "qualk",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], если дождь пошел с утра — нахимичил ж*д туда!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1621551/#23158965",
+      "archive": ""
+    }
+  ]
+}

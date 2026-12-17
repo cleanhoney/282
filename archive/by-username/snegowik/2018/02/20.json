@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-02-20",
+      "time": "22:30",
+      "account": "snegowik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], точно, Гренландия же рядом. Эскимосы с ножиком обращаться умеют, за секунду все лишнее отрежут и обратно в лодку погрузят.\nА что поделать, е****м ведь очень–очень надо жить в Исландии. Задание у них такое. Отказаться не вправе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1545519/#22348386",
+      "archive": ""
+    },
+    {
+      "date": "2018-02-20",
+      "time": "23:01",
+      "account": "snegowik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], но и не самое лучшее. Е***и ведь ничем не лучше других людей, вы согласны?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1545519/#22348595",
+      "archive": ""
+    }
+  ]
+}

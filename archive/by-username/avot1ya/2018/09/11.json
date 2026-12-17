@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-11",
+      "time": "16:07",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], это еще что, на этом сайтике либерасты м******м клятым убийствами угрожают. Вот где оплот демократии!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1655915/#23569070",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-11",
+      "time": "16:51",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], русские это смесь наций. Сейчас в Киеве за русскую речь или люстрируют или в турму сажают. Там одни х***ы остались. Не льсти себе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1644515/#23569323",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-11",
+      "time": "21:25",
+      "account": "avot1ya",
+      "community": "warhistorypics",
+      "kind": "comment",
+      "quote": "[user], не \"полякам\", а \"ляхам\". Кстати он и х****в х*****и называл, и ни у одного х***а это не вызывало течки, как сейчас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1655972/#23570876",
+      "archive": ""
+    }
+  ]
+}

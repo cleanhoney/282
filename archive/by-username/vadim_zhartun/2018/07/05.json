@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-05",
+      "time": "11:53",
+      "account": "vadim_zhartun",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], ну, уничижительные названия стран и регионов и на Полке считаются шовинизмом: гейропа, пиндосия, х*******н, укропия, пидорашка. Это 9.7.1.б\n\nДавай–ка проверим.\n\nТы что, гейропеец, что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1620107/#23162953",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-05",
+      "time": "13:52",
+      "account": "vadim_zhartun",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], Про закон По ты, наверное, слышал. Сарказм сейчас вообще плохо работает.\nПродолжим эксперимент. Так ты — не гейропеец, а х*********ц? Или, с учётом лексики, укропидр?\n\n[user], приди, наведи порядок, Жартун опять хуеет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1620107/#23163695",
+      "archive": ""
+    }
+  ]
+}

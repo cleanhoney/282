@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-08-24",
+      "time": "02:11",
+      "account": "Redezky",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], вот уж р***е швейцарские банки поперек горла стали. Коричневые швейцарские банки. Поддерживают фощиздов и ненавидят рсусский бизнес. С чего б это. Может, изза отжатого Крыма? Или там не было р***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1646036/#23453035",
+      "archive": ""
+    },
+    {
+      "date": "2018-08-24",
+      "time": "02:18",
+      "account": "Redezky",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], и только р***я за правду. Ой не смешите",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1646036/#23453054",
+      "archive": ""
+    }
+  ]
+}

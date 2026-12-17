@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-05",
+      "time": "02:23",
+      "account": "Ezhich",
+      "community": "anob",
+      "kind": "comment",
+      "quote": "Ахаха. Я буду тут публиковать провокационные посты, именно для того чтобы х*****а плюсики своим гандонам ставила, а нормальных людей минусила. Этот поганый гадюшник дёти заслуживет такого отношения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1622124/#23161543",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-05",
+      "time": "09:04",
+      "account": "Ezhich",
+      "community": "anob",
+      "kind": "comment",
+      "quote": "[user], Ахаха, вот беда то! Эмигрантишка. Любишь свой х*******н издалече?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1622124/#23162063",
+      "archive": ""
+    }
+  ]
+}

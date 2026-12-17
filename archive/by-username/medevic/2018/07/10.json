@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-10",
+      "time": "13:50",
+      "account": "medevic",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], \"м*******у на гиляку\", \"м*****я на ножи\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1624393/#23191584",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-10",
+      "time": "22:30",
+      "account": "medevic",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], кто кого подставил, балалайка? Повторяется история с Мрией: китайцы за копейки получат доки, а х***ы — китайскую фигу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1624712/#23194465",
+      "archive": ""
+    }
+  ]
+}

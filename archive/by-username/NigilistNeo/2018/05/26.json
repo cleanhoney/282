@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-26",
+      "time": "14:35",
+      "account": "NigilistNeo",
+      "community": "stihi-polit",
+      "kind": "comment",
+      "quote": "[user], а зачем х****м Крым и Донбасс?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1602178/#22938961",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-26",
+      "time": "14:35",
+      "account": "NigilistNeo",
+      "community": "stihi-polit",
+      "kind": "comment",
+      "quote": "[user], Ху́цпа — присущее е****м свойство характера, приблизительно описываемое как дерзость или наглость, выходящая за пределы того, что другие считают возможным и в состоянии вообразить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1602178/#22938963",
+      "archive": ""
+    }
+  ]
+}

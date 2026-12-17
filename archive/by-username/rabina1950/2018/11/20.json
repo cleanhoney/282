@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-20",
+      "time": "15:24",
+      "account": "rabina1950",
+      "community": "microproza",
+      "kind": "post",
+      "quote": "Поскреби\nПоскреби беларуса и под слоем красной и зеленой краски обнаружишь поляка. Поскреби поляка и найдёшь немца. Поскреби немца и увидишь е***я. Поскреби е***я и получится такой неприятный резкий звук, как будто царапаешь железом по стеклу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1693284/",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-20",
+      "time": "22:59",
+      "account": "rabina1950",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user], связывает е****в чистая условность — антисемитизм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1693284/#23996773",
+      "archive": ""
+    }
+  ]
+}

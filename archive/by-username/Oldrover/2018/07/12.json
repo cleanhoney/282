@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-12",
+      "time": "12:57",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], пришёл в гости, насрал посреди комнаты, нагрубил — истинный х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1625027/#23203434",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-12",
+      "time": "16:46",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], О божечки, \"Отряд самоубийц–2\"!\nДавай, х*****а, покажи, на что ты способна!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1625782/#23205146",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-12",
+      "time": "21:41",
+      "account": "Oldrover",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], не, х***ы не оценили ероховского почина, окружили и наладились его бить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1625766/#23207052",
+      "archive": ""
+    }
+  ]
+}

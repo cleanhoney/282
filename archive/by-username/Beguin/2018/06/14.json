@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-14",
+      "time": "22:16",
+      "account": "Beguin",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], из того что я читал по теме голодомора всё выглядит как–то так: турки геноцидили армян, немцы геноцидили е****в и только украинцы настолько суровы, что геноцидили сами себя. Украинские руководители предлагали планы по сбору зерна, украинские исполнители исполняли. Но виноваты, как обычно, русские. Геноцид — это целенаправленное истребление народа. То, что называется \"Голодомором\" безусловно огромная трагедия, но это не геноцид, хотя бы потому, что он касался не только украинцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1612371/#23044151",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-14",
+      "time": "22:32",
+      "account": "Beguin",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], очередной е***й из Галиции — эксперт по России?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1612371/#23044256",
+      "archive": ""
+    }
+  ]
+}

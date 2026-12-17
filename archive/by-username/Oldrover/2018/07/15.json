@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-15",
+      "time": "17:32",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "fidel–ep, это сравнение имело бы смысл, если бы мы имели счастие наблюдать великолепные боевые корабли в заботливых украинских руках. Однако состояние крейсера \"Украина\" как бы намекает нам: х***ы — не японцы, совсем не японцы. Скорее, что–то прямо противоположное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1627034/#23222671",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-15",
+      "time": "18:07",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], \"Кузнецова\" строили не х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1627034/#23222854",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-15",
+      "time": "23:16",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user], ну, у нас не ваш фронтир, если кто пропадает, находят быстро. Так что если всё было так, как ты описал, тот х***л вдвойне дурачок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1627034/#23224684",
+      "archive": ""
+    }
+  ]
+}

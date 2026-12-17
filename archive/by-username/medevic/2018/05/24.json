@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-24",
+      "time": "15:05",
+      "account": "medevic",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], а, ну конечно.\nХ***ы вообще–то заявляли, что у них нет Буков в зоне АТО. А вот верхнее видео это опровергает, но т.н. следователям похер.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1601572/#22927151",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-24",
+      "time": "17:02",
+      "account": "medevic",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], не на столько же х***ы тупые, чтобы соваться на чужую территорию? Или на столько?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1601572/#22927996",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-24",
+      "time": "17:42",
+      "account": "medevic",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], ещё раз для тупых:\nне на столько же х***ы тупые, чтобы соваться на чужую территорию? Или на столько?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1601572/#22928239",
+      "archive": ""
+    }
+  ]
+}

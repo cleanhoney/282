@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-08",
+      "time": "08:26",
+      "account": "ckkpss",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], политота не называет себя \"либералами\", и я себя либералом не называю. На политиксе (прошу не считать это обсуждением подсайта) меня не раз банили с формулировкой \"да заебал уже реально\" — но я отношусь к этому спокойно. Ну забанили, ну разбанили. А за плюсики или минусики я никогда не волновался, они не имеют значения.\n\nПро записи в профиле смешно, да. У меня, например, в профиле есть \"коцапчег\" и \"ватный ж*********ь\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1608915/#23010434",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-08",
+      "time": "13:03",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], \"Почему х***ы месяц после крушения, методически утюжили место падения из орудий и ммнометов?\"\n\nдокажи",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1609206/#23011854",
+      "archive": ""
+    }
+  ]
+}

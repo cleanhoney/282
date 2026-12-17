@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-18",
+      "time": "05:16",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Турками играли в темную. После инцидента Запад отказался вписаться и все всё сразу поняли. В отличии от х****в турки не захотели умирать за национальные интересы сша и компании. Поэтому бить надо не по прокси, а по бенефициариям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1659314/#23610583",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-18",
+      "time": "06:25",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Кто за тупых грузин вписывался в 2008–м? Только х***ы.\nВ итоге: минус 3000 грузин, 150 х****в и полное обнуление военной инфраструктуры.\nЭрдогану хватило доброго слова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1659314/#23610652",
+      "archive": ""
+    }
+  ]
+}

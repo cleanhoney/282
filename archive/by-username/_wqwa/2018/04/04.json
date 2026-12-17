@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-04-04",
+      "time": "23:09",
+      "account": "_wqwa",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "[user], О, спасибо! Как раз собирался ознакомиться с творчеством Бродского. Указанное Вами стихотворение, полностью удовлетворило мое люпопытство. Надо же, сколько имперского высокомерия у беглеца из той же империи... А вот откуда ненависть, я и не пойму даже. Как будто ему х***л в штаны насрал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1570900/#22628087",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-04",
+      "time": "01:03",
+      "account": "PSI",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "Не особо люблю Довлатова, за его инфантильность и е******й похуизм. А ещё ему с женой повезло, и я ему завидую.\n\n Но вот эти слова правильные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1652206/#23521077",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-04",
+      "time": "16:49",
+      "account": "PSI",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "[user], конечно. У е****в все кончается хорошо",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1652206/#23524674",
+      "archive": ""
+    }
+  ]
+}

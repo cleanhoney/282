@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-04-04",
+      "time": "09:55",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], обрати внимание, как наш е*******й друг очень аккуратно и осторожно топит за украинских побратимов. Он даже минус посту не сунул. А причина проста: Его свои же сожрут с костями, стоит ему высказать свою позицию чуть более определённо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1570528/#22623003",
+      "archive": ""
+    },
+    {
+      "date": "2018-04-04",
+      "time": "22:27",
+      "account": "Oldrover",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user], давай короче: вату не интересуют фантазии фашиствующих х****в и прибалтов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1570528/#22627839",
+      "archive": ""
+    }
+  ]
+}

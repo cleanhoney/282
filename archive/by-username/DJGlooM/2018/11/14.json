@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-11-14",
+      "time": "00:34",
+      "account": "DJGlooM",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user], ты если думаешь что кацап и м*****ь то как–то оскорбительно, то ошибаешься, эти неологизмы есть только в твоей собачьей мове, а вот фольклора про жадных и тупых х****в хоть отбавляй. Ну и напоследок на больную мозольку — чей Крым?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1689428/#23956033",
+      "archive": ""
+    },
+    {
+      "date": "2018-11-14",
+      "time": "01:32",
+      "account": "DJGlooM",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user], та замовкни ты вже, ясно ж м*****и во всем виноваты всё равно, ну не может европейский ариец быть виноватым.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1690126/#23956248",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-07",
+      "time": "16:57",
+      "account": "Voen47",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], е***й на идише бы балакал. А этот — на русском.\nРусский он.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1549692/#22441086",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-07",
+      "time": "20:24",
+      "account": "Voen47",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user], до сих пор не считаю х****в злыми. Осечка пропагандистской машины, не иначе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1553896/#22442321",
+      "archive": ""
+    }
+  ]
+}

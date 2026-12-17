@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-09-15",
+      "time": "00:44",
+      "account": "LenarM",
+      "community": "news",
+      "kind": "comment",
+      "quote": "Что тут думать??\nСевер Крыма — Х*******я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1657808/#23593288",
+      "archive": ""
+    },
+    {
+      "date": "2018-09-15",
+      "time": "01:26",
+      "account": "LenarM",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], В смысле на севере Крыма пару км и уже Х***ы..\nЯ понимаю. Тут надо аккуратно с написанием...\n\" Север Крыма — Х*******я. \" читай как\nСевер Крыма.. пару км И,опа,...уже не Крым...\nЯ даже чихнуть боюсь, ребята....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1657808/#23593429",
+      "archive": ""
+    }
+  ]
+}

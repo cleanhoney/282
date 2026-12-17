@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-19",
+      "time": "11:12",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Видать пингвинам \"занесли\", а те отжали у х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1561153/#22518375",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-19",
+      "time": "13:39",
+      "account": "SlafFIG",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], Хмммм....пингвины писдят х********е оборудование, оборудование у латышей...латыши — пингвины???",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1561153/#22519275",
+      "archive": ""
+    }
+  ]
+}

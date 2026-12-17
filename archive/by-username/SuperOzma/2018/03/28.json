@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-28",
+      "time": "06:49",
+      "account": "SuperOzma",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], а ваш урод это кто извиняюсь спросить? У меня вот нет никакого урода, у американцев нет урода, у х****в нет урода, у англичан и французов нет урода, а у вас есть. Зачем он вам?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1564333/#22577401",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-28",
+      "time": "23:26",
+      "account": "SuperOzma",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], х********й потонул, это точно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1564333/#22583268",
+      "archive": ""
+    }
+  ]
+}

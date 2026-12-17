@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-07",
+      "time": "22:00",
+      "account": "cardeur",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Застойные годы. В гастрономе на прилавке стоит табличка \"Сметану е****м не продавать\". Тут в кабинет директора магазина врывается мужчина и кричит: \"Что это такое, это же антисимитизм, вы же советский человек, да как вы могли\"..\nДиректор: \"Тише, товагищь. Щито ви огёте — ви таки эту сметану пгобовали?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1609086/#23008975",
+      "archive": ""
+    }
+  ]
+}

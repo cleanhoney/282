@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-30",
+      "time": "18:35",
+      "account": "Sllan",
+      "community": "tass",
+      "kind": "comment",
+      "quote": "[user], ахаха, до слез! Укр е***я развел на сотку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1604611/#22962881",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-30",
+      "time": "18:50",
+      "account": "Sllan",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Когда укр родился, е***й заплакал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1604622/#22963027",
+      "archive": ""
+    }
+  ]
+}

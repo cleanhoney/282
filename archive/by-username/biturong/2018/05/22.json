@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-22",
+      "time": "16:00",
+      "account": "biturong",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], а, теперь понятно, почему ты такой двинутый на русофобии. Укрополяк. Патология из того же разряда, что ж*********а. Ненавидишь сам себя и зеркалишь на нас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1600341/#22915211",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-22",
+      "time": "21:36",
+      "account": "biturong",
+      "community": "subject",
+      "kind": "comment",
+      "quote": "[user], ну е***и–то точно искали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1587730/#22917194",
+      "archive": ""
+    }
+  ]
+}

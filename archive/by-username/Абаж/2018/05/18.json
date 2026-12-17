@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-18",
+      "time": "11:31",
+      "account": "Абаж",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], Эту картинку сюда каждый месяц тащат, несмотря на то, что она фейковая, и это неоднократно доказано.\nПодумайте головой, если бы это было так в 46 году, то как бы е***и смогли одержать верх в 47 году?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1596839/#22893327",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-18",
+      "time": "20:33",
+      "account": "Абаж",
+      "community": "erohov",
+      "kind": "comment",
+      "quote": "Хорошие советские традиции не забываются. Израиль — агрессор, ж**ы воду выпили и тд... Жив, курилка!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1598716/#22896459",
+      "archive": ""
+    }
+  ]
+}

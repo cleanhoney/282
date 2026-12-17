@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-03-02",
+      "time": "12:08",
+      "account": "SlafFIG",
+      "community": "true_crimea",
+      "kind": "comment",
+      "quote": "Дурачкам с х*******и всё неймеццо? И мост там всё проседает кстати и жители бастую против проклятой Рашки...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1550955/#22406390",
+      "archive": ""
+    },
+    {
+      "date": "2018-03-02",
+      "time": "12:22",
+      "account": "SlafFIG",
+      "community": "true_crimea",
+      "kind": "comment",
+      "quote": "[user], ГггГгг!!!!Так это х****в в 2012 году этим кормили???",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1550955/#22406475",
+      "archive": ""
+    }
+  ]
+}

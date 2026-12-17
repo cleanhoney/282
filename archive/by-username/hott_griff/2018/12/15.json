@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-15",
+      "time": "18:07",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Это же как нужно оскотиниться, чтобы вот так, в угоду своей мерзкой тушки предать веру, память предков, Родину?\nХ***ы –мрази.\nИ ведь нам придётся спасать их богопротивные туши от разъярённых украинцев уже совсем скоро.\nБлеать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1706445/#24155172",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-15",
+      "time": "20:14",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], мы не успеем их взять в плен, потому что украинцы перевешают х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1706445/#24155823",
+      "archive": ""
+    }
+  ]
+}

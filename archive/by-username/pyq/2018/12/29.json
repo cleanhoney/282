@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-12-29",
+      "time": "12:02",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], а что, Трамп не сильно ебанутый? А Бог х****в наоборот чересчур осторожный прагматик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1711821/#24239760",
+      "archive": ""
+    },
+    {
+      "date": "2018-12-29",
+      "time": "18:11",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], да мы поняли что вы д'Артаньян. Кстати, он гасконец, то есть ч***а по французским меркам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1713085/#24241457",
+      "archive": ""
+    }
+  ]
+}

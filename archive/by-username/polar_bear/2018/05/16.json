@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-16",
+      "time": "16:34",
+      "account": "polar_bear",
+      "community": "polka",
+      "kind": "comment",
+      "quote": "Товарищ Вексельберг всегда был прытким,\nВесьма продвинутый и тут, и там, е***й.\nВ России — воровал с убытков,\nВ Швейцарии же — кушал с прибылЕй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1597454/#22882952",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-06-01",
+      "time": "00:36",
+      "account": "kybik",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], х***ы, хули",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1605463/#22972179",
+      "archive": ""
+    },
+    {
+      "date": "2018-06-01",
+      "time": "00:40",
+      "account": "kybik",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "М*****и должны ответить за это\n\n[image: https://cdn.jpg.wtf/futurico/86/e0/1527802814-86e03beea2bdcce2084e33ffdf3a1450.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1605463/#22972203",
+      "archive": ""
+    }
+  ]
+}

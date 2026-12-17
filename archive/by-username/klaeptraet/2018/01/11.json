@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-01-11",
+      "time": "12:47",
+      "account": "klaeptraet",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], тупые из х*******и не в курсе, что Чехов никогда не говорил о Таганроге, как об украинском.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1518244/#22080792",
+      "archive": ""
+    },
+    {
+      "date": "2018-01-11",
+      "time": "12:51",
+      "account": "klaeptraet",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user], у Х****в одна забота — ебля во всех ипостасях.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1518244/#22080832",
+      "archive": ""
+    }
+  ]
+}

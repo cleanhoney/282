@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-25",
+      "time": "14:29",
+      "account": "hypertonic",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], ну украинские БУКи были под контролем ж*************в, документы и технику наверняка в первую очередь проверили. Кстати, ваши эксперты могли бы тоже в этом поучаствовать, но Ч****н проголосовал против. Интересно почему?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1602087/#22933545",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-25",
+      "time": "20:43",
+      "account": "hypertonic",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], а что если ж************ы отслеживали все передвижения техники МО РФ? Не забывай — вы там с американцами воюете за свое будущее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1602087/#22935818",
+      "archive": ""
+    }
+  ]
+}

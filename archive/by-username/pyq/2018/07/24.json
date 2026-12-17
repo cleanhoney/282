@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-24",
+      "time": "11:08",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Я не про е****в, я про израильтян. Вообще, подозреваю, что в Израиль из СССР потомков бандеровцев въехало больше чем е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1631373/#23272166",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-24",
+      "time": "12:24",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Дедушка–бандеровец украл докУменты убитых им е****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1631373/#23272679",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-24",
+      "time": "14:08",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Ты не сказал чем занимался второй дед.\nPS Кстати, е*******о передается по материнской линии, так что ты обычный мамзер.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1631373/#23273416",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-05-16",
+      "time": "22:30",
+      "account": "silkin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], сколько в кнессете гоев? Пездаебище патлатое? Давай о е****х и нацизме? Или как они его изобрели? Разъясни нам, с точки зрения жителя Земли, что такое гой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1596997/#22884989",
+      "archive": ""
+    },
+    {
+      "date": "2018-05-16",
+      "time": "23:00",
+      "account": "silkin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], Чо, е*******н без Сталина? Чо, вы сириоз? Э?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1596997/#22885197",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-23",
+      "time": "12:03",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], дада, вот как сирийцы F–16 уронили, так бравые е*****ы и перестали рисковать. Они легко обучаемые, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1623781/#23266576",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-23",
+      "time": "15:37",
+      "account": "Oldrover",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user], опять что–то безосновательно взмемекнул. Вангую, сейчас ты вспомнишь про такую х********ю придумку, как так называемый «голодомор украинского народа», бгг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1630376/#23267739",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-23",
+      "time": "15:41",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], шмалять из–за границы вы мастаки, ага. Кстати, о мочилове сирийцев. Тут е*****ы, говорят, вывезли к себе Белых касок. Это конец войны, дружок, раз propaganda–squad сбежал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1623781/#23267758",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-23",
+      "time": "18:56",
+      "account": "Oldrover",
+      "community": "armata",
+      "kind": "comment",
+      "quote": "[user], нет больше в Сирии белых касок, е***и вывезли бойцов информационного фронта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1623781/#23268749",
+      "archive": ""
+    }
+  ]
+}

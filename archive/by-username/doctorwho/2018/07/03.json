@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-03",
+      "time": "11:30",
+      "account": "doctorwho",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "Много лет назад на известного советского поэта и антисемита Сергея Смирнова, всю жизнь страдавшего от большого физического недостатка и комплекса неполноценности, была сочинена эпиграмма: \"Поэт горбат. Стихи его горбаты. Кто виноват? Е***и виноваты\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1621101/#23149368",
+      "archive": ""
+    }
+  ]
+}

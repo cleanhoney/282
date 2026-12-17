@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2018-07-22",
+      "time": "15:02",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], ноно, щас набегут либералы и расскажут вам, шо цэ хуцпа, и любой е***й знает, как лучше обустроить Россию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1630562/#23261566",
+      "archive": ""
+    },
+    {
+      "date": "2018-07-22",
+      "time": "15:06",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], помниться, древние шумеры четыре года подряд втирали мокше и эрзе с бурятами, шо, мол, чуть не по нам, скинем злочинну владу и знову будем панувать.\nМокша и эрзя внимательно следит, как, блять, суспильна громада даёт себя иметь извращённее, чем х*****а на Тверской.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1630562/#23261579",
+      "archive": ""
+    }
+  ]
+}
