@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85">
+<link rel="stylesheet" href="style.css?v=4df08f35-0904-43c5-9879-756a8576aadb">
 </head>
 <body>
 <header>
@@ -45,13 +45,14 @@
     <a href="#" class="reset" id="reset">сбросить</a>
     <div class="user-filter">
       <input id="userFilter" list="userOptions" type="search" placeholder="Поиск по username"
-             autocomplete="off" aria-label="Показать нарушения автора" disabled>
+             autocomplete="off" aria-label="Добавить автора на график" disabled>
       <datalist id="userOptions"></datalist>
     </div>
+    <div class="user-chips" id="userChips"></div>
   </div>
   <div class="chart-panel">
     <div class="chart" id="chart"></div>
-    <div class="chart-msg" id="chartMsg"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+    <div class="chart-msg" id="chartMsg"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=4df08f35-0904-43c5-9879-756a8576aadb" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=4df08f35-0904-43c5-9879-756a8576aadb" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
   </div>
 </main>
 
@@ -66,7 +67,7 @@
         integrity="sha384-pPi0zxBAoDu6+JXW/C68UZLvBUUtU+7zonhif43rqj7pxsGyqyqzcian2Rj37Rss" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/i18n/langRU.js"
         integrity="sha384-H+rdOIyJ92TRxybEf87RK5EeRDIQEhr4c9gtpjf8v8usn4PelCXeDFrVBnkBTFfA" crossorigin="anonymous"></script>
-<script src="common.js?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85"></script>
+<script src="common.js?v=4df08f35-0904-43c5-9879-756a8576aadb"></script>
 <script>
 const MONTHS = ["январь","февраль","март","апрель","май","июнь","июль",
   "август","сентябрь","октябрь","ноябрь","декабрь"];
@@ -77,12 +78,20 @@ let USERS = null;     // username -> {count, months, tag} from usernames.json
 let LISTED = [];      // the authors offered in the search, [name, count]
 let MIN = 1;          // min_number_of_offences_to_enlist from config.json
 let PERIOD = null;    // {from, to}: the first and last record dates of the archive
-let USER = null;      // the author shown, or null for everyone
+// The colors of the series by their place in the list, when config.json has no valid chart_colors
+const DEFAULT_SERIES_COLORS = ["#c0392b", "#5081c4", "#2e9e5b", "#e08a1e", "#8e44ad",
+  "#16a5a5", "#d4508f", "#7f8c8d", "#b8860b", "#6b4f2a"];
+let SERIES_COLORS = DEFAULT_SERIES_COLORS;   // chart_colors from config.json: its valid CSS colors, in order
+const DEFAULT_MAX_USERS = 5;
+let MAX_USERS = DEFAULT_MAX_USERS;   // the most authors compared at once: max_users_on_chart from config.json,
+                                     // at most one per color
+
+let PICKED = [];      // the authors picked, in the order added, unknown names included; empty for everyone
 let FROM = null, TO = null;   // the dates shown, "YYYY-MM-DD", both included
 let BY_SET = null;    // the step picked by the reader, or null to pick it from the dates shown
 let BY = "month";     // the step in use
-let COUNTS = null;    // "YYYY-MM-DD" -> count of the author shown
-let BUCKETS = [];     // [{key, start, end, n}] over the whole period at step BY
+let SHOWN = null;     // [{user, counts}]: the series drawn, user null for everyone, counts "YYYY-MM-DD" -> count
+let BUCKETS = [];     // [{key, start, end, n: [count of each series shown]}] over the whole period at step BY
 let GEN = 0;          // bumped on every render, so late loads of a previous view are dropped
 const SERIES = new Map();   // author ("" for everyone) -> Promise of their day counts
 
@@ -113,17 +122,35 @@ function autoBy(from, to){
   return span <= 92 ? "day" : span <= 731 ? "week" : "month";
 }
 
-// The buckets of the whole period, with the author's offences in each; the dates shown only zoom into them
-function buildBuckets(counts, by){
-  const sums = new Map();
-  for(const [k, n] of counts) if(k >= PERIOD.from && k <= PERIOD.to){
-    const b = bucketKey(k, by);
-    sums.set(b, (sums.get(b) || 0) + n);
-  }
+// The buckets of the whole period, with the offences of each series in each; the dates shown only zoom into them
+function buildBuckets(series, by){
+  const sums = series.map(counts=>{
+    const byBucket = new Map();
+    for(const [k, n] of counts) if(k >= PERIOD.from && k <= PERIOD.to){
+      const b = bucketKey(k, by);
+      byBucket.set(b, (byBucket.get(b) || 0) + n);
+    }
+    return byBucket;
+  });
   const last = bucketKey(PERIOD.to, by), buckets = [];
   for(let b = bucketKey(PERIOD.from, by); b <= last; b = nextBucket(b, by))
-    buckets.push({key: b, start: clampDate(bucketStart(b, by)), end: clampDate(bucketEnd(b, by)), n: sums.get(b) || 0});
+    buckets.push({key: b, start: clampDate(bucketStart(b, by)), end: clampDate(bucketEnd(b, by)),
+      n: sums.map(byBucket=>byBucket.get(b) || 0)});
   return buckets;
+}
+
+const isKnown = name => USERS !== null && Object.prototype.hasOwnProperty.call(USERS, name);
+const knownPicked = () => PICKED.filter(isKnown);
+
+// The color of a series by its place among those shown
+const seriesColor = i => SERIES_COLORS[i % SERIES_COLORS.length];
+
+// The valid CSS colors of a config list, in order; the default colors when the list has none
+function chartColors(list){
+  const colors = Array.isArray(list)
+    ? list.filter(c=>typeof c === "string" && c.trim() && CSS.supports("color", c.trim())).map(c=>c.trim())
+    : [];
+  return colors.length ? colors : DEFAULT_SERIES_COLORS;
 }
 
 const bucketIndex = k => Math.max(0, BUCKETS.findIndex(b=>b.end >= k));
@@ -148,7 +175,7 @@ function axisLabel(key){
 
 const offences = n => `${n.toLocaleString("ru-RU")} ${pluralForm(n, ["нарушение","нарушения","нарушений"])}`;
 
-// The day counts of everyone or of one author, loaded once
+// The day counts of everyone (null) or of one author, loaded once
 function loadSeries(user){
   const id = user ?? "";
   if(!SERIES.has(id)){
@@ -160,22 +187,23 @@ function loadSeries(user){
   return SERIES.get(id);
 }
 
-// The view in the URL: #user=<name>&from=YYYY-MM-DD&to=YYYY-MM-DD&by=day|week|month, all optional
+// The view in the URL: #user=<name>&user=<name>…&from=YYYY-MM-DD&to=YYYY-MM-DD&by=day|week|month, all optional;
+// repeated names are dropped and at most MAX_USERS kept
 function stateFromHash(){
   const params = new URLSearchParams(location.hash.replace(/^#/, ""));
-  const user = params.get("user") || null;
+  const users = [...new Set(params.getAll("user").map(u=>u.trim()).filter(Boolean))].slice(0, MAX_USERS);
   let from = params.get("from"), to = params.get("to");
   from = isDate(from) ? clampDate(from) : PERIOD.from;
   to = isDate(to) ? clampDate(to) : PERIOD.to;
   if(from > to) [from, to] = [PERIOD.from, PERIOD.to];
   const by = BYS.includes(params.get("by")) ? params.get("by") : null;
-  return {user, from, to, by};
+  return {users, from, to, by};
 }
 
 // The view as a hash, leaving out what is the default
-function hashOf(user, from, to, by){
+function hashOf(users, from, to, by){
   const params = new URLSearchParams();
-  if(user !== null) params.set("user", user);
+  for(const user of users) params.append("user", user);
   if(from !== PERIOD.from) params.set("from", from);
   if(to !== PERIOD.to) params.set("to", to);
   if(by !== null) params.set("by", by);
@@ -185,7 +213,7 @@ function hashOf(user, from, to, by){
 
 // Put the view into the URL without a history entry
 function writeHash(){
-  const hash = hashOf(USER, FROM, TO, BY_SET);
+  const hash = hashOf(PICKED, FROM, TO, BY_SET);
   if(hash === location.hash) return;
   history.replaceState(null, "", hash || location.pathname + location.search);
 }
@@ -199,28 +227,59 @@ window.addEventListener("resize", ()=>chart.resize());
 
 function renderTitle(){
   const title = document.getElementById("title");
-  title.innerHTML = USER === null
+  const users = knownPicked();
+  title.innerHTML = !users.length
     ? "Бесполезная статистика"
-    : `Абсолютно бесполезная статистика по <a href="${esc(offencesLink(USER))}" title="Все нарушения автора">${esc(USER)}</a>`;
+    : "Абсолютно бесполезная статистика по " + users.map(user=>
+      `<a href="${esc(offencesLink(user))}" title="Все нарушения автора">${esc(user)}</a>`).join(", ");
 }
 
-// The total of the dates shown, and their busiest and quietest buckets
+// The total of a series over the dates shown
+function totalShown(counts){
+  let total = 0;
+  for(const [k, n] of counts) if(k >= FROM && k <= TO) total += n;
+  return total;
+}
+
+// One series: the total of the dates shown, and their busiest and quietest buckets; several: the total of them all.
+// The total of each author picked goes on their chip
 function renderSummary(){
   const summary = document.getElementById("summary");
-  if(!COUNTS){ summary.innerHTML = "&nbsp;"; return; }
-  let total = 0;
-  for(const [k, n] of COUNTS) if(k >= FROM && k <= TO) total += n;
-  const shown = BUCKETS.slice(bucketIndex(FROM), bucketIndex(TO) + 1);
-  const peak = shown.reduce((best, b)=>b.n > (best ? best.n : 0) ? b : best, null);
-  // the quietest bucket, the first of equals; none when nothing was recorded at all
-  const low = peak ? shown.reduce((least, b)=>b.n < least.n ? b : least) : null;
+  const totals = new Map((SHOWN || []).filter(s=>s.user !== null).map(s=>[s.user, totalShown(s.counts)]));
+  renderChips(totals);
+  if(!SHOWN){ summary.innerHTML = "&nbsp;"; return; }
   const bold = n => `<b class="num">${n.toLocaleString("ru-RU")}</b>`;
+  const lead = `С ${longDate(FROM)} по ${longDate(TO)}: `;
+  if(SHOWN.length > 1){
+    const sum = [...totals.values()].reduce((a, n)=>a + n, 0);
+    summary.innerHTML = lead + `всего ${bold(sum)} ${pluralForm(sum, ["нарушение","нарушения","нарушений"])}`;
+    return;
+  }
+  const total = totalShown(SHOWN[0].counts);
+  const shown = BUCKETS.slice(bucketIndex(FROM), bucketIndex(TO) + 1);
+  const peak = shown.reduce((best, b)=>b.n[0] > (best ? best.n[0] : 0) ? b : best, null);
+  // the quietest bucket, the first of equals; none when nothing was recorded at all
+  const low = peak ? shown.reduce((least, b)=>b.n[0] < least.n[0] ? b : least) : null;
   const extremes = [
-    peak ? `больше всего: ${esc(bucketLabel(peak))} — ${bold(peak.n)}` : "",
-    low && low !== peak ? `меньше всего: ${esc(bucketLabel(low))} — ${bold(low.n)}` : "",
+    peak ? `больше всего: ${esc(bucketLabel(peak))} — ${bold(peak.n[0])}` : "",
+    low && low !== peak ? `меньше всего: ${esc(bucketLabel(low))} — ${bold(low.n[0])}` : "",
   ].filter(Boolean).join(" · ");
-  summary.innerHTML = `С ${longDate(FROM)} по ${longDate(TO)}: ${bold(total)} ${pluralForm(total, ["нарушение","нарушения","нарушений"])}`
+  summary.innerHTML = lead + `${bold(total)} ${pluralForm(total, ["нарушение","нарушения","нарушений"])}`
     + (extremes ? ` · ${extremes}` : "");
+}
+
+// The picked authors as chips: the known ones in the color of their line, with their total over the dates shown
+// once loaded (totals: name -> count), the unknown ones struck out
+function renderChips(totals = new Map()){
+  let i = 0;
+  document.getElementById("userChips").innerHTML = PICKED.map(user=>{
+    const known = isKnown(user);
+    const dot = known ? `<span class="series-dot" style="background:${seriesColor(i++)}"></span>` : "";
+    const count = totals.has(user)
+      ? `<b class="num" title="${esc(offences(totals.get(user)))} за выбранные даты">${totals.get(user).toLocaleString("ru-RU")}</b>` : "";
+    return `<span class="user-chip${known ? "" : " invalid"}"${known ? "" : ` title="Нарушитель не найден"`}>`
+      + `${dot}${esc(user)}${count}<button type="button" data-user="${esc(user)}" aria-label="Убрать ${esc(user)}" title="Убрать">✕</button></span>`;
+  }).join("");
 }
 
 function renderControls(){
@@ -231,23 +290,36 @@ function renderControls(){
   from.value = FROM; to.value = TO;
   document.querySelectorAll("#by button").forEach(b=>b.classList.toggle("on", b.dataset.by === BY));
   const input = document.getElementById("userFilter");
-  input.value = USER ?? "";
+  const full = PICKED.length >= MAX_USERS;
+  input.disabled = full || !LISTED.length;
+  input.placeholder = full ? `максимум ${MAX_USERS}` : PICKED.length ? "Добавить username" : "Поиск по username";
   input.classList.remove("invalid");
+  document.getElementById("userOptions").innerHTML = offenderOptions(LISTED.filter(([name])=>!PICKED.includes(name)));
+  renderChips();
 }
 
 function drawChart(){
   const css = getComputedStyle(document.documentElement);
   const color = name => css.getPropertyValue(name).trim();
+  const multi = SHOWN.length > 1;
+  const hint = text => `<br><span style="color:${color("--faint")};font-size:12px">${text}</span>`;
   chart.setOption({
     textStyle: {fontFamily: color("--font")},
     animationDuration: 300,
-    grid: {left: 44, right: 16, top: 16, bottom: BY === "day" ? 100 : 84},
+    grid: {left: 44, right: 16, top: multi ? 40 : 16, bottom: BY === "day" ? 100 : 84},
+    legend: multi
+      ? {top: 4, icon: "circle", itemWidth: 10, itemHeight: 10, textStyle: {color: color("--muted")}}
+      : {show: false},
     tooltip: {
-      trigger: "axis", axisPointer: {type: "shadow"},
+      trigger: "axis", axisPointer: {type: multi ? "line" : "shadow"},
       formatter: params=>{
         const b = BUCKETS[params[0].dataIndex];
-        return `${esc(bucketLabel(b))}<br><b>${esc(offences(b.n))}</b>`
-          + (b.n ? `<br><span style="color:${color("--faint")};font-size:12px">клик в подробности</span>` : "");
+        if(!multi)
+          return `${esc(bucketLabel(b))}<br><b>${esc(offences(b.n[0]))}</b>` + (b.n[0] ? hint("клик в подробности") : "");
+        // the authors whose lines are on, busiest first
+        const rows = params.slice().sort((x, y)=>y.value - x.value)
+          .map(p=>`${p.marker}${esc(p.seriesName)}: <b>${esc(offences(p.value))}</b>`);
+        return `${esc(bucketLabel(b))}<br>${rows.join("<br>")}` + (params.some(p=>p.value) ? hint("клик по точке — записи автора") : "");
       },
     },
     xAxis: {
@@ -267,10 +339,16 @@ function drawChart(){
         handleStyle: {color: color("--accent"), borderColor: color("--accent")},
         dataBackground: {areaStyle: {color: color("--accent"), opacity: .25}, lineStyle: {opacity: 0}}},
     ],
-    series: [{
-      type: "bar", data: BUCKETS.map(b=>b.n), barMaxWidth: 28, large: BUCKETS.length > 1000,
-      itemStyle: {color: color("--mark")}, emphasis: {itemStyle: {color: color("--accent")}},
-    }],
+    // one author or everyone as bars; several as lines, which stay readable where their buckets are narrow
+    series: multi
+      ? SHOWN.map((s, i)=>({
+        type: "line", name: s.user, data: BUCKETS.map(b=>b.n[i]), color: seriesColor(i),
+        showSymbol: false, symbolSize: 7, lineStyle: {width: 2}, emphasis: {focus: "series"},
+      }))
+      : [{
+        type: "bar", data: BUCKETS.map(b=>b.n[0]), barMaxWidth: 28, large: BUCKETS.length > 1000,
+        itemStyle: {color: seriesColor(0)}, emphasis: {itemStyle: {color: color("--accent")}},
+      }],
   }, true);
 }
 
@@ -286,44 +364,47 @@ chart.on("datazoom", ()=>{
   writeHash();
 });
 
-// A bar opens its records: those of the author shown, or of everyone, between the bar's first and last day
+// A bar or a point opens its records: those of its author, or of everyone, between the bucket's first and last day
 chart.on("click", p=>{
+  const i = SHOWN && SHOWN.length > 1 ? p.seriesIndex : 0;
   const b = BUCKETS[p.dataIndex];
-  if(b && b.n) location.href = offencesPageLink({user: USER, from: b.start, to: b.end});
+  if(b && SHOWN && SHOWN[i] && b.n[i]) location.href = offencesPageLink({user: SHOWN[i].user, from: b.start, to: b.end});
 });
 
-// Show the view: load the author's counts if needed, bucket them, draw
+// Show the view: load the counts of the known authors picked, or of everyone, if needed, bucket them, draw
 function render(){
   const gen = ++GEN;
   BY = BY_SET ?? autoBy(FROM, TO);
   renderTitle();
   renderControls();
   writeHash();
-  if(USER !== null && !(USERS && Object.prototype.hasOwnProperty.call(USERS, USER))){
-    COUNTS = null; renderSummary();
-    document.getElementById("userFilter").classList.add("invalid");
-    showMsg(`<div class="empty-msg">Нарушитель «${esc(USER)}» не найден.</div>`);
+  const users = knownPicked();
+  if(PICKED.length && !users.length){
+    SHOWN = null; renderSummary();
+    const names = PICKED.map(u=>`«${esc(u)}»`).join(", ");
+    showMsg(`<div class="empty-msg">${PICKED.length > 1 ? `Нарушители ${names} не найдены.` : `Нарушитель ${names} не найден.`}</div>`);
     return;
   }
+  const ids = users.length ? users : [null];
   showMsg(loaderHtml());
-  loadSeries(USER).then(counts=>{
+  Promise.all(ids.map(loadSeries)).then(all=>{
     if(gen !== GEN) return;
-    COUNTS = counts;
-    BUCKETS = buildBuckets(counts, BY);
+    SHOWN = ids.map((user, i)=>({user, counts: all[i]}));
+    BUCKETS = buildBuckets(all, BY);
     hideMsg();
     chart.resize();
     drawChart();
     renderSummary();
   }).catch(err=>{
     if(gen !== GEN) return;
-    COUNTS = null; renderSummary();
+    SHOWN = null; renderSummary();
     showMsg(errorHtml(err));
   });
 }
 
 function openFromHash(){
   const state = stateFromHash();
-  USER = state.user; FROM = state.from; TO = state.to; BY_SET = state.by;
+  PICKED = state.users; FROM = state.from; TO = state.to; BY_SET = state.by;
   render();
 }
 
@@ -351,35 +432,45 @@ document.getElementById("by").addEventListener("click", e=>{
 document.getElementById("reset").addEventListener("click", e=>{
   e.preventDefault();
   if(!PERIOD) return;
-  USER = null; FROM = PERIOD.from; TO = PERIOD.to; BY_SET = null;
+  PICKED = []; FROM = PERIOD.from; TO = PERIOD.to; BY_SET = null;
   render();
 });
 
-// The offender search: a picked suggestion or Enter on a known name shows that author, an empty field everyone
+// The offender search: a picked suggestion or Enter on a known name adds that author to the ones compared,
+// up to MAX_USERS; an author already there is not added twice
 (()=>{
   const input = document.getElementById("userFilter");
   const apply = ()=>{
+    if(!PERIOD) return;
     const value = input.value.trim();
-    if(!value){
-      input.classList.remove("invalid");
-      if(USER !== null){ USER = null; render(); }
-      return;
-    }
+    if(!value){ input.classList.remove("invalid"); return; }
     const user = offenderFromField(value, USERS);
     if(user === null){ input.classList.add("invalid"); return; }
-    input.value = user;
+    input.value = "";
     input.classList.remove("invalid");
-    if(user !== USER){ USER = user; render(); }
+    if(PICKED.includes(user) || PICKED.length >= MAX_USERS) return;
+    PICKED = [...PICKED, user];
+    render();
+    if(!input.disabled) input.focus();
   };
   input.addEventListener("input", e=>{
     input.classList.remove("invalid");
-    if(!input.value || !e.inputType || e.inputType === "insertReplacementText") apply();
+    if(input.value && (!e.inputType || e.inputType === "insertReplacementText")) apply();
   });
   input.addEventListener("change", apply);
   input.addEventListener("keydown", e=>{
-    if(e.key === "Escape"){ input.value = USER ?? ""; input.classList.remove("invalid"); }
+    if(e.key === "Enter") apply();
+    if(e.key === "Escape"){ input.value = ""; input.classList.remove("invalid"); }
   });
 })();
+
+// The cross on a chip drops its author; with none left, everyone is shown
+document.getElementById("userChips").addEventListener("click", e=>{
+  const button = e.target.closest("button[data-user]");
+  if(!button) return;
+  PICKED = PICKED.filter(user=>user !== button.dataset.user);
+  render();
+});
 
 function showError(err){
   document.getElementById("summary").textContent = "Не удалось загрузить данные";
@@ -392,6 +483,9 @@ Promise.all([
 ])
   .then(([config, data])=>{
     MIN = minOffences(config);
+    SERIES_COLORS = chartColors(config && config.chart_colors);
+    const max = Number(config && config.max_users_on_chart);
+    MAX_USERS = Math.min(Number.isInteger(max) && max > 0 ? max : DEFAULT_MAX_USERS, SERIES_COLORS.length);
     if(!data || typeof data.usernames !== "object" || data.usernames === null) throw new Error("неверный формат");
     USERS = data.usernames;
     LISTED = enlisted(rankOffenders(USERS), MIN);

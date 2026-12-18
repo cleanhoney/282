@@ -330,6 +330,18 @@ a.n:hover{text-decoration:underline dotted}
 .range-chip a{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;
   color:var(--muted);text-decoration:none;font-size:12px}
 .range-chip a:hover{background:var(--accent);color:#fff;text-decoration:none}
+/* stats.html: the authors compared, each with the color of their line and a cross that drops them */
+.user-chips{display:flex;flex-wrap:wrap;gap:6px;flex-basis:100%}
+.user-chips:empty{display:none}
+.user-chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 4px 0 10px;border-radius:13px;
+  background:var(--panel);border:1px solid var(--line);color:var(--text);font-size:13px}
+.user-chip.invalid{border-color:var(--mark);color:var(--mark);text-decoration:line-through}
+.user-chip button{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;
+  border:0;padding:0;background:none;color:var(--muted);font-size:12px;cursor:pointer}
+.user-chip button:hover{background:var(--accent);color:#fff}
+.user-chip .num{color:var(--mark);font-variant-numeric:tabular-nums}
+.series-dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none}
+.summary .series-dot{margin-right:4px}
 .summary .num{color:var(--mark)}
 .chart-panel{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:8px}
 .chart{height:440px}

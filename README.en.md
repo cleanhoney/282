@@ -54,7 +54,11 @@ Website: **https://cleanhoney.github.io/282/**
   (default 10); `records_per_page` — how many records per page on `user.html` (default 20);
   `min_number_of_offences_to_enlist` — how many violations an author needs to appear on `offenders.html`
   and in search suggestions (default 1, i.e. everyone); other authors are still counted in the totals,
-  and their records are still shown in the log and on `user.html`.
+  and their records are still shown in the log and on `user.html`;
+  `max_users_on_chart` — how many authors can be compared on the `stats.html` chart (default 5, at most the number of colors in `chart_colors`);
+  `chart_colors` — the line colors on the `stats.html` chart, in the order the authors are added, any CSS colors;
+  the first one is also the bar color when one author or everyone is shown; invalid colors are skipped,
+  and with no valid one the 10 default colors are used.
 
 A name in the «Аллея „славы“» list leads to the same page with the address `#user={name}`: the calendar and records
 are shown for that author only. The «← все записи» ("← all records") link or the browser's back button returns
