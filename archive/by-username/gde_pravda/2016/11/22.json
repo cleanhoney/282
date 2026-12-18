@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-22",
+      "time": "10:55",
+      "account": "gde_pravda",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Перегнать по вони х****в просто невозможно в принципе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1239129/#19184453",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-22",
+      "time": "11:04",
+      "account": "gde_pravda",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: А ты, судя по всему, посчитал? Ах да, ты же х***л, еще и свиномый, образование не позволяет. У тебя там судя по всему серьезно припекает от того, что Россия — свободное открытое государство, граждане которого могут ездить по всему миру и даже жить где захотят, и это без скаканий с кастрюлями на голове.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1239093/#19184535",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-22",
+      "time": "11:07",
+      "account": "gde_pravda",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Посмотрели. Виза в европу без очередей за 2–12 дней, на 5 лет, ездим отдыхать регулярно, х***ы в номерах сартиры чистят. Каждый достиг того, к чему стремился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1239093/#19184567",
+      "archive": ""
+    }
+  ]
+}

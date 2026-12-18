@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-04",
+      "time": "12:21",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: А 1500000 лет тому назад, море выкопали. Ч****е. Вот.\n\nК чему Вы вспоминаете документы давно исчезнувших государств? Которые своим опытом и историей доказали свою никчемность?\n\nДа и Поляки по–большому счету тоже доказали свою бесперспективность как государства, просрав его за две недели в 1939–м.\n\nВедь есть интереснейшая реальная история России, ставшей сверхдержавой.\n\nЗачем равняться на мертвые государства? Вы бы еще про Иберию вспомнили или Тьму–Таракань.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1166895/#18445782",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-04",
+      "time": "14:04",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Х***ы не летают.\nРазве что низенько–низенько!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1169869/#18446492",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-04",
+      "time": "20:01",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Мы не х***ы\nПротесты с ukraine.d3.ru — on–line трансляция.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1170473/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-22",
+      "time": "15:42",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: На ютубе насрал, теперь сюда срать пришел.\nСловарный запас х*******а, как всегда поражает разнообразием и изысками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1185861/#18622255",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-22",
+      "time": "20:29",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Эдак, х*******ы узнают что и в национальных парках РФ всю жизнь собирали сборы с туристов при посещении. Вот ведь, кровавый режим шо робит. Не дает срать под елкой в защищаемой государством природной рекреации без грошей!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1186154/#18624951",
+      "archive": ""
+    }
+  ]
+}

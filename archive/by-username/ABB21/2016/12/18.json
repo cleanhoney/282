@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-18",
+      "time": "14:59",
+      "account": "ABB21",
+      "community": "nkvd",
+      "kind": "comment",
+      "quote": "[user]: Тсс, у нас тут е***й–нацоналист.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1263246/#19431865",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-18",
+      "time": "15:25",
+      "account": "ABB21",
+      "community": "nkvd",
+      "kind": "comment",
+      "quote": "[user]: Ты не е***й, ты поц. Настоящий е***й пишет Б–г, я знаю. А ты некошерный шароварный поц.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1263246/#19432076",
+      "archive": ""
+    }
+  ]
+}

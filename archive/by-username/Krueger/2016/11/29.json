@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-29",
+      "time": "00:55",
+      "account": "Krueger",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user]: опять е***и замешаны?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1245163/#19251397",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-29",
+      "time": "03:38",
+      "account": "Krueger",
+      "community": "cosmos",
+      "kind": "comment",
+      "quote": "[user]: чё сразу коньяк–то? Старому е***ю уж и выпить перед камином нельзя? Гнусноватые инсинуации какие–то...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1245163/#19251916",
+      "archive": ""
+    }
+  ]
+}

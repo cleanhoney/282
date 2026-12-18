@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-28",
+      "time": "12:30",
+      "account": "Kafka_Grefnewaya",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Да, Крым х***ы засрали донельзя! Ничего, восстановим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115101/#17875219",
+      "archive": ""
+    }
+  ]
+}

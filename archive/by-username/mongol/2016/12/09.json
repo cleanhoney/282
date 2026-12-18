@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-09",
+      "time": "03:16",
+      "account": "mongol",
+      "community": "adm",
+      "kind": "comment",
+      "quote": "[user]: Это ж — х***л! У них уже кровь отравлена.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1253547/#19344323",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-09",
+      "time": "07:04",
+      "account": "mongol",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: Монгол попал прямо тебе в глаз и ты прямо подтвердил моё утверждение — ты триедин во всех ипостасях: и политота, и х***л и пидорас.\n[image: https://cdn.jpg.wtf/futurico/66/bb/1481255871-66bbf44e62d4853b609683ff910204dd.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1254474/#19344709",
+      "archive": ""
+    }
+  ]
+}

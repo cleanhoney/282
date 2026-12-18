@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-13",
+      "time": "10:09",
+      "account": "NigilistNeo",
+      "community": "polit-action",
+      "kind": "comment",
+      "quote": "[user]: Так Вы из ж*************в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1122070/#18002832",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-13",
+      "time": "17:27",
+      "account": "NigilistNeo",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: Когда пойдешь ч****е море докапывать, рагуль, а то оно под Одессой зацвело и завоняло. Наверное, от Вашей щенявмерлы скисло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1129488/#18006521",
+      "archive": ""
+    }
+  ]
+}

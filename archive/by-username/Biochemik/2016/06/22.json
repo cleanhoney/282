@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-22",
+      "time": "21:44",
+      "account": "Biochemik",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да, оставил ногу в Украине, потом — гражданская война...вообщем хто не скаче той м*****ь хотя грустно все это",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1114913/#17828467",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-22",
+      "time": "21:54",
+      "account": "Biochemik",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: И я бы тебе написал, как нашим ноги со стволовыми клетками приращивают после травматической ампутации или множественных открытых переломов, как ухаживают за ними, но ты не поверишь( ты же к***п и скажешь, что все это \"геополитика\" и гражданская война(",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1114913/#17828548",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-17",
+      "time": "15:14",
+      "account": "Oldrover",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user]: Да, есть в этом определенная несправедливость. Строил Мрию весь СССР, а досталась она х****м, задарма.\nЯ так полагаю, ты SSJ–100 имеешь в виду? Продано больше, чем Airbus смог продать за то же время с момента основания консорциума.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1006374/#16671840",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-17",
+      "time": "16:21",
+      "account": "Oldrover",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user]: Эх, достались бы они х****м, тут бы они и зажили!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1006374/#16672657",
+      "archive": ""
+    }
+  ]
+}

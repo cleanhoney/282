@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-21",
+      "time": "13:25",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user], А ведь правда, цена Майдана, тысяч смертей и уничтожения страны — 35 евро для каждого из бывшей Украины. То есть, Родина, для оселедценосной части населения бывшей Украины, имеет вполне реальную стоимость — 35 евро. Это даже не 30 Серебряников Иуды.\n\nМне нужно охладится. Меня это открытие ввергло в уныние. Пойду окунусь в #Ч************е в #Крымнаше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1157474/#18320645",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-21",
+      "time": "16:15",
+      "account": "hott_griff",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user], и зигует Раевский в подразделении и флаги нацистские вывешивает, кричит \" Новороссия превыше всего\" и \" х*****у на Гиляку \". Утро начинает с нацисткого марша.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1157729/#18321799",
+      "archive": ""
+    }
+  ]
+}

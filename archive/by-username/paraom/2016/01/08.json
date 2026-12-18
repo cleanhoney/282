@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-08",
+      "time": "15:09",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вы не понимаете. В инфографике представлены ЗНАЧИМЫЕ ништяки украинской цивилизации. Можно сказать, опора государственности, тренд, ориентир и смысл жизни.\nФактически, чтобы вернуть Донбассу возможность кушать украинские карамельки, пользоваться али–экспрессом и пейпалом, х***ы его два года раскатывают артиллерией. НАХУЙ СМАЙЛИКИ БЛЯДЬ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/971360/#16284865",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-08",
+      "time": "23:40",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нормальные русские. Пилипчуки,  Кононенко и Вершигоры. Которые надают по жопе свидомым х****м Аваковым, Найемам и Саакашвили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/971544/#16289705",
+      "archive": ""
+    }
+  ]
+}

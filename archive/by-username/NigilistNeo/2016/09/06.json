@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-06",
+      "time": "14:07",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Он хоть и в Питере, но не вытравил из себя х***а по капле.\nКак должен сделать каждый русский или малоросс.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1171054/#18465755",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-06",
+      "time": "23:15",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Думать и х***л — слова антонимы.\nХ***л только гадить может и пиздить бабки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1171923/#18471234",
+      "archive": ""
+    }
+  ]
+}

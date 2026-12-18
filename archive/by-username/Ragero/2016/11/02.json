@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-02",
+      "time": "16:01",
+      "account": "Ragero",
+      "community": "bestiarium",
+      "kind": "comment",
+      "quote": "[user]: подколол, да. Сколько ваш шайтан–майдан длился? Через сколько вы из одного ярма в другое выю всунули? Два года говоришь? Хотя... вон, умные историю создания Ч*****о моря прочитали. Я с этой истории хохоталсо много. Умные. Да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1221578/#19002125",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-02",
+      "time": "17:13",
+      "account": "Ragero",
+      "community": "bestiarium",
+      "kind": "comment",
+      "quote": "[user]: не темни мне тут. Ты кого, к*******ш, х*****и назвал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1221578/#19002855",
+      "archive": ""
+    }
+  ]
+}

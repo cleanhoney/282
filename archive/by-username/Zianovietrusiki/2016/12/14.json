@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-14",
+      "time": "03:32",
+      "account": "Zianovietrusiki",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user]: У х****в хронический безвиз, скучно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1258872/#19389790",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-14",
+      "time": "12:44",
+      "account": "Zianovietrusiki",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "Я этот сериал смотрел полгода назад. Мне кажется, х***ы с самоиронией переборщили, после просмотра создается впечатление, что западенщина населена исключительно умственно отсталыми.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1259194/#19392679",
+      "archive": ""
+    }
+  ]
+}

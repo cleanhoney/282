@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-10",
+      "time": "15:52",
+      "account": "ammugammU",
+      "community": "ummagumma",
+      "kind": "post",
+      "quote": "Одесситы линчевали провокатора\nИз коментариев к видео на Ютюбе:\n\n\"Живу в Болгарии, тут в прошлом году х***ы, которые от АТО косили, бегали по улицам и кричали \"Слава Украине — Хероям Слава\" Пару раз с русскими дрались Местным ментам это надоело и они славахероев депортировали на родину — дегенераты же нелегально тут находились А кто не выделывался и в подобном замечен не был — тех не тронули. Люди с пониманием\".﻿\n\n\"по ходу одесса следующая кто отделится от этой украины\".\n\n\"весело там у вас. за \"слава в украини\" можно в нос получить\".\n\n\"Скоро во всех городах Украины\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078075/",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-10",
+      "time": "16:08",
+      "account": "ammugammU",
+      "community": "ummagumma",
+      "kind": "comment",
+      "quote": "[user]: Правильно ли я вас понял, учитывая, что вы оперируете словами \"к*****я\", вы — х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078075/#17423366",
+      "archive": ""
+    }
+  ]
+}

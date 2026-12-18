@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-16",
+      "time": "09:18",
+      "account": "Argentatus",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Вообще, е***й не мог такого сказать о е****х (первая цитата по ссылке). Так не то что не должно быть — так не бывает. Он не настоящий е***й, фейковый. Или цитата фейковая.\nФубля, противно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1005384/#16657540",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-16",
+      "time": "10:57",
+      "account": "Argentatus",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Вообще–то, если говорить о противоборстве, то это сефарды и ашкенази, а за ж**а обычно обе группировки объединяются и морды бьют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1005384/#16658311",
+      "archive": ""
+    }
+  ]
+}

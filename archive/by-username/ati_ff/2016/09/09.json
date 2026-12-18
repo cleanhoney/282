@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-09",
+      "time": "09:39",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А что, разве другие бывают? Х***ы не ржавых не видели...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1173608/#18494254",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-09",
+      "time": "10:22",
+      "account": "ati_ff",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Автор чистокровный х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1170413/#18494701",
+      "archive": ""
+    }
+  ]
+}

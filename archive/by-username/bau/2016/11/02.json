@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-02",
+      "time": "14:12",
+      "account": "bau",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "Скоро пройдёт новость про снятие Вадима Покровского с занимаемой должности, а его самого обвинят в экстремизме, работе на госдеп, разведку Украины и подполье фашиствующих ж**о–бандеровцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1221607/#19000887",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-19",
+      "time": "09:34",
+      "account": "NigilistNeo",
+      "community": "ruidea",
+      "kind": "comment",
+      "quote": "[user]: Корежит х****в от русской идеи!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1060810/#17238878",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-19",
+      "time": "13:37",
+      "account": "NigilistNeo",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user]: А жрать Вы что будете?\nСортиров в Польше на всех не хватит. Вас уже оттуда гонят ссаными тапками.\nКроме Польши х****в никуда не пускают, ибо Вы нигде на хуй не нужны. Только в Польше чуток как дешевая рабсила.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1057372/#17241213",
+      "archive": ""
+    }
+  ]
+}

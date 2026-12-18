@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-01",
+      "time": "09:25",
+      "account": "Pavol",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "80 лет назад таких слов то не было, как программный документ. Вообще все было другое. И даже е***и были совсем не те, что сейчас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1194197/#18704398",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-01",
+      "time": "21:18",
+      "account": "Pavol",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "Как же так получилось, что кляты м*****и кормят фашистскую хунту. Что–то давно не видел работающих россиян 20–25 лет на стройках.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1194680/#18709035",
+      "archive": ""
+    }
+  ]
+}

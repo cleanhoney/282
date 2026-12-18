@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-08",
+      "time": "09:29",
+      "account": "Robofly",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Если у вас в голове \"ж**ы\", а в качестве решения проблемы вы собираетесь захватывать синагогу — поищите лучше другое место для отдыха. А адекватным людям — всегда добро пожаловать, welcome и барух аба!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1252583/#19335359",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-08",
+      "time": "21:29",
+      "account": "Robofly",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нажми ctrl–f и найди в тексте поста \"ж*д\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1252583/#19341759",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-08",
+      "time": "21:29",
+      "account": "Robofly",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нажми ctrl–f и найди в тексте поста \"ж*д\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1252583/#19341761",
+      "archive": ""
+    }
+  ]
+}

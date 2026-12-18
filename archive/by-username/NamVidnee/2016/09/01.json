@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-01",
+      "time": "14:12",
+      "account": "NamVidnee",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Leo–pold: Там каждый чувствует, что хочет. Я, например, ржу с этой картины. Она передает мое внутреннее видение мироустройства, что кругом одни пидарасы. Как в маштабах вагона метро, так и в мировом масштабе. Х***ы, ч***и и чухонь. Всё верно нарисовано. \"Говно и степь\" вообще находка. Сколько я ее вижу, столько она меня радует.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1167714/#18420206",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-01",
+      "time": "22:35",
+      "account": "NamVidnee",
+      "community": "economics",
+      "kind": "comment",
+      "quote": "[user]: Давай еще с Никарагуа сравним. Ты за Украину говори.\n\nМужики, вот – истинный х***л. Всё на других переводит, сам не при чем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1167409/#18425043",
+      "archive": ""
+    }
+  ]
+}

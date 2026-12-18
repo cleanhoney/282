@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-05",
+      "time": "22:15",
+      "account": "C-licker",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Известно же:\n\"Германский народ сделал необходимые выводы из вашего преступления. Он не будет терпеть невыносимую ситуацию. Сотни тысяч е****в контролируют целые секторы в немецкой экономике, радуются в своих синагогах, в то время как их соплеменники в других государствах призывают к войне против Германии и убивают наших дипломатов\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/993051/#16559270",
+      "archive": ""
+    }
+  ]
+}

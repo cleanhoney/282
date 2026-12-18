@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-08",
+      "time": "03:14",
+      "account": "MrNoID",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: \"что кто–то подумает что я бот. \"\nНо ведь вы и есть х******т: вам не интересна тема поста, тематика подсайта как таковая, но вы считаете нужным излить свою боль куда ни попадя.\nПочему вы не поставите этот подсайт в игнор, например?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1171614/#18482193",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-08",
+      "time": "13:06",
+      "account": "MrNoID",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: \"мне интересна тематика подсайта\"\nНу и скрой и проходи мимо. Чего ж вы со своей х********ю лезете–то сюда (и не только сюда)?\nПлюс или минус — оценка качества поста, а не выражение баттхёрта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1171614/#18485530",
+      "archive": ""
+    }
+  ]
+}

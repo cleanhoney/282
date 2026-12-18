@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-31",
+      "time": "14:52",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Согласен, нужны профессионалы, чтобы объяснить х****м что они идиоты.\nЧто их лошат как последних фраеров, а они как овечи поют песни о свободе и идут на убой.\nШарий — один из таких профессионалов.\nСлава Шарию!\nСлава профессионалам!\nПросветления мозгов х****м!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1042940/#17069422",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-31",
+      "time": "17:56",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Х***ы — это русские, но ебнутые на всю голову русские.\nНо есть надежда что выздоровят. Может быть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1042940/#17071293",
+      "archive": ""
+    }
+  ]
+}

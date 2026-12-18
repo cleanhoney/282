@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-26",
+      "time": "00:08",
+      "account": "Stalin_ist",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: что ты вообще делаешь в рунете? Рассказываешь м******м про м*********е села? Нормально за это платят?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1117416/#17857249",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-26",
+      "time": "13:35",
+      "account": "Stalin_ist",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: что ты вообще делаешь в рунете? Рассказываешь м******м, чем им заниматься? Нормально за это платят?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1117416/#17860122",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-26",
+      "time": "16:33",
+      "account": "Stalin_ist",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "Вместо того, чтоб думать как жить дальше после победы Майдана в стремительно процветающей Украине, украинец приходит в рунет и учит м******й как им быть м*******и. Это просто #четамумоскалей3.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1117887/#17861252",
+      "archive": ""
+    }
+  ]
+}

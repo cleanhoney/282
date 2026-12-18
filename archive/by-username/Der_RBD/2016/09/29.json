@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-29",
+      "time": "00:07",
+      "account": "Der_RBD",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Всё время слушаю их (либерастов, х****в и проч. дрянь) и в голове это самый анекдот всплывает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1191151/#18681249",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-29",
+      "time": "00:30",
+      "account": "Der_RBD",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "По–моему, больше всего старался ч****й полисмен. Кстати, неплохие лифты на вокзале Твери. Даже в Москве таких нет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1191681/#18681440",
+      "archive": ""
+    }
+  ]
+}

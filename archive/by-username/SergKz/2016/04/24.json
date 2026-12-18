@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-24",
+      "time": "13:48",
+      "account": "SergKz",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Х***ы, сэр (с)\nВидимо им Ленин служит живым (точнее мёртвым :–) укором и напоминанием, что именно он подписал первые документы о создании и признании Украинской республики.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1065578/#17290260",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-24",
+      "time": "16:23",
+      "account": "SergKz",
+      "community": "holodilnik",
+      "kind": "comment",
+      "quote": "[user]: угу. Классическое решение \"отлупить шалящих детишек топором\".\nИ мы ведь наблюдали всё это можно сказать в прямом эфире, и мнение было одно: \"ну не настолько же х***ы идиоты, чтобы по своим же городам лупить тяжелой артиллерией\". Оказалось что и настолько и даже больше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1065219/#17291605",
+      "archive": ""
+    }
+  ]
+}

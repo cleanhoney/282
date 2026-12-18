@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-18",
+      "time": "09:01",
+      "account": "appendix",
+      "community": "football",
+      "kind": "comment",
+      "quote": "[user]: Вот в этом смысл дирти последних нет. Дерутся все со всеми, х***ы не выиграли ни одной встречи, но гнобить можно только \"мерзких русаков\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1111013/#17788877",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-18",
+      "time": "11:57",
+      "account": "appendix",
+      "community": "football",
+      "kind": "comment",
+      "quote": "[user]: Вот это вполне в стиле х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1111013/#17789754",
+      "archive": ""
+    }
+  ]
+}

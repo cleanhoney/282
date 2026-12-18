@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-26",
+      "time": "14:45",
+      "account": "NigilistNeo",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: Да, я понимаю, но идея о том что надо убивать всех налево и направо осталась!\nСейчас х***ы считают что надо убивать русский мир.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1014123/#16758209",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-26",
+      "time": "15:13",
+      "account": "NigilistNeo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1008229/#16758481",
+      "archive": ""
+    }
+  ]
+}

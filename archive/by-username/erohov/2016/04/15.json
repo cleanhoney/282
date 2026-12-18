@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-15",
+      "time": "12:37",
+      "account": "erohov",
+      "community": "story",
+      "kind": "comment",
+      "quote": "[user]:\nВсе старые, жалкие, в загсах работают, а в кармане у них бритва припрятана.\nОчень хорошо выражено. Роман, разумеется, клеветнический. На первый взгляд, авторы смеются над всеми. Посмотришь повнимательнее — только над неугодными соввласти социальными группами. Так сказать, пинают упавшего. В широком смысле, продолжают подлую традицию Достоевского с его насмешками над ж****и и поляками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1057581/#17206805",
+      "archive": ""
+    }
+  ]
+}

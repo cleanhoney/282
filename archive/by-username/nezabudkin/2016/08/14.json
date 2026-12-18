@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-14",
+      "time": "11:35",
+      "account": "nezabudkin",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Один раз! Я по учёбе и работе на Северный Кавказ в командировки мотался уйму раз. Пересечение четырёх (!) границ (хуй с ним две наши, но две х********е — это пиздец) доставляло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1152154/#18261104",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-14",
+      "time": "12:12",
+      "account": "nezabudkin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"Ч********е\" — пишется вместе, а \"на хуй\" — раздельно. А так всё верно. (из анекдота).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1152200/#18261306",
+      "archive": ""
+    }
+  ]
+}

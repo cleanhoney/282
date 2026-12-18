@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-01",
+      "time": "18:51",
+      "account": "demonhr",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: Мне пофиг.\nХотел костей, к***п — получай. С доставкой. Возможно скоро будет и на лопате, по старой русской традиции.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1167759/#18423011",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-01",
+      "time": "23:16",
+      "account": "demonhr",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: Ну так подай пример, не обращай внимания на слово к***п.\nТупо игнорируй меня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1167759/#18425390",
+      "archive": ""
+    }
+  ]
+}

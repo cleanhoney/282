@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-28",
+      "time": "00:43",
+      "account": "demonhr",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: Точно, а еще F–35 самый галимый пиндосовский самолет, не то что исконно русский ПАК ФА Т–50, вобравший в себя все самое лучшее что есть в мире: тульский пряник, самовар, шапку ушанку, автомат Калашникова и х********ю роспись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1163423/#18379157",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-28",
+      "time": "02:31",
+      "account": "demonhr",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: Та да, к******ы у нас ни за что ответить не могут, все похерят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1163423/#18379820",
+      "archive": ""
+    }
+  ]
+}

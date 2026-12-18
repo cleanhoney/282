@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-24",
+      "time": "18:33",
+      "account": "gosdep",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А что так много комментариев потёрто?\nМного? Я потёр только несколько бессмысленных фотографий потому что ты слишком увлёкся. И остальное говно появившееся чуть ниже я тоже потру.\n\nВам всем здесь не нравятся маленькие украинские нацисты\nНам всем здесь, или по крайней мере большинству не нравится тупое р******е быдло, которое действует по заветам Гитлера, но обвиняет в фашизме своих жертв. А ты отправляешься в Белиз за оскорбление украинских детей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1088696/#17553124",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-30",
+      "time": "18:40",
+      "account": "Steward1",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Я уже запутался. \"Ч***а нерусская\" — это вы о себе?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1216012/#18972891",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-30",
+      "time": "21:53",
+      "account": "Steward1",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Вот так запросто 97% населения планеты стали \"ч*****и\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1216012/#18974055",
+      "archive": ""
+    }
+  ]
+}

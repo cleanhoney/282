@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-16",
+      "time": "10:37",
+      "account": "NigilistNeo",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "Sher–Khan: А напомни ка мне, чем славна УНР? Может быть е********и погромами?\n\nЧем они кардинально отличались от нацистов 1942–го?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1228720/#19129255",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-16",
+      "time": "17:31",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Как Вы правы!\nНа Украине никто не хочет жить богато!\nГлавное — смерть м******м!\nА то, что бакс по 28, что ЖКХ в 4 раза выросли, что безработица вросла в 5 раз, что в АТО шлют на убой насильно мальчишек, так это все мелочи.\nКак можно быть этим недовольным? Какие протесты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1233855/#19133368",
+      "archive": ""
+    }
+  ]
+}

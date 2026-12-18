@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-09",
+      "time": "14:53",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Не, это у х****в — рагулей в глечиках и вышиванках есть тяга примазаться к достижениям СССР и России. Это так даже в Вашем законе про дерусификацию записано.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1199249/#18775262",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-09",
+      "time": "18:02",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: А что сейчас является официальной идеологией Украины, кроме как массовые убийства неверных? Х*******Л сраный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1199249/#18776596",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-09",
+      "time": "22:48",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Те кто про старост пиздел в 1941–м, уже давно в земле.\nНу вот скажи, нахуя х****м их украинский язык, который никто не знает?\nТолько документы оформлять?\nНа работе нужно английский или русский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1199249/#18778851",
+      "archive": ""
+    }
+  ]
+}

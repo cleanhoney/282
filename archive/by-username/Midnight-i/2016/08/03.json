@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-03",
+      "time": "00:52",
+      "account": "Midnight-i",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: Что тебе не ясно из моих слов? Или ты по–русски не понимаешь? Украинский язык — искусственная конструкция, которой не пользуются даже самые упоротые патриоты, все они пасутся на наших сайтах и говорят по–русски. Засрали своими страданиями весь рунет. Я не знаю какой вы ожидаете реакции, но мудовы рыдания про Крым, Донбасс и войну у меня вызывают лишь презрение. Если ты такой страдалец — бегом на фронт! Но нет. Интернет–херои предпочитают перемогать м******й фотожабами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1143386/#18173253",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-03",
+      "time": "21:34",
+      "account": "Midnight-i",
+      "community": "syrian",
+      "kind": "comment",
+      "quote": "[user]: Ну я же не из Украины, чтобы смотреть Киселёва и первый канал. Не волнуйся, всё, что сказали по первому каналу, х***ы принесут на дёрти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1143596/#18179882",
+      "archive": ""
+    }
+  ]
+}

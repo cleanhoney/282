@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-06",
+      "time": "13:08",
+      "account": "Oldnickus",
+      "community": "microproza",
+      "kind": "comment",
+      "quote": "[user]: Тоесть Вы бы тоже давили людей танком? Или раскажете мне как представить, что это не люди, а вражеские нелюди, х***ы например? или м*****и, кому как партия расскажет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1075337/#17391897",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-06",
+      "time": "14:58",
+      "account": "Oldnickus",
+      "community": "img",
+      "kind": "comment",
+      "quote": "Midnight–i: Расскажи еще, как через прицел пулеметный различать будете, х***л или украинец?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1075081/#17392817",
+      "archive": ""
+    }
+  ]
+}

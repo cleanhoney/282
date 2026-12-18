@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-08",
+      "time": "12:42",
+      "account": "algarnak",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: считают, что это акция против них. Что кто–то устроил провокацию\nПроклятые е***и же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/971441/#16283625",
+      "archive": ""
+    }
+  ]
+}

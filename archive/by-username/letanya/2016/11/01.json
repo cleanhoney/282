@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-01",
+      "time": "06:19",
+      "account": "letanya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вы меня успокоили. Нафига нам страна вечно скачущих мартышек с гранатой? Не видать — и славно.\nХотя, опыт с Онищенко показал, что правильно ориентированный х***л для врагов — хлеще ядрен–батона.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1218618/#18986451",
+      "archive": ""
+    }
+  ]
+}

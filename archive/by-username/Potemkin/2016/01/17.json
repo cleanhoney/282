@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-17",
+      "time": "20:30",
+      "account": "Potemkin",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Фейсбук подтверждает — фашистов на Украине нет, всё в норме, а вот если ты, м******к, напишешь \"х***л\" в любой транскрипции — тобi пизд@\nКстати, что там у х****в на dirty, недосерб всё так же их холит и лелеет, или они уже предали беднягу анафеме и сожгли его чучело (я туда боюсь заходить)?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/980080/",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-17",
+      "time": "20:36",
+      "account": "Potemkin",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: недосерб это человек который по крови серб, но в душе х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/980080/#16374889",
+      "archive": ""
+    }
+  ]
+}

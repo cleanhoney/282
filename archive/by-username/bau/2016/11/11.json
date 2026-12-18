@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-11",
+      "time": "09:28",
+      "account": "bau",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "Толпа юных ч****х шакалов избила белого мужика в возрасте за то, что тот голосовал за Трампа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1229207/#19085172",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-11",
+      "time": "11:17",
+      "account": "bau",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ютуб забит под завязку видео про то, как истеричные SJW и ч****е толпами травят людей, избивают их, закидывают камнями их дома и пр., пр., пр.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1228646/#19085807",
+      "archive": ""
+    }
+  ]
+}

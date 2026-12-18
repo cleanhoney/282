@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-30",
+      "time": "15:41",
+      "account": "SlafFIG",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user]: 58 проголосовавших х****в тоже тролли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1042649/#17060268",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-30",
+      "time": "15:45",
+      "account": "SlafFIG",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user]: Х***ы жгут непадецки, прям не Украина, а  Юмор ТВ какой–то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1042649/#17060296",
+      "archive": ""
+    }
+  ]
+}

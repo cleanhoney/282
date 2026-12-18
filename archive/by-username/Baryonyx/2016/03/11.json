@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-11",
+      "time": "16:42",
+      "account": "Baryonyx",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Но–но–но, не очерняйте вот только свободный дух Политоты. Тут многое от текущего Правительства зависит. При мне вот, например, вы можете писать х***ы и м*****и, и ничего вам за это не будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1024681/#16883265",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-11",
+      "time": "19:56",
+      "account": "Baryonyx",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да ближе к теплу обязательно соберемся! И пойдем бить ебальники политиксным.\n\nНе, в Киев никто не поедет. Давай в Москве или Питере тусу мутить. Антоша вот ещё предлагал свой родной Ярославль.\n\nМилиция — е***й (настоящий). Этим всё сказано.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1024681/#16885100",
+      "archive": ""
+    }
+  ]
+}

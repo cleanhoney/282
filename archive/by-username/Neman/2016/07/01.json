@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-01",
+      "time": "13:30",
+      "account": "Neman",
+      "community": "gorky_look",
+      "kind": "comment",
+      "quote": "К***п от слова \"як цап\", то есть \"как козёл\". За козла ответишь. Что касается остального текста — кг, а его автор, ну вы знаете. И в карму вам, как водится. Графоманам здесь не рады.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1121527/#17903473",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-01",
+      "time": "13:34",
+      "account": "Neman",
+      "community": "gorky_look",
+      "kind": "comment",
+      "quote": "[user]: И вам в карму за мочу и к*****в. Скачите дальше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1121527/#17903499",
+      "archive": ""
+    }
+  ]
+}

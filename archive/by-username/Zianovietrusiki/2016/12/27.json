@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-27",
+      "time": "15:37",
+      "account": "Zianovietrusiki",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Да. Х****м долго придется отмываться от синонима \"свиньи\", а Украине соответственно от \"свинарник\". Иначе их уже и невозможно воспринимать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1271260/#19527134",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-27",
+      "time": "17:21",
+      "account": "Zianovietrusiki",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Он к***п ебаный. Так же, как и вся остальная либерда, надеявшаяся, что укропы их примут за своих. Бугага, то есть мяу.\nЗ.Ы. Как и ты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1271260/#19528523",
+      "archive": ""
+    }
+  ]
+}

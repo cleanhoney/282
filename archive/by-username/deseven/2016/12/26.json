@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-26",
+      "time": "19:05",
+      "account": "deseven",
+      "community": "aerospace",
+      "kind": "comment",
+      "quote": "[user]: нотариально заверенными скриншотами? Вы не поверили [user], почему вдруг поверите мне? Я предлагаю проверять информацию самому.\n\nЧто делал я:\n — выгрузил все комменты с помощью этой утилиты. После причесывания у меня получился вот такой файл со всеми комментариями (на странный язык в time не обращайте внимания, у меня сербская локаль). Я это сделал для удобства, но никто не мешает и просто разворачивать все ветки в браузере.\n — искал обычным полнотекстовым поиском по тексту коммента с картинки, а также по нику автора.\n\nНесколько примеров найденного:\n  {\n    \"text\": \"смотрю любят майдауны   людей убивать с помощью самолетов...﻿\",\n    \"time\": \"Пре 2 године\",\n    \"author\": \"creative7771\",\n    \"cid\": \"z12lfdk55rmmjjsyv04cfltwtkb5vvvyock\"\n  },\n\n  {\n    \"text\": \"бля, лучше бы на майдан упал﻿\",\n    \"time\": \"Пре годину дана\",\n    \"author\": \"Иван Васильев\",\n    \"cid\": \"z13nxvfh2qelezlh204cjv2jmqjhwbizflw0k\"\n  },\n\n  {\n    \"text\": \"хуле гейропа епт.... ))) х*********я ))))!!! они плохо скакали! и пилот их наказал ))))))﻿\",\n    \"time\": \"Пре годину дана\",\n    \"author\": \"SPB RUS\",\n    \"cid\": \"z130vlpzslnof3kwv04cipvwzxylslqq4wc0k\"\n  },\n\n  {\n    \"text\": \"Заголовок некорректный, самолет упал не на людей, а на х****в.﻿\",\n    \"time\": \"Пре годину дана\",\n    \"author\": \"Sal162\",\n    \"cid\": \"z13mfpcheqyiclks122aurohmnmvebitx\"\n  },\n\n  {\n    \"text\": \"Х***ы обосанные аутисты, пидоры, воры, бандиты, убийцы.﻿\",\n    \"time\": \"Пре годину дана\",\n    \"author\": \"Donald Duck\",\n    \"cid\": \"z12eeto5jmzefpv1f23mdbtgepvlwdg3a\"\n  },",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1270220/#19517825",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-28",
+      "time": "23:19",
+      "account": "dityna",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Чувствуете, уже не так далеко?\nНет, не чувствую, а должен?\nОдно понятно: когда бьют цыган, громче всех \"полиция\" кричат е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1164196/#18386336",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-28",
+      "time": "23:34",
+      "account": "dityna",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот и я о том же: опиздюлили х***ы друг друга — это считается нормальным и за колдунью в пафосных речах никто не вспоминает. Но тут ведь совсем другое дело — тут, понимаешь, цыган пиздят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1164196/#18386452",
+      "archive": ""
+    }
+  ]
+}

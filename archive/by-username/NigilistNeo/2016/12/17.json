@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-17",
+      "time": "15:54",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ну ты и х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1259762/#19424980",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-17",
+      "time": "20:20",
+      "account": "NigilistNeo",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "[user]: А я и не отрицаю.\nЯ просто говорю, что е***и все время помнят об этой войне. И мы должны.\n\nИли е***и — \"глупцы, дрочащие на свой холокост\" (по Вашему)?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1262660/#19426932",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-06",
+      "time": "17:39",
+      "account": "Sipon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Если дебил считает того, кого он называет дебилом (х****в в данном случае), то он сам скорее всего дебил.\nЛогика дебила.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/969208/#16268561",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-06",
+      "time": "17:41",
+      "account": "Sipon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А как же украинские ж*******************ы?\nА они уже всем надоели, попкорн закончился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/969208/#16268579",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-02",
+      "time": "23:58",
+      "account": "matveevich",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ок. Вот вам гипербола:\nразбойное нападение на полицейских, перевозивших ч****й нал для гастарбайтеров, которые нелегально работали на городских стройках\nВсе, что нужно знать про Россию всем!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1045498/#17090876",
+      "archive": ""
+    }
+  ]
+}

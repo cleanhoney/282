@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-28",
+      "time": "02:16",
+      "account": "Midnight-i",
+      "community": "russians",
+      "kind": "comment",
+      "quote": "[user]: Что–то ты занервничал. Откуда эти \"ч********е ч***и, вонючие дети\"? Подгорает у тебя.\n\nВ нашей стране свобода слова, пишут всякие малахольные в интернетах не пойми что. С твоими претензиями можно было бы взорвать сенсацией совбез ООН, но ничего нет. Это ложь.\n\nЕщё раз: в Сирии мы находимся на законных основаниях, США и НАТО — нет. Афганистан, Ирак, Югославию, Вьетнам они бомбили незаконно. Ты это знаешь и не возражаешь, потому что они — ваши хозяева.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1015479/#16772414",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-28",
+      "time": "02:37",
+      "account": "Midnight-i",
+      "community": "russians",
+      "kind": "comment",
+      "quote": "[user]: Русских братьями считал? Не смеши. У русских нет пословицы \"проклятые х***ы\", у вас же \"клятi м*****i\" — х***********р. Кричалки, анекдоты, мемы — в этом вы все, псевдобратья. Братья нам украинцы, а не вы, майданутые х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1015479/#16772470",
+      "archive": ""
+    }
+  ]
+}

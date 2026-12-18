@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-03",
+      "time": "18:02",
+      "account": "mitiok",
+      "community": "humour",
+      "kind": "comment",
+      "quote": "[user]: чё там у х****в–то вообще? а у турок? а грузины–то как? а? а обама–то ваще негр! оёёй!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/967862/#16245326",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-03",
+      "time": "20:38",
+      "account": "mitiok",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: интересно, а вот если конфликт между негром и голубым и один обзывается пидором, а другой ч********м. на чьей стороне будет общественное мнение людей, считающих себя толерантными негомофобными нерасистами?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/967864/#16246458",
+      "archive": ""
+    }
+  ]
+}

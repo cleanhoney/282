@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-13",
+      "time": "14:35",
+      "account": "bravchik",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: эээ, а кто такое желает всем х****м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1151776/#18254846",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-13",
+      "time": "19:52",
+      "account": "bravchik",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: он просто понял, что у х****в денег нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1151732/#18257037",
+      "archive": ""
+    }
+  ]
+}

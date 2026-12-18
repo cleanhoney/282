@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-24",
+      "time": "18:43",
+      "account": "ansfer",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "А если бы допустили, то пост был бы в стиле: \"фошисты поддерживают предателей\", \"пиндосы всё продваили\" и т.п..\nВот только то, что  WADA руководствуется своими правилами и принимает по ним решение — никого и не волнует.\nСразу вспоминается советская пословица про \"ж***в\" и водопровод.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1137791/#18096060",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-24",
+      "time": "18:49",
+      "account": "ansfer",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ж**ы виноваты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1137791/#18096107",
+      "archive": ""
+    }
+  ]
+}

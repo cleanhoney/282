@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-14",
+      "time": "20:25",
+      "account": "Fnt3ep",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Это потому что ты х**********л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1151819/#18264585",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-14",
+      "time": "22:16",
+      "account": "Fnt3ep",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: По–моему ты где–то фигурировал как х**********л, так что пускай это будет для тебя дым отечества.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1151819/#18265379",
+      "archive": ""
+    }
+  ]
+}

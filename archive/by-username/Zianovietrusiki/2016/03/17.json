@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-17",
+      "time": "10:55",
+      "account": "Zianovietrusiki",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "Х***ы раз за разом бьют собственные рекорды. Невозможно понять, где предел и есть ли он.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1030993/#16934883",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-17",
+      "time": "14:29",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Он как организатор запретил. Дескать, это наша движуха и мы вас не звали. Бабочка летает — с х*****и не играет. И пригрозил вызвать полицию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1030493/#16937205",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-17",
+      "time": "15:10",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: У х****в банды нациков теперь стали подразделениями МВД. Ну а так–то вообще на Украине конечно фашизма нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1029821/#16937652",
+      "archive": ""
+    }
+  ]
+}

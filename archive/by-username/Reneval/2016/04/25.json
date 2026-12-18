@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-25",
+      "time": "10:12",
+      "account": "Reneval",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это я ещё прокололся от бешенства, а то первые несколько дней вообще \"Слава Украине!\" орал...\n\nТы правда считаешь, что Хрущёв имел право отдавать Крым в УССР? Да, одна страна, один народ, но так халатно отдавать территории своей родине (он жеж х****м был) — это кощунство.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1066089/#17297080",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-25",
+      "time": "18:19",
+      "account": "Reneval",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот именно, оттого и считаю это добровольной отдачей Крыма если и уж не в оккупацию, то в рабство х****м, которые им никак не распоряжались в СССР, а уж после и вообще полуостров существовал на одном только туризме.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1066089/#17301058",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-09",
+      "time": "12:50",
+      "account": "gmf74",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Как ж**************й фошыст, целиком и  полностью одобряю такие законопроекты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1102992/#17703719",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-09",
+      "time": "19:13",
+      "account": "gmf74",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user]: в комментарии с предложением написать в Спортлото, котрый Вы плюсанули? Или в моем ответе на \"махрового х***а\"?\n\nНу так я не приемлю оскорблений в свой адрес. Русские устроены по–другому?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1103075/#17708063",
+      "archive": ""
+    }
+  ]
+}

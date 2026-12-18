@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-05",
+      "time": "01:02",
+      "account": "Meerkatov",
+      "community": "bestiarium",
+      "kind": "comment",
+      "quote": "[user]: Это такой мудрый приём — прилюдно обосраться, но не подать виду. Следующий экспонат–обитатель для нашего зоопарка готов. Уникальнейший случай — пришёл затроллить, и ж***о обверзался.\n\nЧто–то ржу, не могу успокоиться. А ведь спать пора.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1196917/#18735659",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-05",
+      "time": "01:11",
+      "account": "Meerkatov",
+      "community": "bestiarium",
+      "kind": "comment",
+      "quote": "[user]: А мне и искать не нужно было, это у тебя в профиле было записано сразу, о чём я тебе тогда же и сказал, в том же посте, о чём есть запись со скриншотом тогда же. Так что я ждал, пока ты тут напустишь ж*****я погуще, пиздобол.\n\nСкот ты, как есть скот. Лживый, туповатый и пренебрежительно относящийся к окружающим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1196917/#18735709",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-19",
+      "time": "15:38",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "А, ну то, что х***ы 25 лет сидели в одну харю на трубе, это нормальная конкуренция? Хочу пущу газ, хочу не пущу, хочу вообще спижжу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1156492/#18306813",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-19",
+      "time": "18:46",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я всегда говорил, что х***ы с выходом из Империи почувствовали себя брошенками и лохами. Вроде и амбиций имперских дохера, но у русских их еще больше. А ишо у клятых м********в остались нефть, газ и Пу с ядрен батоном. Це зрада.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1156492/#18308526",
+      "archive": ""
+    }
+  ]
+}

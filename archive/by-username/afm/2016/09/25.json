@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-25",
+      "time": "21:04",
+      "account": "afm",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Зачем тебя деанонимизировать? Я просто люблю иногда потыкать во врунов палочкой. Х***ы твой домашний сервер атакуют, говоришь? Или ты про D3? Давай вернись к своему вранью про северный поток, я там соскучился по твоему обществу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1188325/#18649958",
+      "archive": ""
+    }
+  ]
+}

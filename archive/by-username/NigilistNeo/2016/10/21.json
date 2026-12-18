@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-21",
+      "time": "14:53",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Х***ы, Марс, Луна и вот это все\nХ***ы, Вам всем тепло включили то?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1211272/",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-21",
+      "time": "15:51",
+      "account": "NigilistNeo",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: а х***л не мог пройти мимо ни пизданув!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1211273/#18890469",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-21",
+      "time": "17:00",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Все не так как надо.\nХ***ы–рагули.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1211272/#18891116",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-21",
+      "time": "17:55",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Может ты и х***л, а я русский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1211272/#18891651",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-21",
+      "time": "22:05",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Зато без М******й и по–украински!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1211272/#18893710",
+      "archive": ""
+    }
+  ]
+}

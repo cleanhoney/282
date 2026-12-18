@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-31",
+      "time": "07:31",
+      "account": "SergKz",
+      "community": "toska",
+      "kind": "comment",
+      "quote": "[user]: Ну да, просто автоматически уже при любом русофобском посте смотрю в профиль — или анонимус, или х***л.\nДаже забавно, как они уже причисляют себя к \"западным цивилизованным странам\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1142258/#18150500",
+      "archive": ""
+    }
+  ]
+}

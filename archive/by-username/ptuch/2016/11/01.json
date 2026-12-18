@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-01",
+      "time": "18:03",
+      "account": "ptuch",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Мне очень повезло дружить с ребятами которые на х*****в не лбижаюбтся. (Хорошое воспитание). Говорят что пиписяка у х*****в больше :).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1220826/#18992673",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-01",
+      "time": "18:29",
+      "account": "ptuch",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Безусловно, но повально записывать х*****в — туда, скорее — диагноз.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1220826/#18992915",
+      "archive": ""
+    }
+  ]
+}

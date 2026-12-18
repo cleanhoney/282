@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-29",
+      "time": "12:09",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: это ты какую–то хуйню бормочешь! какое \"у вас там в х*******и\"?? ты ебнутый что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1094028/#17596528",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-29",
+      "time": "19:15",
+      "account": "ckkpss",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "ты обвиняешь меня в том, что я не вижу дальше своего носа, но посмотри сам, что за хуйню ты пишешь:\n\n\"х********а\"\n\"из за Украины\"\n\"У вас там в х*******и\"\n\"до свидания, х***л\"\n\nТЫ НАТУРАЛЬНО ЁБНУТЫЙ.\n\nя россиянин с урала. в моём посте нет ни слова про украину. ВООБЩЕ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1094028/#17599583",
+      "archive": ""
+    }
+  ]
+}

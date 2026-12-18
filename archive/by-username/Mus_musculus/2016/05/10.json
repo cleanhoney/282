@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-10",
+      "time": "14:23",
+      "account": "Mus_musculus",
+      "community": "facts",
+      "kind": "comment",
+      "quote": "[user]: Но м*****и–то каковы? Надо же так надругаться — дали квартиру!!! Скончался в госпитале, следовательно сделали медицинскую страховку гражданину другого государства.\nЧто за страна?! Куда ни глянь — сплошные издевательства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1077547/#17422386",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-10",
+      "time": "17:17",
+      "account": "Mus_musculus",
+      "community": "rossiya-pozitiv",
+      "kind": "comment",
+      "quote": "Кляты м*****и! Они ещё и АЭС построят, а потом заводы соорудят. Мосты, школы, больницы, дороги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078079/#17424067",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-10",
+      "time": "18:51",
+      "account": "Mus_musculus",
+      "community": "rossiya-pozitiv",
+      "kind": "comment",
+      "quote": "[user]: За к*****ю переживает. Как она в Крыму себя чувствует?\n\nК*****я посещением курортов Крыма — довольна! Курорты — это хорошо. А вместе с шельфовыми месторождениями — просто замечательно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078079/#17424836",
+      "archive": ""
+    }
+  ]
+}

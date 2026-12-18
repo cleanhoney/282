@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-20",
+      "time": "00:02",
+      "account": "IvanZarubin",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Повелитель х********в, что ты мне тут рассказывашь? Ты блядь, я согласен.\nИ именно это заставляет тебя с истеричными визгами бегать за каждым вторым пользователем с воплями \"х***л–х***л\" или \"вата–вата\".\nТы же на зарплате, и это видно по количеству твоих тут постов.\nИди нахуй, блядь. Я тебе не заплачу, соси у Коломойского.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1264679/#19447894",
+      "archive": ""
+    }
+  ]
+}

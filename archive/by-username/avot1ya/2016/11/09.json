@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-09",
+      "time": "09:41",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "LОL\nЧто там у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1227347/#19064681",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-09",
+      "time": "11:15",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Поэтому х***ы в жопе. Нужно было раньше понимать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1227347/#19065882",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-09",
+      "time": "13:11",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А у х****в, я смотрю, попоболь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1227347/#19067543",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-02",
+      "time": "05:46",
+      "account": "Zianovietrusiki",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Штефана \"Соплю\" — с днем рождения. Великая страна, великие герои. Завидую лютой м*********й завистью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/966841/#16235731",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-02",
+      "time": "06:00",
+      "account": "Zianovietrusiki",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Україна нарешті відірвалась від Мордора.\nОсталось совсем чуть–чуть.\nГастарбайтерам вырваться со строек мордора.\nШлюхам вырваться с улиц мордора.\nИ самое главное, х****м в целом — вырваться из мордорского сегмента Интренета.\nСлабо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/966777/#16235751",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-02",
+      "time": "06:17",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х***ы, хватит уже пуканами полыхать, остывайте помаленьку и смиряйтесь с реальностью. Для пользы вашего же психического здоровья (того, что еще осталось).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/967107/#16235779",
+      "archive": ""
+    }
+  ]
+}

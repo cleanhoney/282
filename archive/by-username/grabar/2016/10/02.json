@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-02",
+      "time": "00:22",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Sher–Khan:... может–может... на х****в посмотри.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1194009/#18710349",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-02",
+      "time": "22:24",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Т–ю–ю–ю... так цэж Подольски мост в Киеве.\n\n... от жеж клятые м*****и... и тут сбрехали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1195237/#18716471",
+      "archive": ""
+    }
+  ]
+}

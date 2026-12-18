@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-03",
+      "time": "17:25",
+      "account": "aa-dav",
+      "community": "ummagumma",
+      "kind": "comment",
+      "quote": "Е****в бы еще покритиковал за голодовки в 45–ом.\nВ тюрьму однозначно. Человек не понимающий что пусть даже он принадлежит к большинству, но меньшиство уважать надо без условий и оговорок — обречен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/967962/#16245063",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-03",
+      "time": "18:20",
+      "account": "aa-dav",
+      "community": "ummagumma",
+      "kind": "comment",
+      "quote": "[user]: маленькое мысленно упражнение — субьект не орёт в метро, не пишет фломастером, не вешает плакат, но пишет в фейсбуке:\n\"холокост — вымышленное е*****и понятие\"\n.\nТочка.\nВаша точка зрения на произошедшее?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/967962/#16245471",
+      "archive": ""
+    }
+  ]
+}

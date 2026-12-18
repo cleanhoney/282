@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-09",
+      "time": "12:29",
+      "account": "Bizett",
+      "community": "russians",
+      "kind": "comment",
+      "quote": "[user]: Х***л, выпей горилки да съешьте сала.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1023839/#16860754",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-09",
+      "time": "13:57",
+      "account": "Bizett",
+      "community": "russians",
+      "kind": "comment",
+      "quote": "[user]: Мы раздули? Да упоротые украинские власти составили уже список невъездных актеров–певцов и ч****е листы с фильмами! А мы, значит, раздули. Отличная логика.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1024330/#16861432",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-03",
+      "time": "09:18",
+      "account": "NigilistNeo",
+      "community": "bojan",
+      "kind": "comment",
+      "quote": "[user]: Ибо на святое посягнули! На х*****м–рагулизм!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1122737/#17917652",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-03",
+      "time": "22:02",
+      "account": "NigilistNeo",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "[user]: Тогда что делать с радостным визгом х****в по поводу Запада на D3?\nПри том, что большинство из них Запад только по турам знает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1123310/#17921915",
+      "archive": ""
+    }
+  ]
+}

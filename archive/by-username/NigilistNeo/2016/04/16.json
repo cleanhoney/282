@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-16",
+      "time": "16:45",
+      "account": "NigilistNeo",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: Да ладно, стихи написано годно.\nИ суть есть.\nПросто они против украинского нацизма и х********й глупости.\nА Вы не тупите!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1058877/#17217353",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-16",
+      "time": "18:24",
+      "account": "NigilistNeo",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user]: Кто часть Российской Империи назвал Украиной?\nПравильно, большевики!\nПотому что русские их не поддерживали. Нацисты украинские тоже не все поддержали, но все поддержали развал Российской Империи.\n\nПочему же тогда в Финляндии два госязыка? А в Швейцарии три.\nИ даже в США два как минимум — английский и испанский.\n\nХ***ы не охуели, они ебнулись. Это совсем другое дело!\nЕсли бы просто охуели ;–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1057372/#17217918",
+      "archive": ""
+    }
+  ]
+}

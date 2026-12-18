@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-21",
+      "time": "11:08",
+      "account": "messir13",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Смешно пенять на Ленина, памятники которому так рьяно сносятся на Украине, ну или Х******е (на вашем сленге).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1184811/#18610041",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-21",
+      "time": "11:11",
+      "account": "messir13",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: судя по цветам слева х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1184811/#18610073",
+      "archive": ""
+    }
+  ]
+}

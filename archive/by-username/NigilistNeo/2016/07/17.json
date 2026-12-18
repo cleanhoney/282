@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-17",
+      "time": "12:57",
+      "account": "NigilistNeo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: А х***ы должны гнить в земле. За это. Одурманенные херней. Печально.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1132625/#18038366",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-17",
+      "time": "22:29",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Нет.\nК примеру догма х************в в унитарной Украине.\nА наши догмы какие?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1130864/#18041620",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-31",
+      "time": "11:25",
+      "account": "cudu",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: ну так х***ы сразу завели дело и подписали соглашение о неразглашении. Зачем это в твиттере то писать — не оч понятно. Видимо потому, что по соглашению сторон они могли опубликовать результат, но что то стороны не согласились, видимо, публиковать ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1095675/#17615519",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-31",
+      "time": "11:25",
+      "account": "cudu",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: какое там у х****в международное право?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1095675/#17615524",
+      "archive": ""
+    }
+  ]
+}

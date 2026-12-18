@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-23",
+      "time": "16:48",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это не твое личное дело, какой коврик у тебя в туалете, к***п.\nУкраина найдет тебя везде. Надо будет — и в сортире найдет и заставит ответить ГС на СУ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1034861/#16995393",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-23",
+      "time": "17:07",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Имеет, потому что так воняют только армяне.\nУх ты, как интересно. А что думаешь насчет ж***в, цыган?\nДавай, не держи в себе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1035970/#16995526",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-23",
+      "time": "10:05",
+      "account": "Trantor",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Вы ошибаетесь. Я не из Украины. И мне по большому счету, Украина неинтересна. Это их страна, пусть они там сами разбираются. Меня больше волнуют проблемы внутри нашей страны. Но я не патриот в современном понимании, ведь патриотов больше волнуют дела иммигрантов в Германии и \"что там у х****в\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115101/#17831904",
+      "archive": ""
+    }
+  ]
+}

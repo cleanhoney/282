@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-20",
+      "time": "13:27",
+      "account": "Fnt3ep",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Почему анекдоты про е****в и бесплатный воздух смешные, про бесплатный газ и украинцев смешные, а про е****в и бесплатный газ — не очень?\nНаписал ж*******л, еслишта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1086644/#17516659",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-20",
+      "time": "18:57",
+      "account": "Fnt3ep",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"Що\" треба писати. Або \"Га\". А ти що, м*****ь, чи що?\n\nИскренне извиняюсь, ошибся адресатом. Так что вы там писали про налистники?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1086929/#17520105",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-12",
+      "time": "11:19",
+      "account": "dityna",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Зеленский ж***к, нюанс.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1176451/#18523490",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-12",
+      "time": "17:14",
+      "account": "dityna",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это не отменяет того факта, что Зеленский ж***к.\nНо в корне меняет ситуацию: Ж***к петросянит про х****в, Для прибалтов. По–русски.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1176451/#18527180",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-12",
+      "time": "19:11",
+      "account": "dityna",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я написал \"ж***к\", а не \"е***й\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1176451/#18528258",
+      "archive": ""
+    }
+  ]
+}

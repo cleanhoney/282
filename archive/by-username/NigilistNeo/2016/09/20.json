@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-20",
+      "time": "10:45",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Не нужен я тут, согласен.\nХ***л сам себе злобный буратино.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1183826/#18600274",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-20",
+      "time": "14:26",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: А вдруг при закопании все его подарки х****м исчезнут?\nИ очнутся они в польском рабстве, собирая дерьмо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1184058/#18602526",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-20",
+      "time": "15:55",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Как они могут беспокоить х********й идиотизм!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1183826/#18603315",
+      "archive": ""
+    }
+  ]
+}

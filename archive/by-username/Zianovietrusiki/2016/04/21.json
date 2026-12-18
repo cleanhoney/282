@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-21",
+      "time": "00:30",
+      "account": "Zianovietrusiki",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: Это потому что ты ч****й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1062517/#17259738",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-21",
+      "time": "08:09",
+      "account": "Zianovietrusiki",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Как, как. Выкинут жовтоблакитные тряпки, наденут георгиевские ленточки, купят цветы в ларьке и побегут встречать. Что мы, х****в не знаем, чтоли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1062647/#17261047",
+      "archive": ""
+    }
+  ]
+}

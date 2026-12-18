@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-04",
+      "time": "11:33",
+      "account": "Oldrover",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user]: Аххаха, х*******а на марше. Видишь ли, мы можем себе новые построить, а вы имевшимся с головой распорядиться не сумели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1170099/#18445459",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-04",
+      "time": "12:35",
+      "account": "Oldrover",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user]: Вы делаете мой день! Х***ы не дали себя наебать, поэтому уничтожили самолёты по ляму за штуку, вместо того чтобы продать за 25. О–фи–ген–но.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1170099/#18445885",
+      "archive": ""
+    }
+  ]
+}

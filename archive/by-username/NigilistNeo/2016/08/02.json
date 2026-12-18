@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-02",
+      "time": "11:31",
+      "account": "NigilistNeo",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "[user]: Хорошо, если власть была антирусской, то в чью пользу?\nЖ**ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1141867/#18166648",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-02",
+      "time": "16:50",
+      "account": "NigilistNeo",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "[user]: А кто?\nВы говорите власть антирусская в СССР была.\nТогда какая?\nрептилоиды? Ж************и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1141867/#18169467",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-02",
+      "time": "18:55",
+      "account": "NigilistNeo",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "[user]: Кто такие \"советские\"? Е***и?\nОткуда они взялись? Что делали до 1917–го?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1141867/#18170467",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-02",
+      "time": "22:00",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: У нас х***ы вместо негров будут!\nКогда наедятся своей незалежности по самое не балуйся!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1144237/#18171860",
+      "archive": ""
+    }
+  ]
+}

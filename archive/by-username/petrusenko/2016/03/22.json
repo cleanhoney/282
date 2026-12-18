@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-22",
+      "time": "16:58",
+      "account": "petrusenko",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: и теперь вы прям начнете читать и обсуждать новости про внутренние российские проблемы, без оглядки \"а че там у х****в\", мигрантов в европе и негров в америке? Вы хоть сами себе не врите, или уже не можете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1035320/#16985344",
+      "archive": ""
+    }
+  ]
+}

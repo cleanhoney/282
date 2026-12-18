@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-25",
+      "time": "11:42",
+      "account": "Jetboy",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Пару недель назад аж в Запорожье загорелся склад с боеприпасами. \"Чудом\" удалось избежать жертв (а скорее всего персонал был предупрежден). Знаете кого обвинили в этом пожаре? М******й, которые запустили дроны, долетевшие аж до Запорожья. Именно с этих дронов по словам украинских вояк были сброшены зажигательные боеприпасы.\nТак что я бы отбросил здоровый скептицизм и смотрел на вещи реально.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1013096/#16746737",
+      "archive": ""
+    }
+  ]
+}

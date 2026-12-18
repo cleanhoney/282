@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-07",
+      "time": "22:09",
+      "account": "Bizett",
+      "community": "abuse",
+      "kind": "post",
+      "quote": "Боже, какими мы были наивными\nКогда вам будут рассказывать с придыханием о том, что ми зовсім не це имели в виду, и если б не путин–хуйло, и если б не крымнаш, и если б не донбасс... А так, украинцы — це народ–антифашист, он любит р***ю, вот это вот все.\nВы тогда тычьте носом х****в в вот этот юбилейный скриншот. Октябрь 2013, Борисполь, пост на несуществующем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1199727/",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-07",
+      "time": "22:37",
+      "account": "Bizett",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Х***л — это состояние души.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1199727/#18763980",
+      "archive": ""
+    }
+  ]
+}

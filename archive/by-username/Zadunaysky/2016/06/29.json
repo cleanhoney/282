@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-29",
+      "time": "14:10",
+      "account": "Zadunaysky",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: ну вот теперь–то ты видишь, как россиюшка совок развалила, а то всё х***ы–х***ы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115101/#17884582",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-29",
+      "time": "15:42",
+      "account": "Zadunaysky",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: не надо мне его уточнять, твой друг нигилист вещал за Украину, а оказывается рф была впереди Украины.\nПоляки, убили? Да ну, можно подробнее?\nВот вас и не надо в Харьков, а то понаехало вас... лучше уж негры и китайцы на барабане или индусы из меда. Эти никогда не кричат путен памаги, войска  введи и не лезут на горсовет с флагом Вьетнама.\nТак что р***и не надо, мерси.\n\nЕсли эта война и случится виноват будет исключительно ВАШ хуйло–фюрер.\nИ по цепочке вы, как тупые овцы за ним идущие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115101/#17885554",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-01",
+      "time": "10:30",
+      "account": "Sulde",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: тогда напомните мне плиз про скачки на майдане, типа кто не скачет тот м*****ь, вот именно тогда я обиделся на майдан, до этого скидывал на майдан даже маленько денежек с вебмани... были у меня там какие то копейки. Вот не понял я этой скачки, а вы говорите что нет этнического конфликта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1017511/#16790592",
+      "archive": ""
+    }
+  ]
+}

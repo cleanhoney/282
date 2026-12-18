@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-10",
+      "time": "13:25",
+      "account": "korotetsky",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: боюсь, все традиционно сведется к \"у х****в еще хуже\" ну и к \"абаме\", с которым иначе нельзя. даже у грамотных сводится в конечном итоге к этому. чем не успехи?\n\nхотя я бы пожалуй почитал бы, может что новое сгенерят",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1201578/#18783018",
+      "archive": ""
+    }
+  ]
+}

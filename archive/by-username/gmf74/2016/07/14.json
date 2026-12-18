@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-14",
+      "time": "15:02",
+      "account": "gmf74",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: ж*******н штоле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1130733/#18013975",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-14",
+      "time": "16:53",
+      "account": "gmf74",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: наши тоже не со зла, когда \"м*******у на гилляку\" кричали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1130733/#18015022",
+      "archive": ""
+    }
+  ]
+}

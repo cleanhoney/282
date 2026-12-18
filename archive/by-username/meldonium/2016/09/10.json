@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-10",
+      "time": "15:07",
+      "account": "meldonium",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]:  Разговор не о том, кто что заявит и х***ы здесь постольку–поскольку.  Вы шлангом решили прикинуться?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1175236/#18507850",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-10",
+      "time": "18:46",
+      "account": "meldonium",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]:  Для совсем дибилов: Я не х***л.\nУ тебя есть гораздо больше поводов для беспокойства, чем проблемы \"Антонова\". Ими и займись в первую очередь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1175427/#18509328",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-10",
+      "time": "18:57",
+      "account": "meldonium",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "k–s:  Мне вот просто интересно: а когда х***ы, допустим начинают обсуждать проблемы космодрома Восточный, вы им не говорите: \"Это не ваше собачье дело\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1175427/#18509387",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-13",
+      "time": "00:31",
+      "account": "Varashilo",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Вы как–то совсем ж******о сливаете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1079862/#17447061",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-13",
+      "time": "10:52",
+      "account": "Varashilo",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user]: Вопросом на вопрос? Е***й? А чего в Грузии живешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1079643/#17449446",
+      "archive": ""
+    }
+  ]
+}

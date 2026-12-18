@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-15",
+      "time": "10:32",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Сам в краму насрал, и сам же глубокомысленно перднул.\nХ***л–голубок, хули!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1259762/#19402360",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-15",
+      "time": "11:38",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ты думаешь, когда у них отлив будет, на дне этой речки–вонючки золото покажется?\nХотя в этом комменте — вся суть х********х. В США для вас и дерьмо — мед.\nНу вот и жрите его лопатами!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1259762/#19403059",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-15",
+      "time": "22:16",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Х***л, им русский незнаком.\nИносранцы херовы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1259762/#19409663",
+      "archive": ""
+    }
+  ]
+}

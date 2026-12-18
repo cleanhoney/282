@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-08",
+      "time": "12:23",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Проблема в том, что м*****и построили мост и назвали его в честь человека, положившего конец междоусобной войне. А вот х***ы, построенную м*******и с м*********м же названием улицу переобозвали в честь ублюдка, чьими руками война была развязана.\nВот и все, что вам нужно знать о глупых, маленьких украинцах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1126233/#17962559",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-08",
+      "time": "18:47",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты заходи почаще. Расскажешь нам последние новости и про Киселева, и про Бога х****в. Нам то все недосуг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1126233/#17966557",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-08",
+      "time": "23:57",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Незадача. Как свидомый начинает искрометно гнобить м********в ежами, стекломоем, мокшей и мордором, то цэ перемога. Стоит м*******у подъебнуть чубатого салом и хатынкой в вишневом садочку — Цэ зрада и фашизм.\nВыбачайте, шановний.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1127005/#17968933",
+      "archive": ""
+    }
+  ]
+}

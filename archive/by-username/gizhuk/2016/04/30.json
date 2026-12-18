@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-30",
+      "time": "00:23",
+      "account": "gizhuk",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: был в Москве месяц назад, телефон сел — юбер не вызвать. ловлю бомбилу–таджика. как того требует закон жанра, он начинает разруливать мировые политические процессы с последующим принятием ислама, дабы освободиться от зла. на мой вопрос поддерживает ли он ИГИЛ отвечал уклончиво; так что, вполне возможно, родина их где–то в Ираке под ч****м флагом. это потом уже в Ереване читаю забавные новости",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1070585/#17343506",
+      "archive": ""
+    }
+  ]
+}

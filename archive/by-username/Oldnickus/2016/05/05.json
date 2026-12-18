@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-05",
+      "time": "14:53",
+      "account": "Oldnickus",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Йовбак, на хондах только ватная р***я ездит.\nНо я более чем уверен, что бандюки из хонды — либо бывшие менты, либо прошедшие переквалификацию полиционеры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1074027/#17383263",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-05",
+      "time": "14:58",
+      "account": "Oldnickus",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "На ч****х хондах и ч****х кемри в Украние ездят или пидоры или мусора.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1074027/#17383306",
+      "archive": ""
+    }
+  ]
+}

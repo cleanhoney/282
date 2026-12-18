@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-12",
+      "time": "00:46",
+      "account": "Dogmeat",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nГорький монолог об эволюции негативных качеств практически любого человека в текущем состоянии социума, заканчивающийся фразой \"вот такая загадочная у нас х*******я душа\", вряд ли можно назвать делением людей по сортам. Имхо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1025868/#16887570",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-12",
+      "time": "00:58",
+      "account": "Dogmeat",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nСовсем–совсем не получится? Думаете, х*******ч never ends?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1025868/#16887653",
+      "archive": ""
+    }
+  ]
+}

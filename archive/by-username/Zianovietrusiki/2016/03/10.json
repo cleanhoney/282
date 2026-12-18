@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-10",
+      "time": "05:02",
+      "account": "Zianovietrusiki",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: Выглядит как одно из двух. Либо пацан стебется над тупыми х*****и (что скорее всего). Либо он больной.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1024517/#16867859",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-10",
+      "time": "16:07",
+      "account": "Zianovietrusiki",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Удивительные люди х***ы — любое дело в цирк умеют превратить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1024778/#16872179",
+      "archive": ""
+    }
+  ]
+}

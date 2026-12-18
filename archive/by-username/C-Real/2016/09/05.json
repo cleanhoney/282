@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-05",
+      "time": "00:02",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Тю, тож харные тонтон–макути ставилы на мисцы клятих колорадив та м******в.\nПоймал себя на мысли, что изучаю украинский язык и менталитет, как изучали немецкий 75 лет назад.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1170646/#18451497",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-05",
+      "time": "00:42",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Украинцам тоже было выгодно торговать с РФ. Так нет же, решили воевать.\nПочему Хилари такая больная, да потому, что её покусали х***ы и теперь она заражена навязчивыми идеями.\n\"Нужно договариваться с русскими, или будет война. Я считаю, что договориться не получится», отметил Рокфеллер.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1170224/#18451821",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-14",
+      "time": "15:49",
+      "account": "jack-stone",
+      "community": "antisoyuz",
+      "kind": "comment",
+      "quote": "А следом забегает американец и разгоняет бордель во имя демократии. В результате х******а уезжает обратно в мариуполь, немец злой, поляк без работы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1231950/#19113085",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-14",
+      "time": "18:57",
+      "account": "jack-stone",
+      "community": "antisoyuz",
+      "kind": "comment",
+      "quote": "[user]: Заходит американец в бордель, а там путин пукает в нос х***у, пока немецкого мальчика трахает сириец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1231950/#19114927",
+      "archive": ""
+    }
+  ]
+}

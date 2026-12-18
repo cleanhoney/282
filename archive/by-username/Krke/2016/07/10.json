@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-10",
+      "time": "13:09",
+      "account": "Krke",
+      "community": "toska",
+      "kind": "comment",
+      "quote": "[user]: — Глянь, сынку! Що це таке в углу ч*******я? Це не ж**ы?\n — Ни, батьку! Це ж рояль!\n — А що це таке у том рояле беленько? Це не ж**ы?\n — Ни, батьку! Це клавки!\n — Сынку! А клавки–то не с ж***в ли порублены?\n — Ни, батьку! Клавки порублены со слоняки!\n — От яки поганы ж**ы! Слоняку на клавки порубалы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1127897/#17978018",
+      "archive": ""
+    }
+  ]
+}

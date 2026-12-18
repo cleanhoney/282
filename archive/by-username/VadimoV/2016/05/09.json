@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-09",
+      "time": "01:57",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не, по трезвому такого не напишешь. А полицаем, так то вы в первых рядах любите записываться, а я приду и пиздов вам наваляю, как это уже делалось. украинезацию он захотел. Я х***л, Монгол х***л, Миркатов и тот х***л, кого ты тут украинизировать собрался, дурень?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076980/#17411781",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-09",
+      "time": "09:55",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: бляяяяяяя, вот же вам в голову насрали–то, сарматы ети его мать, тут ещё была шутка про ч****е море и горы Кавказа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076980/#17412814",
+      "archive": ""
+    }
+  ]
+}

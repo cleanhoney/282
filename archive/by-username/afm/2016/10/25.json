@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-25",
+      "time": "19:11",
+      "account": "afm",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Какой ты русский? Родился в УССР, один дед е***й, другой — поляк. Бабки из Африки у тебя нет? Может ты нигер губатый?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1207117/#18927110",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-25",
+      "time": "19:53",
+      "account": "afm",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Х***л ты обычный. Кадыров более русский чем ты — кремлебот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1207117/#18927512",
+      "archive": ""
+    }
+  ]
+}

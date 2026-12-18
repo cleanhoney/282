@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-09",
+      "time": "19:48",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: А какая тебе, х***у, разница, что там у к*****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1200052/#18777460",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-09",
+      "time": "20:48",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Походу это х***ы себе фантазируют об интересах к ним. Но даже если так — очень странно, что есть какие–то претензии к к*****м на сайте в домене \".ru\". Может показать им дупу и уйти в домен \".ua\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1200052/#18777913",
+      "archive": ""
+    }
+  ]
+}

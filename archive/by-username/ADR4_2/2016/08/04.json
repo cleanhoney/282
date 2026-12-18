@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-04",
+      "time": "16:41",
+      "account": "ADR4_2",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Мы просто плохие белорусы, которые не согласны входить в РФ, не согласны, что их государственность \"сраная\" и не согласны, что иметь барина в Москве — это хорошо. Вот так же фашисты считали плохими тех е****в, которые не хотели идти в газовые камеры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1144540/#18185789",
+      "archive": ""
+    }
+  ]
+}

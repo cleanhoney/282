@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-27",
+      "time": "02:39",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Что забавно, этот фейк выглядит вполне себе нормально в контексте укроСМИ. Ну то есть прочитал его, усмехнулся \"вот х***ы жгут\" и никакого диссонанса не испытал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1091757/#17577820",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-27",
+      "time": "19:56",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот так и  знал, что для х***а эта информация слишком сложна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1092631/#17584601",
+      "archive": ""
+    }
+  ]
+}

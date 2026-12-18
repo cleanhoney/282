@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-01",
+      "time": "06:07",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Прочитав этот пост х***ы узнают, что легли под импотентов. Гигимон давит авторитетом, но удовольствия не приносит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1142922/#18156917",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-01",
+      "time": "21:06",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ТТХ\nСтартовая масса: 10,1 кг\nМасса ПУ: 5,6 кг\nДальность стрельбы: 200–4500 м\nМаксимальная высота цели: 3800 м\n\nЕсть подозрение что там х*******я Оса и расчет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1143436/#18162939",
+      "archive": ""
+    }
+  ]
+}

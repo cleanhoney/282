@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-11",
+      "time": "12:37",
+      "account": "Kafka_Grefnewaya",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Только у меня реальные, а у тебя дебильный х*******р.\n[image: https://cdn.jpg.wtf/futurico/4f/ed/1481449026-4fedef6f8a5747b42f4d5d05bf974390.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1255946/#19362792",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-11",
+      "time": "16:26",
+      "account": "Kafka_Grefnewaya",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user]: Всё ясно — обычная кастрюльная пиздаболина.\nКартинка \"х***л прошел\"\n[image: https://cdn.jpg.wtf/futurico/d1/c9/1479582675-d1c96929bdc5afadf7c4a571722fffb1.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1256541/#19364500",
+      "archive": ""
+    }
+  ]
+}

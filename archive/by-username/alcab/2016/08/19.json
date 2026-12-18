@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-19",
+      "time": "16:30",
+      "account": "alcab",
+      "community": "vesti_kpss",
+      "kind": "post",
+      "quote": "«Моя Маруся»\nУкраинские литературные новинки. На этот раз комикс. Комикс наполнен ненавистью к к*****е и любовью к Батьковщине. Любовь к батьковщине от народного депутата Украины. Еще он очень мечтает стать, марширенвжопенгауляйтером. Вот такие нынче депутаты на территории несуществующего государства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1156550/",
+      "archive": ""
+    }
+  ]
+}

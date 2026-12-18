@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-28",
+      "time": "23:26",
+      "account": "Stalin_ist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: в данном случае \"какой–то х***л\" перднул не где–то, а на сайте Президента Украины. Но достойным Политикса эту новость делает даже не откровенный идиотизм (мы уже привыкли к реалиям Уркаины), а скорость сбора подписей граждан, поддерживающих эту роскошную инициативу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1041137/#17044826",
+      "archive": ""
+    }
+  ]
+}

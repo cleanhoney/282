@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-06",
+      "time": "20:59",
+      "account": "Efedrin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Эх, напомнили анекдот.\nПолзут два х***а по полю боя, один говорит: Мыкола, ты шо, обосрался что ли? Вонь такая.\nНу да, но это я не от страха. Это я от злости.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1224907/#19042278",
+      "archive": ""
+    }
+  ]
+}

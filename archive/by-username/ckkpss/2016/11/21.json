@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-21",
+      "time": "00:01",
+      "account": "ckkpss",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: це як раз видно, що ти з Москви. орендуй перекладача, у вас м******в ж грошей багато",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1235493/#19171952",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-21",
+      "time": "00:05",
+      "account": "ckkpss",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Га! що, застрягло? може викликати швидку допомогу?\n\nти повинен терпіти, м*******у\n\nти ж збирався бігти мене ігнорувати? чому не вийшло? штани не зміг одягнуть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1235493/#19171990",
+      "archive": ""
+    }
+  ]
+}

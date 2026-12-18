@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-09",
+      "time": "18:17",
+      "account": "WWNC",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:  \"некоторые обычаи японцев, например, это \"странности и особенности великой державы с многовековой историей\", а те же обычаи у каких–нибудь ребят из Габона или Дагестана это \"дикости ч***о***х\".\"\n\nА разве объективно это не так?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1227601/#19071017",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-09",
+      "time": "23:19",
+      "account": "WWNC",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Я что–то связи не уловил, мне казалось мы говорим о богатом культурном наследии японцев, и о \"диких ч***о***х\" обычаях Габона и Дагестана.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1227601/#19073909",
+      "archive": ""
+    }
+  ]
+}

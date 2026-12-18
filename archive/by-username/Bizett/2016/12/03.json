@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-03",
+      "time": "16:05",
+      "account": "Bizett",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: И это говорит х*******е чмо, просравшее страну и живущее на кредиты МВФ. Пиздец ты тупой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1248974/#19295107",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-03",
+      "time": "20:41",
+      "account": "Bizett",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Все правильно пишет: откуда в русской Одессе взяться украинцам? Русские есть, е***и есть, греки, румыны. А украинцев нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1249413/#19296819",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-26",
+      "time": "11:25",
+      "account": "Velimir",
+      "community": "outdoor",
+      "kind": "comment",
+      "quote": "[user]: Не хотелось бы сюда мешать политику, но там какой–то \"х********й\" генератор... Например, название блюда \"Завтрак бандеровца\". Так что не удивительно количество лука и чеснока. Этот генератор явно был использован \"Украинским взводом химзащиты\" из монолога Задорнова про войну в Ираке :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1091619/#17569850",
+      "archive": ""
+    }
+  ]
+}

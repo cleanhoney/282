@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-28",
+      "time": "10:43",
+      "account": "cudu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: х****м так приятно, когда их весь мир использует?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1118585/#17874335",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-28",
+      "time": "21:11",
+      "account": "cudu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Бурятов забыли. Молодой человек, Сашко Билый и 200 х****в резали наших парней в Чечне. Никто не говорил, что мы воюем против х****в ( и очень зря, видимо). Если вы таки хотите сказать, что ВСУ воюют против перечисленных двух ребят, то они (ребята) — либо витязи, либо ВСУ — долбоебы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1119368/#17879294",
+      "archive": ""
+    }
+  ]
+}

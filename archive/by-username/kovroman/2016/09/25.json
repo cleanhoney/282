@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-25",
+      "time": "19:12",
+      "account": "kovroman",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Я вас поздравляю: вы пробили дно. Я думал, что ниже пасть нельзя, вы смогли. Вам про табличку про эксплуатацию РСФСР со стороны других республик, вы подтверждаете эти данные, а потом пишете вот это:\n\"меня смешат х*****ы кричащие о фашизме в России потому, что российских фашиков набирают по объявлениям из прогрессивных ЕГ школ.\"\nКто мне объяснит, что здесь написано. Я читал 3 раза.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1188384/#18649040",
+      "archive": ""
+    }
+  ]
+}

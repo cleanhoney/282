@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-25",
+      "time": "07:02",
+      "account": "kindzarp",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ты так пишешь, как–будто быть украинским. Писателем. Фантастом. Е****м — это плохо и ты это осуждаешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115986/#17851595",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-25",
+      "time": "09:09",
+      "account": "kindzarp",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну да, это как раз про тех, кто пишет Автор — украинский писатель–фантаст, какого текста еще ждать? К тому же в девичестве Битнер. Дедушка директор \"Укр–чего–то–там\", а они в очередях за хлебом, е***и. Вы верите?\n\nНе про всех русских, нет, а про вас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115986/#17851835",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-25",
+      "time": "10:35",
+      "account": "kindzarp",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Ian–Val: Нам, ж**********м и русофобской клике пятой колонны иногда можно дать слабину. Я, между прочим, своими комментариями на третьего раба почти заработал.\n\nP.S. Спасибо за пост, очень хорошо написали. Я, пожалуй, и не припомню на политоте поста с больше чем тысячей одобряющих.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115986/#17852228",
+      "archive": ""
+    }
+  ]
+}

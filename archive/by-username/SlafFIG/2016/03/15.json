@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-15",
+      "time": "06:46",
+      "account": "SlafFIG",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "Пост переписи х********в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1029121/#16915117",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-15",
+      "time": "08:47",
+      "account": "SlafFIG",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Х*******ы засыпают, просыпаются кремлеботы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1029198/#16915512",
+      "archive": ""
+    }
+  ]
+}

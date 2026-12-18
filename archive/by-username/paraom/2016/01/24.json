@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-24",
+      "time": "11:32",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Чувак, очевидно, мое \"нахуй мне знать\", связано в первую очередь с внешнеторговым балансом наших стран.\nК примеру, то, что х***ы прокинули нас с УЖЕ оплаченными турбинами для корветов — следствие этой новости.\nВторое, не подскажешь, почему 50 процентов контента о России на политоте куется свидомыми?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/985118/#16438692",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-24",
+      "time": "16:26",
+      "account": "paraom",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: С языка снял. Х***ы и турки — головорезвы–побратимы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/985965/#16440807",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-24",
+      "time": "16:33",
+      "account": "paraom",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: У х****в все время то Путин, то сами себя обстреливают, то кондиционеры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/985965/#16440843",
+      "archive": ""
+    }
+  ]
+}

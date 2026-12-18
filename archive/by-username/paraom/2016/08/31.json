@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-31",
+      "time": "18:50",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А еще кляты м*****и свои атомные станции по всему миру строят, зрадники.\nТы вообще понимаешь разницу между продажей уникального самолета, детища всесоюзного производства, в котором х***ы были пятое на десятое, и продажей устаревших массовых наработок?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1167083/#18412985",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-31",
+      "time": "18:53",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Понятно. Х***о–пиндосское предприятие это тру и инновационно. М********о–узкоглазое — чмо и отстой. Логика великолепна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1167083/#18413021",
+      "archive": ""
+    }
+  ]
+}

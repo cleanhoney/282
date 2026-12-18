@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-16",
+      "time": "23:06",
+      "account": "panda_panda",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Что он сейчас сдерживает? Принятие безвиза с 1 января 2015? Не ешь говно, х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1207242/#18841704",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-16",
+      "time": "23:08",
+      "account": "panda_panda",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Какой занятный чурба... простите, славянин, не то что эти к****ы — помесь финнотатаров с монголоуграми.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1207242/#18841729",
+      "archive": ""
+    }
+  ]
+}

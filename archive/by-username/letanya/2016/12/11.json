@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-11",
+      "time": "17:20",
+      "account": "letanya",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: У меня друг из Ровно все время смеется, что для нас он х***л, а для своих — м*****ь. Просто потому, что женился на москвичке и уехал жить к ватникам в Киев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1256121/#19364936",
+      "archive": ""
+    }
+  ]
+}

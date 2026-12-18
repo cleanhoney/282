@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-01",
+      "time": "11:42",
+      "account": "NigilistNeo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: А про х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1071538/#17352364",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-01",
+      "time": "14:00",
+      "account": "NigilistNeo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Самое занятное, что пишут про самих себя.\nКак бы х***ы не тужились, но для пендосов они русские. И пендосы просто радуются возможности по дешевке помножить на ноль 40 млн. русских.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1071538/#17353089",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-01",
+      "time": "19:00",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: А как Вы относитесь к российским либералам е*******й национальности, поддерживающих Едыну Украину?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1071738/#17354513",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-01",
+      "time": "22:26",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Вот именно что молодой.\nНаслушался укроречевок и вперед — бить к*****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1071738/#17355798",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-28",
+      "time": "01:10",
+      "account": "Varashilo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В тот момент, когда вы напали на Украину, у нас были похороны,\n\nТы уж определись, ты или украинец или канадец, а то как хокей так ты канадец, как что выгодное так украинец, то что ты х***л я уже понял.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1091037/#17587168",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-28",
+      "time": "20:24",
+      "account": "Varashilo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну ты либо канадец, либо украинец, хотя ты скорее х***л которые на два стула запрыгнул, я тебе на этот аспект и указываю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1091037/#17592372",
+      "archive": ""
+    }
+  ]
+}

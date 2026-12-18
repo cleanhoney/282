@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-31",
+      "time": "11:44",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Эстонцы партизанили, венгры нет.\nС бандеровцами сражались 10 лет, с венграми — несколько дней.\nМало того, венгерская армия не поддержала мятеж.\nНо тебе на все это похуй.\nИбо русские всегда неправы. Ведь так?\nТы — латентный х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1216012/#18977477",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-31",
+      "time": "22:48",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Власть Британии использовала BBC для разжигания милитаристских настроений.\nТак понятно, х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1216012/#18984048",
+      "archive": ""
+    }
+  ]
+}

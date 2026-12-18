@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-13",
+      "time": "11:55",
+      "account": "NigilistNeo",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: Ну в самом деле, Вы живете идеями прошлого века.\nСейчас главное получить доступ к башням.\nВон как х****в обработали — они даже поверили что нерусские!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1002942/#16631053",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-13",
+      "time": "14:52",
+      "account": "NigilistNeo",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: А плюсик, плюсик посту где?\nА то сейчас налетят х***ы–пидоразы и заминусуют люто.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1003293/#16632366",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-13",
+      "time": "17:27",
+      "account": "NigilistNeo",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: Дык и я за то.\nУ меня на xoxlosatira даже ссылка на них есть.\nА они пративные, забанили.\nХ***ы, одно слово!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1003293/#16633691",
+      "archive": ""
+    }
+  ]
+}

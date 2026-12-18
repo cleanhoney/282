@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-08",
+      "time": "08:45",
+      "account": "Meerkatov",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Даже физика протестует против имбецилов. Ах, да, имбецилы не учили же физику.\nНаверное, это все потому упало, что у них дорожные знаки таки самэ як у м******в. Зрада.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1173229/#18482944",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-08",
+      "time": "08:52",
+      "account": "Meerkatov",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Кляты м*****и!\n[image: https://cdn.jpg.wtf/futurico/5c/ed/1473313933-5cedaa4f514abc9a464eef5a83a91639.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1173229/#18483003",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-08",
+      "time": "11:38",
+      "account": "Meerkatov",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Копейка ментовская сине–канареечная, а флаг х**********в — лимонно–лазоревый.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1173229/#18484465",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-08",
+      "time": "21:26",
+      "account": "BUFF",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:  Дело не в СССР, а в \"ж************е\", который воспринимался как экзистенциальный враг, которого надо победить, даже высокой ценой. Я достаточно ясно рассказывал, что идеология нацизма сформировалась под влиянием русского белого движения. В этом одна из причин отсутствия русофобии у нацистов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076564/#17409903",
+      "archive": ""
+    }
+  ]
+}

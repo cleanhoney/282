@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-01",
+      "time": "01:07",
+      "account": "goldfinger",
+      "community": "gorky_look",
+      "kind": "comment",
+      "quote": "[user]: При чём здесь к****ы–то? Киев — к*******я столица что–ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1121043/#17899989",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-01",
+      "time": "01:11",
+      "account": "goldfinger",
+      "community": "gorky_look",
+      "kind": "comment",
+      "quote": "[user]: Правильно сделали, что засрали????? Простите, я тупой к***п и не понимаю — как это вообще. То есть — мало того, что засрали, так ты ещё и думаешь, что это правильно?\n\nНу охуеть теперь. А ты точно с Украины? Я бы на месте украинца тебя убил нахуй, чтоб ты страну не позорил. Украина в Европу идёт, а ты оправдываешь гопников, которые в бювет насрали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1121043/#17900010",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-01",
+      "time": "01:32",
+      "account": "goldfinger",
+      "community": "gorky_look",
+      "kind": "comment",
+      "quote": "[user]: м*********й хуй в тобi в очi",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1121043/#17900118",
+      "archive": ""
+    }
+  ]
+}

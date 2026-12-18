@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-10",
+      "time": "22:02",
+      "account": "Voen47",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user]: по всему Ближнему Востоку сплошь и рядом бои в городской застройке. Туннели роют, снайперы лютуют, миномётные обстрелы, танки, тачанки, смертники... Бескрайний фронт работы для тяжёлой пехоты.\n\nВ Крыму ведь никто особо и не воевал. Украинские военные деморализованы были. Да и не рвался никто из рядового состава \"м******й на гиляку\". По своим же шмалять дураков не нашлось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/973516/#16306867",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-10",
+      "time": "22:04",
+      "account": "Voen47",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user]: а бравые украинские хлопцы чем занимаются? Геноцидом \"м******й\" и террором гражданского населения, да?\nЧего же они даже свой Крым не защитили?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/973516/#16306884",
+      "archive": ""
+    }
+  ]
+}

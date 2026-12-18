@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-23",
+      "time": "01:10",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Прелести Русского Мира финны, как соседи, ездят смотреть в Питер и остаются довольными.\n\nНа Донбасс финны приехали посмотреть прелести х*********о соседства, от которых Господь уберег финнов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1212584/#18903126",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-23",
+      "time": "14:33",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Та самолёт белорусский собирались х***ы завалить.\n\n... понятно, что х***ы — придурки, но Батьке обидно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1212584/#18905992",
+      "archive": ""
+    }
+  ]
+}

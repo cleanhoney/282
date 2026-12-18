@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-28",
+      "time": "06:52",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да, точняк. Ты расскажи об этом Ходорковскому, который скважинной ж*******ю торговал. Налоги дикарям отдавать? Глупости какие.\nА вот такой дрочки на американо–английскую туалетную бумагу я уже лет тридцать не встречал. Это ж надо, какая раритетная отсталость. Тёплая ламповая. Впрочем, ничего странного для человека, у которого вехами в жизни были джинсы, куртка и ручка паркер.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1093082/#17587944",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-28",
+      "time": "06:56",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вехи в жизни успешного х***а. Теперь бы американо–английской туалетной бумаги и жизнь удалась.\nЭто дикарский менталитет — стеклянные бусы. То, за что скакал майдан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1093082/#17587948",
+      "archive": ""
+    }
+  ]
+}

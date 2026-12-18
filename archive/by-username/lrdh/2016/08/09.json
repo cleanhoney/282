@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-09",
+      "time": "18:00",
+      "account": "lrdh",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: х***ы, казахи, русские — все на одно лицо",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1148763/#18222024",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-09",
+      "time": "22:10",
+      "account": "lrdh",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: нет ты. \"интересно, если его выпустить на футбольное поле, то все эти симулянты сразу бы ж******о обосрались и попадали на спину, или разбежались бы?\"\nкстати, этот \"мудак\" заработал своей команде победу, значит всё правильно сделал :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1148763/#18223644",
+      "archive": ""
+    }
+  ]
+}

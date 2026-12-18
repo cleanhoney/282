@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-18",
+      "time": "12:53",
+      "account": "core-lena",
+      "community": "portugal",
+      "kind": "comment",
+      "quote": "[user]: [user], ну нельзя же меня так смешить своими комментариями!! Есть–есть магазинчик. А то что х******а Наташа красивая, Вам именно с пьяных шар показалось )))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1111092/#17790079",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-18",
+      "time": "13:17",
+      "account": "core-lena",
+      "community": "portugal",
+      "kind": "comment",
+      "quote": "[user]: Да знаю, знаю я, что Вам х******а понравилась. Мне Сергей рассказывал, что Вы потом всю дорогу только о ней и говорили. Ну видела я Наташу. Говорила с ней. Могу сказать одно: в борьбе за сердце Андрея Наташа Лене — не конкурент )))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1111092/#17790227",
+      "archive": ""
+    }
+  ]
+}

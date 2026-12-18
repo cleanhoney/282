@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-26",
+      "time": "15:33",
+      "account": "Volodimir",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user]: Просто так ничего не бывает. У тебя травма детства? В детстве х***л изнасиловал и тебя теперь интересуют только виляющие жопы и безвиз?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1243030/#19229482",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-26",
+      "time": "21:24",
+      "account": "Volodimir",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user]: Да, анальная травма от х***а в детстве не прошла даром.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1243030/#19231955",
+      "archive": ""
+    }
+  ]
+}

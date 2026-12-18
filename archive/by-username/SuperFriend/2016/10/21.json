@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-21",
+      "time": "02:13",
+      "account": "SuperFriend",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: вот этот анекдот я слышал году эдак в 93–м:\nПоймал как–то раз х***л зайца и приносит жене:\n — Жинка, зажарь зайца!\n — Так масла же нет!\n — Ну тогда запеки!\n — Так газа нет!\n — Ну шашлык из него сделай!\n — Так ведь и угля нет!\nХ***л выкидывает зайца в окно:\n — Ну тогда черт с ним!\nПодскочил заяц, отряхнулся и кричит:\n — Слава незалежной Украине!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1210608/#18885163",
+      "archive": ""
+    }
+  ]
+}

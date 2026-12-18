@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-08",
+      "time": "15:25",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да, дружок, все начинается с шуток и иронии. М******й на ножи, это ведь шутка такая была? Смерть ворогам, м*******у на гиляку и прочие шутки мы тут наблюдали несколько лет назад. И поди ж ты, и на ножи, и на гиляку, и смерть — все воплотилось.\nНачинается все с шуточек, а заканчивается всегда реализацией шуточек на практике.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076584/#17407598",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-08",
+      "time": "16:39",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Зайди к соседям в гости, угости их компотом \"кровь е*******х младенцев\". Они тебя научат и иронии, и самоиронии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076584/#17408118",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-08",
+      "time": "20:59",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: bydło — так ласково прозывают х****в их польские господа. А здесь просто хамоватые ватники.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076747/#17409717",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-06",
+      "time": "12:08",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Пара миллионов х****в и молдаван тебя устроит?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1224865/#19038083",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-06",
+      "time": "12:19",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Кого ты  там нагибаешь, жертва х*********а?  Обернись,  тебя третий год долбят в очкарус,  а ты все еще сипишь про перемогу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1224622/#19038160",
+      "archive": ""
+    }
+  ]
+}

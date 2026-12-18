@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-25",
+      "time": "12:13",
+      "account": "berkeley",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Уважаемый, вы зря распинаетесь, человек, который задает подобные вопросы из всего межушного ганглия обладает только зрительным нервом. Я удивлен, что комментарий не начался с \"роисся для русских\", \"смерть х****м\" и прочей хуйне человека вошедшего в глухую оборону на печи.\n\nИ дополнение, как бы это противоречиво не звучало, но \"х***ы\", как и \"бульбаши\", что трудятся в России зачастую работают интенсивнее/производительнее, нежели местное население",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/986702/#16447671",
+      "archive": ""
+    }
+  ]
+}

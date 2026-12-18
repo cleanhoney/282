@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-11",
+      "time": "04:53",
+      "account": "Sofa_Surfer",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: так пишется по–русски\n\nИ это я, злобный ж**************й х***л, должен исправлять за настоящим чистокровным русским?\nБольше всего мне смешны те русские и россияне, которые, сами не зная своего родного языка, начинают рассказывать о его величии и праВИЛЬНОписании...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/973585/#16309742",
+      "archive": ""
+    }
+  ]
+}

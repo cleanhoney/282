@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-21",
+      "time": "17:43",
+      "account": "Osof",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: \"Е***и из «Правого сектора» жестоко избили детей\". Ужас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1209697/#18891547",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-21",
+      "time": "20:47",
+      "account": "Osof",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: Ж**о–итальянцы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1209697/#18893065",
+      "archive": ""
+    }
+  ]
+}

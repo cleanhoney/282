@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-02",
+      "time": "14:12",
+      "account": "Zladey_Trismegist",
+      "community": "bestiarium",
+      "kind": "comment",
+      "quote": "Вышел бы смело, с плакатом. Когда портрет рисовали. Прокричал бы, прибил бы свою пипиську к мостовой, облился бы керосином. Занялся бы онанизмом на портрет бандеры. Вот это потянуло бы на поступок. А так как обычно у х****в — ссыкливо подгадить, под покровом ночи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1221578/#19000885",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-02",
+      "time": "14:19",
+      "account": "Zladey_Trismegist",
+      "community": "bestiarium",
+      "kind": "comment",
+      "quote": "[user]: То то я смотрю отважные х***ы встали на защиту Крыма. Бились до последнего патрона, но шмогли, не шмогли и отступили под натиском диких орд с востока.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1221578/#19000992",
+      "archive": ""
+    }
+  ]
+}

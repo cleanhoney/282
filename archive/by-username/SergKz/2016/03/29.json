@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-29",
+      "time": "10:28",
+      "account": "SergKz",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: а если е***и желают оправдаться — они не заметят даже окровавленный топор и отрубленную голову в руках. Хуцпа называется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1041252/#17047352",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-29",
+      "time": "11:38",
+      "account": "SergKz",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: Это ты, неуважаемый, обыкновенный мудак, молящийся на е****в.\nИли на одного е***я, к кресту приколоченного.\nИ мозг тебе заменяют догмы и изречения \"религиозных авторитетов\".\nСобственных мыслей не замечено — диагноз.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1041252/#17047950",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-19",
+      "time": "21:09",
+      "account": "Lomych",
+      "community": "lomych",
+      "kind": "post",
+      "quote": "Куснул вот мороженое и обнаружил пещеру е****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1156718/",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-19",
+      "time": "22:52",
+      "account": "Lomych",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "Скажите, а почему х********и кастрюлеголовые такие все тупоголовые?\n\nЭто блядь у них национальное или благоприобретённое от польских быдлорабов?\n\nНда, хреново, когда быдлятина обретает государственность, им бы сортиры чистить, а они вона оно как, пидары чубоголовые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1156787/#18310479",
+      "archive": ""
+    }
+  ]
+}

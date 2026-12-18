@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-12",
+      "time": "08:56",
+      "account": "HOC",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "Чем больше х***ы пыжатся сейчас, тем больнее, обиднее и унизительнее им станет потом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/974701/#16320925",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-12",
+      "time": "10:35",
+      "account": "HOC",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "[user]: не завидуй, приезжай. У меня сейчас два х***а кладут плитку, я им щедро заплачу 25 000 рублей. Поставишь ровно ванну и унитаз — и тебе на батон с кефиром обломится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/974701/#16321448",
+      "archive": ""
+    }
+  ]
+}

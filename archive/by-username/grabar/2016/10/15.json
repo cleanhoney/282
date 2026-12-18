@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-15",
+      "time": "13:46",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А вчера сосед Сережа к нам приехал из АТО.\nУ Сережи нету ножек, есть контузия зато.\nА теперь Сережа плачет, злая мысль ползет под скальп:\nРаз без ножек не поскачешь, значит он теперь — м*****ь?!\n(с)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1206007/#18831377",
+      "archive": ""
+    }
+  ]
+}

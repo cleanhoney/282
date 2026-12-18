@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-16",
+      "time": "01:10",
+      "account": "jimmy_dwarf",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Не комментарии, а один комментатор из нескольких десятков, но заметили вы только его, а про тех, кто возразил этому товарищу чётко и по существу вы почему–то промолчали. Не говоря о том, что изначальный коммент на эту тему вообще был \"надеюсь, что не будет коментов, типа, вот е***и вместо передовой отсиживались в ансамбле\", и только потом нашелся один, кто возразил, и в итоге вы увидели только его.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1029863/#16923642",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-16",
+      "time": "11:41",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Они только белые и бывают, это х***ы их в фотошопе перекрашивают, пытаясь приблизить к георгиевской ленте. Однако забывая при этом, что колорады это пиндосы как по этимологии (штат Колорадо), так и по праву рождения.\n\n[image: https://cdn.jpg.wtf/futurico/8c/e8/1479285664-8ce877ee85d970e592bd39f7ce620aba.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1233446/#19129859",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-16",
+      "time": "13:45",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: это х***ы\n\nТочки не забываем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1233446/#19131060",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-16",
+      "time": "16:51",
+      "account": "avot1ya",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "Чисто х********е обращение.\n\n\"Владимир Владимирович — вы агрессор, захватчик и все ваше окружение наркоманы, но если вы действительно искренний, то оставьте нам вентиль открытым, если понадобится, мы сами возьмем сколько надо, это я вам как офицер говорю\".\n\nПо–моему наркоман это он.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1233457/#19132973",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-11",
+      "time": "17:01",
+      "account": "PerryMason",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: О какой религии могут общаться ж*д (в плохом смысле) и муслим?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1053652/#17169761",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-11",
+      "time": "17:03",
+      "account": "PerryMason",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Наверняка этот пидор застолбил себе израильское гражданство как потомственный е***й. Доложите куда надо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1053652/#17169771",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-11",
+      "time": "17:10",
+      "account": "PerryMason",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Он показал то что показал. Вы пытаетесь обелить ч*********о который косит под еще более ч*********о.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1053652/#17169822",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-31",
+      "time": "21:22",
+      "account": "minix",
+      "community": "zionism",
+      "kind": "comment",
+      "quote": "[user]: что подробнее? Я–то уже давно не интересующийся.\n\nПросто после подобных высказываний обычно приходится долго доказывать людям, что ты не верблюд, а подобный бред всерьез воспринимают очень небольшой процент е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1274651/#19570361",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-31",
+      "time": "21:24",
+      "account": "minix",
+      "community": "zionism",
+      "kind": "comment",
+      "quote": "[user]: так ты еще и не е***й? Совсем беда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1274651/#19570372",
+      "archive": ""
+    }
+  ]
+}

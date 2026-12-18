@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-30",
+      "time": "22:05",
+      "account": "fidelius",
+      "community": "politota-report",
+      "kind": "comment",
+      "quote": "Привет, Zhido_Bandera!\nВаш пост \"Новых бурятов вам в ленту\" в сообществе POLITOTA распубликован по решению администрации сообщества, а точнее, по решению [user].\n\nПричина:\nТекст пустой, содержание видео передает чуть больше чем никак. Само видео тоже ни о чем: еще один хуй–с–горы уверовал в русский мир, ура–ура (или ужас–ужас).\n\nВы можете отредактировать пост, обратив внимание на замечания.\nВсе ваши распубликованные посты автоматически попадают в ч*******и.\n\nСпасибо, ваш dirty–робот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1192693/#18701148",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-30",
+      "time": "22:32",
+      "account": "fidelius",
+      "community": "politota-report",
+      "kind": "comment",
+      "quote": "Привет, Zhido_Bandera!\nВаш пост \"Грядет новый виток руссофобии\" в сообществе POLITOTA распубликован по решению администрации сообщества, а точнее, по решению [user].\n\nПричина:\nбелкоистеричность детектед\n\nВы можете отредактировать пост, обратив внимание на замечания.\nВсе ваши распубликованные посты автоматически попадают в ч*******и.\n\nСпасибо, ваш dirty–робот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1192693/#18701431",
+      "archive": ""
+    }
+  ]
+}

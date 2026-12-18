@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-22",
+      "time": "23:12",
+      "account": "BAHO",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: К*******е же, чего ты?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1088610/#17536510",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-22",
+      "time": "23:38",
+      "account": "BAHO",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Если речь о вашем мнении, то это следует указать. Так уж принято.\nПочему–то в комментариях на российских ресурсах я сплошь и рядом читаю о «тупых/глупых х****х и майдаунах».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1088610/#17536698",
+      "archive": ""
+    }
+  ]
+}

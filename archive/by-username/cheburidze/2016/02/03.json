@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-03",
+      "time": "00:44",
+      "account": "cheburidze",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Шарий как–то говорил в видео, что кто–то гадит. Типа два раза его заблокировали за один пост, возможно х***л закрался в фейсбук.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/994171/#16530271",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-06",
+      "time": "19:08",
+      "account": "Oldnickus",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: Да легко, я хотел въебать в карму за переход на личности, но решил ограничиться постом который имеет ссылку на ватную хуйню, оформлен как для быдла (все эти \"движуха\", \"такие дела\", \"до кучи\"), пропагандирует надвигающуюся войну.\nА вот за х********в таки пойду в карму. Заебали вы уже, нацисты хуевы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1171614/#18468898",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-06",
+      "time": "19:29",
+      "account": "Oldnickus",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: Ну вот где ты там про Украину увидел? Почему все надо превращать в х*******ч? Я с некой долей скептицизма заметил, что нахуй эти танки не нужны когда на область две больницы и один ортопед, а вы тут демагогию разводите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1172056/#18469104",
+      "archive": ""
+    }
+  ]
+}

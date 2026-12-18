@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-02",
+      "time": "23:02",
+      "account": "Artsim",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]:  Человек на полном серьезе говорит, что Т–34 сделал Кристи. У меня нет ни слов, ни эмоций, я от него устал. А еще я антисемит, потому что сказал, что в революции было много е****в.\nВы блять уже ебанулись там совсем со своими Кристи–хуисти. Т–34 сделал Кошкин.  блять, там стопиццот человек делало, дофига откуда идеи тырили,  в процессе Т–34 постоянно модифицировался.\nЗаписываем — Кошкин.  Это формальность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/966534/#16240511",
+      "archive": ""
+    }
+  ]
+}

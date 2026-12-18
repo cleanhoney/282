@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-29",
+      "time": "16:30",
+      "account": "panda_panda",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот это вообще пиздец. Получать данные биллинга (ха–ха) от х****в, которые вообще–то по хорошему тоже должны быть в списке подозреваемых.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1191333/#18686965",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-29",
+      "time": "16:45",
+      "account": "panda_panda",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вспоминается недавняя вэлыка морська перемога. Когда какой–то бойовий човен, отплыв из Одессы, хероически перемогал вначале нефтяную платформу, а потом и целый м*********й сторожевик. Так там тоже укромореман тужился на х*******м м******й гнобить, но видно было, что дается ему это с трудом. Аж жилка на лбу выступила. Другая сторона вообще, мне кажется, еле сдерживала смех.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1191333/#18687120",
+      "archive": ""
+    }
+  ]
+}

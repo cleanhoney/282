@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-15",
+      "time": "17:59",
+      "account": "litium",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: А ты хоть что–то из себя представляешь, чтоб тебя оскорблять?\nЗа х***а, таки спасибо. Вот он пример смертельного оскорбления.\nПеском кидаться не будешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1081168/#17469566",
+      "archive": ""
+    }
+  ]
+}

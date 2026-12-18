@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-01",
+      "time": "22:58",
+      "account": "demonhr",
+      "community": "allquotes",
+      "kind": "comment",
+      "quote": "[user]: Могу посоветовать фильтровать такие слова — которые могут задеть собеседника, например:\n — к*****т\n — паРашаТВ\n — ватник\n — урапатриот\n — рузькемир\n — К*******н\nТолько интерпретируй это со своей стороны, к*****т заменяем на х***л, парашаТВ — на УкроСМИ, ватник — на вышиватник, урапатриот — на свидомит, рузькемир — на хунту, К*******н — на Х*******ю, и т.д.\n\nЭто просто работает, даже придумывать ничего не нужно. Взаимность. Фильтрую на основе взаимности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1018140/#16797465",
+      "archive": ""
+    }
+  ]
+}

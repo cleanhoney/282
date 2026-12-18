@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-06",
+      "time": "13:59",
+      "account": "Kozdik",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: 700 лет назад. вот он родый. А тут\nЕ****и худые все — в где матка? где место? почему они???????",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1146745/#18200157",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-06",
+      "time": "13:59",
+      "account": "Kozdik",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: почему не березы\nпочему не. только е***и живые",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1146745/#18200165",
+      "archive": ""
+    }
+  ]
+}

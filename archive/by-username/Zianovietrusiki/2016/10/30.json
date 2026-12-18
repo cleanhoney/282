@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-30",
+      "time": "11:35",
+      "account": "Zianovietrusiki",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "А в чем был замысел? Я увидел только один результат: х***ы показали, насколько они жалкие. Если задумывалось что–то другое, то что?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1218901/#18970552",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-30",
+      "time": "12:59",
+      "account": "Zianovietrusiki",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Пока на Украине в тренде любители прищемлять себе яйца назло м******м, она будет в глубокой жопе. Цены на нефть на это не влияют вообще никак.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1218710/#18970944",
+      "archive": ""
+    }
+  ]
+}

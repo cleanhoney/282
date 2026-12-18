@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-23",
+      "time": "20:25",
+      "account": "globster",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да–да, первая мысль — это же листовка с референдума об отделении (91–го?) \"хватит кормить м******в!!11\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/985118/#16435427",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-23",
+      "time": "20:58",
+      "account": "globster",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты просто обратил внимание на они запуганы ублюдками–х*****и, только и всего. Понимаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/985118/#16435699",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-23",
+      "time": "21:25",
+      "account": "globster",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да у него просто бомбануло потому, что он обиделся на твоих свидомых ублюдков–х****в. Цэ такiи свiдомiи патриёт. Причём, нутром почуял, что его макнули, но обосновать несогласие толком не может, как не кинь, по–факту так воно и есть(;\nUPD Не твоих свидомых ублюдков–х****в, но идея понятна. Просто за свидомых ублюдков–х****в обидно ему.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/985118/#16435917",
+      "archive": ""
+    }
+  ]
+}

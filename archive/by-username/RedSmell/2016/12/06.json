@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-06",
+      "time": "18:00",
+      "account": "RedSmell",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: удобно же.. выпивка дешевая. После нескольких рюмок могут привидеться не только злые х***ы, а вообще кто угодно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1252229/#19321648",
+      "archive": ""
+    }
+  ]
+}

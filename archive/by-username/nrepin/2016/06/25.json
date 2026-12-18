@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-25",
+      "time": "19:31",
+      "account": "nrepin",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ты вот так и будешь до старости пребывать, считая всех говном. Ты несёшь мысли ноль, зато просто называешь всех русских говном, хотя от них напрямую зависишь. Не будь России, твоя лично жизнь из помойной скатилась бы до просто пещерной, не забывай, х********а ты моя ненаглядная.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115101/#17855511",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-25",
+      "time": "19:58",
+      "account": "nrepin",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Пиздануть в интернете любой х***л может. Ты аргументируй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1117416/#17855628",
+      "archive": ""
+    }
+  ]
+}

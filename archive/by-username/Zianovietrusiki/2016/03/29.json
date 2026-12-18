@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-29",
+      "time": "19:13",
+      "account": "Zianovietrusiki",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Путин слишком мягок по отношению к Украине, я бы сказал, человечен. Прощает скачущим дебилам многое, жалеет. Х****м бы молиться на него, преемник не факт что такой будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1041673/#17052328",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-29",
+      "time": "19:32",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Мы не можем объективно судить об этом. А субъективно — можем. Версия о виновности России имеет настолько много выгодоприобретателей, что будь хоть малейшая зацепка — раскрутили бы. Но походу зацепок нет. А стало быть чисто субъективный вывод — сбили х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1041808/#17052525",
+      "archive": ""
+    }
+  ]
+}

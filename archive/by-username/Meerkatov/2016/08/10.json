@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-10",
+      "time": "21:10",
+      "account": "Meerkatov",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Тупые, я бы сказал. Неразумные. Которые тут скачут. Остальные х***ы вполне себе ничего. Я ведь тоже х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1148936/#18231706",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-10",
+      "time": "21:15",
+      "account": "Meerkatov",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: Уточни, что ты имеешь в виду. Когда я зарегистрировался в 2010, 7 июля, карма была ноль. Потом выросла до 860 за три года, и пошла вниз после мартовского снятия ограничений и отмены инвайтов. Сильно упала после 2014 года, когда х********ь заскакала по сайту, потрясая оселедцем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1149744/#18231760",
+      "archive": ""
+    }
+  ]
+}

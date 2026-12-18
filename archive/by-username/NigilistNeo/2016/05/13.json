@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-13",
+      "time": "11:59",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Если РФ напала на Украину, то почему РФ не бомбит Киев?\nГде танковые клинья в Харьковской и Сумской области?\nПочему здесь воюем, а здесь не воюем?\nК****ы идиоты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078272/#17450091",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-13",
+      "time": "15:22",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Ты предлагаешь мне верить х******и?\nДа ну на хуй.\n\nТем более я лично знаю что делали бандеровцы. Я из сумской области — и там они весело зажигали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078272/#17452242",
+      "archive": ""
+    }
+  ]
+}

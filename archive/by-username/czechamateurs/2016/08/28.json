@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-28",
+      "time": "01:38",
+      "account": "czechamateurs",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "к****ы называют легендарным крейсер варяг, а его американцы сделали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1163423/#18379578",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-28",
+      "time": "02:32",
+      "account": "czechamateurs",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: к*******е фантазии о своих успехах просто убоги, но их это не останавливает.\nтак что там с варягом? авророй, палладой?\nфсё сами, сами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1163423/#18379825",
+      "archive": ""
+    }
+  ]
+}

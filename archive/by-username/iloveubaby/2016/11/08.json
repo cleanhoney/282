@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-08",
+      "time": "09:17",
+      "account": "iloveubaby",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ааа, то есть клятая р***я специально подло инвестировала в экономику Украины, чтобы ее развалить? Ну зато теперь, избавившись от мерзких инвесторов, наверное, зажили?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1226411/#19054890",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-08",
+      "time": "12:44",
+      "account": "iloveubaby",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: То есть клятая р***я сначала купила всю землю, воду, небо и Аллаха, а потом отжала территорию? Ух какая подлая р***я, даже квитанции, небось, сожгла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1226411/#19056493",
+      "archive": ""
+    }
+  ]
+}

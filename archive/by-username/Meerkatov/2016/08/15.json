@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-15",
+      "time": "08:19",
+      "account": "Meerkatov",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "volk–kuraga: Так за что любить бандерву прикажешь? Они лет сто м******й на ножи мечтают и не только мечтают. Получайте, шо выкохали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1152454/#18267508",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-15",
+      "time": "08:40",
+      "account": "Meerkatov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: У вас, малолетних долбоебов, есть всего две извилины в мозгу. У х************в вообще одна извилина — Путин.\n\nУ меня же умный и полноформатный мозг со всеми извилинами, я вижу мир во всем его разнообразии.\nЯ всегда был против долбоебов. Щемил их и травил всегда и везде, независимо от политической ориентации. Так случилось, что из их числа, юный чебурашка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1151819/#18267578",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-15",
+      "time": "20:46",
+      "account": "Meerkatov",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: кто про что, а х******о про жрачку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1153229/#18273106",
+      "archive": ""
+    }
+  ]
+}

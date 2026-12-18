@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-10",
+      "time": "19:58",
+      "account": "k0ba",
+      "community": "twitter",
+      "kind": "comment",
+      "quote": "[user]: не путайте безумный ж*************м и настоящий патриотизм, хоть такие сабжи и ТВ замарали это хорошее слово.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1228686/#19081122",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-10",
+      "time": "22:16",
+      "account": "k0ba",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я как раз написал, что не будет цивилизованных натовских офицеров с которыми можно договорится и ненависти к русским они не испытывают, будут дикие злые на всю р***ю тарасы и не менее дикие джамшуты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1228785/#19082351",
+      "archive": ""
+    }
+  ]
+}

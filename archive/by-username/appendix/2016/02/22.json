@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-22",
+      "time": "15:36",
+      "account": "appendix",
+      "community": "youtuber",
+      "kind": "comment",
+      "quote": "[user]: Назад, а потом вперед. А потом ментам говорить, что на тебя напали трое х***й. Начали прыгать на машину, ДАЛЬШЕ НИЧЕГО НЕ ПОМНЮ",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1010704/#16719192",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-22",
+      "time": "15:52",
+      "account": "appendix",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Самый заплюсованный коммент — от х***а. Пишут хорошее про Россию — у х****в вызывает ненависть, пишут плохое про режим путина — у х****в вызывает ненависть",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1010506/#16719339",
+      "archive": ""
+    }
+  ]
+}

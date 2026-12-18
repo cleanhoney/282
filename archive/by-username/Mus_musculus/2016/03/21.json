@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-21",
+      "time": "06:54",
+      "account": "Mus_musculus",
+      "community": "best-episode",
+      "kind": "comment",
+      "quote": "[user]: Это вам ошибочно кажется. Мищенко захищал Вильну Крайну в рядах лучших друзей украинского народа. Боролся с ж*************и и монголокацапами, и сплёл ласты стоя в стройных рядах людей с правильным черепом и хорошим прикусом.\nЗлобная гэбэшная пуля причинила херою апоплексический смертельный удар. Но херои нэ вмирають.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1033895/#16970144",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-21",
+      "time": "13:29",
+      "account": "Mus_musculus",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "Рассматривается три основные версии крушения: техническая неисправность, сложные погодные условия, ошибка экипажа\n\nСамую самую версию озвучили, как всегда украинцы — это Путин приказал взорвать самолёт.\nИнтересно когда пьяные украинцы помочатся себе в штаны они то же проклинают Путина и м******й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1033999/#16972468",
+      "archive": ""
+    }
+  ]
+}

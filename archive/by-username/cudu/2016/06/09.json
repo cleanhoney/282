@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-09",
+      "time": "15:54",
+      "account": "cudu",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: самолеты есть, ракеты есть, а денег нет. Что там с Британией? Чито с остальными мудаками в мире? Ты опять мутной ж*******ю сливаешься или есть что–нибудь еще?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1102467/#17705951",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-09",
+      "time": "17:16",
+      "account": "cudu",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user]: что делает махровый х***л в российской реальности? Ты со своей реальностью разберись, потом сюда заходи, ок?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1103075/#17706869",
+      "archive": ""
+    }
+  ]
+}

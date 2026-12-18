@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-03",
+      "time": "22:32",
+      "account": "Meerkatov",
+      "community": "vorchuchelo",
+      "kind": "comment",
+      "quote": "[user]: Мову розумию, тому шо сам х***л. А ты говори на родном языке, чего ты усилие над собой делаешь? Не надо себя насиловать.\nТы же пишешь на русском потому что сам русский. Ты просто боишься в этом признаться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1169742/#18442397",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-03",
+      "time": "23:28",
+      "account": "Meerkatov",
+      "community": "vorchuchelo",
+      "kind": "comment",
+      "quote": "[user]: Пенсионеры России волнуют х****в? Потому что пенсионерка России не сможет принести венок своему двухсотому сыночку, пенсии ведь не платят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1169742/#18442896",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-03",
+      "time": "23:30",
+      "account": "Meerkatov",
+      "community": "vorchuchelo",
+      "kind": "comment",
+      "quote": "[user]: Я х***л. А вот ты что за блядь, неизвестно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1169742/#18442907",
+      "archive": ""
+    }
+  ]
+}

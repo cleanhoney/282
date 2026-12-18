@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-13",
+      "time": "00:23",
+      "account": "plus_ultra",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: в Полтаве я бывал, но тут ты облажался — я не оттуда.  Жаль тебя расстраивать, ты видимо уже расчехлил было свои тухлые методички в готовности рассказать мне \"что там у х****в\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1176903/#18531379",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-13",
+      "time": "12:53",
+      "account": "plus_ultra",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Это типа когда вы начинаете блеять про \"что там у х****в\", когда ваше правительство расписывается в дефолте и пиздит пенсионные накопления, пока вы нищаете?\n\nНет, не против. У вас есть даже свой загончик для этого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1176903/#18535608",
+      "archive": ""
+    }
+  ]
+}

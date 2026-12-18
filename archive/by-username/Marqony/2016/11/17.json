@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-17",
+      "time": "18:47",
+      "account": "Marqony",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "Остается вопрос — зачем погибли русские, украинцы и пр. жители СССР?\nТолько для того, чтобы спасти коммунистов, цыган и е****в, получается.\n\nПобедили–то по настоящему в этой войне те, кто воремя сдался — спасли нацию, спасли детей и отцов от бойни.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1234849/#19144209",
+      "archive": ""
+    }
+  ]
+}

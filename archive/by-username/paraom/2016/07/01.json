@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-01",
+      "time": "03:10",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну, душегубствовать, у вас в крови, я не сомневался. Е****в, в свое время, в Лемберге твои единомышленники знатно перерезали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1121171/#17900371",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-01",
+      "time": "12:16",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х*********у фото захоронения останков советских воинов времен ВОВ — сойдет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1121171/#17902725",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-01",
+      "time": "12:55",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не хуже врага х***у, чем сам х***л. Парадокс.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1121171/#17903128",
+      "archive": ""
+    }
+  ]
+}

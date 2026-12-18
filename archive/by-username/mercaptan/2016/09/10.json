@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-10",
+      "time": "12:46",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: не смеши. Всё так и задумано. Просто для удобства вина будет переложена на самих укров — \"реформы неправильно делали\".\nЗападным партнёрам мало разорить Украину — куда выгоднее ещё этими разорёнными х*******и нанести удар по России. Из сорока миллионов человек даже согласно примитивной статистике найдётся пара сотен тысяч, которая идейно пойдёт воевать с русскими. А если им в поддержку западные партнёры дадут карамультуки и сто баксов заплатить долг по коммуналке — так и подавно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1175170/#18506677",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-10",
+      "time": "20:08",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: потому–то и пойдут впереди х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1175170/#18509905",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-10",
+      "time": "22:40",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ну вот, а уверяешь, что не х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1175170/#18511322",
+      "archive": ""
+    }
+  ]
+}

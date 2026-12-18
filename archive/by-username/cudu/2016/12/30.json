@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-30",
+      "time": "17:01",
+      "account": "cudu",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: что остается х****м вроде тебя, кроме как заниматься мелочным троллингом? Страна развалена, гражданская война идет, безвиза нет, к власти в странах \"мира\" приходят лояльные к России политики...остается сосать громче, чтобы замечал старший брат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1273832/#19560440",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-30",
+      "time": "18:03",
+      "account": "cudu",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Главное желание х***а — попробовать унизить богатого старшего брата, независимо от того, что сам х***л живет по уши в дерьме..узнаваемо ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1273832/#19560984",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-30",
+      "time": "18:29",
+      "account": "cudu",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: пока богачи бранятся, всякое подзаборное говно делает вид, что влияет на геополитику. Х***ы, хулес.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1273832/#19561159",
+      "archive": ""
+    }
+  ]
+}

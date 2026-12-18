@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-26",
+      "time": "14:49",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Sher–Khan: Слышь, х***ы, куда вы ракеты пулять собрались?\nВы ещё за малазийский \"Боинг\" не отсидели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1242396/#19229130",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-26",
+      "time": "22:28",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Рокадная дорога?\n\n... м*****и что–то задумали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1243209/#19232557",
+      "archive": ""
+    }
+  ]
+}

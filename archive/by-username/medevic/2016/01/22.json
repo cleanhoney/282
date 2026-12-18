@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-22",
+      "time": "23:07",
+      "account": "medevic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: чего странного? Отличный пример как за несколько лет можно полностью засрать мозги.\nОсобо интересно то, что среди украинцев много настоящих героев. А х***ы выбрали в герои конкретных мудаков. В принципе я рад этому, что их лапы не касаются достойных людей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/984742/#16428705",
+      "archive": ""
+    }
+  ]
+}

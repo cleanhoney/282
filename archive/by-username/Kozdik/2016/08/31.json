@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-31",
+      "time": "11:10",
+      "account": "Kozdik",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Е***и никогда не будут мелочиться — взрывать торговый центр,  нужно сразу как минимум гостиницу  Царь Давид",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1160050/#18408454",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-31",
+      "time": "19:28",
+      "account": "Kozdik",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user]: заметки видны только вам ((.  Е***и так не шутят",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1166922/#18413350",
+      "archive": ""
+    }
+  ]
+}

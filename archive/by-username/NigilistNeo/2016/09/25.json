@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-25",
+      "time": "16:35",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Тебе так хочется меня деанонимизировать?\nА вот хуй тебе.\nИ так приходится ряд постов не делать, чтоб х***ы обозленной DDOS атакой не пошли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1188325/#18647803",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-25",
+      "time": "20:42",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: А если девушка начинает считать, что она — и есть вот это ж****е?\nИ ведь это правда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1188325/#18649796",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-25",
+      "time": "21:48",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Вам перестройки показалось мало?\nЕще хочется?\nВам как больше нравится, когда чечены русских вырезают, или когда ч**********ы е****в душат?\nНет уж, не надо никакой встряски.\nИ я, как и 86% россиян, если такого желающего встряхнуть в реале увидят, то так его встряхнут, что ему дальше трясти нечем будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1188325/#18650290",
+      "archive": ""
+    }
+  ]
+}

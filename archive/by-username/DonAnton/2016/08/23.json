@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-23",
+      "time": "10:25",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Кляти м*****и, построили на территории ВСУ схрон по полным правилам хранение ВВ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1158991/#18334675",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-23",
+      "time": "11:22",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Мы ждем результатов расследования... И чего то я уверен, что виноваты будут х***ы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1158991/#18335063",
+      "archive": ""
+    }
+  ]
+}

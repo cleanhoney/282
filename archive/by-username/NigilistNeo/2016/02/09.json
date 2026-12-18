@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-09",
+      "time": "12:59",
+      "account": "NigilistNeo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Любой х***л — даже из под Бандеровского схрона — может говорить по–русски. Но не каждый хочет. Считая, что м*****я надо оскорблять, не переходя на русский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/999208/#16587892",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-09",
+      "time": "20:54",
+      "account": "NigilistNeo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: По–моему из–за образования.\nВсе же СССР над ними поработал!\nТак что есть надежда, что х***ы перестанут валять дурку и превратятся в русских.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/999556/#16592630",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-12",
+      "time": "21:08",
+      "account": "lentochka",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: Странно, dirty.ru есть, dirty.us есть, а dirty.ua — немає. Клятi м*****i!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1129637/#17999191",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-12",
+      "time": "22:15",
+      "account": "lentochka",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: То–то и оно. А вы про х****в на волах в дорогущий Крым пишете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1129637/#17999966",
+      "archive": ""
+    }
+  ]
+}

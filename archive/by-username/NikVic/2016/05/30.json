@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-30",
+      "time": "12:55",
+      "account": "NikVic",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: Ты что, как это — обосрались? Им в штаны наклал Путин. Поэтому надо срочно оббежать все российские сайты (придумав \"американский интернет\") и потребовать, чтобы от них \"отъебались\". А пока не отъебутся, штаны будут всё грязнее и грязнее, м******м назло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1094482/#17606178",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-30",
+      "time": "16:14",
+      "account": "NikVic",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: То есть самообороны в Крыму не было. Опс, а когда ей придали официальный статус... что бы такое придумать в рамках х***********и... А! Ну конечно! Это все кадровые военные ГШ ГРУ МО РФ в приказном порядке быстро уволились из армейских рядов и оформили себе крымскую регистрацию задним числом. Ну точно, так всё и было! Общеизвестный факт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1094482/#17607974",
+      "archive": ""
+    }
+  ]
+}

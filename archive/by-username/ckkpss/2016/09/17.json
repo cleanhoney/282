@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-17",
+      "time": "09:52",
+      "account": "ckkpss",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Для меня это тоже загадка, тем более что к нам на Урал украинцы не едут — не видел здесь ни одного за всю жизнь. Таджики едут, узбеки едут, киргизы. Х****в нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1181307/#18575666",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-17",
+      "time": "11:10",
+      "account": "ckkpss",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Умге пишет о том, что злорадные посты роняют качественный уровень подсайта. Хочется позлорадствовать на тему Украины? Для этого есть х*********а или троллитота, пожалуйста.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1181307/#18576163",
+      "archive": ""
+    }
+  ]
+}

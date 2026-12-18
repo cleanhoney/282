@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-20",
+      "time": "14:11",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: На тракторе говорится, что практически все х***ы — программисты уже давно в Чехии или Польше.\n\nДа, я признаю существование Ольгина. Оно накрыло всю Россию. И я великий ольгинец — старлей уже в запасе. Воюю за русский мир в умах небратьев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1134646/#18062689",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-20",
+      "time": "22:18",
+      "account": "NigilistNeo",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "[user]: Не могу, я е***й. А нам сами понимаете, что положено?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1133788/#18066751",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-20",
+      "time": "23:04",
+      "account": "NigilistNeo",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: Я как Вы.\nЕвроинтеграция, европейский выбор, пенсии 2000 евро, м*******у на гиляку, СУГС!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1135342/#18067101",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-17",
+      "time": "01:59",
+      "account": "dddnipro",
+      "community": "historyscan",
+      "kind": "comment",
+      "quote": "[user]: В \"Цитатнике юного политиксовца\". Стандартный набор фраз также включает в себя следующее:\n — \"м******й на ножи\"\n — \"Бандера и Шушкевич\" (не путать с Шухевичем)\n — \"волынская резня\"\n — \"Ленин создал Украину, а вы ему памятники сносите\"\n — \"скачите дальше, скаклы\"\n — \"флаг США на здании СБУ\"\n — \"газ тырите\"\n — ну и \"кружевные трусики\", куда без них.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1058916/#17220616",
+      "archive": ""
+    }
+  ]
+}

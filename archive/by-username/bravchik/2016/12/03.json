@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-03",
+      "time": "20:43",
+      "account": "bravchik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: политическое давление. С одной стороны: «Смотрите, вы меня помните? Я у вас туалеты мою. Дайте копеечку против злобных русских». С другой: «Именно я днем и ночью защищаю вас от орд м******й, несмотря на круглосуточные бомбардировки моих больниц ядерными бомбами. Мужик, покурить оставь».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1249388/#19296827",
+      "archive": ""
+    }
+  ]
+}

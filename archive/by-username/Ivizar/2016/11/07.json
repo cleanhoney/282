@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-07",
+      "time": "14:37",
+      "account": "Ivizar",
+      "community": "orfosvinstvo",
+      "kind": "comment",
+      "quote": "[user]: чтобы исправлять \"ч***********е\" можно без отличника по русскому языку обойтись\nлучше быть троечником и исправлять, то что знаешь, чем быть грамотным и ничего не делать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1225833/#19048001",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-07",
+      "time": "16:37",
+      "account": "Ivizar",
+      "community": "number",
+      "kind": "comment",
+      "quote": "[user]: норм фото.\nТретий сорт — не брак!\nНа всякий случай, если вдруг такая самоцензура вызвана недавним телефоном е*******й организации\nУ нас не кружок фотолюбителей. Качество фотки: фокус, ракурс, правильная выдержка и цветопередача, художественная ценность — всё это желательно, но не обязательно.\n)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1225921/#19049170",
+      "archive": ""
+    }
+  ]
+}

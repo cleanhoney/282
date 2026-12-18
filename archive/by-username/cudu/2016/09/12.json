@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-12",
+      "time": "09:38",
+      "account": "cudu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я смотрю на комментарии россиян, в основном видА: глупая шутка, бедственное положение Украины и так далее. И тут приходит х***л(типичный, ярко выраженный) и добавляет огня, чтобы тут в ветке пожарче было. Люблю вас, братья мои.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1176451/#18522740",
+      "archive": ""
+    }
+  ]
+}

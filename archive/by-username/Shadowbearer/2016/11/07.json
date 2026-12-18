@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-07",
+      "time": "02:15",
+      "account": "Shadowbearer",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: Корня \"е***и\" тебе мало? Фас–фас!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1224873/#19044685",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-07",
+      "time": "15:08",
+      "account": "Shadowbearer",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: Немножко е***й и сталинист? Да ты ж энтот самый криптоеврей и есть, прости Господи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1224873/#19048250",
+      "archive": ""
+    }
+  ]
+}

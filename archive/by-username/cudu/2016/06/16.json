@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-16",
+      "time": "09:43",
+      "account": "cudu",
+      "community": "picture",
+      "kind": "comment",
+      "quote": "Есть подозрение, что космические украинцы этот памятник воздвигают, чтобы космические х***ы его снесли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1108573/#17768119",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-16",
+      "time": "11:07",
+      "account": "cudu",
+      "community": "polit-action",
+      "kind": "comment",
+      "quote": "[user]: чего не хочу? Я вроде спросил о принципиальной разнице? Может это российская пропаганда заставляет Порошенко говорить о том, что мы враги? Что вы несете. Я ЕЩЕ раз спрашиваю, после чеченской кампании, х****в записывать во вороги или нет? Или ты НЕ ХОЧЕШЬ обращать внимания?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1108508/#17768876",
+      "archive": ""
+    }
+  ]
+}

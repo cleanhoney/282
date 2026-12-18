@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-09",
+      "time": "21:59",
+      "account": "Kafka_Grefnewaya",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Народ свое величие вспомнил — не удалось вашей мразоте нас уничтожить. Бойтесь теперь — м*******а пришел, и рассердился. Вы же хотели нас на гиляку — рискните.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1077537/#17417812",
+      "archive": ""
+    }
+  ]
+}

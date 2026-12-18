@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-09",
+      "time": "02:37",
+      "account": "cudu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: попытайся не быть балаболом и объяснить свою сокровенную тайну? Мне на х****в насрать с высокой колокольни: у меня своя семья, свои родители и несколько ветеранов, о которых я забочусь. Ты мне ответь, чем ты таким сокровенным занимаешься, что русские для тебя стали молью? Тем самым вторым сортом, на которую в политоте, оказывается, никто не показывает пальцем. Не будь законченной мразью, за свои слова научись отвечать не гуглом ;) Удачи, братиш.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076980/#17411916",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-09",
+      "time": "02:47",
+      "account": "cudu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я уже два часа как выдавливаю из себя раба — мне уже можно считать х****в блядью?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076980/#17411942",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-09",
+      "time": "04:29",
+      "account": "cudu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: нет у Украины своих земель. Тебе это надо понять. Х***ы ничего не завоевали, чтобы считать это своим. Им все отдали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076980/#17412185",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-09",
+      "time": "16:34",
+      "account": "cudu",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "Х***ы опять будут кричать про колонну русских танков",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1077384/#17415336",
+      "archive": ""
+    }
+  ]
+}

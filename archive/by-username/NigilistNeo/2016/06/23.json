@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-23",
+      "time": "08:03",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Сразу видно, что [user] — бывший х***л.\nМожно вывезти рагуля из деревни, но деревню из рагуля — никогда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115101/#17831067",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-23",
+      "time": "08:18",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Тут я должен ответить что ты сказочный долбоеб?\nСкучно и неинтересно.\nЛучше ответь, на хуя они сюда прутся?\nВедь рашка ни хуя не может сделать. Значит, и форумы европейские и прочие ресурсы на порядок лучше. Но они прутся сюда. Значит, даже х***ы понимают, что русские товары и и услуги лучше европейских? Диссонанс?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115101/#17831151",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-23",
+      "time": "08:49",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Отражение х*************и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115194/#17831294",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-23",
+      "time": "09:00",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Я знаю, что скоро х****м запретят говорить всуе пороссийски, на языке агрессора и коммунизма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115101/#17831357",
+      "archive": ""
+    }
+  ]
+}

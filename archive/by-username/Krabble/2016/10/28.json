@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-28",
+      "time": "12:22",
+      "account": "Krabble",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ага, и всё это хитрые х***ы придумали. В декабре 1991–го, и коварно выпустили это в газете московкого городского совета народных депутатов.\n\nОт жеж, уже и во времени Хунта гадит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1216387/#18953961",
+      "archive": ""
+    }
+  ]
+}

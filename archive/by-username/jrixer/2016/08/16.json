@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-16",
+      "time": "16:04",
+      "account": "jrixer",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: зря распинаешься, им что либо объяснять бессмысленно. Они ведь верят что эту херь придумал не ватан переполненный влажными фантазиями, а в то что она действительно произошла. Даже не смотря на то, что весь текст он называет пророссийскую украинку называет х*******й, они все равно поверят что с этим быдлом способен общаться кто нибудь из украинцев(даже пророссийских)...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1152243/#18279857",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-16",
+      "time": "17:16",
+      "account": "jrixer",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не знаю к***п, не знаю...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1152243/#18280533",
+      "archive": ""
+    }
+  ]
+}

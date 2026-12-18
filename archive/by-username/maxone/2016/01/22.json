@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-22",
+      "time": "22:22",
+      "account": "maxone",
+      "community": "shirman",
+      "kind": "comment",
+      "quote": "[user]: Как так получилось, что патриотами России декларируют себя какие–то ч**********е мохнатые люди с тремя классами образования, плохо говорящие по–русски, и презирающие русских? Я не знаю..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/984668/#16428288",
+      "archive": ""
+    }
+  ]
+}

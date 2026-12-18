@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-24",
+      "time": "04:27",
+      "account": "Voen47",
+      "community": "picture",
+      "kind": "comment",
+      "quote": "[user]: селюки, вскормленные на е*******х сказках.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1065559/#17288146",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-24",
+      "time": "15:38",
+      "account": "Voen47",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: в толк не возьму, как патриот Украины, сторонник декоммунизации и противостояния м**********у кровавому режиму может ставить в пример кому–либо советскую тоталитарную пропаганду.\n\nЛибо крестик сними, либо трусы одень, [user].",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1065581/#17291194",
+      "archive": ""
+    }
+  ]
+}

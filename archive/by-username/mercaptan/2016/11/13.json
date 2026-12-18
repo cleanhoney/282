@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-13",
+      "time": "17:44",
+      "account": "mercaptan",
+      "community": "1941-1945",
+      "kind": "comment",
+      "quote": "[user]: сподручней что? К туркам в плен плыть? Так это же не справжние козаки были, а к****ы.\nГоворят, что шесть дней они плыли без воды и еды.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1230828/#19105594",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-13",
+      "time": "23:09",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: особенно доставляет мрия запанувати  у чужой сторонці, т.е., видимо, в России.\nКстати, этот мохнорылый патриот явно не знает значения слова \"к***п\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1231047/#19108123",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-13",
+      "time": "23:10",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: этот к***п, хотел ты сказать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1231047/#19108132",
+      "archive": ""
+    }
+  ]
+}

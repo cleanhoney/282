@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-18",
+      "time": "07:24",
+      "account": "afm",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ты же х***л, твою родину на ditrty отчего–то поливают говном, на тех подсайтах готорые ты сам создал. Как же так? Я против твоей родины ничего не имею, даже сочувствую ей.\n\nА делать я могу много чего, если бы ты внимательно читал мои сообщения вместо придумывания своего очередного вранья и \"приукрашивания\" правды, ты бы это понял сам. Хотя нет, для этого нужно быть умным. Наверное тебе бы не помогло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1227469/#19148304",
+      "archive": ""
+    }
+  ]
+}

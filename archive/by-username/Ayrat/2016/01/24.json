@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-24",
+      "time": "10:03",
+      "account": "Ayrat",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "Бедный путин, русские националисты обвиняют его что он \"все продал ж***м\" и сам \"скрытый ж*д\", а Быковы его обвиняют в скрытом антисемитизме.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/985722/#16438375",
+      "archive": ""
+    }
+  ]
+}

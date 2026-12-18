@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-07",
+      "time": "12:54",
+      "account": "Jetboy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: При чем здесь \"американский\" — идея, и конкретный ресурс? Тебе же здесь на ненавистном языке агрессора приходится писать, правила человеческие соблюдать, с недолюдями–м*******и разговаривать. Мучаешься, бедненький. У вас же своя, отличная культура — полоумный Михалок, и... все, наверное. Но обычно и его хватает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1125741/#17952501",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-07",
+      "time": "12:56",
+      "account": "Jetboy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нет ничего смешнее бульбаша, подмахивающего х***у. Раб раба.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1125741/#17952524",
+      "archive": ""
+    }
+  ]
+}

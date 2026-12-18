@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-12",
+      "time": "00:36",
+      "account": "Meerkatov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Вот это бамболейло у х**********в. В комментариях просто праздник.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1176451/#18520917",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-12",
+      "time": "20:53",
+      "account": "Meerkatov",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ты явно х****в не любишь, и теперь пытаешься это скрыть. Вот сейчас они это увидят, и плакал твой боевитый х*****к на лысой макушке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1176903/#18529281",
+      "archive": ""
+    }
+  ]
+}

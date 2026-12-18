@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-05",
+      "time": "10:03",
+      "account": "Midnight-i",
+      "community": "twitter",
+      "kind": "comment",
+      "quote": "[user]: Обама, скажи Киселёву, что х****м не нравится, что у него мало новостей из России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1145853/#18191217",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-05",
+      "time": "11:28",
+      "account": "Midnight-i",
+      "community": "twitter",
+      "kind": "comment",
+      "quote": "[user]: Какую ещё девочку? Вот х***ы с белорусами насмотрятся телевизера и фачут мозг в интернетах. Иди Обаме на Киселёва пожалуйся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1145853/#18191511",
+      "archive": ""
+    }
+  ]
+}

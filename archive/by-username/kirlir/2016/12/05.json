@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-05",
+      "time": "11:20",
+      "account": "kirlir",
+      "community": "lomych",
+      "kind": "comment",
+      "quote": "Доктор Бун и Альперович, Регельман, Гильгоф, Н. Львович,\nГур–Арье, Симуни, Лехцер с Рохманом,\nЧто не лекарь — то е***й: Штильбанс, Зусес и Палей,\nРозенбаум, Шноль и Коган с Гофманом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1250618/#19307697",
+      "archive": ""
+    }
+  ]
+}

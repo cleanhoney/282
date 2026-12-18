@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-04",
+      "time": "00:39",
+      "account": "SegaMegarostik",
+      "community": "gorky_look",
+      "kind": "comment",
+      "quote": "Сколько же ненависти в вас. Обижали в детстве? Я \"к******а\" — так бабушка меня называла. Приезжайте — у нас много хороших людей. И Москва очень красивая летом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1123555/#17922963",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-04",
+      "time": "00:44",
+      "account": "SegaMegarostik",
+      "community": "gorky_look",
+      "kind": "comment",
+      "quote": "[user]: Слог хорош. Но содержание...\nПусть для детей лучше пишет. А то к*****м непонятно. Желязны как–то ближе со своими \"Хрониками\"\nfixed, ♤",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1123555/#17922986",
+      "archive": ""
+    }
+  ]
+}

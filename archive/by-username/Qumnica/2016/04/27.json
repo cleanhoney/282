@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-27",
+      "time": "10:16",
+      "account": "Qumnica",
+      "community": "findthisplace",
+      "kind": "comment",
+      "quote": "я жеж ч***а, не знаю ничего такого. удалить, да? ой, какой удалить, кто ж мне даст. ой ой ну короче дурочка с переулочка, а такое здание клевое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1066566/#17317604",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-27",
+      "time": "16:44",
+      "account": "Qumnica",
+      "community": "number",
+      "kind": "comment",
+      "quote": "А я, ч***а, не знала, что это госномером называется. Думала \"номерной знак\" или типа того.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1067463/#17321695",
+      "archive": ""
+    }
+  ]
+}

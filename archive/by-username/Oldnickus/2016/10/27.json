@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-27",
+      "time": "00:09",
+      "account": "Oldnickus",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Тобі, гімно, я не вказую, а стусана даю, під сраку, р*****а залупа. Клич свій хуюській мір, може прийде з градами тобі на допомогу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1213834/#18939266",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-27",
+      "time": "11:28",
+      "account": "Oldnickus",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: И кого предали украинцы в Украине? Ты совсем обсмотрелся р*******о тв?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1213834/#18941944",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-27",
+      "time": "18:19",
+      "account": "Oldnickus",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Х***ы туда и не лезли, это РФ в Украину влезла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1213834/#18946591",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-27",
+      "time": "18:50",
+      "account": "Oldnickus",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Моя вера подкрепляется качеством ваших украинских феков. Ни один м*****ь с гуглопереводчиком не сможет на мове, как и предатель, т.к. он по сути тоже м*****ь, и мову максимум учил в школе, но никогда на ней не читал, не пытался понять её искренне, душой. Нихуя вам не светит, вообще нихуя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1216527/#18946878",
+      "archive": ""
+    }
+  ]
+}

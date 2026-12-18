@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-26",
+      "time": "11:22",
+      "account": "Stalin_ist",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: нам нужны трудолюбивые и неприхотливые ч***и украинские гастарбайтеры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1214446/#18932167",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-26",
+      "time": "14:19",
+      "account": "Stalin_ist",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: ч***а, у меня дома нет трубы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1214446/#18933828",
+      "archive": ""
+    }
+  ]
+}

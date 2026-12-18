@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-26",
+      "time": "18:29",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: И самое занятное, что один из наших филиалов в Киеве!\n\nА ты еблан–тетерев. Поскольку выдумал что я бот.\nМожет я и тролль (развлекаюсь на х****х), но не бот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1188325/#18658208",
+      "archive": ""
+    }
+  ]
+}

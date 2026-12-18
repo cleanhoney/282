@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-02",
+      "time": "23:04",
+      "account": "cutepoison",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Сейчас стоит любому популярному блогеру написать что–то про Украину, так там в комментариях сразу высаживается целый рой педрил с обвинениями и истерикой в духе \"отстаньте от нас\" (будто кто–то их звал в комменты). Что самое забавное, под удар попадают даже либеральные блогеры — х***ы умудрились обозвать \"ватником\" даже их давнего фаната Лёшу Навального.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/994171/#16529426",
+      "archive": ""
+    }
+  ]
+}

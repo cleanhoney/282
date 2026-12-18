@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-30",
+      "time": "14:08",
+      "account": "Zaloginen",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Большая часть написанного про ЮАР в рунете написана русскими нациками е********о происхождения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1041398/#17059306",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-30",
+      "time": "14:51",
+      "account": "Zaloginen",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Правильно. Это скорее оценочное суждение, чем утверждение.\n\nВ общем, государству стало херовато благодаря АНК, возглавляемого террористом Манделой, которого поддержали США и Британия.\n\nЕсли бы в 1948 году буры не ввели апартеид, а поступили бы умнее, поставив марионетку из ч****х — всё было бы у них пучком.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1041398/#17059747",
+      "archive": ""
+    }
+  ]
+}

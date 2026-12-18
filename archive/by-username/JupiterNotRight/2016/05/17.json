@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-17",
+      "time": "17:17",
+      "account": "JupiterNotRight",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"Это значит, что некоторые граждане РФ ведут себя как х***ы\" — то значит, что некоторые граждане РФ ведут себя как мудаки. Мудаков хватает везде. И ведут они себя соответственно. Примеров тому масса, например — объявить х****в (кстати, кто это?) эталоном мудачества.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1083697/#17489081",
+      "archive": ""
+    }
+  ]
+}

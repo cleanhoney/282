@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-12",
+      "time": "14:04",
+      "account": "NigilistNeo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ага — Сталин забирал сало, а на сало покупал новейшие заводы.\n10000 заводов за пайку сала.\nБред угарный х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/973161/#16323184",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-12",
+      "time": "22:08",
+      "account": "NigilistNeo",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: Нерусский.\nЭто главное.\nЩоб м*****ь не понял.\nИнтересно, как ТС относится к Хатыни?\nСлава Украини?\nЭто ведь доблестные ОУН–УПА жгли мирных белорусов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/975289/#16327957",
+      "archive": ""
+    }
+  ]
+}

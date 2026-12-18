@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-31",
+      "time": "10:31",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Вы считаете, что на подсайтах политота и ukraine на D3 сидят ФСБ–шники под видом упоротых х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1165967/#18408119",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-31",
+      "time": "12:55",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Сестра говорит, что в Польше работать х****м все хуже и хуже. Платят все меньше, работать больше, конкуренция со стороны других х****в сильнее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1166900/#18409364",
+      "archive": ""
+    }
+  ]
+}

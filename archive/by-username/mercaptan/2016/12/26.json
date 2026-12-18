@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-26",
+      "time": "00:16",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: молодец, красиво пожил. По–мужски.\n\nИ в Перу и на Донбассе\nМы х****в отп***расим.\n\nnote",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1269990/#19509606",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-26",
+      "time": "09:27",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: что, х****в оскорбляло слово \"Искандеры\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1269990/#19511905",
+      "archive": ""
+    }
+  ]
+}

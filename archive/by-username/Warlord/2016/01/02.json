@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-02",
+      "time": "19:29",
+      "account": "Warlord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\n\"Е***ю не резвиться на Руси\nи воду не толочь в российской ступе;\nтот волос, на котором он висит,\nу русского народа — волос в супе.\"\n\nИ. М. Губерман, \"Иерусалимские гарики\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/966725/#16239029",
+      "archive": ""
+    }
+  ]
+}

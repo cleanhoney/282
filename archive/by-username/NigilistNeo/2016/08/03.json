@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-03",
+      "time": "10:12",
+      "account": "NigilistNeo",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "[user]: Вы вики  смотрели?\nПлан Моргентау воплощался в жизнь де–факто с 1945–го по 1946–й.\n\nА зачем по–Вашему пустили беженцев в ЕС?\nХ****в не пущают, которые дрочут на ЕС, а муслимов пущают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1143265/#18174683",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-03",
+      "time": "12:54",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Не, х***л Хрущев, х***л Брежнев, х***л Горби.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1144237/#18175908",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-03",
+      "time": "13:18",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: И еще бы 50 лет не вызывала, если бы х***ы Бандеру героем не сделали бы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1144237/#18176122",
+      "archive": ""
+    }
+  ]
+}

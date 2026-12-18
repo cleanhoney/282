@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-13",
+      "time": "05:54",
+      "account": "SergKz",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user]: А из чего делают машины в ЮАР при \"правительстве ч*****о большинства\"?\nСудя по профилю, вы должны знать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1080070/#17448006",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-13",
+      "time": "12:03",
+      "account": "SergKz",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Да ну, не такое уж и уникальное.\nДавно известно — более ярых антисемитов, чем е***и (некоторые понятно, не все) — не найти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1080328/#17450124",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-13",
+      "time": "18:30",
+      "account": "SergKz",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: и шо? вы бы хоть фамилии по своей ссылке почитали, там х****в раз–два и обчёлся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1080333/#17454044",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-10",
+      "time": "10:05",
+      "account": "Reneval",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Сука! Я вот думал, нет — надеялся, что хоть что–то х***ы не могут увязать с Россией, \"клятыми м*******и\" и всем прочим, что они так ненавидят. Как же я ошибался...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076314/#17420381",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-11",
+      "time": "02:23",
+      "account": "alexpotemkin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: как Вы считаете, тысячи молодых граждан РФ, верещащие \"кто не прыгает, тот х*ч (ч***а)\" и \"Нам мало Крыма! Всех х****в в состав России!\" — это националисты или личинки нацистов? А пронизанный идеями гуманизма и братства лозунг \"Слава России!\" — националистический или нацистский? (аналогичный немецкий \"Deutschland über alles\", например, официально признан нацистским. \"Слава России\"! — партийное приветствие, существовавшее в Российской фашистской партии.).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1051052/#17164708",
+      "archive": ""
+    }
+  ]
+}

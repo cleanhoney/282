@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-24",
+      "time": "17:20",
+      "account": "kopetan",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Нет, х***ы проклятые не дают, все Путин, Путин... И скочут, скочут! А вокруг мальчики распятые с визитками Яроша зигуют. Вот так и живем в Албании...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1241369/#19211128",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-24",
+      "time": "17:41",
+      "account": "kopetan",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Так ты, выходит, х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1241369/#19211356",
+      "archive": ""
+    }
+  ]
+}

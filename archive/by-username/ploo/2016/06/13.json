@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-13",
+      "time": "13:03",
+      "account": "ploo",
+      "community": "polit-action",
+      "kind": "comment",
+      "quote": "[user]: Всегда было интересно, какой украинец — х***л, а какой — нет. Можно хотя бы пару критериев? Давно хочу себя идентифицировать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1106114/#17739430",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-13",
+      "time": "14:34",
+      "account": "ploo",
+      "community": "polit-action",
+      "kind": "comment",
+      "quote": "[user]: Сейчас, видимо, российский по бумажкам. Но мы–то с вами знаем, что эти бумажки ничего не значат. Стало быть критерий только один, и вы смело можете называть х*****и полмира? А вообще интересно тогда, как вы до оккупации Крыма распознавали х****в и украинцев?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1106114/#17740049",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-13",
+      "time": "18:03",
+      "account": "ploo",
+      "community": "polit-action",
+      "kind": "comment",
+      "quote": "[user]: Вот и славно. Просто было бы неплохо, чтобы когда пишите что–то типа: \" С теми украинцами, которые х***ы, вы никогда не подружитесь.\" вы уточняли о наличии своей личной теории. Было бы меньше недопониманий и все бы жили дружнее.\n\nИ, кстати, выходит раньше вы тоже были х****м, раз Крым был украинским?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1106114/#17741704",
+      "archive": ""
+    }
+  ]
+}

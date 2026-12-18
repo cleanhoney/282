@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-26",
+      "time": "13:54",
+      "account": "Jetboy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не понимает. Псой вот тоже говорит, что россияне — фашисты, потому что среди них есть \"ч***и и узбечки\". Знали бы канадцы, кого пригрели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1091037/#17571308",
+      "archive": ""
+    }
+  ]
+}

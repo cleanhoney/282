@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-20",
+      "time": "19:14",
+      "account": "Mus_musculus",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: Два х***а = три гетмана.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1009302/#16705133",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-20",
+      "time": "22:21",
+      "account": "Mus_musculus",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Всё очень просто — Витя Черевичкин сам себя расстрелял, точно также как поляки в Волыни сами себя зарезали, 5 миллионов е****в сами себя сожгли и удушили газом, 5 миллионов русских сами себя убили.\nНе было никаких нацистов, были красивые, интеллигентные немцы. Они пытались прививать культурные ценности диким народам. Но кисель–ТВ их оболгало и совершенно бездоказательно выставило живодёрами.\nВсем срочно каяться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1009388/#16706650",
+      "archive": ""
+    }
+  ]
+}

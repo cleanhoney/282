@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-07",
+      "time": "19:26",
+      "account": "Bizett",
+      "community": "russians",
+      "kind": "comment",
+      "quote": "[user]: Я, конечно, слышал о е****х–антисемитах.\nКак писал Эфраим Севола, если е***й умен, так это Альберт Эйнштейн или, на худой конец, Карл Маркс. Если же Бог обделил е***я мозговыми извилинами, то таких непроходимых идиотов ни в одном народе не найдешь, и Иванушка–дурачок по сравнению с ним – великий русский ученый Михаил Ломоносов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1023008/#16848766",
+      "archive": ""
+    }
+  ]
+}

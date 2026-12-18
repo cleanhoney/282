@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-03",
+      "time": "16:40",
+      "account": "atosha",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: А чего ты отвечаешь вопросом на вопрос? Ты не только агностик–мудак но еще и е***й? С чего бы мне знать что это за фильм? Мало ли говна наснимают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1249247/#19295307",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-03",
+      "time": "18:38",
+      "account": "atosha",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: Так ты значит не только агностик–мудак и ж*д но еще и зоофил? Ничего себе!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1249247/#19296056",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-03",
+      "time": "19:55",
+      "account": "atosha",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: Я у него спросил — что за фильм? Он мне в ответ задаёт вопрос: — Ты не знаешь что это за фильм? Он либо идиот который с первого раза не понимает либо е***й. Чего впрочем ждать от агностика–мудака?\nДавайте прекращать выяснения кто тут больший мудак. Обоим предупреждение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1249247/#19296583",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-03",
+      "time": "22:39",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Бараны теперь у нас х***ы, т.е. республика цэУкраина. Ну вы знаете.\n\nВо–вторых, есть ещё \"зелёные человечки\" (также \"вежливые люди\"). Эти тоже всем хорошо известны.\nКстати, они пиздят тех баранов, из которых повалила свастика.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1196051/#18725020",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-03",
+      "time": "22:53",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:... так вот для чего х***ы под Ч********м яму роют — США заказали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1195954/#18725119",
+      "archive": ""
+    }
+  ]
+}

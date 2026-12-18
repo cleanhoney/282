@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-09",
+      "time": "11:54",
+      "account": "Meerkatov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Как это \"украинцы не верят, что Россия нападёт на них?\" А кто тогда верещит с экранов о том, что Россия уже напала, несметные полчища уже сгинули у тех напавших? Это не украинцы, что ли? Тупые х**********и такое орут? Отвечайте только да или нет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1200808/#18773900",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-09",
+      "time": "16:20",
+      "account": "Meerkatov",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Камазы — это хуйня на постном масле. Вот в 1998 году х***ы продали авианесущий крейсер \"Варяг\" китайцам за 20 миллионов долларов (металл, из которого его построили, стоил дороже), крейсер, построенный совместными усилиями всего СССР. Теперь этот авианосец носит имя Ляонин и входит в состав китайского флота. Вот это успех, я считаю. А Камазы те — хуета.\n\nИ в русском языке названия наций не пишутся с заглавной буквы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1200838/#18775925",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-25",
+      "time": "15:49",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: И в чем проблема правительства договориться о нормальном шенгене, как у клятых м******к? Религия не позволяет? Или, все–таки низкий уровень доходов населения всеми правдами и неправдами по туристическим визам собирающих клубнику полякам?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1242134/#19220498",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-25",
+      "time": "16:14",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х***л не будет х****м, ели не отзеркалирует русских, получит бумерангом по башке и не попрыгает на всех граблях, которые граждане России, пережившие 90–е, вспоминают с ужасом. Поделом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1242134/#19220753",
+      "archive": ""
+    }
+  ]
+}

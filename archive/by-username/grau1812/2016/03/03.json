@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-03",
+      "time": "13:39",
+      "account": "grau1812",
+      "community": "movies",
+      "kind": "comment",
+      "quote": "[user]: Подошли и спросили что то вроде: \"земляк, как до Брайтона добраться\", а ему ответили что–то вроде: \"м*****ь мені не земляк, на таксі\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1019544/#16811669",
+      "archive": ""
+    }
+  ]
+}

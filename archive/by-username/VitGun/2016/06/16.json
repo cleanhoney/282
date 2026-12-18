@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-16",
+      "time": "19:26",
+      "account": "VitGun",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: шел бы ты на Lenta.ru, а? Там таких как ты даже в камментах про научные новости набигают такие \"х***********ы\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1109644/#17774135",
+      "archive": ""
+    }
+  ]
+}

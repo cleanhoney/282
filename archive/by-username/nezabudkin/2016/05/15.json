@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-15",
+      "time": "16:48",
+      "account": "nezabudkin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Про х****в в Чечне и в Грузии сами вспомните?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1081907/#17468992",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-15",
+      "time": "20:11",
+      "account": "nezabudkin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Буки у х****в в Грузии проходили по разряду перочинных ножиков?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1081907/#17470527",
+      "archive": ""
+    }
+  ]
+}

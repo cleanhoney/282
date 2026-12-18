@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-01",
+      "time": "00:31",
+      "account": "derik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "чо там у х******м",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1017171/#16788669",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-01",
+      "time": "08:50",
+      "account": "derik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: лол, \"дебилы, блядь\". Я не х***л, и в отличие от ваты мне нет никакого дела до того, чо там у х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1017511/#16790007",
+      "archive": ""
+    }
+  ]
+}

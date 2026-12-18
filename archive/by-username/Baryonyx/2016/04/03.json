@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-03",
+      "time": "19:19",
+      "account": "Baryonyx",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: во–во. Ведь совершенно очевидно, что герои ролика не могут быть представителями достойной нации, значит — м*******и это.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1046486/#17096199",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-03",
+      "time": "22:55",
+      "account": "Baryonyx",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: привет, ж*д!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1046656/#17098069",
+      "archive": ""
+    }
+  ]
+}

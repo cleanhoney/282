@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-22",
+      "time": "08:15",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user]: Сенсация! На \"Кузнецове\" топят х*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1211806/#18896212",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-22",
+      "time": "10:24",
+      "account": "Oldrover",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: на Navy очередной обсёр х**********а. Обсуждают Ричмонд.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1212069/#18896615",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-22",
+      "time": "10:43",
+      "account": "Oldrover",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Эти х**********и окончательно уподобились скачущим приматам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1212069/#18896721",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-22",
+      "time": "13:13",
+      "account": "Oldrover",
+      "community": "navy",
+      "kind": "comment",
+      "quote": "[user]: Дурачок! Ты даже не понимаешь, что твои смифные картинки делают Кузе гораздо бяольшую рекламу, чем мои скромные опыты по поимке вас на лжи.\nВсё эти ваши постики, твиттики, фотошопчики говорят об одном: куча х****в, изнывая от жгучей попоболи тратят время и силы на создание этих фейков. И это прекрасно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1211806/#18897815",
+      "archive": ""
+    }
+  ]
+}

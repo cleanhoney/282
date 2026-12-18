@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-30",
+      "time": "14:21",
+      "account": "crzbt",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Ну что, может хоть в эту зиму х***ы замерзнут?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1094868/#17606937",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-30",
+      "time": "16:05",
+      "account": "crzbt",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Ура! Наконец то, хоть на третью зиму х***ы будут мерзнуть, а то что не обещают так выкручиваются каким–то чудесным образом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1094868/#17607890",
+      "archive": ""
+    }
+  ]
+}

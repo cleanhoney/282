@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-20",
+      "time": "18:05",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Х***ы, ебть!\nЗа 5 лет от него и следов не осталось.\nБыл флот, и нет флота.\nКакой–такой флот?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1207117/#18881074",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-20",
+      "time": "18:58",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Нет, не так.\nРусь — Россия — Российская Империя — СССР — РФ — это одно и то же.\nА Украина и рагули — эта та хуйня, которой англосаксы по русским хуярят.\nЧе, х***л, круто быть страной–хуйней?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1207117/#18881536",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-20",
+      "time": "22:49",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Эх вики, такая Вики!\nКрым был подарен неблагодарным х****м в честь 300–х летия воссоединения Украины с Россией!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1207117/#18883761",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-06",
+      "time": "22:56",
+      "account": "Alex6666",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ну, тогда и у арабов есть нобелевский лауреат — Ясир Арафат же!\nКонечно же, есть два или три лауреата и среди негров и среди арабов, но это все борцы за мир и прочие актуальные балаболы. Я имел в виду ученых. А вот наглые е***и, составляя доли процента населения земного шара, захватили больше 20% нобелевок. Видимо, за это их справедливо арабы и не любят. Да и негры тоже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1251524/#19323890",
+      "archive": ""
+    }
+  ]
+}

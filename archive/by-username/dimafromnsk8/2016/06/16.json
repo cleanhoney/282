@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-16",
+      "time": "05:10",
+      "account": "dimafromnsk8",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Знаете в чем между нами разница? Вы оправдываете поведение х****в. Вот в этом петрушка и порылась.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1108289/#17767083",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-16",
+      "time": "05:15",
+      "account": "dimafromnsk8",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А что не так с к******и? То что они не стали терпеть плевки в спину и тумаки (как х***ы от немцев), а достойно ответили? Ну х****м теперь положено терпеть, они же \"цээуропа\"!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1108289/#17767088",
+      "archive": ""
+    }
+  ]
+}

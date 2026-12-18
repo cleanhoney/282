@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-06",
+      "time": "15:24",
+      "account": "kudejar",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user]: Где ты видел красивых гречанок? Они же все волосатые и усатые, да волосы ч****е такие и жесткие, сисек нет, а жопа большая.\nЧто думаешь в Афон мужики кто не геи убежали?\nДа и болгарки такие же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1125572/#17944946",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-06",
+      "time": "17:22",
+      "account": "kudejar",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user]: Х******а же! Переехала в гости к греку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1125572/#17946047",
+      "archive": ""
+    }
+  ]
+}

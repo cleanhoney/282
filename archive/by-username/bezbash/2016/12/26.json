@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-26",
+      "time": "00:32",
+      "account": "bezbash",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: Из этой серии фотографий я понял, что х***ы могут только трусливо убить героя войны из–за угла. Авжеж.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1269990/#19509781",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-26",
+      "time": "00:51",
+      "account": "bezbash",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: Ну, тогда х***ы даже на это не отважились. Только в соцсетях булькать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1269990/#19509974",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-29",
+      "time": "14:38",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Т.е. на Донбассе все же народ восстал против ж*************в.\nИ бомбить его за это неправильно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1192282/#18685909",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-29",
+      "time": "20:18",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Баш на баш :–)\nТеперь только нужно согласиться, что не украинский народ выбрал европуть, а американские политтехнологи переиграли русских у них под боком и получили за это премию. А х***ы верят что они сами до русофобии дошли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1192656/#18688973",
+      "archive": ""
+    }
+  ]
+}

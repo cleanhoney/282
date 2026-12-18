@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-26",
+      "time": "10:58",
+      "account": "clayman",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Хмм. Пост напоминает х****в, которые критикуют крымский мост. Однако в то время, когда они пишут гадости в интернете, мост потихоньку строится.\nТут аналогичная ситуация. Да, корабль дорогой. Да, есть проблемы. Да, сроки сорваны. Но в конечном итоге они его построят.\nНе будте х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1138838/#18109266",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-26",
+      "time": "12:46",
+      "account": "clayman",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\n–Россия врет.\n–Крым.\n–Бомбят украину.\n–Удар в псину.\n–Белорусские креветки.\n–Ядерная дубинка.\n\nУра, у вас БИНГО! Вы собрали все х********е набросы в одном посте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1138838/#18110198",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-01",
+      "time": "11:15",
+      "account": "Gurkha",
+      "community": "vesti_kpss",
+      "kind": "comment",
+      "quote": "А сегодня, дети, мы будем изучать цифры. Повторяем все вместе: бер, ике, оч, дурт, биш, алты, ж**е, сегез...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1167732/#18418422",
+      "archive": ""
+    }
+  ]
+}

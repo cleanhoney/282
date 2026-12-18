@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-09",
+      "time": "11:51",
+      "account": "Bolly1972",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Ну то шо хлопче,ще є бажання про Україну — неньку зі мною побалакати?Х***л ти червоненьким позначив,ну на то твоя доля. Бо такі як ти не мають розуміння а ні про соборність,а ні про Україну. Це показово.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1174064/#18495509",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-09",
+      "time": "12:20",
+      "account": "Bolly1972",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Коли нічого сказати, то пишіть про \"ссілочку\". Шо ж ти українець що про \"х***а\" чевоненьким написав, не пишеш на рідній? Бо ти їі не знаєшь не спілкуєшься нею!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1174064/#18495799",
+      "archive": ""
+    }
+  ]
+}

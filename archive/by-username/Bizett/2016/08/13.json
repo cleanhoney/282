@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-13",
+      "time": "23:14",
+      "account": "Bizett",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Наши чиновники страшно ссут, что им отменят ЧМ–2018 по футболу. А как по мне — так и хуй с ним, пусть его хоть х***ы проводят: мне их не жалко.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1152054/#18258635",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-13",
+      "time": "23:16",
+      "account": "Bizett",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ггггг, быбыбыбы, ммммм.\nСовсем вы там, х***ы, оскотинились. Скоро окончательно мычать начнете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1151409/#18258651",
+      "archive": ""
+    }
+  ]
+}

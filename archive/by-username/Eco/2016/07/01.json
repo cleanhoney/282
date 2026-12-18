@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-01",
+      "time": "15:16",
+      "account": "Eco",
+      "community": "gorky_look",
+      "kind": "comment",
+      "quote": "Все то же самое можно было изложить с чувством, с толком, с расстановкой. И тогда люди, умеющие отделять зерна от плевел, вероятно, могли бы найти для себя какую–то пищу для размышлений. Но, увы, стиль потрепанного ХарьковФорума — с его бесконечными \"к******и\", \"х*****и\" и прочими ярлыками — с потрохами выдает типично украинскую обиду автора. А обиженный украинец, он обиженный втройне. Такой, жалость вызывающий. Но лучше к нему лишний раз не приближаться. Как и вообще к обиженным.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1121724/#17904504",
+      "archive": ""
+    }
+  ]
+}

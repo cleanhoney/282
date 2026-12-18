@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-09",
+      "time": "17:05",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ну да, не будет бабок у х****в на снаряды, не будут меня арт–обстрелами будить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1227469/#19070246",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-09",
+      "time": "19:04",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Признаюсь, меня сильно удивила победа Трампа.\nВидимо, в США еще есть демократия!\nУ меня есть несколько знакомых в США — так вот — пидоразы и ч****е всех там достали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1227480/#19071412",
+      "archive": ""
+    }
+  ]
+}

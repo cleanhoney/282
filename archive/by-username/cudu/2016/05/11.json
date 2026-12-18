@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-11",
+      "time": "12:31",
+      "account": "cudu",
+      "community": "facts",
+      "kind": "comment",
+      "quote": "[user]: а почему х***ы его не выплачивают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078043/#17430791",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-11",
+      "time": "14:26",
+      "account": "cudu",
+      "community": "facts",
+      "kind": "comment",
+      "quote": "[user]: давно х***ы ближе к китайцам, чем к русским?:)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078043/#17431870",
+      "archive": ""
+    }
+  ]
+}

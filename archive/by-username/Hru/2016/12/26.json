@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-26",
+      "time": "03:24",
+      "account": "Hru",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: :)) Ну так может пора перестать про нищих х****в рассказывать, которые замёрзнут  не сегодня завтра и вобще у них дефолт?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1267536/#19510929",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-26",
+      "time": "11:28",
+      "account": "Hru",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Эх, как бы мне хотелось спихнуть с себя ответственность за всё что происходит в стране на всемогущую ж***у... Насколько было бы легче и проще жить. Но как взрослый человек я не могу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1269653/#19512760",
+      "archive": ""
+    }
+  ]
+}

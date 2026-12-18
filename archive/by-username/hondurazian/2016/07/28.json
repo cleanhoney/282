@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-28",
+      "time": "12:16",
+      "account": "hondurazian",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Так и есть. А что, это нужно было скрывать, к***п? Я с объективной реальностью не борюсь. А  сам СССР был продолжением РИ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1140278/#18128472",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-28",
+      "time": "12:40",
+      "account": "hondurazian",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нет, м*****ь, ты не прав. Хотя бы попробуй проверить для начала.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1140278/#18128755",
+      "archive": ""
+    }
+  ]
+}

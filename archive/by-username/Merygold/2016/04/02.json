@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-02",
+      "time": "10:10",
+      "account": "Merygold",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "про список Сводеша, я так понял, к*****м не  из телевизора не рассказывали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1044187/#17085467",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-02",
+      "time": "10:14",
+      "account": "Merygold",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: К*****я, что ты делаеш в internet? Cкачи в Чебурашку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1043254/#17085493",
+      "archive": ""
+    }
+  ]
+}

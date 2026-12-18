@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-06",
+      "time": "12:16",
+      "account": "gde_pravda",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: В РФ аналог от 60р. А вот по поводу качества такого рода х*******х продуктов, и способа их хранения у меня обоснованно серьезные сомнения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1171641/#18464567",
+      "archive": ""
+    }
+  ]
+}

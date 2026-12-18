@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-30",
+      "time": "11:56",
+      "account": "lrdh",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: а как же пидоры и е***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1193066/#18694885",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-30",
+      "time": "21:49",
+      "account": "lrdh",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: ну тут–то точно ж****й вакуум закачивают. вон же шланг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1193243/#18700996",
+      "archive": ""
+    }
+  ]
+}

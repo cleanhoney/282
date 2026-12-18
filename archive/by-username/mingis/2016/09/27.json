@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-27",
+      "time": "08:34",
+      "account": "mingis",
+      "community": "foto",
+      "kind": "comment",
+      "quote": "Вот это я понимаю — макро.\nКрасавица. Ч****й еще не приходилось видеть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1190080/#18662570",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-27",
+      "time": "09:09",
+      "account": "mingis",
+      "community": "foto",
+      "kind": "comment",
+      "quote": "[user]: Значит, надо быть по–осторожней. До сих пор ч****х всегда за ужей считал. Будем на уши внимание обращать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1190080/#18662810",
+      "archive": ""
+    }
+  ]
+}

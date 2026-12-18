@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-20",
+      "time": "16:48",
+      "account": "a76",
+      "community": "a76",
+      "kind": "post",
+      "quote": "Х*******ч: комментарии\nВстретились ватник и ватнiк",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1062631/",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-20",
+      "time": "17:20",
+      "account": "a76",
+      "community": "a76",
+      "kind": "comment",
+      "quote": "[user]: а хочешь посраться с х*****и через скайп–конференцию?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1062631/#17255360",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-20",
+      "time": "17:38",
+      "account": "a76",
+      "community": "a76",
+      "kind": "comment",
+      "quote": "[user]: ты тоже х***л, что ли? Уже второй х***л в комментах.\n\nОЛОЛО БАТХЕРТ НЕ УМЕЕШЬ ТРОЛЛИТЬ ЕБАНОЕ ДНИЩЕ АХАХАХА ПОПКА БОЛИТ, ДА? ОГОНЬ, ДА?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1062631/#17255569",
+      "archive": ""
+    }
+  ]
+}

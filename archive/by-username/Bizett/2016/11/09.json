@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-09",
+      "time": "12:07",
+      "account": "Bizett",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты уже совсем запизделся что–то, х***л. Пруфов от тебя, я так понимаю, ждать бесполезно, да? И, кстати, какого хера ты мажешь всех на этом подсайте одной краской? А как же хваленое разнообразие?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1227347/#19066668",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-09",
+      "time": "13:39",
+      "account": "Bizett",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Высылайте им х****в с Киева для инструктажа и летальное оружие (требуше с Майдана).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1227347/#19067887",
+      "archive": ""
+    }
+  ]
+}

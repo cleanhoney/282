@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-13",
+      "time": "13:41",
+      "account": "Crew",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Боюсь, тут это не проканает. Дело в том, что котельная (которая к слову делает горячую воду и тепло для госпиталя на 3000 коек) отдана на обслуживание расово ж*******й компании Нордэнерго, которая по слухам подкотнрольна г–ну Чубайсу. И основной принцип этой конторы — добыча бабла, а не ремонт котельной. Так что, думаю, кардинальных перемен ждать нет смысла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1204389/#18812810",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-13",
+      "time": "21:39",
+      "account": "Crew",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Засрать можно любую ж********ь. Кризис не в клозетах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1204389/#18817288",
+      "archive": ""
+    }
+  ]
+}

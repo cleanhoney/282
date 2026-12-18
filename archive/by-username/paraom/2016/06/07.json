@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-07",
+      "time": "11:36",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Как и инфовойна с неким курским  буком с таким же номером. Спалились тогда х***ы капитально. Вбросить собственные буки под видом русских — Цэ перемога!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1101151/#17681854",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-07",
+      "time": "23:53",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Сейчас допью и дойду до Владивостока! Вешайтесь, м*******и.\n[image: https://cdn.jpg.wtf/futurico/c3/be/1465332810-c3be4981c2dc368ea0c310258a7ea4bc.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1101780/#17689420",
+      "archive": ""
+    }
+  ]
+}

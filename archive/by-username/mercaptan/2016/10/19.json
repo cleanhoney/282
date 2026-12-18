@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-19",
+      "time": "10:44",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ну конечно. Ты же нацист, поэтому и рассуждения у тебя нацистские. Знаю такого же упоротого, который радовался смерти внука, потому что невестка родом из Москвы. Так и говорил — \"м*****ь вмэр\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1207242/#18865771",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-19",
+      "time": "20:42",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: передай им, что ползут они так же, как и остальное делают.\n\nКстати, ты напомнил мне, что не стоит нанимать х****в (сперва написал \"рабов\") на работу.\nТебе приятно ощущать, что твои два коммента обернулись минус ста пятью тысячами рублей РФ в карманах твоих побратимов? Можно им передать от твоего имени, шо вас не подолати?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1209578/#18871971",
+      "archive": ""
+    }
+  ]
+}

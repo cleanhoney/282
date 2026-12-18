@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-26",
+      "time": "10:21",
+      "account": "cudu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: придумали Савченко мы, а не х***ы. Вам домашнее задание: зачем ее придумали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1091037/#17569223",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-26",
+      "time": "15:08",
+      "account": "cudu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: вы внимательно прочли то,  что вам я написал?  Платят всем и всегда: но ктотплатит жизнью своих людей,  как это делают х***ы,  а кто то презренными бумажками.  Вывод правильный сделаете сами или ток помочь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1091037/#17572164",
+      "archive": ""
+    }
+  ]
+}

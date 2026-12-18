@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-15",
+      "time": "20:52",
+      "account": "misshka",
+      "community": "picture",
+      "kind": "post",
+      "quote": "Космические х***ы уничтожают памятник Ленину\nАвтор неизвестен. Ещё не родился?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1108573/",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-15",
+      "time": "22:11",
+      "account": "misshka",
+      "community": "picture",
+      "kind": "comment",
+      "quote": "[user]: Да, и кто должен быть в качестве идола?\n\"Космические х***ы\" — значит нормально?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1108573/#17764397",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-11",
+      "time": "07:10",
+      "account": "Aksander58",
+      "community": "breast",
+      "kind": "comment",
+      "quote": "Ч****й ориентал, угадал?:)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078478/#17428763",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-11",
+      "time": "09:16",
+      "account": "Aksander58",
+      "community": "breast",
+      "kind": "comment",
+      "quote": "[user]: Я про гнусное ч****е животное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078478/#17429183",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-11",
+      "time": "13:26",
+      "account": "Aksander58",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "Пора выводить морозоустойчивых е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078762/#17431355",
+      "archive": ""
+    }
+  ]
+}

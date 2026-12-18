@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-11",
+      "time": "01:23",
+      "account": "cheefpower",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Конечно, особенно, когда тяжелые годы это не твоя вина.\nУ меня нет отечества и я этим не горжусь, но и не переживаю. \"Такова структура момента\".\nВот посмотри на комментарий [user]–а, ниже по тексту, у него точно есть отечество. Но при этом он заблуждается, полагая меня украинцем ( я–то точно знаю).\nПомогает ли ему наличие отечества быть правым? — Нет.\nСможет ли он убедить своих соотечественников, что я х***л? — Да.\nХочу ли я быть его соотечественником, чтобы он смог убедить меня в том, что не является правдой? А сам–то, как думаешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/973265/#16308960",
+      "archive": ""
+    }
+  ]
+}

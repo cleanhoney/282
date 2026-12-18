@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-05",
+      "time": "20:52",
+      "account": "Sipon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Очнись, ж************ы Россию разворовывают!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/969208/#16261492",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-05",
+      "time": "21:05",
+      "account": "Sipon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: детский сад. Вся х*******я как один огромный детский сад. Сам так называешься, мде... Хуже то, что и власть у вас такая же, одни бе–бе–бе. Шел бы ты отсюда, дружок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/969208/#16261600",
+      "archive": ""
+    }
+  ]
+}

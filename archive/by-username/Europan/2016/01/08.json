@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-08",
+      "time": "15:49",
+      "account": "Europan",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Бггг) молодэц, к******к!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/971581/#16285190",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-08",
+      "time": "17:06",
+      "account": "Europan",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Х***ы, нам, бульбашам, братья! а вы к*******и так и останетесь для всего мира изгоями и отщипенцами со своим пуйлом.\n\nУебенил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/971581/#16285799",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-08",
+      "time": "17:28",
+      "account": "Europan",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Пффф, мне вообще на к********в пох. Оглянись по сторонам — сам всё поймёшь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/971581/#16285981",
+      "archive": ""
+    }
+  ]
+}

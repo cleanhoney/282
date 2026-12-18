@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-25",
+      "time": "14:45",
+      "account": "nrepin",
+      "community": "putinputinputin",
+      "kind": "comment",
+      "quote": "[user]: Савченко — х******а, причём тут к****ы хотят помириться. К тому же у неё самой руки по локти в крови.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1137994/#18102328",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-25",
+      "time": "17:18",
+      "account": "nrepin",
+      "community": "putinputinputin",
+      "kind": "comment",
+      "quote": "[user]: Не надо по одному упырю судить о всех. Никто с х*****и мириться не хочет, все их наоборот ненавидят всё больше и больше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1137994/#18103672",
+      "archive": ""
+    }
+  ]
+}

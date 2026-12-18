@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-11",
+      "time": "16:44",
+      "account": "Krueger",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Е*****и уже тогда случались ничего такие. Погоржусь, пожалуй.\n\nКстати, на Кабо чем–то похожа. Впрочем, неудивительно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/974260/#16314087",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-11",
+      "time": "19:32",
+      "account": "Krueger",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: а, так это обычное дело. Ультрас — они да, такие. Ещё большой вопрос, кто хуже — шахид или хасид.\nЯ думал, арийцы что–то новенькое против ж***в изобрели. Хотел поржать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/974003/#16315764",
+      "archive": ""
+    }
+  ]
+}

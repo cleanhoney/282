@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-19",
+      "time": "15:04",
+      "account": "gregory",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: все заняты поиском НКО и одноклассников, которые не то полайкали.\n\nНекорректно, конечно, делать выводы о работе полиции по одной истории, но у меня и личный опыт есть. Я три раза в жизни пытался полицию вызвать. Ни разу не получилось. Один раз меня из 112 даже переключили на полицию, но там не взяли трубку. Тогда в центре Нижнего Новгорода какие–то пьяные мудаки били совершенно постороннего человека с криками про «ч***к».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1061562/#17242088",
+      "archive": ""
+    }
+  ]
+}

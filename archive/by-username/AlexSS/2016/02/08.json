@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-08",
+      "time": "01:08",
+      "account": "AlexSS",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Конечно охоты на ведьм не избежать. Просто ребята сейчас очень заняты, на \"ч****й пантере\" бурят кромсают да с мусоровоза остановки расстреливают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/995169/#16575038",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-08",
+      "time": "15:32",
+      "account": "AlexSS",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да, забыл что в Украине сразу же после развала совка к власти пришел Бандера, а теперь страной руководят его потомки, бендеровцы. Сидят в крыивках и пишут учебники истории про злобных м******й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/995169/#16579209",
+      "archive": ""
+    }
+  ]
+}

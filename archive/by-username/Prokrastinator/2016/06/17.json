@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-17",
+      "time": "08:00",
+      "account": "Prokrastinator",
+      "community": "bicycle",
+      "kind": "comment",
+      "quote": "[user]: Не спорю! Автомобилисты нервничают, чтобы случайно не задеть, вот и матерятся. Мне так однажды, в ответ на фак, два х**и выскочив у поворота, накидали люлей, кусок зуба обломив.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1109979/#17778123",
+      "archive": ""
+    }
+  ]
+}

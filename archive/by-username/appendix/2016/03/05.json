@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-05",
+      "time": "01:05",
+      "account": "appendix",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: а ты вообще х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1020207/#16828465",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-05",
+      "time": "01:21",
+      "account": "appendix",
+      "community": "foto",
+      "kind": "comment",
+      "quote": "Я — ватник. И почему х*****а считает это обзывательством?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1021044/#16828578",
+      "archive": ""
+    }
+  ]
+}

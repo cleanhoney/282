@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-10",
+      "time": "18:41",
+      "account": "perepelitsa",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: В пост пришли х***ы, и истерически кричат \"А почему вас волнует наша порванная в клочки жопа?\"\nУспокойтесь, дорогие небратья, ваша порванная в клочья жопа нас не  волнует. Мы тут просто гыгыкаем, ну смешно же, вам же сто раз говорили, а вы вот кастрюли на головы одели и решили, что вы умнее одесского раввина. Просто шоу Монти Пайтона какое–то. Цирк, не, зоопарк.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1175427/#18509302",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-10",
+      "time": "18:52",
+      "account": "perepelitsa",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Смешно, х*****к.\nА какие у меня проблемы, можно узнать? За правую переднюю ступицу я и так знаю, занимаюсь, а у тебя, недебил, все в порядке?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1175427/#18509357",
+      "archive": ""
+    }
+  ]
+}

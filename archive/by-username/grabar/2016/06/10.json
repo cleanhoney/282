@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-10",
+      "time": "18:27",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Херня этот крымский мост.\nФейк, снятый на Мосфильме к******и.\n\nВот как надо строить мост.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1104188/#17718174",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-10",
+      "time": "21:47",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Изверившись в блаженном общем рае,\n но прежние мечтания любя,\n е***и эмигрируют в Израиль,\n чтоб русскими почувствовать себя.\n(с)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1104356/#17719730",
+      "archive": ""
+    }
+  ]
+}

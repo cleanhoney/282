@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-28",
+      "time": "23:52",
+      "account": "SoCalm",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: ну, так я и пишу: топтались поляки в Москве. Историческая справедливость — она в том, чтоб поляки в Москве топтались. Если м*****и в Польше топчутся — это хуцпа и ганьба. Если украинцы е****в режут и поляков — ок, норм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1140686/#18134171",
+      "archive": ""
+    }
+  ]
+}

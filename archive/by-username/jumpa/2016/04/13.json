@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-13",
+      "time": "10:13",
+      "account": "jumpa",
+      "community": "cyberpunk",
+      "kind": "comment",
+      "quote": "\"— Поздравляю, друзья, — устало улыбнулся Ребров, — теперь у нас есть ж****я мать.\n— И с Новым годом.\n— Ура!\"\nВладимир Сорокин, \"СЕРДЦА ЧЕТЫРЕХ\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1054854/#17185728",
+      "archive": ""
+    }
+  ]
+}

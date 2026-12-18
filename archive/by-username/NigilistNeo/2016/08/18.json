@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-18",
+      "time": "15:37",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Не нравится, потому что правда?\nНу вот тебе моя личная история про ментов на Украине — к соседу брат приехал. Из незалежной. Через Харьков. Брат — х***л. И на машине х********й.\nСтопанули под Харьковом менты на посту, пока вышел из машины, права показал, другой мент через пассажирское сиденье все из бардачка вытащил.\nЕвропа, хуле!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1154950/#18297450",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-18",
+      "time": "16:16",
+      "account": "NigilistNeo",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: Заметьте, уровень аргументации в тексте поста такой же, как уровень аргументации в постах про украинский голодомор.\nНо на Украине злые большевики морили голодом щирых х****в.\nА в США добрые капиталисты не морили голодом своих граждан.\nПочему?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1154040/#18297746",
+      "archive": ""
+    }
+  ]
+}

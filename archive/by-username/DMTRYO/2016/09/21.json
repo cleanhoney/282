@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-21",
+      "time": "17:49",
+      "account": "DMTRYO",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Ну, я например, не могу обосновать, зачем х***ы майдан устроили. И никто в мире не может.\nНо ведь это не значит, что майдана не было?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1155896/#18613887",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-21",
+      "time": "17:58",
+      "account": "DMTRYO",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Ну, либо весь мир пиздоболы, либо х***ы дебилы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1155896/#18613979",
+      "archive": ""
+    }
+  ]
+}

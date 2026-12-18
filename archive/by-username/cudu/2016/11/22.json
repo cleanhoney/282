@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-22",
+      "time": "12:49",
+      "account": "cudu",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: х***л как всегда обиделся, что его не позвали? Дружище, пидарасы в Европе, ты опять не на тех обиделся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1239224/#19185601",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-22",
+      "time": "14:49",
+      "account": "cudu",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: они проснулись до того, как стали кричать, что м*******у на гиляку или после?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1239224/#19187086",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-22",
+      "time": "14:58",
+      "account": "cudu",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: дядя Петя, ты дурак? Они это кричали прямо на Майдане, когда их вообще никто не трогал.\n\nсмотрим 2.10 плакатик.\n\n2.25 слушаем, там про м*******у чего то говорят.\n\np.s. Напоминаю, видео 13го года. Дядя Петя, кайся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1239224/#19187215",
+      "archive": ""
+    }
+  ]
+}

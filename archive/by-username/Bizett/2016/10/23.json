@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-23",
+      "time": "23:10",
+      "account": "Bizett",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "На третий год декларируемой им украино–российской войны, Порошенко угрожает Раде военным конфликтом с Россией.\nАлло, блядь!! Кто–нибудь дома?! Ты вообще в уме?\nХ***ы, реально, прекратите наливать вашему президенту.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1213413/#18910255",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-23",
+      "time": "23:16",
+      "account": "Bizett",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Тимошенко, Порошенко, Гройсман, Кацман, Боцман и Лоцман идут в последний бой против к*****в. Вся Винниця встала единым фронтом.[image: https://cdn.jpg.wtf/futurico/c1/26/1477253796-c1262ca739c02591fea39ff0d6ffd333.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1213413/#18910310",
+      "archive": ""
+    }
+  ]
+}

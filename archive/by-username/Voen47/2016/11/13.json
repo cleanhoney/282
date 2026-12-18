@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-13",
+      "time": "11:11",
+      "account": "Voen47",
+      "community": "warhistorypics",
+      "kind": "comment",
+      "quote": "[user]: а здесь религия ни при чём. Это е*******е понты, показательные пляски на могиле врага.\nПопробовали бы они такое выкинуть до того пока краснознамённые не стёрли нацистов в порошок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1230956/#19102854",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-13",
+      "time": "13:15",
+      "account": "Voen47",
+      "community": "warhistorypics",
+      "kind": "comment",
+      "quote": "[user]: в толк не могу взять какой вопрос можно решить такой показухой. Но я не е***й, видимо, поэтому не дано понять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1230956/#19103633",
+      "archive": ""
+    }
+  ]
+}

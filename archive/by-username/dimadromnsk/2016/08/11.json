@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-11",
+      "time": "09:12",
+      "account": "dimadromnsk",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: Х***ы действуют террористическими методами — и говорят что террористы не они. Забавно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1149928/#18234762",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-11",
+      "time": "19:17",
+      "account": "dimadromnsk",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Когда Россия воевала в Чечне она не говорила \"Это водители!\", \"Они уже уволены из армии\". А если Украина действует на своей территории, чего тогда х***ы завиляли хвостом, запели про \"невинного водителя\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1150411/#18240162",
+      "archive": ""
+    }
+  ]
+}

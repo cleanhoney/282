@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-30",
+      "time": "11:17",
+      "account": "cudu",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "Тот момент, когда Путин говорит о добровольцах и о том, что они там есть, а х***ы сначала придумывают легенду(ихтамнет), а потом яро ее доказывают.\n–А чего они орут?\n–Педерасты, сэр.  (с)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1094482/#17605355",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-30",
+      "time": "15:45",
+      "account": "cudu",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: открываем интервью и смотрим. Путин яро отрицает то, что Россия вела свои войска. Тихо радуемся. Х***ы, хуле с вас брать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1094482/#17607689",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-17",
+      "time": "15:57",
+      "account": "adv",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user]: У вас х******а. Симтомы: потеря навыков чтения, выражающаяся в невозможности разглядеть слово \"парк\" в посте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1006374/#16672348",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-17",
+      "time": "16:59",
+      "account": "adv",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user]: Ой, таки х*******й у нас 90% либеральной общественности ни разу не выезжавшей далее МКАДа страдает. Так что государство не показатель вовсе. А касательно мировоззрения, — подхватить можно излишне читая экспертные опусы обо всём на свете от упомянутой выше общественности. Главное болезнь не запускать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1006374/#16673098",
+      "archive": ""
+    }
+  ]
+}

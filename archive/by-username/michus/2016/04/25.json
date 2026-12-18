@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-25",
+      "time": "14:45",
+      "account": "michus",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "пойду, посмотрю на госдолг сша\nкстати, а чотам у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1066634/#17299142",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-25",
+      "time": "14:57",
+      "account": "michus",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: цэ–ж х***ы так говорят, а у нас это называется \"Утилизация Валютной Выручки\", чтобы инфляция не пёрла.. она правда и так прёт, но слава Богу, по другим причинам",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1066634/#17299259",
+      "archive": ""
+    }
+  ]
+}

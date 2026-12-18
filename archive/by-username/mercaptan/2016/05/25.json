@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-25",
+      "time": "10:16",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: большевистские методы какие–то. Вопросы, как видим, и так возникают, и при этом ни малейшей возможности нет сказать, что это кляти м*****и морят. Сами, всё сами.\nГодик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1090432/#17558649",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-25",
+      "time": "11:49",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: вот, пиши лучше на своём окраинном диалекте, ошибок меньше.\nКстати, ответь на вопрос — какой длины борода  у к****а Захарченко?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1090432/#17559576",
+      "archive": ""
+    }
+  ]
+}

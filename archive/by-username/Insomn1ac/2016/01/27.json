@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-27",
+      "time": "05:46",
+      "account": "Insomn1ac",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Логично, он же не м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/987199/#16465349",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-27",
+      "time": "05:48",
+      "account": "Insomn1ac",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вы так говорите будто ч****е и мексы тут что то решают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/987199/#16465353",
+      "archive": ""
+    }
+  ]
+}

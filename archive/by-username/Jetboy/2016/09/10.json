@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-10",
+      "time": "12:53",
+      "account": "Jetboy",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Написал июленок, со специальным ником, \"чтобы м******м досадить\". Лесом иди.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1175211/#18506753",
+      "archive": ""
+    }
+  ]
+}

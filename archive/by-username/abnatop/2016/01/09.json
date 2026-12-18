@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-09",
+      "time": "21:06",
+      "account": "abnatop",
+      "community": "ummagumma",
+      "kind": "comment",
+      "quote": "[user]: В любой непонятной ситуации — переходи.\n\nА чЁ там у х****в с климатом в городах и расстояниями между?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/972373/#16296618",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-09",
+      "time": "21:20",
+      "account": "abnatop",
+      "community": "ummagumma",
+      "kind": "comment",
+      "quote": "[user]: Ну так чЁ там у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/972373/#16296748",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-03",
+      "time": "23:06",
+      "account": "Malgrim",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Крюгер, я — антисемит, а не пиздобол. Пиздобол — это один е***й с ником на К.\n\n\"Я долго бежал за вами, чтобы сказать, как вы мне безразличны\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/967344/#16247701",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-08",
+      "time": "01:42",
+      "account": "Baryonyx",
+      "community": "relationship",
+      "kind": "comment",
+      "quote": "[user]: авторитетно заявляю — поют они на молдавском, но прикидываются, что это румынский. Х***а в русского не переделать, \"r\" останется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/970394/#16281166",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-08",
+      "time": "13:14",
+      "account": "Baryonyx",
+      "community": "relationship",
+      "kind": "comment",
+      "quote": "[user]: Очень рекомендую, посмотри. Х***ы — молодцы. И с самоиронией всё ок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/970394/#16283860",
+      "archive": ""
+    }
+  ]
+}

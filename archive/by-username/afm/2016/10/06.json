@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-06",
+      "time": "19:05",
+      "account": "afm",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "Ты реально не понимаешь, почему люди могут считать героем нации человека, который жизнь посвятил становлению независимости и государственности территории?\n\nТы слыхал когда нибудь про сионизм? Это борьба е****в за образование своего государства. Шимон Перес, слышал про такого поца? Ты считаешь, есть принципиальная разница между отношением иудеев к Шимону Пересу и украинцев к Степану Бандере? Так вот её нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1192282/#18751951",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-06",
+      "time": "21:12",
+      "account": "afm",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Кто? Ты знаешь сколько в США и Канаде русских, а сколько украинцев? Угадаешь кого из них там больше? Чета у тебя не сходится ничерта, мировой заговор х****в трещит по швам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1192282/#18752999",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-27",
+      "time": "18:24",
+      "account": "overdog",
+      "community": "vesti_kpss",
+      "kind": "comment",
+      "quote": "[user]: Себя травмируй, убогий. Сралин просто хотел уменьшить британское и американское влияние на Ближнем Востоке, а е***и правильно этим воспользовались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1270894/#19529216",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-27",
+      "time": "18:33",
+      "account": "overdog",
+      "community": "vesti_kpss",
+      "kind": "comment",
+      "quote": "[user]: OMFG. Вата торгует памятью дидов чтобы потроллить е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1270894/#19529286",
+      "archive": ""
+    }
+  ]
+}

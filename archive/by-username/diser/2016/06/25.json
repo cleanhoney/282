@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-25",
+      "time": "17:42",
+      "account": "diser",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Открытка из оккупированной немцами Франции.\n\nСудя по открытке, все, кто под немцами — под защитой \"матушки Европы\". Кто против — прихвостни США и е****в. СССР тоже был против, если кто не в курсе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1117201/#17854988",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-25",
+      "time": "18:38",
+      "account": "diser",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: не уверен, что теория унтермешей как–то с этим связана. С точки зрения рисовавшего и е***и тоже унтермеши, но заслужили значка на \"ловушке\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1117201/#17855269",
+      "archive": ""
+    }
+  ]
+}

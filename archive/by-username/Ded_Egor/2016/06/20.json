@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-20",
+      "time": "12:02",
+      "account": "Ded_Egor",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Во всем виноваты е***и и велосипедисты! (анекдот из 80–х)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1112763/#17803863",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-20",
+      "time": "12:30",
+      "account": "Ded_Egor",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: И анекдот:\n — Во всех бедах виноваты е***и и велосипедисты!\n — А велосипедисты–то при чем?\n — Вот, а по поводу е****в вопроса не возникло.\n\nХотя да, очень близко к Ремарку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1112763/#17804127",
+      "archive": ""
+    }
+  ]
+}

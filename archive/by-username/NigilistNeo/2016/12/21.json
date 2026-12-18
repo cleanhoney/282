@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-21",
+      "time": "19:33",
+      "account": "NigilistNeo",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "[user]: Слабость, от которой взвыли Британия и Франция и потребовали у Германии отозвать подпись?\nЧувак, ты хоть чутка бы историю подучил. А то палишься.\n\nСталин убил Троцкого, чтобы того не сделали правительством СССР в изгнании.\n\nЯ знаю, что Путин представляет не е*******ю, а, в основном, татарскую мафию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1262660/#19466518",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-21",
+      "time": "22:02",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "Bart_: Да ладно, Путин столько сделал для мира.\nНапример, на Украину войска не ввел. А так х***ы хотели, ждали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1265782/#19468184",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-11",
+      "time": "16:01",
+      "account": "AlFonso",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Давай ссылку, почитаю.\nЗаодно напомни, много денег х****м дают?\nНапомню — грекам дали под 300 млрд, ляхам дали под 30 млрд. и списали больше 70.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1256565/#19364314",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-26",
+      "time": "12:57",
+      "account": "Pavol",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "И вы, чем подсайт на 90% состоит из \"давайте поржем, как все херово у х****в\" будите кого–то учить состраданию?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1270201/#19513549",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-26",
+      "time": "16:00",
+      "account": "Pavol",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Все свести на х****в — это конек политикса. Все мировые проблемы можно перевести на х****в. Вы серьезно больны и выздоровление будет тяжелым.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1270201/#19515488",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-20",
+      "time": "13:14",
+      "account": "platoon",
+      "community": "twitter",
+      "kind": "comment",
+      "quote": "Пиздатый, тащи сюда своего х*******а киевского патриархата, да и ксендзов прихвати, заодно и их оценим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1265024/#19452053",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-20",
+      "time": "13:35",
+      "account": "platoon",
+      "community": "twitter",
+      "kind": "comment",
+      "quote": "[user]: Саша, ты дурак?\nЯ не троль,  я  тупых западенских и киевских х****в не перевариваю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1265024/#19452252",
+      "archive": ""
+    }
+  ]
+}

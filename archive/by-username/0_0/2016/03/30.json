@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-30",
+      "time": "16:20",
+      "account": "0_0",
+      "community": "polithumor",
+      "kind": "comment",
+      "quote": "[user]:\n\nчемоданы собирают исключительно х***ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1042028/#17060617",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-30",
+      "time": "23:25",
+      "account": "0_0",
+      "community": "syrian",
+      "kind": "comment",
+      "quote": "[user]: как мило: ссылка на вики, на статью про СС.\n\nТы настолько дебил, что не заметил, что в теле статьи про СС ни разу не упомянуто слово фашизм или какое–нибудь однокоренное ему. Совсем всё плохо.\n\nИнтересно, твой ж*******й мозг, два величайших достижения которого — вставить ссылку на вики и любить родину, выдержит столкновение с тем фактом, что фашистский(!!!) диктатор Жетулиу Варгас помогал союзникам в борьбе с Гитлером.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1041564/#17064281",
+      "archive": ""
+    }
+  ]
+}

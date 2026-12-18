@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-11",
+      "time": "12:23",
+      "account": "Meerkatov",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: Ну похихикай, раз ж*****я пустил. Со стороны это очень конфузно и смешно. Чёрт ты придурошный, таких обычно на доску почёта вешают, но ты так полежишь, не прокиснешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1052612/#17166910",
+      "archive": ""
+    }
+  ]
+}

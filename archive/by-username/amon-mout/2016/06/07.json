@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-07",
+      "time": "16:16",
+      "account": "amon-mout",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: ага, чтобы все думали, что он х*ч?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1101378/#17685158",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-07",
+      "time": "23:05",
+      "account": "amon-mout",
+      "community": "critical_thinking",
+      "kind": "comment",
+      "quote": "х*******ч.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1101755/#17688884",
+      "archive": ""
+    }
+  ]
+}

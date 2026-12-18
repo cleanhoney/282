@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-16",
+      "time": "09:44",
+      "account": "avot1ya",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user]: Какой же я страшный в глазах либераста. Я уже и \"ольгинцем\" был и \"моделью рос–пропаганды\". Что же с вами сделают настоящие ольгинцы?\n\nТо что я пишу, самбука, это новости, взятые с новостных лент. Просто эти ленты размещены не на Першiм или прочих х***о–сми, поэтому они у тебя в глазах заливаются желчью и кажутся желтыми. Правда глаза режет и стул из под ног выбивает? И страну потеряли и с Евросоюзом кинули? Так слушать старшего брата нужно было, а не на майдане скакать, тупые скотинки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1261210/#19412731",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-16",
+      "time": "11:36",
+      "account": "avot1ya",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "[user]: Говорил много раз и буду дальше повторять — украинцы нам братья, мы смеемся над х*****и. Это разные люди.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1256753/#19413848",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-16",
+      "time": "11:40",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  \"Ну это пуйлу профит, а японцам то в чем? Острова как были, так и останутся не их. Ну разрешат им там ларьки с тойотами и роботами непонятно для кого поставить.\"\n\nОни там мыслят, как х***ы, поэтому ничего у них не получится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1261200/#19413893",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-09",
+      "time": "20:20",
+      "account": "lex33",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нет. Придумывали хуету как–раз российские СМИ, СК, Алмаз–Ан, и т.д. Хотя, такие как Вы, будут теперь с пеной у рта доказывать, что это х***ы придумывали.\nЛживая страна, лживые людишки. Неужели Вас так воспитывали родители — врать, обвиняя во вранье оппонентов?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1174654/#18500581",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-09",
+      "time": "21:29",
+      "account": "lex33",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ЧЁ ЕЩЕ У Х****В? РУБАЙ ПРАВДУ–МАТКУ!\n\nГотово!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1174654/#18501235",
+      "archive": ""
+    }
+  ]
+}

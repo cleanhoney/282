@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-18",
+      "time": "09:24",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Но Путин–то (бог всех х****в) один!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1208112/#18854649",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-18",
+      "time": "14:28",
+      "account": "NigilistNeo",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: О, И Пальмин сразу не тот.\nНу да, он жопой вперед в сторону Европы х****в ползти не призывал, значит, урод.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1208128/#18857808",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-18",
+      "time": "16:55",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "Вот Путин ослоебов раком в Сирии построит, и с х*****и по–шустрому решит вопрос.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1208456/#18859374",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-18",
+      "time": "19:27",
+      "account": "NigilistNeo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Все должно быть по–порядку, вначале — исламисты, потом х***ы, потом — дороги!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1208456/#18860638",
+      "archive": ""
+    }
+  ]
+}

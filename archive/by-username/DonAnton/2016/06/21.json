@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-21",
+      "time": "12:04",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "post",
+      "quote": "Сомали с х******м\nВ Запорожье гремели стрельба и взрывы\n\nКак сообщают очевидцы, во дворе на пересечении улиц Грязнова и Железнодорожной расстрелян автомобиль Тойота. Стрельбу из автомата Калашникова вёл неизвестный, прятавший оружие в детской коляске. Водитель вёл ответный огноь из пистолета Макарова. Перестрелка завершилась взрывом гранаты, которую использовал нападавший.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1113649/",
+      "archive": ""
+    }
+  ]
+}

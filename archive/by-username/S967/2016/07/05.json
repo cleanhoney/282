@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-05",
+      "time": "08:33",
+      "account": "S967",
+      "community": "gorky_look",
+      "kind": "comment",
+      "quote": "\"в конструкции мироздания лишними являются именно к****ы\"\nНет ли здесь экстремизма?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1124506/#17932043",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-05",
+      "time": "09:34",
+      "account": "S967",
+      "community": "gorky_look",
+      "kind": "comment",
+      "quote": "[user]: Т. е. если я \"проконстатирую\" что–нибудь подобное про х****в, то ваша рука не потянется поставить минус?\nПервое предупреждение. За слово «х***л» здесь бьют по сусалам / ♤",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1124506/#17932359",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-16",
+      "time": "15:30",
+      "account": "NigilistNeo",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: Вот ты — х***л.\nА был русским.\nСможешь вспомнить, кто тебе внушил, что Бандера — не урод, а герой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1003933/#16661323",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-16",
+      "time": "18:15",
+      "account": "NigilistNeo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не–а, эта страна — это и СССР, и РИ тоже.\nТолько подумайте — х***ы и турки опять объединились против России. Напомнить, когда они против РИ последний раз это делали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1003319/#16663263",
+      "archive": ""
+    }
+  ]
+}

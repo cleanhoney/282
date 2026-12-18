@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-25",
+      "time": "04:02",
+      "account": "moi-moi",
+      "community": "samsebeskazal",
+      "kind": "comment",
+      "quote": "[user]: В США есть большое религиозное лобби, сразу начнут трясти конституцией и кричать про свободу вероисповедания. Это вам не в мусульманский огород камнями кидаться, это ж е***и — они свои.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1012352/#16745129",
+      "archive": ""
+    }
+  ]
+}

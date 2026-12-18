@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-15",
+      "time": "15:02",
+      "account": "NigilistNeo",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: При чем тут е***и?\nУкраинцы — это русские, которым внушили что они нерусские.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1003933/#16649604",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-15",
+      "time": "15:22",
+      "account": "NigilistNeo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: При чем тут правила?\nЭто — основной инстинкт. Типа этологии.\nCNN одумалась, и поменяла свои правила. Чтобы соответствовать тренду. Иначе обанкротилась бы.\nЕсли Вы введете это правило (статья №2), то потеряете подписчиков.\nПриведу пример — как реагировать на индивида, который утверждает, что Бандера сделал очень–очень много хорошего для украинского народа, тогда как м*****и все 600 лет только и делали, что убивали и насиловали мирных украинок (а иногда и украинцев)?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1004823/#16649784",
+      "archive": ""
+    }
+  ]
+}

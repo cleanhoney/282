@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-09",
+      "time": "13:17",
+      "account": "Vershnik",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А на девушку пограничника всем насрать. Она ж е*****а.\n\n[user] все правильно подметил. Левые СМИ полны антисемитизма и антиизраильских настроений.\n\nНайдете ли такой заголовок?\nOne serviceman dead, another injured in knife attack. Two assailants killed.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/999387/#16588061",
+      "archive": ""
+    }
+  ]
+}

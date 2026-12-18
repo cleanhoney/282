@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-26",
+      "time": "18:40",
+      "account": "NigilistNeo",
+      "community": "ruidea",
+      "kind": "comment",
+      "quote": "[user]: Не более чем х***ы с украинским, а англосаксы со своей педерастией и ювенальной юстицией.\n\nТы считаешь себя русским?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1067722/#17311294",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-26",
+      "time": "18:41",
+      "account": "NigilistNeo",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: Ну приведи пример хотя бы одного украинского паспорта на русском языке после 1993–го.\nМало того, даже сраный договор купли–продажи в Одессе должен быть на х*******е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1065957/#17311305",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-26",
+      "time": "22:08",
+      "account": "NigilistNeo",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "[user]: А тебе какое дело до х****в?\nБелорусы ведь древнее этих селюков!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1067243/#17313791",
+      "archive": ""
+    }
+  ]
+}

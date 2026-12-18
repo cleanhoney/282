@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-11",
+      "time": "04:16",
+      "account": "SergKz",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user]: Ну, например злые языки по авиационным форумам утверждают, что транспортник Airbus A400 (первый полёт в 2009–м) — это разработка АН, проданная х*****и по дешевке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078070/#17428558",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-11",
+      "time": "04:44",
+      "account": "SergKz",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: путём разбора до металла ещё одного, почти готового (к****ы злоумышленно не достроили его перед незалежностью!), и набора комплектующих для третьего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078253/#17428600",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-11",
+      "time": "18:36",
+      "account": "SergKz",
+      "community": "holodilnik",
+      "kind": "comment",
+      "quote": "Опять во всём виноваты е***и! Где они — там всегда взятки, воры, коррупция...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078972/#17433941",
+      "archive": ""
+    }
+  ]
+}

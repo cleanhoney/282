@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-18",
+      "time": "15:00",
+      "account": "Kurjos52",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "Служил в той области. Перед дембелем нам разрешили съездить в Калининград, где мы и сфотографировались у могилы Канта. Но фото нет, в части тупой х***л( не путать с украинцами) сержант засветил плёнку — хотел посмотреть где мы были",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1133530/#18046072",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-18",
+      "time": "17:20",
+      "account": "Kurjos52",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: Mне как — то без разницы в споре славян, но вот интересуюсь — ч****й хуй лучше?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1133686/#18047227",
+      "archive": ""
+    }
+  ]
+}

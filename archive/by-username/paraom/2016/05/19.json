@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-19",
+      "time": "17:02",
+      "account": "paraom",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Угу. Калининград — Кеник, Петербург — Питер, Владивосток — Владик.\nСпасибо,  боже, что я не х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1085823/#17508159",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-19",
+      "time": "21:07",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Люди не будут кидать горючую ж******ь и брусчатку в молчаливо стоящих срочников.\nПлюс, вы как то избирательно текст воспринимаете. 50–мм граната. Они будут стрелять гранатами в людей. Суки! Нелюди! Панду геть!\nГраната нелетальная, чувак. Пластиковый корпус с пиропатроном и перцовым газом доставляемый в твою бестолковку по настильной траектории с минимальной скоростью. Почихаешь немного, ничего с тобой не случится. А то, что это \"Катюша\" для разгона долбоебов будет стрелять точнее и лучше — меня радует.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1086103/#17510448",
+      "archive": ""
+    }
+  ]
+}

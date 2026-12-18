@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-20",
+      "time": "17:53",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: кстати, отсутствие на мужском лице растительности — спутник гормональных расстройств. Так что х***ы нам вполне льстят, отделяя от себя таким образом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1183990/#18604318",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-20",
+      "time": "19:05",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ты не мне, ты им рассказывай. Хотя они конкретно на бороды намекают. Так что в современных реалиях к******и логичнее звать твоих чеченских родственников старшего поколения. Но где х***л, а где логика. Скакать!..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1183990/#18604867",
+      "archive": ""
+    }
+  ]
+}

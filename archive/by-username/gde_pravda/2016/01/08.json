@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-08",
+      "time": "17:00",
+      "account": "gde_pravda",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Это президент Российской Федерации, один из самых влиятельных людей в мире. А еще он бог х****в. Так что когда закончишь свиньям хвосты крутить, сядь и начни книжки читать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/971581/#16285739",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-08",
+      "time": "17:20",
+      "account": "gde_pravda",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Когда перестаните разъезжать по миру, \"сартиры чистить\", тогда возвращайся и напиши про изоляцию России.\n\nПередавай там привет своим братьям х****м, герои которых задорно вспарывали бульбашам животы, не меньше чем е****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/971581/#16285911",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-27",
+      "time": "20:29",
+      "account": "bobin",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Уже как восемь лет скоро, а мне опять недавно таксист рассказывал, как \"мы пизды вломили этим х***м\". Я вам скажу, это не позиция сильного, и не благородство защитника сирых и слабых. А про \"грады\" и дорогу до Тбилиси лучше поспорьте с кем–нибудь, кто в этом разбирается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1039532/#17033107",
+      "archive": ""
+    }
+  ]
+}

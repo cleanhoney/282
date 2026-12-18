@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-25",
+      "time": "20:06",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Вот когда в Жмеринке раздавят грузовиком пару сотен человек, да в Ровно,  мачете еще малость порубят — заходите, х***ы. Только давить будут ублюдки из Азова и прочих Торнадо.\nВсем умным людям известно, что применяют армию против восставшего народа — как раз настоящие террористы, каратели и убийцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1138523/#18105151",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-25",
+      "time": "22:15",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х***а в его пиздеже понять сложно. Само всегда насралося в шаровары.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1138523/#18106248",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-25",
+      "time": "22:26",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это означает, что х****в пора бомбить для принуждения к миру. Но все стесняются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1138523/#18106336",
+      "archive": ""
+    }
+  ]
+}

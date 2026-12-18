@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-01",
+      "time": "09:30",
+      "account": "lrdh",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: т.е. за овер 20 лет незалежности х***ы не удосужились сделать нормальный водопровод и канализацию? и за это жители Симферополя их должны боготворить? Годно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1166895/#18417517",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-01",
+      "time": "12:16",
+      "account": "lrdh",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: про лучших \"вальцманы\" улыбаются сидя в теплом кресле с рюмкой чая  и шоколадкой. 60% украинского вам досталось в результате выкапывания Ч*****о моря?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1166895/#18419072",
+      "archive": ""
+    }
+  ]
+}

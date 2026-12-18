@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-24",
+      "time": "09:40",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Соединенное Королевство Х****в с К******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1116127/#17841744",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-24",
+      "time": "12:36",
+      "account": "Zianovietrusiki",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Ну вот, умеют же х***ы в самоиронию, когда захотят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1116301/#17843570",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-30",
+      "time": "12:02",
+      "account": "atlakatl",
+      "community": "vov",
+      "kind": "comment",
+      "quote": "[user]: Думаю, обычная субъективщина. Пришёл такой Жуков к Усатому и кулаком по столу:\n — Как за.бали эти узбеки!\n — Почему Ви так считаете, товарищ Жюков?\n — Представляете, товарищ Сталин, захожу вчера к комфронта, — а в блиндаже ч***а плов варганит: \"Садись, начальника, вкусно есть. Плов ам–ам\".\n — \"Повара\" расстрелять. А национальности больше не призывать. Русские сами хребет Гитлеру сломят. Товарищ Поскребышев, подготовьте приказ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1141867/#18145614",
+      "archive": ""
+    }
+  ]
+}

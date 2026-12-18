@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-18",
+      "time": "12:34",
+      "account": "paraom",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Х***л — предатель? Ничего нового.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1110713/#17789962",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-18",
+      "time": "12:35",
+      "account": "paraom",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ты сраку то притушил после перемоги х****в на Евро?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1110713/#17789966",
+      "archive": ""
+    }
+  ]
+}

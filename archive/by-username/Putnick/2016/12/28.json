@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-28",
+      "time": "14:05",
+      "account": "Putnick",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Было время пытался вывести \"автора\" на открытый разговор, сделал вывод что он или бот на зарплате или просто однобокий любитель влажных фантазий о великой стране СССР/России. Ответа от него не добьетесь, всегда или \"сам дурак\" или \"а вот у х****в\", ну и да, \"загнивает Европа\".  Не тратьте на него время.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1272031/#19537733",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-28",
+      "time": "14:08",
+      "account": "Putnick",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Только ч****х, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1272031/#19537792",
+      "archive": ""
+    }
+  ]
+}

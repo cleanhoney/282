@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-25",
+      "time": "14:01",
+      "account": "AlexSS",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: А кто, прости, ублюдки? Е***и или те кто не преследовал их по расовому признаку?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1090814/#17561160",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-12",
+      "time": "10:35",
+      "account": "SkyMaster",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "А у х****в сколько?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1257338/#19370647",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-12",
+      "time": "10:39",
+      "account": "SkyMaster",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Так у х****в всего 2934! Мы в пять раз круче их!\nА ещё у нас есть робот Фёдор. А у них–то нету.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1257338/#19370672",
+      "archive": ""
+    }
+  ]
+}

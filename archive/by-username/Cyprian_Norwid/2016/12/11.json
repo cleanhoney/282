@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-11",
+      "time": "11:49",
+      "account": "Cyprian_Norwid",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Да всё нормально, не переживайте. Не готовы — так не готовы, какие вопросы? Ну, может, кроме одного: зачем поднимать темы, в которых ничего не смыслите? А, ну да, х***ы же ж!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1256554/#19362459",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-11",
+      "time": "12:23",
+      "account": "Cyprian_Norwid",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Из нас двоих х***л как раз — ты. По причине, указанной тобою же выше. Хорошего дня!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1256554/#19362699",
+      "archive": ""
+    }
+  ]
+}

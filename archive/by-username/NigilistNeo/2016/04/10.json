@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-10",
+      "time": "17:21",
+      "account": "NigilistNeo",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: В Е***и меня не возьмут, так что izrainfo не катит.\nА что такое kharkovforum?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1052823/#17160883",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-10",
+      "time": "22:02",
+      "account": "NigilistNeo",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: Тут видюшка пробегала, как в Киеве народ в магазин одежды голым валим за скидку.\nТак что не идеализируйте х****в!\nеще немного и вечный бан — надоел со своими срачами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1052823/#17163114",
+      "archive": ""
+    }
+  ]
+}

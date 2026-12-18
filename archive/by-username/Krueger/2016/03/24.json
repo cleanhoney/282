@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-24",
+      "time": "15:38",
+      "account": "Krueger",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user]: мне можно, я старый и ж*д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1036693/#17004467",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-24",
+      "time": "22:57",
+      "account": "Krueger",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: есть пёс. Ж*****й меня назвал.\n1. Ну, с моей точки зрения да, лучше.\n2. А они–то в какой роли участвовали?\n3. То–то же. Впаривалка не отросла ещё — ж***м впаривать.\n4. Тебе не писал — другим писал. Мог бы почитать. Тебе не раз писал, что не было кочегаров от слова \"совсем\".\n5. Не, староват.\n6. Я тебе в карму занёс.\n7. Иди, ёпта. Если город или ПГТ рядом, это ещё не значит, что он Зеленоград. Те же лагеря \"Волга\" вообще в конаковских школах устраивались — мне нужно было в Конаково на три смены хату снимать? Сам пиздло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1036974/#17008794",
+      "archive": ""
+    }
+  ]
+}

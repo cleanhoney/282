@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-07",
+      "time": "14:21",
+      "account": "appendix",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Посмотрим же, кто заминусовал сообщение с призывом не разжигать. Армянин, эмигрант и два х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1022735/#16846641",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-07",
+      "time": "16:36",
+      "account": "appendix",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: ну естественно я нацик, вата и ымперец. А все х***ы мирные трудяги. А российское посольство на Украине видимо русские громили",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1022735/#16847526",
+      "archive": ""
+    }
+  ]
+}

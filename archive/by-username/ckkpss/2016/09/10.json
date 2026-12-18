@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-10",
+      "time": "22:01",
+      "account": "ckkpss",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Тут, конечно, украинцы постарались. У них есть безусловно отрицательное \"м*****ь\".\n\nНо безотносительно этого, в РФ московских никто не любит. Ни питерцы, ни сибирь–урал, ни дальний восток. Да никто. Никто не любит и не уважает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1173987/#18510918",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-10",
+      "time": "22:55",
+      "account": "ckkpss",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да я не говорю про то, что они копию сделают один–в–один. Просто сравниваю менталитет и географическое положение, только и всего! Или х***ы по–твоему ближе к Японии?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1175170/#18511506",
+      "archive": ""
+    }
+  ]
+}

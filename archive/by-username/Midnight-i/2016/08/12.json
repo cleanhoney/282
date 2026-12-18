@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-12",
+      "time": "20:11",
+      "account": "Midnight-i",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х***ы уже третий год ржут: \"вы нам каждый год говорите, что мы зимой замёрзнем\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1151223/#18249574",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-12",
+      "time": "20:39",
+      "account": "Midnight-i",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Тут возможны трактования. Украинцы работают на нас здесь, платят налоги здесь (более–менее), тратят деньги на наши товары здесь. А то, что они отправляют на Украину — излишек, который они бы тратили на импортные товары и которые поступили бы в нашу экономику только в виде 18% НДС и то не факт. Так что х***ы здесь поднимают нашу экономику, а отправляют на родину гроши.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1151223/#18249769",
+      "archive": ""
+    }
+  ]
+}

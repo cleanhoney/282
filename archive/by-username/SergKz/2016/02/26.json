@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-26",
+      "time": "07:35",
+      "account": "SergKz",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "[user]: опаньки, х******т вдруг на мове зарозмовлял.\nА чего так — все посты на укросайтах на чистом русском, а тут вдруг украинский вспомнил? или гуглопереводчиком перевёл, ибо сам не знаешь?\n\nPS: гуглопереводчик почему–то вот так переводит \"Боже, дякую тобі що я не дальнобой в Росії.\" Выучи хоть язык, которым пытаешься бравировать. Хотя за Институтом Державной Мовы ни одному свидомому не угнаться — гонит реформу \"або не по м********и\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1013988/#16754653",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-12",
+      "time": "10:33",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Не истери, х******к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1199249/#18800463",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-12",
+      "time": "14:04",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: В РФ куча государственных языков.\nДаже украинский и абазинский!\nКарл, ты слышал про абазинский язык? Я нет. А он, бля, государственный в РФ.\nЧтож х****м так сложно было признать русский 2–м государственным, если в РФ 2–й государственный даже абазинский (при всем моем уважении к абазам)!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1199249/#18802448",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-06",
+      "time": "09:01",
+      "account": "andreiko",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "В 90е, в тогда ещё свободной прессе, много писали о русских переселенцах, коих после развала СССР было множество. Люди ехали из азиатских и кавказских республик, \"возвращались на родину\". По итогу, в лучшем случае, они были никому не нужны, местная власть их просто игнорировала, в худшем — местные их гнобили, как ч***к!!! и нерусских!!! вынуждая в очередной раз менять место жительство. Русские не нужны никому, ни власти, ни простым россиянам. Это один из больших мифов: \"Русские своих не бросают\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1198084/#18746505",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-06",
+      "time": "11:05",
+      "account": "andreiko",
+      "community": "leprasorium",
+      "kind": "comment",
+      "quote": "[user]: А так же про референдум, ч****х вежливых человечков и защиту немецкоговорящего населения в Австрии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1198116/#18747452",
+      "archive": ""
+    }
+  ]
+}

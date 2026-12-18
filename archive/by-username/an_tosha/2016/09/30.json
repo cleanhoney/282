@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-30",
+      "time": "12:19",
+      "account": "an_tosha",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да.\nТут странные люди собрались.\nОбсуждают действия той страны, гражданами и налогоплательщиками которой являются и где живут, а не по принципам \"а чо там у х****в\" и \"в америках негров линчуют\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1192856/#18695112",
+      "archive": ""
+    }
+  ]
+}

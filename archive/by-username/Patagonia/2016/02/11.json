@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-11",
+      "time": "13:31",
+      "account": "Patagonia",
+      "community": "wordakadabra",
+      "kind": "comment",
+      "quote": "[user]: насколько я поняла, товарищ имеет ввиду, что мой пост — это грязный юмор, и был написан с целью наброса на вентилятор. Интересно, что про х***й с их тачками можно шутить, а про сало и Украину нельзя. При том, что \"х*ч\" — это скорее негативное, чем нейтральное поименование кавказцев, а сало — вещь вполне позитивная.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/999929/#16610802",
+      "archive": ""
+    }
+  ]
+}

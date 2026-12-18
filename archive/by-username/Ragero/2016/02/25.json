@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-25",
+      "time": "20:21",
+      "account": "Ragero",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "[user]: хто не скаче той — м*****ь! Забыл штоле? Дай джазу то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1013458/#16751356",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-25",
+      "time": "21:12",
+      "account": "Ragero",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "[user]: благодаря и тебе–же узнал, что м*******у можно на гиляку, колорадов — жарить, сепаров — снарядами, с приветом от д3. Причем, обрати внимание на то, как я изящно использую эвфемизмы слова русский. Правда такие словоформы как монголо–к***п, или бурятский танкист, я понимаю — россиянин, у меня вызывают сложности, потому, что в тот момент, когда они стали входить в обиход свидомые мне остоебенили. Но все равно, как вижу знакомые подскоки поупражняться интересно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1013458/#16751833",
+      "archive": ""
+    }
+  ]
+}

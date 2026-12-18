@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-08",
+      "time": "10:42",
+      "account": "NigilistNeo",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Во–во, у х****в только кретины типа Бандеры да Петлюры, которых свои же и убили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1225799/#19055432",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-08",
+      "time": "12:15",
+      "account": "NigilistNeo",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Не, а какая великая история у х****в?\nОгребли, поплакались, поголодали, предали, опять огребли. Вот и вся история.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1225799/#19056221",
+      "archive": ""
+    }
+  ]
+}

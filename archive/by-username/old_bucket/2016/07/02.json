@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-02",
+      "time": "23:54",
+      "account": "old_bucket",
+      "community": "gorky_look",
+      "kind": "comment",
+      "quote": "[user]:\n1. Учил бы детей русскому.\n2. За якутов не знаю, но украинцы в совок не просились.\n3. Если бы не танчики, никто бы не вспомнал о к*****х.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1122186/#17916414",
+      "archive": ""
+    }
+  ]
+}

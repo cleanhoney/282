@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-30",
+      "time": "02:38",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: с игилом, а ты против чтоли, что бы я с ними воевал? Так–то с ними я с 1995 года, воевал, только они постоянно переобуваются, то блядь ичкерия свобода, то ваххабиты, то талибан залётный, теперь игил, ну не с х*****и же воевать. Я воюю только с достойным противником, который может ответить а не бежать обсирая портки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1070497/#17344189",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-30",
+      "time": "13:08",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: На половину я х***л, але мамо казала, що там ще якись ж**и та молдованы булы, а я тому нэ виру, бо який з мэнэ ж*д, я морда х*******а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1070497/#17346305",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-13",
+      "time": "22:30",
+      "account": "Serfi",
+      "community": "uznai",
+      "kind": "comment",
+      "quote": "[user]:\n — Можно к вам ехать?\n — Да приезжай, не вопрос.\n — А вот хрен вам, суки к*******е!\nВы там нажрались что ли в процессе?\nИли это троллинг такой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1080809/#17455922",
+      "archive": ""
+    }
+  ]
+}

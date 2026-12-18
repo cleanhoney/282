@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-11",
+      "time": "09:34",
+      "account": "jimmy_dwarf",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Так часто повторяешь вот это \"русские\", \"ж**ы\", что я в очередной раз убеждаюсь, что ты жирный блядский провокатор. Возможно, от небратьев. Жрешь сейчас горилку где–нибудь в Ч*******х и очерняешь тут Россию! Каково? Раскусил я тебя, плесень!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1077537/#17429292",
+      "archive": ""
+    }
+  ]
+}

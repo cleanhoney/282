@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-31",
+      "time": "18:57",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Для него он борец за укровское великое дело убийства к*****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1091837/#17619983",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-31",
+      "time": "22:16",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Вы представьте себе, что по опросам 76% украинцев выбрали бы Савченко себе президентом. И они еще думают, что умнее и интеллегентнее нас, м******й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1096231/#17621539",
+      "archive": ""
+    }
+  ]
+}

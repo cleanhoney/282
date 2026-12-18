@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-29",
+      "time": "10:41",
+      "account": "Portal",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Да, это шовинизм, за него у нас банят. Если вы назовете русских к******и, то поедете в бан с той же скоростью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1140686/#18136545",
+      "archive": ""
+    }
+  ]
+}

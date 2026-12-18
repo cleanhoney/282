@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-20",
+      "time": "06:23",
+      "account": "SergKz",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Назло...\nВступила Украина в ЕС. Сидят два кума выпивают.\nОдин спрашивает: \"Ну шо?\"\nВторой отвечает: \"Да херня этот ЕС – я без работы, жена в Италии полы моет, сын вышел замуж за немца, дочь проститутка во Франции. И всё из–за клятых м******в! Говорили нам, не вступайте в ЕС, не вступайте в ЕС... Знали ж падлюки, шо мы назло зробымо!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1210042/",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-20",
+      "time": "15:33",
+      "account": "SergKz",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Подумалось:\nОдин х***л = х***л.\nДва х***а = партизанский отряд.\nТри х***а = партизанский отряд с предателем.\n...\nэкстраполируем....\n...\nВерховна Рада — 450 х****в  =???",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1210343/#18879442",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-20",
+      "time": "15:34",
+      "account": "SergKz",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: дык их ещё в советском МГИМО учили, помните же?\n... а \"Ч********я Обезьяна\" надо писать с большой буквы — президент всё–таки...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1210343/#18879463",
+      "archive": ""
+    }
+  ]
+}

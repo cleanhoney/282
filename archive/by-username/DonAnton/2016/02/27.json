@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-27",
+      "time": "10:31",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Есть анекдот:\nВо Львов приезжает русский, ну и опасаясь за свое благополучие пытается говорить на украинском.\nСтудент: Диду, а дэ тут останивка?\nДед: Зупынка ось там, а ты м*******у вжэ прыйихав\nСоветских времен анекдот...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1014611/#16765487",
+      "archive": ""
+    }
+  ]
+}
