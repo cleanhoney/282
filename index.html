@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=082499c7-8db7-408e-8343-4ec6d3a7028a">
+<link rel="stylesheet" href="style.css?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85">
 </head>
 <body>
 <header>
@@ -71,7 +71,7 @@
   </aside>
   <div class="side-art">
     <img class="side-pic" src="bender.webp" alt="" loading="lazy">
-    <a class="logo side-logo" href="https://base.garant.ru/10108000/34cf1a95f263311c1d1e79d6d700631d/" title="Статья 282 УК РФ" aria-label="Статья 282 УК РФ"><img src="logo-animated.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="66" height="56"><span aria-hidden="true">282</span></a>
+    <a class="logo side-logo" href="https://base.garant.ru/10108000/34cf1a95f263311c1d1e79d6d700631d/" title="Статья 282 УК РФ" aria-label="Статья 282 УК РФ"><img src="logo-animated.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="66" height="56"><span aria-hidden="true">282</span></a>
   </div>
   </div>
 
@@ -88,7 +88,7 @@
         <datalist id="userOptions"></datalist>
       </div>
     </div>
-    <div id="recList"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+    <div id="recList"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
   </section>
 </div>
 
@@ -99,7 +99,7 @@
   <p>Независимый архив, не связан с администрацией d3.ru.</p>
 </footer>
 
-<script src="common.js?v=082499c7-8db7-408e-8343-4ec6d3a7028a"></script>
+<script src="common.js?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85"></script>
 <script>
 const MONTHS = ["январь","февраль","март","апрель","май","июнь","июль",
   "август","сентябрь","октябрь","ноябрь","декабрь"];
@@ -438,7 +438,7 @@ function renderTop(){
   const top = rankOffenders(USERS).slice(0, TOP_N);
   if(!top.length){ list.innerHTML = `<li class="empty-msg">нет данных</li>`; return; }
   list.innerHTML = top.map(([name, n])=>
-    `<li class="${name===FOCUS_USER?"cur":""}">${offenderTag(name, USERS)}<a href="#user=${encodeURIComponent(name)}" title="${esc(name)}">${esc(name)}</a>`
+    `<li class="${name===FOCUS_USER?"cur":""}"><a href="#user=${encodeURIComponent(name)}" title="${esc(name)}">${esc(name)}</a>`
     + `<a class="n" href="${esc(offencesLink(name))}" title="Все нарушения ${esc(name)}">${fmt(n)}</a></li>`).join("");
 }
 
@@ -457,7 +457,7 @@ function renderFocus(){
   const bar = document.getElementById("focus");
   if(FOCUS_USER === null){ bar.hidden = true; return; }
   const n = (USERS && USERS[FOCUS_USER] && Number(USERS[FOCUS_USER].count)) || 0;
-  document.getElementById("focusUser").innerHTML = esc(FOCUS_USER) + offenderTag(FOCUS_USER, USERS);
+  document.getElementById("focusUser").innerHTML = esc(FOCUS_USER);
   document.getElementById("focusCount").textContent = `${fmt(n)} ${plural(n)}`;
   bar.hidden = false;
 }

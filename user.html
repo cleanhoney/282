@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=082499c7-8db7-408e-8343-4ec6d3a7028a">
+<link rel="stylesheet" href="style.css?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85">
 </head>
 <body>
 <header>
@@ -46,7 +46,7 @@
   </div>
   <nav class="pager" id="pagerTop" aria-label="Страницы"></nav>
   <div id="list"></div>
-  <div id="listLoader"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+  <div id="listLoader"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
   <nav class="pager" id="pagerBottom" aria-label="Страницы"></nav>
   <div class="list-panel">
     <img class="page-pic" src="proofs.jpg" alt="«Где пруфы, Билли? Нам нужны пруфы!»" width="600" height="452" loading="lazy">
@@ -60,7 +60,7 @@
   <p>Независимый архив, не связан с администрацией d3.ru.</p>
 </footer>
 
-<script src="common.js?v=082499c7-8db7-408e-8343-4ec6d3a7028a"></script>
+<script src="common.js?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85"></script>
 <script>
 const DEFAULT_PER_PAGE = 20;
 let PER_PAGE = DEFAULT_PER_PAGE;
@@ -200,7 +200,7 @@ function renderPage(){
   }
   document.getElementById("title").innerHTML = USER === null
     ? "Все нарушения"
-    : `Разносчик нацизма ${offenderTag(USER, USERS)}${authorLink(USER)}`;
+    : `Разносчик нацизма ${authorLink(USER)}`;
   document.getElementById("summary").innerHTML =
     (total === null ? "… нарушений" : `<b class="summary-total">${fmt(total)}</b> ${plural(total)}`)
     + (FROM || TO ? ` ${esc(rangeText())}` : "")

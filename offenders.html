@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=082499c7-8db7-408e-8343-4ec6d3a7028a">
+<link rel="stylesheet" href="style.css?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85">
 </head>
 <body>
 <header>
@@ -41,7 +41,7 @@
   </div>
   <div class="list-panel">
     <h3 class="panel-title">Тролльбат Вайфайно-Диванных Войск</h3>
-    <ol class="offenders" id="offenders"><li class="loading"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></li></ol>
+    <ol class="offenders" id="offenders"><li class="loading"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></li></ol>
     <p class="list-note" id="listNote" hidden></p>
     <img class="page-pic" src="proofs.jpg" alt="«Где пруфы, Билли? Нам нужны пруфы!»" width="600" height="452" loading="lazy">
   </div>
@@ -54,13 +54,13 @@
   <p>Независимый архив, не связан с администрацией d3.ru.</p>
 </footer>
 
-<script src="common.js?v=082499c7-8db7-408e-8343-4ec6d3a7028a"></script>
+<script src="common.js?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85"></script>
 <script>
 let USERS = null;     // username -> {count, months}
 let RANKED = [];      // [name, count], most records first
 let LISTED = [];      // RANKED with at least MIN records, the ones shown
 let MIN = 1;          // min_number_of_offences_to_enlist from config.json
-const DOZEN = 13;     // the first authors framed as «Элита батальона», the ones with a rank tag
+const DOZEN = 13;     // the first authors framed as «Элита батальона»
 
 // The author named in the URL, as offenders.html#{name}; null when there is none
 function anchoredName(){
@@ -95,7 +95,7 @@ function renderList(query = ""){
   document.getElementById("offenders").innerHTML = rows.length
     ? rows.map(([name, n, rank])=>
         `<li style="counter-set:rank ${rank}" data-name="${esc(name)}" class="${classes(name, rank)}">`
-        + `${offenderTag(name, USERS)}<a href="${esc(userLink(name))}" title="${esc(name)}">${esc(name)}</a>`
+        + `<a href="${esc(userLink(name))}" title="${esc(name)}">${esc(name)}</a>`
         + anchorHtml(name)
         + `<a class="n" href="${esc(offencesLink(name))}" title="Все нарушения ${esc(name)}">${fmt(n)}</a>`
         + `${statsLinkHtml(name)}</li>`).join("")

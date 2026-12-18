@@ -175,21 +175,11 @@ const KIND = {post:"пост", comment:"комментарий"};
 // "3 января 2026"
 function longDate(key){ const [y,m,d] = key.split("-"); return `${+d} ${MONTHS_GEN[+m-1]} ${y}`; }
 
-// The offender's rank tag from usernames.json, coloured by rank in style.css, given only to the top offenders; nothing for the others
-function offenderTag(name, usernames){
-  const u = usernames && Object.prototype.hasOwnProperty.call(usernames, name) ? usernames[name] : null;
-  const tag = u && typeof u.tag === "string" ? u.tag.trim() : "";
-  return tag
-    ? `<span class="tag rank" data-rank="${esc(tag)}" title="Ранг в «Аллее славы»">${esc(tag)}</span>`
-    : "";
-}
-
-// The author's d3.ru profile, marked as an external link and preceded by the rank tag when the authors are given;
-// unknown authors stay plain text
-function authorLink(name, usernames){
+// The author's d3.ru profile, marked as an external link; unknown authors stay plain text
+function authorLink(name){
   if(!name || name === "[unknown]") return `<span class="acct">${esc(name || "[unknown]")}</span>`;
   const url = `https://d3.ru/user/${encodeURIComponent(name)}/`;
-  return `${offenderTag(name, usernames)}<a class="acct" href="${esc(url)}" title="Профиль на d3.ru">`
+  return `<a class="acct" href="${esc(url)}" title="Профиль на d3.ru">`
     + `<img class="d3-icon" src="d3-ru.ico" alt="" width="16" height="16">${esc(name)}<span class="ext" aria-label="внешняя ссылка">↗</span></a>`;
 }
 
@@ -260,8 +250,8 @@ const LOADER_CYCLE = 7;
 function loaderHtml(){
   const delay = `animation-delay:-${(performance.now() / 1000 % LOADER_CYCLE).toFixed(2)}s`;
   return `<div class="loader" role="status"><span class="loader-bird" style="${delay}">`
-    + `<img class="to-right" src="logo-loader.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="57" height="49" style="${delay}">`
-    + `<img class="to-left" src="logo-loader-left.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-right" src="logo-loader.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-left" src="logo-loader-left.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="57" height="49" style="${delay}">`
     + `</span><span class="visually-hidden">Загрузка…</span></div>`;
 }
 
@@ -269,7 +259,7 @@ function loaderHtml(){
 // flaps in place with a message, any other error is named as it is
 function errorHtml(err){
   if(err instanceof TypeError)
-    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=082499c7-8db7-408e-8343-4ec6d3a7028a" alt="" width="57" height="49">`
+    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=d37fe201-ac5c-4091-bab9-9ff3d0649d85" alt="" width="57" height="49">`
       + `<p>Твой интернет пропал username!<br />Не пора ли протереть модемчик спиртиком?</p></div>`;
   return `<div class="empty-msg">Ошибка: ${esc(String(err))}.</div>`;
 }
@@ -297,9 +287,8 @@ const MONTHS_PREP = ["январе","феврале","марте","апреле"
 const STATS_PREVIEW = {width: 240, height: 64, left: 24, top: 6};   // left: room for the values, top: for the highest one
 const statsPreviewLoads = new Map();   // "user|YYYY-MM" -> Promise of the month's {date, count} days
 
-// The author in the preview's header, after the rank tag when the page has loaded the authors (USERS)
-const statsPreviewName = name =>
-  `${offenderTag(name, typeof USERS === "undefined" ? null : USERS)}<b>${esc(name)}</b>`;
+// The author in the preview's header
+const statsPreviewName = name => `<b>${esc(name)}</b>`;
 
 // The step of the preview's value lines: the smallest of 1, 2, 5, 10, 20, 50… that needs at most three lines up to max
 function statsPreviewStep(max){
@@ -383,14 +372,14 @@ function statsPreviewHtml(name, date, days){
   }
 })();
 
-// One record as a card, dated "11 декабря 2026, 05:54", the author after the rank tag and with the total number of
+// One record as a card, dated "11 декабря 2026, 05:54", the author with the total number of
 // offences when the authors are given; withTotal false leaves the total out
 function recordHtml(r, usernames, withTotal = true){
   const when = [r.date ? longDate(r.date) : "", r.time || ""].filter(Boolean).join(", ");
   return `
     <article class="rec">
       <div class="rec-head">
-        ${authorLink(r.account, usernames)}
+        ${authorLink(r.account)}
         <span class="tag kind">${KIND[r.kind]||esc(r.kind)}</span>
         ${r.community?communityLink(r.community):""}
         ${withTotal ? offenceTotalHtml(r.account, usernames) : ""}
