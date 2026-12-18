@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-16",
+      "time": "05:09",
+      "account": "sales",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Смотрю ты своего тестя любишь, колбасный иммигрант. Давай–давай его воспоминания, это ему что ли, ж*****у, при фашистах пиздато жилось, говно?\nДавай, в Израиль съезди с этой хохмочкой, тебя живо в асфальт укатают, гниду",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/714819/#13762898",
+      "archive": ""
+    }
+  ]
+}

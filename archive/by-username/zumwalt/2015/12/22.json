@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-22",
+      "time": "09:48",
+      "account": "zumwalt",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: а, то есть ж**ы как нигеры. Нигер нигера может таки нигером назвать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/954244/#16145873",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-22",
+      "time": "09:49",
+      "account": "zumwalt",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: с е*****и проблем нет, а вот с ж****и проблемно. Развелось дохуя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/954244/#16145882",
+      "archive": ""
+    }
+  ]
+}

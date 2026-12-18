@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-15",
+      "time": "11:08",
+      "account": "raskolnikov",
+      "community": "xepnya",
+      "kind": "comment",
+      "quote": "[user]: Псевдоучёный пишет, как рюски всю мировую цивилизацию сотворили, с фараонами водку пили, а потом проклятые е***и пришли и захватили русские города Иерусалим, Вену, и др.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/760811/#14341904",
+      "archive": ""
+    }
+  ]
+}

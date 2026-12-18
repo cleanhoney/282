@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-01",
+      "time": "17:28",
+      "account": "Заратустра",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Такая х******а мне подходит, я учёл)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/825733/#15084021",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-01",
+      "time": "18:03",
+      "account": "Заратустра",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Если украинец о себе говорит \"х***л\" или \"х******а\" — то чистокровные, не сомневайтесь. Даже если по факту не чистокровные, всё равно будут доказывать, что чистокровные, это тренд на несколько лет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/825733/#15084444",
+      "archive": ""
+    }
+  ]
+}

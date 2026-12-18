@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-16",
+      "time": "19:11",
+      "account": "Дон_Хуанек",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А то я уже вспомнил анекдот про Семёна в негритянском оркестре: \"Ты не знаешь этих е****в? Всюду влезут. Из негров только я и Циперович.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/671106/#13194132",
+      "archive": ""
+    }
+  ]
+}

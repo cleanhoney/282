@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-14",
+      "time": "21:11",
+      "account": "velovich",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "и х***ы еще говорят, что это у нас рабская идеология",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/736067/#14038736",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-14",
+      "time": "22:03",
+      "account": "velovich",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "блять даже мне трудно связать кдпв с х*****и. а я специалист",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/736131/#14039372",
+      "archive": ""
+    }
+  ]
+}

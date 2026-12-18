@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-24",
+      "time": "00:14",
+      "account": "tyt_kak_tyt",
+      "community": "true_ukraine",
+      "kind": "post",
+      "quote": "так что там у х****в?:)\nона ждёт её по выходным на остановке.:)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/792969/",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-24",
+      "time": "01:08",
+      "account": "tyt_kak_tyt",
+      "community": "true_ukraine",
+      "kind": "post",
+      "quote": "так что там у х****в? :)\nтеперь я знаю ВСЕ! :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/792991/",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-24",
+      "time": "23:28",
+      "account": "tyt_kak_tyt",
+      "community": "true_ukraine",
+      "kind": "post",
+      "quote": "так что там у х****в?:)\nТем временем в параллельной вселенной :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/793755/",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-24",
+      "time": "23:32",
+      "account": "tyt_kak_tyt",
+      "community": "true_ukraine",
+      "kind": "post",
+      "quote": "так что там у х****в?:)\nНефритовый как всегда прав!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/793758/",
+      "archive": ""
+    }
+  ]
+}

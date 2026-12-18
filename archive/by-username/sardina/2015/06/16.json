@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-16",
+      "time": "12:08",
+      "account": "sardina",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Фактчекинг должны делать ватники. Да и какое вам дело, это же не у х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/761448/#14352970",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-16",
+      "time": "21:49",
+      "account": "sardina",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Тема: \"А чё там у х****в?\" плавно перерастает в \"А ничёсе там у х****в!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/762139/#14358868",
+      "archive": ""
+    }
+  ]
+}

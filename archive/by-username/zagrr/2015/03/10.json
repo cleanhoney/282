@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-10",
+      "time": "16:47",
+      "account": "zagrr",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Антон зробив невеличку помилку. Там у тексті пісні звучить не \"Доси\", а \"Досить\".\nДо того ж, в к****о–ординському йєзигу це слово також залишилось ще з тих доординських часів, коли на болотах, які потім стануть Московією, жила невелика кількість слов`ян.\nhttp://dic.academic.ru/searchall.php?SWord=досыть&from=xx&to=ru&did=&stype=0\nУ білорусов \"досыць\", у поляків \"dosyc\", у чехів \"dost\", у словаків \"dosti\"...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/685426/#13399002",
+      "archive": ""
+    }
+  ]
+}

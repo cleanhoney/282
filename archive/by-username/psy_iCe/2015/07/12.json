@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-12",
+      "time": "09:47",
+      "account": "psy_iCe",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Ч****а — не тронь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/782730/#14627648",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-12",
+      "time": "14:10",
+      "account": "psy_iCe",
+      "community": "bratstvo",
+      "kind": "comment",
+      "quote": "[user]:\n\nКолорад(примерно равно) укроп= проплаченный или упоротый в своих националистических чувствах украинец.\nВатник–любой россиянин, с сочувствием смотрящий на братский народ Украины\nК***п–любой россиянин, поддерживающий ДНЛ,ЛНР, Крым.\nМ*****ь–к***п из москвы.\n\n[image: https://cdn.jpg.wtf/futurico/8f/f2/1435143138-8ff28335a462f31cfb8a7f48534debd9.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/782980/#14629321",
+      "archive": ""
+    }
+  ]
+}

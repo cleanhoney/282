@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-10",
+      "time": "14:33",
+      "account": "sardina",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Встречаются два е***я:\n— Слышал я «Битлз», не понравилось. Картавят, фальшивят... Что людям в них нравится?!\n— А где ты их слышал?\n— Да мне Мойша напел…\n\nЕсли в Питере покупали суррогат из винматериала, то это же несколько другая проблема, нет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/710226/#13705092",
+      "archive": ""
+    }
+  ]
+}

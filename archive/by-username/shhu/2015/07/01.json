@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-01",
+      "time": "13:32",
+      "account": "shhu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ниггер однозначно воспринимаются всеми, как оскорбление, х***ы — далеко не всеми воспринимается, как оскорбление.\nМногие еще воспринимают отмену скидки на газ как оскорбление — не сегодня–завтра начнут жаловаться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/774672/#14523099",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-01",
+      "time": "13:49",
+      "account": "shhu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: по Киеву идет в национальном наряде х***л. Ему встречается негр, одетый в такую же одежду.\nВылупился на негра и спрашивает:\n–»Може ти хочешь сказати, що ти украiнець?»\n–»Так, я украiнець.»\n–»А хто ж я тодi такий?»\n–»А біс тебе знає. Або ж*д, або м*****ь.»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/774672/#14523268",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-01",
+      "time": "17:20",
+      "account": "shhu",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: А умные шутки это какие? Про ватников и про Путина?\nПро х****в шутки глупые, а про ватников умные — так что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/774951/#14525322",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-01",
+      "time": "22:06",
+      "account": "shhu",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: А ты что, е***й — отвечать вопросом на вопрос?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/774951/#14527978",
+      "archive": ""
+    }
+  ]
+}

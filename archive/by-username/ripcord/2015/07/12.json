@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-12",
+      "time": "00:51",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Клятi м*****i!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/782847/#14626367",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-12",
+      "time": "02:14",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Ну а что, 5000 руб за одну зраду тоже деньги. Снял две качественные зрады — получил 10000 руб, а на них уже можно месяц кушать сало с пывом и еще за энторнет платить, чтоб на D3 продолжать разоблачать клятых м******в! Неплохой бизнэс для евро–украинцев в это смутное время!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/782847/#14626792",
+      "archive": ""
+    }
+  ]
+}

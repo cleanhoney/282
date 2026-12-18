@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-22",
+      "time": "12:45",
+      "account": "weltbewegung",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А если в предвыборной кампании будет сжигать е****в, будем сжигать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/766807/#14422224",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-22",
+      "time": "16:53",
+      "account": "weltbewegung",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Пунктом предвыборной программы было сжигание е****в. Пришлось сжигать, ничего не поделаешь, демократия на d3! Де–Мо–Кра–Ти–Я!\n\nСожги е***я, ведь это пункт программы президента!\nСожги е***я, не упусти момента!\nПусть пламя демократии горит подольше,\nдавайте–ка зарулим за е*****и еще и в Польшу!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/766954/#14425515",
+      "archive": ""
+    }
+  ]
+}

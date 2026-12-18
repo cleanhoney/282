@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-03",
+      "time": "11:10",
+      "account": "polonist",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Я уже говорил тебе, что ты не просто идиот, а больной идиот. Займись своим огородом. И да, тут уже все в курсе, что я из Беларуси. Только для тебя мир разделился на пиндосов, х****в и великих мудрых русских.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/727749/#13929284",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-03",
+      "time": "12:49",
+      "account": "polonist",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Так они ж тупые. Ты сам так говоришь. Вот и не слушай их. А ты ещё и повторяешь за ними. Опустился до уровня тупых х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/727749/#13929869",
+      "archive": ""
+    }
+  ]
+}

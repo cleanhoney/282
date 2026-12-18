@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-20",
+      "time": "17:36",
+      "account": "talla",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  слесарь ничего не знает, разве что что такой же слесарь из украины считает его к*****м, готов жечь калорадов и прочие радости.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/739987/#14096816",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-20",
+      "time": "17:50",
+      "account": "talla",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  да не телек тому причина. А родственные связи там.\nЧхать что там у х****в, как там мои?\nЭто у вас плохо и должен быть кто–то виноват. Ну не Петя же, в самом деле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/739987/#14096993",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-20",
+      "time": "21:49",
+      "account": "talla",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  ну не \"ж**ы\" же во всем виноваты, в самом деле! Не поляки, они европейцы.\n\nВраг должн быть один! Это Россия \"самоизолируется\". Ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/739987/#14099289",
+      "archive": ""
+    }
+  ]
+}

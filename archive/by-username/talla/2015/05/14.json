@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-14",
+      "time": "11:22",
+      "account": "talla",
+      "community": "politika",
+      "kind": "comment",
+      "quote": "[user]:  согласна, что всё было тихо в районе Донецка, но вот про ответную ненависть — не наблюдаю. Ни на массовых митингах, ни в частном общении. Это же просто дико.\n\nА \"м*******у на гиляку\" и прочие русофобские настроения трудно было не заметить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/735455/#14032416",
+      "archive": ""
+    }
+  ]
+}

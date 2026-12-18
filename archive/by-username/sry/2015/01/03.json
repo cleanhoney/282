@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-03",
+      "time": "07:56",
+      "account": "sry",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Как раз идеально вписывается в теорию, что он проплачен. Основные направления по которым разжигается ненависть российскими СМИ последнее время.\n[+] Х***ы\n[+] Либерасты\n[–] Проклятый запад/пендосы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/645257/#12769307",
+      "archive": ""
+    }
+  ]
+}

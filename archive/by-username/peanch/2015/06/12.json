@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-12",
+      "time": "07:32",
+      "account": "peanch",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В моем посте нет ни грамма пафоса, я не садомазохист. И с просьбой не считать чужие деньги вы тоже как–то немного мимо.. Уместнее было бы адресовать эту просьбу самому [user], неистово переживающему куда х***ы будут тратить европейские кредиты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/757901/#14318320",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-03",
+      "time": "23:15",
+      "account": "traffic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В России хоть что–то делают для поднятия имиджа — даже такой \"пустяк\". Подумаешь 20–30 предприятий открылось. Фууу. Главное что!? Правильно! Путин — тиран и злодей!\nА в Украине, что делают для поднятия имиджа? Ах да, стада псевдопатриотов ходят в вышиванках и кричат \"Слава Украине!\", \"Україна — це Європа!\", \"М******в на ножі!\", факельные шествия фашистов и нациков и т.д. и т.п. Это где таких PR–менеджеров то нашли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/776461/#14549038",
+      "archive": ""
+    }
+  ]
+}

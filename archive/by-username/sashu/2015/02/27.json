@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-27",
+      "time": "02:21",
+      "account": "sashu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "amon–mout: да понял я. не в курсе был. ты сам то знал, что наши нацики (и х***ы, кстати, тоже) переделали ее?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/678307/#13291235",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-27",
+      "time": "11:30",
+      "account": "sashu",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Элиты это бизнес. А мэры это чиновники. Это у х****в олигархам на откуп целые области и даже страну отдали. У нас они, как и в США, в тени немного.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/678434/#13293345",
+      "archive": ""
+    }
+  ]
+}

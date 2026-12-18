@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-20",
+      "time": "18:30",
+      "account": "reminor",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\n\"Х****м\" по какой–то нелепой причине досталась огромная часть советского индустриального и научного наследия...\n\nТо есть в СССР строили и развивали науку только русские а украинцы отдыхали в это время в Карпатах и Крыму и поэтому на это наследие не заслуживают?\n\nСтранно, вот если назвать тебя уебком тупорылым, то наверное бан а когда ты называешь целый народ — стадом вооруженных папуасов, то наверное все ок?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/789637/#14704034",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-20",
+      "time": "18:32",
+      "account": "reminor",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "C–Real:\nВаууу. Ну раскажи нам, недорогой ты наш, и кто же для тебя украинцы а кто х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/789637/#14704061",
+      "archive": ""
+    }
+  ]
+}

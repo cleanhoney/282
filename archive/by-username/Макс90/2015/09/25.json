@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-25",
+      "time": "09:25",
+      "account": "Макс90",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это х***ы.  У них всегда, в любом случае виновен кто–то, но не они.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/843951/#15298942",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-25",
+      "time": "17:47",
+      "account": "Макс90",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Слабовато. Нужно больше трэша и угара от х*********и тащемта например.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/844682/#15304283",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-06",
+      "time": "18:27",
+      "account": "sposterig",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: а завтра уже нет, завтра на службу, к*****в убивать. До следующего прадника — трезвость.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/908553/#15998202",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-06",
+      "time": "21:53",
+      "account": "sposterig",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: а зачем мне его знать? я же знаю, что на дётичке всегда к******и пасутся и непременно всё мне об этом рассскажут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/908553/#16000168",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-06",
+      "time": "21:58",
+      "account": "sposterig",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: ты прав, свинку вырастить и зерно на зиму подготовить — это в первую очередь; но ещё и винтовку смазать, чтобы к***п свинку и зерно опять не отнял.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/908553/#16000223",
+      "archive": ""
+    }
+  ]
+}

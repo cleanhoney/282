@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-14",
+      "time": "10:00",
+      "account": "pyq",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Из южного котла. Символично кстати что когда ополченцы окружали Мариуполь х********ы пытались вырваться из города не на запад, а на восток. Оно и понятно — дикие русские отмоют, откормят и домой отпустят, а на неньке придется отвечать за дезертирство.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/669384/#13173562",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-01",
+      "time": "13:23",
+      "account": "raggamuffin",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: там х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/849285/#15355870",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-01",
+      "time": "15:52",
+      "account": "raggamuffin",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: уважаемый не россиянин живущий в России, а вы где курсы проходили переквалификации со специалиста по х******у на спеца по Сирии?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/849285/#15357431",
+      "archive": ""
+    }
+  ]
+}

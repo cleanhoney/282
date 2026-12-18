@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-22",
+      "time": "23:54",
+      "account": "vitriform",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: Зря вы так. Не верить человеку в нике которого есть слово \"х***л\" совершенно невозможно.\nСейчас в Интернете это единственный и неоспоримый критерий достоверности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895226/#15856514",
+      "archive": ""
+    }
+  ]
+}

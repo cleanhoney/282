@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-06",
+      "time": "18:36",
+      "account": "Макс90",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Хм. Х***ы все равно своих спортсменов не выпустят, потому что это однозначно зрада.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/853358/#15403551",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-06",
+      "time": "21:04",
+      "account": "Макс90",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Виноваты будут клятi м*****i.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/853446/#15405229",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-14",
+      "time": "16:25",
+      "account": "yahoooch",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Знаю что могу быть зогбаненым, но не справедливее было бы назвать данный подсайт \"чо там у х****в\", как собственно И политоту \"в россии все плохо\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/735705/#14035749",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-14",
+      "time": "16:34",
+      "account": "yahoooch",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: По мне так унылая повестка дня. Чем вы лучше х****в тогда? Это как самоутверждение через высмеивание. Вот только политики в этом ноль. Так... скакание на пропогандистских костях",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/735705/#14035861",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-23",
+      "time": "12:32",
+      "account": "shpakoff",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: отан, х***л голозадый ахахахахахахаах\nкак думаешь крым вернуть, терпила? есть мысли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/958054/#16157559",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-23",
+      "time": "12:34",
+      "account": "shpakoff",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: все пищишь, голозадый х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/958054/#16157587",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-23",
+      "time": "19:44",
+      "account": "shpakoff",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: мучаюсь, с южмаша выгнали, налоги повысили, жкх повысили, цены взлетели, гривна по 25 стала, а была по 8! аааааааааааааааааааааахахахахах\nмучаюсь бля!\nголозадый тупой х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/958054/#16161438",
+      "archive": ""
+    }
+  ]
+}

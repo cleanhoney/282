@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-26",
+      "time": "18:17",
+      "account": "schaman",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Дядя, Вы идиот?\nКакой раб? Какой белый хозяин? Все время никто необижался на \"х****в\" и \"клятих м******й\". Теперь же вы выстроили из этого целую культуру \"обиженного притесняемого народа\". Как девочки: \"Сама придумала — сама обиделась\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/845545/#15312288",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-26",
+      "time": "21:12",
+      "account": "schaman",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: почему вы считаете, что х***л обижается на \"х***л\"?\n\nПотому что:\n\nВот такое великорусское \"уважение\". \"Х***ы, х****м, неуклюже посмеятся\"...\n   Написал [user] (Украина, Херсон) сегодня в 15.18 · ответить ↑",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/845545/#15313466",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-26",
+      "time": "21:53",
+      "account": "schaman",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: И да, почему вы считаете, что х***л обижается на \"х***л\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/845545/#15313808",
+      "archive": ""
+    }
+  ]
+}

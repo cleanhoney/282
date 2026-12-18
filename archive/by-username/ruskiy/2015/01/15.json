@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-15",
+      "time": "12:20",
+      "account": "ruskiy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А если предположить, что х***ы стреляли? Не в блокпост же. Зато в дорогу. Офигеть ополченцы стрелять из Града на 50км (?) с такой точностью первым пакетом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/650439/#12874208",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-15",
+      "time": "23:02",
+      "account": "ruskiy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну х***ы и к****ы были когда то. Другие реалии, другие исторические события породили те названия. Теперь вот по другому друг друга начали называть. Согласен, что \"укропы\" не комильфо. Но что делать? Правда же. \"Сепары\" ведь тоже существуют. Может и неверно в посте кто то это истолкует, но написал я это в смысле — \"х***л\", а не фашист. Изменился язык уже. Мне так кажется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/651553/#12881340",
+      "archive": ""
+    }
+  ]
+}

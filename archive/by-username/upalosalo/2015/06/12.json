@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-12",
+      "time": "23:09",
+      "account": "upalosalo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Все правильно, поддерживаю! Нужно что бы правильные х***ы отобрали раздербанили и продали эти сраные предприятия, что бы тупые неправильные х***ы, которые там работают, потеряли работу и ехали продаваться м******м, бабы на трассы, мужики на стройки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/759049/#14324664",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-12",
+      "time": "23:13",
+      "account": "upalosalo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: А мне сейчас дом лупят х***ы из ивано–франковска, целая бригада. Все щири патриоти, только вот работы в ненечке нема, а жрать хочется, а дохнуть за патрашенко не очень.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/759049/#14324695",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-23",
+      "time": "12:11",
+      "account": "slver",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nИз современных примет:\nХ***ы в армии — к котлам. Вот и отослали от греха подальше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/720288/#13837921",
+      "archive": ""
+    }
+  ]
+}

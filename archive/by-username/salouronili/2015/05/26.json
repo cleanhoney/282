@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-26",
+      "time": "06:55",
+      "account": "salouronili",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Putnik–ost: \"Принято бесится, когда х***ы, называют население России — холопами.\"\n\nА зачем вы внимание обращаете на эти унылые выкрики? У них каждый день десятки подобных случаев происходят, и все сидят с языком в жопе.\nУ нас куча резонансных событий происходила, и власть начинала шевелиться под общественным мнением. У х****в такого не было и нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/744100/#14149523",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-26",
+      "time": "18:23",
+      "account": "salouronili",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "х****м пускай продадут, а то у них адмиралов больше чем судов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/744592/#14156347",
+      "archive": ""
+    }
+  ]
+}

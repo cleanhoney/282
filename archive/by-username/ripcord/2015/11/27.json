@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-27",
+      "time": "20:40",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Х***ы п̶и̶ш̶у̶т̶ ̶п̶и̶с̶ь̶м̶о̶ лижут очко турецкому султану.jpg",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/899640/#15912537",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-27",
+      "time": "21:54",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну и что? Недавно и с х*****и в десна долбились, а теперь Крым вернулся домой, а вы в Европе!\nВы же в Европе уже, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/899361/#15913323",
+      "archive": ""
+    }
+  ]
+}

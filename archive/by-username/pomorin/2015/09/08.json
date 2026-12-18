@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-08",
+      "time": "15:32",
+      "account": "pomorin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Е***и орут: \"не пущать!\", русские: \"они все засрут!\"\nкуда катится этот мир...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/830442/#15147209",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-08",
+      "time": "16:01",
+      "account": "pomorin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: плохие е***и в 1940 году на пароходе океан весь исплавали, спасаясь от Гитлера — нигде эти наглые и ленивые беженцы не пригодились, пришлось вернутся в тамошний ИГИЛ, прям в газенвагены.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/830442/#15147554",
+      "archive": ""
+    }
+  ]
+}

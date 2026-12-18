@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-01",
+      "time": "13:23",
+      "account": "rezoner_s",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Янки, лабусы, ары или чалдоны обижаются на исторически сложившиеся прозвища?\nКак может американская компания судить Чехова или Бродского?\n\nСтране, где 20 лет скандировали \"Бей м*****я, складайте трупы\" позорно выискивать обиды на ровном месте. Это не 5/6 суши, а гетто народностей, живущих на подачки с чужого стола.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/774672/#14523024",
+      "archive": ""
+    }
+  ]
+}

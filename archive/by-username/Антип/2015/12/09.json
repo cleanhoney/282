@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-09",
+      "time": "17:13",
+      "account": "Антип",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:\nВот мой ватный коктейль отзывав (в конце даже два добрых):\n«салоёб+политота»\n«минус в мувис, два минуса»\n«Х******т»\n«мразь»\n«мудак»\n«бот–МРАЗЬ, фашист, штатовский холуёк, хуйло ебаное»\n«еврохохол»\n«ок»\n«\"Чтобы жить в России нужно иметь стальные колени.\"»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/910530/#16029125",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-23",
+      "time": "17:29",
+      "account": "striker",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "piton–vas:\n–Х***********й\n–раб ёбаный\n–обижается на протоукра\n–«биолог?»\n....\n\nИтак, у нас видимо есть пару человек, у которых хватает настойчивости в заполнении глубоко спрятанных полей. Но окраска этого действия разная — политическая, образовательная, социальная я бы даже сказал. А смысл, этого безусловно веселого мероприятия, сводится к тому, чтобы в будущем, не дай бог случайно потратить плюсик на этого Х***********Я ЕБАНОГО! Я польщен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895759/#15862357",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-23",
+      "time": "17:35",
+      "account": "striker",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Надо новый подсайт \"х***********я\" — украинская лепра.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895759/#15862422",
+      "archive": ""
+    }
+  ]
+}

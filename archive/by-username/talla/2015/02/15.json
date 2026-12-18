@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-15",
+      "time": "09:43",
+      "account": "talla",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  Нахальный сразу Ходора притащит... А то и Березовского. Тогда наше е*******е правительство быстро договорится с Украинским е*******м правительством и будет всем счастье. То есть не всем, а избранным.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/670473/#13180720",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-15",
+      "time": "09:56",
+      "account": "talla",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  да, жаль, падлюка, не  дожил. Теперь вот нет у нас годной е*******й фамилии с видным прошлым! Горе–горе!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/670473/#13180784",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-18",
+      "time": "12:18",
+      "account": "rbbb",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а, ну ненадолго тебя хватило. Всех с тобой несогласных — убить. Особенно, если они умнее, и ты не можешь переспорить. Особенно душевно на фоне заверений, что русские — мирный народ, и никому зла не желают, ни е****м, ни украинцам. Продолжай, лучше, чем ты сам вас дискредитируешь — никто не сможет.\n\nЗы. А е***й Никпо в отличной компании оказался. Нет большего мудака, чем е***й, ставший своим у антисемитов",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/652367/#12902798",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-18",
+      "time": "12:57",
+      "account": "rbbb",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: е***й никпо и черносотенцы, картина маслом. Спроси у своих друзей, может, тебя тоже зря во время холокоста не шлепнули? Или ты уже давно гусский? Или ты все таки русский?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/652367/#12903014",
+      "archive": ""
+    }
+  ]
+}

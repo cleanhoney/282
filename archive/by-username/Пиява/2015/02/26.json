@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-26",
+      "time": "22:25",
+      "account": "Пиява",
+      "community": "oko",
+      "kind": "comment",
+      "quote": "[user]: А х***ы взрывают бомбы в русских городах, на похоронах?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/677935/#13289148",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-26",
+      "time": "22:37",
+      "account": "Пиява",
+      "community": "oko",
+      "kind": "comment",
+      "quote": "[user]: Я вам, юноша, первая вопрос задала. Что это у вас за е*******е замашки — вопросом на вопрос отвечать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/677935/#13289265",
+      "archive": ""
+    }
+  ]
+}

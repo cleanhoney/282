@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-22",
+      "time": "15:50",
+      "account": "Макс90",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Напоминаю,до этого они запретили собственным фермерам продавать продукцию,  так что прыжки с разбега на грабли это национальный х********т.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/894837/#15852577",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-22",
+      "time": "15:56",
+      "account": "Макс90",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Сначала \"это не мы\", затем \"а нас за шо \". Вы, х***ы, настолько предсказуемы, что даже неинтересно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/894837/#15852620",
+      "archive": ""
+    }
+  ]
+}

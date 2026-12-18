@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-27",
+      "time": "16:50",
+      "account": "rongo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ой, пропустил твой милый комментарий. А ты сам–то кто таков, чтоб вот так вот спрашивать? Думаешь, переехав из х********х ебеней в канадские, ты стал умнее, благороднее и чище? Хрен там, селюк.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/843808/#15318843",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-27",
+      "time": "19:08",
+      "account": "rongo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: забавно наблюдать эту особую канадскую гордость бывших бердичевских анастезиологов. Образование, кстати, ты всё равно за счёт СССР получил, а не в \"независимой Украине за свои\". Подумай, откуда может взяться сам институт высшего образования. Так что ты нам, к*****м, должен, селюк.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/843808/#15319676",
+      "archive": ""
+    }
+  ]
+}

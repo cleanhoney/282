@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-17",
+      "time": "20:41",
+      "account": "severnyj",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "У него не только жены и детей нет. Ему еще и мужука отчаянно не хватает. Либерасты и пидорасты, следующая попытка. А то как то ж***о вышло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/716223/#13781889",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-17",
+      "time": "21:26",
+      "account": "severnyj",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А минусанувшие обиделись на укров,  или принципиально и в корне не согласны?\nЕсли что, то укров и х****в от украинцев я различаю. Это небо и подземелья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/715978/#13782352",
+      "archive": ""
+    }
+  ]
+}

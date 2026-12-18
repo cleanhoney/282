@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-29",
+      "time": "10:17",
+      "account": "salouronili",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ага мое. А еще я х***л, чистокровнее всех скачущих селюковских свиномитов, выдающих себя за патриотов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/847407/#15333672",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-29",
+      "time": "21:15",
+      "account": "salouronili",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Никчемные х*******ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/847988/#15340260",
+      "archive": ""
+    }
+  ]
+}

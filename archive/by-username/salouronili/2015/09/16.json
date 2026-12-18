@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-16",
+      "time": "21:25",
+      "account": "salouronili",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "После полутора лет войны? Подписал санкции против военного противника №1, сроком на 1 год?\nХ***ы, це перемога же, с чем вас и поздравляю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/837492/#15223387",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-16",
+      "time": "21:28",
+      "account": "salouronili",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "х****м на заметку",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/837398/#15223414",
+      "archive": ""
+    }
+  ]
+}

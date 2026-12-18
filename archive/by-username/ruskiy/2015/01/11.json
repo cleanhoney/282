@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-11",
+      "time": "12:46",
+      "account": "ruskiy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ч***в — проны–ыра. И до Украины добрался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/648827/#12832754",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-11",
+      "time": "19:23",
+      "account": "ruskiy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Посмотрите на наших нациков маршами ходящих и зигующих. Вы не будете с ними воевать? А я буду. И много кто будет. Гляньте на Украину. Почему их нацики воюют с нами и кричат \"м*******у на гиляку\", а наши при этом их поддерживают \"Сало уронили\"? А немецкие нацики будут орать \"рюс на танк гусеница!\"  \" в газен ваген неполноценных и биореактор\". А французкие \"Наполеон приде, порядок наведе!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/648832/#12835741",
+      "archive": ""
+    }
+  ]
+}

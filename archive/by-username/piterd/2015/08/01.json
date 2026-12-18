@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-01",
+      "time": "09:15",
+      "account": "piterd",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Кто не встал, тот х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/799908/#14812441",
+      "archive": ""
+    }
+  ]
+}

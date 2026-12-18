@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-22",
+      "time": "03:23",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Приятно, когда неудачики вроде юзернэйма qqshka минусуют такие посты.\n\nКукушка, раз уж ты пришел сюда, расскажи, пожалуйста, м*****и тебя наконец взяли на работу в Москву, куда ты так стремился и рекламировал себя? Или ты до сих пор сидишь на Украине как чмо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/957070/#16144810",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-22",
+      "time": "03:29",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Вот что с ним не так?\nКак он это себе представляет? Он вообще в своем уме?\nХ***ы, что с ним происходит? Он у вас там что, бухает?\nМожет, нюхает?\n\nОн бухает    +\nОн нюхает –",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/957086/",
+      "archive": ""
+    }
+  ]
+}

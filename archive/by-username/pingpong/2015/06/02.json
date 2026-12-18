@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-02",
+      "time": "04:02",
+      "account": "pingpong",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Не поверю. Поехали бы, в Москву, Ростов, Питер, понял бы. Профита не вижу ехать от одних ч***к к другим.\n\nТетка моя с Донбасса, жила у нас, уехала к дочке в Уфу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/749819/#14218620",
+      "archive": ""
+    }
+  ]
+}

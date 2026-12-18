@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-28",
+      "time": "08:47",
+      "account": "s320",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: может сделаете отдельный пост про это?\nИнтересно же.\nНе про ж***в и пиндосов, конечно, а про желание камбэка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/872396/#15614974",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-28",
+      "time": "11:21",
+      "account": "s320",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "так значит х***ы...\n Сразу всплывает картинка: здоровенный негр в черных очках протягивает пареньку в вышиванке, с чубом, усами и раскосыми глазами ладони, на одной из которых красный снегирь, на другой черный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/872841/#15616106",
+      "archive": ""
+    }
+  ]
+}

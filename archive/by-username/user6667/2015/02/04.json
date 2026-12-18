@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-04",
+      "time": "01:27",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: у нас просто решили дать симметричный ответ знаменитому лозунгу \"про кухарку\" и показать, что не только любая кухарка, но и боксер с отбитыми мозгами (посстравматическая энцефалопатия) может управлять столицей целого государства! Завидуйте, к****ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/662751/#13069481",
+      "archive": ""
+    }
+  ]
+}

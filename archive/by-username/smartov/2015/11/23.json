@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-23",
+      "time": "01:07",
+      "account": "smartov",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: оце мне як х***у всегда было интересно, почему что_угодно_вне_россии от СССР республикам досталось \"халявно\". Но если это нечто внутри России и досталось ей так же халявно (интересно а кому нужно было платить, а?) то в этом случае всё норм.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895099/#15856948",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-23",
+      "time": "18:38",
+      "account": "smartov",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: обнимемся?\n«МРАЗЬ, фашист, долбоёб, хуйло ебаное» написал некто,\tещё?\n«Х********а»\tнаписал некто 02.10.2014,\tещё?\n«укроебанашка (–)»\tнаписал некто 30.10.2014,\tещё?\n«салоёб»\tнаписал некто 27.08.2015,\tещё?\n«Хохдятский уёбок»\tнаписал некто 15.03.2015,\tещё?\n«Хологондоний–Гомосятка»\tнаписал некто 19.03.2015,\tещё?\n«Укробот–сказочкик»\tнаписал некто 04.11.2014,\tещё?\n\nПрикольно почитать что говорят люди, когда никто не слушает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895773/#15863309",
+      "archive": ""
+    }
+  ]
+}

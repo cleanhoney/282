@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-21",
+      "time": "11:03",
+      "account": "weltbewegung",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Просто некоторые люди хотят ненавидеть \"ч***к\" и сваливать все проблемы на них, но не хотят слыть при этом расистами. Вот и выкручиваются как могут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/866332/#15546955",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-21",
+      "time": "11:22",
+      "account": "weltbewegung",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да, Носик является фашистом, я это подтверждаю и был очень разочарован этим фактом. Многие е****и съехали на религиозном противостоянии мусульманам, как и наоборот. Религя — зло и не я это придумал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/866332/#15547109",
+      "archive": ""
+    }
+  ]
+}

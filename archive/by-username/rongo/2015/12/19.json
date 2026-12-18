@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-19",
+      "time": "18:00",
+      "account": "rongo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: да тут целая плеяда колбасной эмиграции — Помоин, Псой, Онлукер, Бармалини и этот вот офранцузенный х***о–пидорок. Свинья перебежала в чужой сытый хлев и теперь оттуда бодро хрюкает про человеческие ценности и другую жизнь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/949567/#16123031",
+      "archive": ""
+    }
+  ]
+}

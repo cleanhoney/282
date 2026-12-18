@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-17",
+      "time": "06:33",
+      "account": "piton-vas",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ну, не горжусь, конечно.\nНо это не моя сильная сторона, точно.\nто, что по оценке тут записывают в х******е шпионы тут никого не смутило, я посмотрю (;",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737400/#14060121",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-17",
+      "time": "16:03",
+      "account": "piton-vas",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: блять, да при чем здесь украина?\nу вас любая тема сводится к х****м, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737400/#14063112",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-17",
+      "time": "17:31",
+      "account": "piton-vas",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Серьезно? Можно только про прекрасную Россию говорить? А иначе станешь про–х*******м комментатором?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737400/#14063877",
+      "archive": ""
+    }
+  ]
+}

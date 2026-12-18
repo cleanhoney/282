@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-01",
+      "time": "23:09",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Ляхи х****в в брички веками запрягали и сии планы не оставили поныне",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/703226/#13619288",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-01",
+      "time": "23:57",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ти прав, братик! Ляхи м******в люто ненавидять, а нас х****в — просто обожнюють! Будуть нам п'яти чесати і свиней за нас пасти, а ми ляжемо у полi на соломі і будемо співати українську народну: їхали козакииии, побачилииии Галююююю, хуйло закричалииииии.....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/703226/#13619774",
+      "archive": ""
+    }
+  ]
+}

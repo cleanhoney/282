@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-20",
+      "time": "22:08",
+      "account": "pomorin",
+      "community": "politika",
+      "kind": "comment",
+      "quote": "[user]: а цветные камушки и горючие ж******и им дикари за бусики и пластмассовые колечки в нос и так подгонят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/740208/#14099491",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-20",
+      "time": "22:29",
+      "account": "pomorin",
+      "community": "politika",
+      "kind": "comment",
+      "quote": "[user]: а цветные камушки и горючие ж******и им дикари за бусики и пластмассовые колечки в нос и так подгонят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/740208/#14099748",
+      "archive": ""
+    }
+  ]
+}

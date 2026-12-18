@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-03",
+      "time": "19:39",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: От кого они защищали Украину? Приехала к*******я орда на танках и начала захватывать на Донбассе Неньку? Так?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/751117/#14237005",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-03",
+      "time": "20:58",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "\"...деятельность белоруса привела к \"неэффективным действиям\" сотрудников польской спецслужбы\"\n\nКлятi м*****i!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/751456/#14237781",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-03",
+      "time": "23:44",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Чувак, расслабься, это квартира, а не дом. К тому же, у х****в счетчик, а в Питере это расчет по нормативу, счетчики в Питере в квартирах не устанавливают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/751526/#14239602",
+      "archive": ""
+    }
+  ]
+}

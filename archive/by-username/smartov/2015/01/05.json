@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-05",
+      "time": "23:25",
+      "account": "smartov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я написал про разные модели мира — вы начали х*******ч. Welcome to politics.d3.ru",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/646028/#12787275",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-05",
+      "time": "23:26",
+      "account": "smartov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: это х*******ч. у меня есть что ответить [user] по всем пунктам, но я хотел поговорить о других вещах, а он по старинной русской традиции перевел разговор в плоскость \"а ты сам с какого раёна\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/646028/#12787287",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-05",
+      "time": "23:27",
+      "account": "smartov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user] зачем вы начинаете две ветки х********а одновременно и почему вас за это плюсуют?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/646028/#12787298",
+      "archive": ""
+    }
+  ]
+}

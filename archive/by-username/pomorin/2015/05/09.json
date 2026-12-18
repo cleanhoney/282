@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-09",
+      "time": "15:23",
+      "account": "pomorin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: фигня, е***и убегание из египетского плена до сих пор празднуют. Есть с кого пример брать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/731566/#13989213",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-09",
+      "time": "18:04",
+      "account": "pomorin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: где вы у меня нашли слова \"военное поражение в войне\"? Вы точно сам с собой не спорите?\nНу да, конечно, е*******е гетто...\nо, про трупы началось..\nЗа своих граждан несет отвественность свое правительство, в первую очередь. Оно, вообще–то, для того и приставлено,  а не для того, чтобы ему все жопу лизали. По крайней мере изначально так было задумано. Если проебали все — то и пусть отвечает.\nЧто в моих умозаключениях вас не устраивает? Приведете в пример США, где негров вешают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/731825/#13990326",
+      "archive": ""
+    }
+  ]
+}

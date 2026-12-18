@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-26",
+      "time": "01:43",
+      "account": "rongo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: какой, нахуй, львовявин — он чистый людоед, к**********т и крымнаш. Ориентацией, да, не вышел. Но не настолько х***л же.\nА ты денег плати, чтобы тут вот так с нами разговаривать. Тут роуминг, бля.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/843808/#15308244",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-26",
+      "time": "22:02",
+      "account": "rongo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: У Тугезы были и на Украине проекты, по–моему. Но мастеру художественного свиста это тяжело объяснить. Х***ы вообще крайне неохотно расстаются с деньгами — гляньте на основных потребителей халявы на рутрекере.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/843808/#15313895",
+      "archive": ""
+    }
+  ]
+}

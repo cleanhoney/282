@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-27",
+      "time": "20:15",
+      "account": "pomorin",
+      "community": "america",
+      "kind": "comment",
+      "quote": "[user]: Встречаются два приятеля, один другому говорит: \"Я больше не могу с тобой дружить, ты не толерантен и антисемит\" — \"Это я–то антисемит? Да у меня муж е***й!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/771666/#14486937",
+      "archive": ""
+    }
+  ]
+}

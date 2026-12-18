@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-13",
+      "time": "02:47",
+      "account": "qwerty11",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: А чё вы славян за полных мудаков держите? \"потому поляков и перевели на латиницу.\" Прям взяли и перевели. Е***и, наверное, перевели. Или марсиане.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/887148/#15765184",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-20",
+      "time": "20:59",
+      "account": "Абракадабрский",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я только замечу, что майдан, простите, революция девятьсот пятого года закончилась банальными е********и погромами. Кто–то сумел (или само получилось?) направить возмущённый хаос в нужное русло и на этом всё закончилось. У политиков и людей бигбизнеса нет национальности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/691041/#13500974",
+      "archive": ""
+    }
+  ]
+}

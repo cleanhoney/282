@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-06",
+      "time": "11:06",
+      "account": "svidomit",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Киев барыжит американским оружием в Сирию. Причем сирийским властям, с которыми Вашингтон по сути воюет\n\"В статье издание приводит ряд подтверждающих документов. В частности, письмо с перечнем американского оружия, который оказался идентичен списку вооружения, которое киевские власти запрашивали у США для своих Вооруженных сил.\"\n\nКакой лихо закрученный сюжет. Х***ы молодцы, я тоже так хочу научиться зарабатывать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/664635/",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-06",
+      "time": "11:19",
+      "account": "svidomit",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Но поржать над х*****и все равно же здорово. Заряд бодрости на весь день. С пятницей!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/664635/#13091701",
+      "archive": ""
+    }
+  ]
+}

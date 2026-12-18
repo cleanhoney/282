@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-21",
+      "time": "15:24",
+      "account": "smartov",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: ты сам виноват смертный. Когда на сайте вата пишет \"Украина\" у меня загорается красная лампочка в коморке и вызывается отряд ботов вышиватников рвать к*******е пуканы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/739358/#14105997",
+      "archive": ""
+    }
+  ]
+}

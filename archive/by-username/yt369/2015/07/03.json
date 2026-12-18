@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-03",
+      "time": "12:14",
+      "account": "yt369",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "\"При прочих равных и остальных нюансах ситуации, я бы не хотел, чтобы неизвестные граждане известных стран запрещали гражданам моей страны говорить на родном языке\", — прокомментировал Ксензов и заметил, что его самого зачастую называют \"х****м\". \"Забавно то, что меня как раз часто х****м и называли по месту рождения и отрочества. Ирония, парадокс, однако\", — написал чиновник.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/776383/#14542963",
+      "archive": ""
+    }
+  ]
+}

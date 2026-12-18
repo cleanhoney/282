@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-12",
+      "time": "08:48",
+      "account": "volobuev",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "вот это х*********а, мухахаха!11",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/711662/#13720533",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-12",
+      "time": "17:55",
+      "account": "volobuev",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: Не имею ничего против любой сатиры, хотелось бы качества и продолжения. Просто хотелось бы понять коим краем сия шняга относится к х****м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/711662/#13724279",
+      "archive": ""
+    }
+  ]
+}

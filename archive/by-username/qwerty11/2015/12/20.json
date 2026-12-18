@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-20",
+      "time": "10:56",
+      "account": "qwerty11",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Gek–Tor: Ох не шейте вы, е***и, ливреи...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/953955/#16128077",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-20",
+      "time": "22:31",
+      "account": "qwerty11",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Меня можно. Е***ю можно, а не е***й рискует получить в харю.\n\nА \"ж*******я ванилька\" это просто смешно. Как \"белая горячка\" — \"русская болезнь\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/954244/#16132983",
+      "archive": ""
+    }
+  ]
+}

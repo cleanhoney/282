@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-21",
+      "time": "20:12",
+      "account": "raggamuffin",
+      "community": "stolcom",
+      "kind": "comment",
+      "quote": "[user]: А с кем мириться? С этим существом исходящим слюнями «говно! говно! к***п! отъебитесь!»? Не смеши.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/956516/#16141615",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-21",
+      "time": "22:26",
+      "account": "raggamuffin",
+      "community": "stolcom",
+      "kind": "comment",
+      "quote": "[user]: Что вас тут смущает? Х***л? Я не пишу украинец потому что, это для меня несколько разные понятия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/956516/#16143020",
+      "archive": ""
+    }
+  ]
+}

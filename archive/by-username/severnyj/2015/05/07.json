@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-07",
+      "time": "10:21",
+      "account": "severnyj",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Легко. Е***и и жрецы (ж**ы) разные люди и живут в разных пространствах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/730190/#13966313",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-07",
+      "time": "21:41",
+      "account": "severnyj",
+      "community": "speakers-corner",
+      "kind": "comment",
+      "quote": "Мда. Х********ь. И как общаться? Может перебанить всех свидомых провокаторов? Но и это не выход.?\nХочется забить уже полностью на общение в инете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/730932/#13973702",
+      "archive": ""
+    }
+  ]
+}

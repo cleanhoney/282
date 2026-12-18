@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-07",
+      "time": "10:30",
+      "account": "sposterig",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "ну, нормально сказал! ненавистная Москва — это вообще красава, [user], жги! Только чего ж на к*******м–то? Ты нормально пиши, по–европейски.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/881732/#15710719",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-07",
+      "time": "12:01",
+      "account": "sposterig",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: ты смотри, тикает. это он откуда тикает, с Иловайска? вот же нефарт. А с другой стороны, чего ещё он от к*****в ждал? Они всех щемят, такая уж ихняя порода мутная. Ну ничего, сейчас Донец перейдёт, а дальше уже русские не сунутся, там \"Айдар\" им навешал. бодрячком пацанчики!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/881732/#15711237",
+      "archive": ""
+    }
+  ]
+}

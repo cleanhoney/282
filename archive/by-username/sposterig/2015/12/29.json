@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-29",
+      "time": "00:21",
+      "account": "sposterig",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]:\nВ \"Стихах\" м*********й х*******ч.\nИ ватный плач.\n\n — так грамматически правильно получается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/962017/#16205919",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-29",
+      "time": "00:25",
+      "account": "sposterig",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: можно вынуть к****а из К********а, но нельзя вынуть К*******н из к****а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/962017/#16205947",
+      "archive": ""
+    }
+  ]
+}

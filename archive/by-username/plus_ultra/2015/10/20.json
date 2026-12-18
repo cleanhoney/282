@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-20",
+      "time": "20:11",
+      "account": "plus_ultra",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вы меня пытаетесь убедить в полной безопасности этой фразы?\nЯ искренне не понимаю в таком случае, зачем ее кричать? И почему тогда м*****и, а не белорусы или индусы?\nПочему не, к примеру, \"м******м — мороженое\", раз кругом все такие доброжелательные?\n\nЯ не приписываю этой кричалке каких–то кровавых последствий.\nНо не могу заметить, что слышать ее в контексте сложных отношений с Россией и от лиц, которые симпатизируют националистической риторике — это как минимум настораживает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/865566/#15541829",
+      "archive": ""
+    }
+  ]
+}

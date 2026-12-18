@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-04",
+      "time": "22:58",
+      "account": "s320",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: мне очень интересно услышать развернутый ответ на такого типа сообщение хоть от одного патриота.\nНо они будут скалиться, чесаться, бормотать, лопотать, кидаться ж****м и не очень\nкалом, в конце концов забанят, но никогда не ответят. При этом они суровы, важны, нахмурены, и всегда знают, что генералиссимусу виднее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/907206/#15984104",
+      "archive": ""
+    }
+  ]
+}

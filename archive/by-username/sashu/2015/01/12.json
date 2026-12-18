@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-12",
+      "time": "03:48",
+      "account": "sashu",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ну если и они будут косячить, то можно и их. Недавнюю манежку помнишь? Когда фаната убили? После этого мусора всех х***й причесали. Всех старейшин вызвали в органы и все им объяснили. А те своей молодости мозги вправили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/649212/#12840103",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-12",
+      "time": "04:03",
+      "account": "sashu",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: это когда при задержании мусор упал и голову насмерть разбил? Это другая была история. Тогда все московские овощебазы у х***й отжали под собянина. Точнее под город.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/649212/#12840170",
+      "archive": ""
+    }
+  ]
+}

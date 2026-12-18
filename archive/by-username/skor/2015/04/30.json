@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-30",
+      "time": "09:49",
+      "account": "skor",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Для того, чтобы телезрители в очередной раз получили ответ на вопрос \"Что там у х****в?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/725167/#13905772",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-30",
+      "time": "11:01",
+      "account": "skor",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х***ы разучились играть в бильярд...\n\n[image: https://cdn.jpg.wtf/futurico/8f/ca/1430380894-8fca7f0a44b2722369188f041f5d8ce2.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/725167/#13906322",
+      "archive": ""
+    }
+  ]
+}

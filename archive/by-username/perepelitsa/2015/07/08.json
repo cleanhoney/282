@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-08",
+      "time": "22:32",
+      "account": "perepelitsa",
+      "community": "bratstvo",
+      "kind": "comment",
+      "quote": "[user]: Как же вы достали со своей риторикой про \"братские народы, нож в спину, оккупация, мы на вас теперь на всю жизнь обиделись, не забудем не простим\"\n\"М******й на ножи!\" кричали? \"М*******у на гиляку!\" кричали? Скакали? Ай, Моська, знать она сильна, что лает на слона.\nИ тут, ВНЕЗАПНО, солдатским сапогом в харю. Ой вей, а нас то за что?\nНу обижайтесь дальше, вы наверное догадываетесь, что с обиженными делают, ваши сопли и слюни всем до одного места, станцию \"Братские народы\" поезд уже проехал",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/780365/#14597975",
+      "archive": ""
+    }
+  ]
+}

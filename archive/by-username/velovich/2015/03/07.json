@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-07",
+      "time": "22:51",
+      "account": "velovich",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: почему флаг воткнут в симферополь? это слишком нейтрально. логичнее было бы воткнуть в севастополь, или в бахчисарай в крайнем случае. а за карму не беспокойтесь. я перестал беспокоиться, когда понял, что тут болото с квакающими х*****и. всего два–три поста от души, и за сутки карма –80",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/684221/#13378112",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-07",
+      "time": "22:57",
+      "account": "velovich",
+      "community": "starosti",
+      "kind": "comment",
+      "quote": "слава тебе господи, х****в в этот сезон замечено не было",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/684263/#13378153",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-15",
+      "time": "13:22",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Путин придет — порядок наведет! Х***а на ножи! Убей предателя–либерала...И так, сука, пол страны: везде, в интернетах, в СМИ, на улицах...\nЭто же лютый пиздец!  Такое даже представить страшно! А для Украины это норма..Тьфу...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/836141/#15209397",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-04",
+      "time": "01:35",
+      "account": "pomorin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ах, Париж! Вы там были легально, я надеюсь?\nИ да, как жить с мусульманами у е****в точно не надо учиться. Вот как не надо жить с мусульманами — это вот пожалуйста.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/827271/#15107524",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-04",
+      "time": "15:14",
+      "account": "pomorin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Поощрении? Вы, наверное по ссылке не ходили. Это уже было, когда беженцев к себе не пускали. Только жто не арабы были, а е***и,  и не в Европу, а из Европы. При чем тут Израиль вообще?\nпо \"вопросом не владеете\" угадал вашу страну не заходя в профиль.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/827271/#15112500",
+      "archive": ""
+    }
+  ]
+}

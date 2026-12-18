@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-14",
+      "time": "17:50",
+      "account": "skypostal",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Мне вот интересно, можно хоть один пруфф где \"х***ы\" поддерживают ИГИЛ? По примеру вот таких только про украинцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/860071/#15485033",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-14",
+      "time": "18:56",
+      "account": "skypostal",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Поздравляю  у вас ХГМ( х***ы головного мозга).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/860049/#15485659",
+      "archive": ""
+    }
+  ]
+}

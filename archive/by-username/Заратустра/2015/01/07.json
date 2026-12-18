@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-07",
+      "time": "21:33",
+      "account": "Заратустра",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "И шо, они там м******й не поели?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/647199/#12802341",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-07",
+      "time": "21:47",
+      "account": "Заратустра",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Я хоть и атеист, но московских х****в в московском торговом центре обижать не позволю, поэтому минус)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/647199/#12802490",
+      "archive": ""
+    }
+  ]
+}

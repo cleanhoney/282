@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-26",
+      "time": "23:05",
+      "account": "rongo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]:  >>Какого лешего мой дед 8 лет в Воркуте оттрубил?\nА я тебе скажу: Благодари своего кумира Бандеру. Западный украинец, вдруг сбежавший из плена. Ну ты понял, да?\nУ меня, кстати, оба деда погибли. И один х***л наполовину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/676224/#13289575",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-26",
+      "time": "23:56",
+      "account": "rongo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Да что ж ты такое обидчивое, Кисо. Ну, нужно как–то парировать — логикой, фактами. А ты как ребёнок когда свет выключают — залезаешь от страха под кровать и бубнишь слова чужой молитвы из методички — \"потомки рабов и палачей\"\nПро английские концлагеря для канадских х****в там внизу прочитал? А ведь показательный случай, да? Пословицу про политику и колбасу слышал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/676224/#13290082",
+      "archive": ""
+    }
+  ]
+}

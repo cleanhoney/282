@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-13",
+      "time": "19:17",
+      "account": "snider",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я не к***п, милок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/886739/#15772782",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-13",
+      "time": "21:26",
+      "account": "snider",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: От вас — это от кого? Я не к***п.\nНазови мне период в истории Украины, который ты считаешь наиболее успешным для всего населения Украины?\nПоследние события 2013–2015 доказывают лишь то, что украинцев легко заставить делать то, что приносит им только обнищание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/886739/#15774240",
+      "archive": ""
+    }
+  ]
+}
