@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-16",
+      "time": "11:27",
+      "account": "helldoll",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нет, не оттуда. Это древние фээсбэшники еще для поляков придумали, а х***ы спиздили не дождавшись своей очереди :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/670721/#13189901",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-16",
+      "time": "18:52",
+      "account": "helldoll",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Да ладно, что вы доебались до паренька? Вдруг и правда чего переможет — чай не х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/671396/#13193912",
+      "archive": ""
+    }
+  ]
+}

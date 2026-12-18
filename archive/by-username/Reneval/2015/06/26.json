@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-26",
+      "time": "10:14",
+      "account": "Reneval",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вы самый забавный х******т из всех, что я видел!:3 Вы либо упёртый, либо упоротой, хотя одно другого не исключает :))\nВы лично армию России в АТО видели? Вот своими глазами? Уверен, что нет.\n\nПодумайте своей вышиванкой, которая у вас на месте мозга: если бы Россия воевала на Украине, то от х****в уже бы не осталось ни–че–го. Все ваши пьяные ВСУшники просто разбежались бы в паническом ужасе, потому что воевать против России — это не против шахтёров и строителей из ополчения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/770001/#14470937",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-26",
+      "time": "20:49",
+      "account": "Reneval",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот вы сами сказали, каким будет х********й фильм про Крым — низкобюджетным ужастиком ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/770973/#14478686",
+      "archive": ""
+    }
+  ]
+}

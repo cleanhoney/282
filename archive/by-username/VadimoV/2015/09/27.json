@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-27",
+      "time": "17:50",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: И майдан тоже, во всём повынни кляти м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/845716/#15319151",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-27",
+      "time": "17:53",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ебать, Псой в Канаде смотрит Лунтика к*********о!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/845716/#15319170",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-27",
+      "time": "22:00",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я из садивших, товарищ х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/843808/#15321220",
+      "archive": ""
+    }
+  ]
+}

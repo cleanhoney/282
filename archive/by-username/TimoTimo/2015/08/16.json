@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-16",
+      "time": "11:47",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Терпи козацьку развагу, к***п!\nА если серьёзно, чуваку не помешала бы психиатрическая помощь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/811886/#14946693",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-16",
+      "time": "11:58",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Меня очень печалит грядущий наплыв подобного ему говна на заработки в мою Родину. Со своей стороны, как работодатель, сделаю все возможное, чтобы это х********о обломать. Всех вас призываю к тому же. Хотелось бы, чтобы был массовый бойкот укров.\nПусть дохнут у себя в славаукраине с голоду. А Нашим родственникам, которым не повезло жить в 404, мы целенаправленно поможем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/811886/#14946749",
+      "archive": ""
+    }
+  ]
+}

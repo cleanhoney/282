@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-03",
+      "time": "13:52",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: языковой экзерсис в стиле великого лингвиста Задорнова...\nИид, вообще–то, является корнем слова ж*д.\n\nИ да: шолом!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/776383/#14543973",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-03",
+      "time": "13:57",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: >Даже одна буква Х — это информация емкостью 1 байт<\n\nСтало быть, вес любого х***а — ровно 5 байт. А мы–то думали — что–то серьёзное...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/776383/#14544031",
+      "archive": ""
+    }
+  ]
+}

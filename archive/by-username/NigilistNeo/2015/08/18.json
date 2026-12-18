@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-18",
+      "time": "12:24",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: и не м*****и 100% :–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/813588/#14963621",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-18",
+      "time": "21:07",
+      "account": "NigilistNeo",
+      "community": "antipolitota",
+      "kind": "comment",
+      "quote": "[user]: у нас опять канонада 2–й день. Хоть я в России и до х****в 14 км.\nВойна началась опять ;–(",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/813591/#14968214",
+      "archive": ""
+    }
+  ]
+}

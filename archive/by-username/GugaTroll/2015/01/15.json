@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-15",
+      "time": "19:24",
+      "account": "GugaTroll",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Да, мужики говорили, что х***ы–то теперь не обслуживают российские ракеты ядрёные, всё быть может. Мож и рванёт чего от старости.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/651344/#12878874",
+      "archive": ""
+    }
+  ]
+}

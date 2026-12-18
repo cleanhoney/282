@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-22",
+      "time": "10:38",
+      "account": "ckkpss",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: \"хотели посмотреть, чо там у х****в\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/741336/#14113890",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-22",
+      "time": "15:25",
+      "account": "ckkpss",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Что это? Нацистский пропагандистский мультфильм, нарисованный майданно–проклятыми укроп–радикалами на х*******й студии в Киеве?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/741451/#14116693",
+      "archive": ""
+    }
+  ]
+}

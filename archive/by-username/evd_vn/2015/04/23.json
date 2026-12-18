@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-23",
+      "time": "12:41",
+      "account": "evd_vn",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: вы кавычки не увидели))\n\nЗвонок в общество \"Память\":\n — Здравствуйте, говорит Рабинович. Я слышал, будто е***и Россию продали.\nЭто правда?\n — Да, продали, ж*******е морды.\n — В таком случае, Вы не подскажете, где я могу получить причитающуюся мне\nдолю?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/720338/#13838286",
+      "archive": ""
+    }
+  ]
+}

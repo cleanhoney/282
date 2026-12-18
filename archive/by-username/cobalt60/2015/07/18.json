@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-18",
+      "time": "22:13",
+      "account": "cobalt60",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Фигачат, как подорванные в обе стороны. Вот вам и от гуру местногомессага. Но если он заинтересован, то значит х***ы валят 30% а ДНР 70%. Логика простая)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/788501/#14690354",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-18",
+      "time": "22:30",
+      "account": "cobalt60",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: а что не так буряки воюют во главе ч***и–якута?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/788501/#14690510",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-23",
+      "time": "00:46",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не, по национальному это ещё нормально — вот если по расовому, вот это жуть. Потому что х***ы (они же — малороссы) это нация, а вот свидомиты это уже раса.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/867819/#15565589",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-23",
+      "time": "19:32",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: когда я там был — там было всё спокойно.\nОтдельные немногочисленные х***ы ненавидели русских всегда, со времён ГрушевсЬкого, а так — вполне был мирный народ, хитроватый и жадноватый, не без того — но тут у вас есть мощная конкуренция. ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/868533/#15573125",
+      "archive": ""
+    }
+  ]
+}

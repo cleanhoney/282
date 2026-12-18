@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-16",
+      "time": "22:49",
+      "account": "Lumpy",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: ещё как делали, делали в основном везде, где была война. в боснийской, например. это же всё вопрос культуры, воспитания и экономики. у нас вот повсеместно распространено понятие, что \"х***ы–белорусы–ч***и–е***и хитрожопые и из них только е***и не тупые\", ваше замечание того же поля ягода.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/689640/#13454437",
+      "archive": ""
+    }
+  ]
+}

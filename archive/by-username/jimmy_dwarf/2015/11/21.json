@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-21",
+      "time": "14:45",
+      "account": "jimmy_dwarf",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Я с тобой в одно поле газету читать не сяду, не то, что детей крестить. Отказ от боярышника — хорошее достижение, попытайтесь теперь отказаться еще от кустарного бырла по десять гривен и прочего стеклоочистителя, который никем не учитывается. И не выдумывай, вопрос вашего президента \"мучает\" только вас или, в лучшем случае, обитателей какой–нибудь х*********ы, а я тебе привел вполне адекватный пример и, гляжу, он тебе понравился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/893865/#15844078",
+      "archive": ""
+    }
+  ]
+}

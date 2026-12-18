@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-11",
+      "time": "22:16",
+      "account": "DasBoot",
+      "community": "realreality",
+      "kind": "comment",
+      "quote": "[user]: Я волновался. Мне было обидно.\nНо логика странная. Вот если мальчик колется, ты тоже начнёшь?\nО, кого бы пнуть? Вон же америкосы пинают, а мы чего?\nТолько давайте кого послабей. А давайте х****в, они же типа никто? Смешные такие, шокают, сало, шаровары.\nТак это ли ни нацизм?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/668266/#13148585",
+      "archive": ""
+    }
+  ]
+}

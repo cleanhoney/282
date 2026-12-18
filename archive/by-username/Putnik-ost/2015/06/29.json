@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-29",
+      "time": "07:02",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: какая–такая резня?\n\nНаверняка они сами себя повырезали.\nОбычная провокация клятых м******й.\nКстати, правосеки уже прибыли в Ереван? Их нельзя разгонять — воныжедыты!\nЦивилизованный мир справедливо привычно вознегодует!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/772950/#14498865",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-29",
+      "time": "10:57",
+      "account": "Putnik-ost",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Правильный перевод\n\nВывсиврёти. ПТН–хло, кляты м*****и, Украина — цэ Эуропа. Моногокацапы. Стекломои. Батька Бандера придэ — порядок наведэ. Москоляку на гиляку.\nточная цитата Л Валенсы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/773027/#14500177",
+      "archive": ""
+    }
+  ]
+}

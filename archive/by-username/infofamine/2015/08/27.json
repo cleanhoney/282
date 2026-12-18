@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-27",
+      "time": "22:00",
+      "account": "infofamine",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user]: кстати, пока комментили, Нафтогаз опроверг эту хрень, никто не просит никаких предоплат, а просто к****ы гоняют инфотрафик и этим развлекают ботов и троллей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/818831/#15047247",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-27",
+      "time": "22:13",
+      "account": "infofamine",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Тема татар чувствительна. Они сунниты, язык тюркский, их больше 10 миллионов, там нефть, центр россии, они вас ненавидят почти как х***ы! Но они внутри!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/822237/#15047367",
+      "archive": ""
+    }
+  ]
+}

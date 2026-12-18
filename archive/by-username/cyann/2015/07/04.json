@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-04",
+      "time": "01:28",
+      "account": "cyann",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Что–то как–то ж*******о вышло. Я думал там по–масштабнее действо будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/776824/#14549827",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-04",
+      "time": "01:41",
+      "account": "cyann",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Потому что папередники недолюстрированные, ж**ы короче.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/776958/#14549889",
+      "archive": ""
+    }
+  ]
+}

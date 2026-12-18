@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-06",
+      "time": "00:14",
+      "account": "devik",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: На Украине 99% населения могут изъясняться на русском и махровые х***ы даже гордятся этим но таблички в Донецке нате вам кушайте на украинском.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/664394/#13088654",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-06",
+      "time": "00:46",
+      "account": "devik",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да в том то и дело что он мне не родной. И теперь родным не станет никогда. Вот Вы в Киеве часто слышите на улице или в транспорте разговор на украинском? Быстрее Вы встретите английский или любой \"импортный\" говор чем х*****у. Вывод — нахрена? Нахрена весь этот цирк! На языке нужно думать а не насаждать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/664394/#13088929",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-06",
+      "time": "03:07",
+      "account": "devik",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:А по поводу беспроблемности общения на русском — это вопрос времени. Хлебанёте горюшка. Пара лет такой политика как сейчас и будете как е***и доказывать \"чистоту рассы\" до седьмого колена.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/664394/#13089683",
+      "archive": ""
+    }
+  ]
+}

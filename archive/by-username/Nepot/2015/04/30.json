@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-30",
+      "time": "19:15",
+      "account": "Nepot",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: можно даже соврать что нибудь типа — \"цэ не мы, це кляты м*****и\n\nГотово!\n[image: https://cdn.jpg.wtf/futurico/31/25/1430317469-312573bf74de900e0e0899242037fc0e.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/724614/#13910761",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-30",
+      "time": "19:25",
+      "account": "Nepot",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: яценюк, порошенко, яресько — х***ы? Ну–ну.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/724516/#13910823",
+      "archive": ""
+    }
+  ]
+}

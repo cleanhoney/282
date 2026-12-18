@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-09",
+      "time": "16:26",
+      "account": "CategoryC",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот жешь, очередной Ебаноидзе выскочил языкам тут учить.\nМилейший, не слышал никогда такую песенку?:\n\nБудьте здоровы, живите богато,\nА мы уезжаем до дому, до хаты.\n\nЭто не на русском языке, как тебе кажется?\n\nЕсли ты не знаешь русского языка, голуба моя, нехера( в смысле, незачем) тут нормальное русское выражение \" до дому\" уничижать и намекать на х*******у мову.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/780131/#14604754",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-09",
+      "time": "23:10",
+      "account": "CategoryC",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Ну да. Путин и м*****и не дают реформы делать, суки.\nИ картоплю на украинские блок–посты не завозят хлопцям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/781157/#14608781",
+      "archive": ""
+    }
+  ]
+}

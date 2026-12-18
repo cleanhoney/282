@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-14",
+      "time": "16:44",
+      "account": "Adekamer",
+      "community": "u",
+      "kind": "comment",
+      "quote": "главное чтоб х***ы на почте не разворовали.... а то это принято, что мимо течет то к рукам прилипает, например газ",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/713511/#13744875",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-14",
+      "time": "21:43",
+      "account": "Adekamer",
+      "community": "u",
+      "kind": "comment",
+      "quote": "[user]: а газ без трек номера... вон новая схема воровства — типа РЕВЕРС! хитрО придумали — воруем — но типа официально :)\nодно слово — Х***Ы!\n\nбан три недели",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/713511/#13748249",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-11",
+      "time": "16:21",
+      "account": "caine",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: про то, как всем насрать написано уже 27 комментариев и это явно не предел. Многие тутошние атеисты начинают вести себя как типичные верующие, считая, что этот чувак чем–то им обязан, но это не так, это просто еще один чувак с записью \"дьякон\" в трудовой книжке, любящий бухнуть, попиздеть про то, что \"х***ы — негодяи\", интересующийся ирландской культурой и делающий фоточки на смартфончик, вот и всё, таких как он — тысячи и тысячи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/667977/#13144904",
+      "archive": ""
+    }
+  ]
+}

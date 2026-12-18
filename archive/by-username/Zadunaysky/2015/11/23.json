@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-23",
+      "time": "03:37",
+      "account": "Zadunaysky",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Ээээ, ты чо, чуваг, ты про што вообще!\nТы блять, вообще забыл, что после мадайна это уже другое государство стало с которым РФ никаких договоров не заключала и ничего ему не должна (но не наоборот, ессно, гыгы, тупые х***ы). Чо ты контору это палишь, иди читай инструкцию — потом пиши, вредитель хренов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895099/#15857392",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-23",
+      "time": "20:32",
+      "account": "Zadunaysky",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: отже, а мне никто х********а не присылал... завидую...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895773/#15864929",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-23",
+      "time": "20:40",
+      "account": "Zadunaysky",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: ой, а хтойта у нас тут? любитель истории и лично дмитрия ивановича ломоногоса?\nПодрочун кармы и завсегдатай укромных томных уголков союзов и х**********ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895773/#15865055",
+      "archive": ""
+    }
+  ]
+}

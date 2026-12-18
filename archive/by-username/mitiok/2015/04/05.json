@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-05",
+      "time": "07:10",
+      "account": "mitiok",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: в бан — неправильно. хотя они и оттуда смогут потом минусовать.... (спасибо йовану за это, сделал наконец–то)\n\nа то что отловили цитату — замечательно. я не согласен, начиная с эпитита \"х***ы\", но всё равно хороший кусок, демонстрирующий, так сказать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/705838/#13649874",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-05",
+      "time": "14:43",
+      "account": "mitiok",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: да чё там, синагога просто какая–то, одни ж************ы там живут!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/705891/#13652347",
+      "archive": ""
+    }
+  ]
+}

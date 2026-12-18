@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-22",
+      "time": "21:54",
+      "account": "Koba",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Для чего х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/957975/#16152709",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-22",
+      "time": "22:03",
+      "account": "Koba",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я правильно понял, что Крым нам для того что бы х***ы страдали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/957975/#16152809",
+      "archive": ""
+    }
+  ]
+}

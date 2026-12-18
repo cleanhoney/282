@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-16",
+      "time": "02:30",
+      "account": "CyberBanshee",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user]: ну типа без палева ж************ы же :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/651609/#12883152",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-16",
+      "time": "09:57",
+      "account": "CyberBanshee",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user]:\nпоправка: не укронационалисты, а ж************ы. Там же магендавид в голове нарисован.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/651609/#12884443",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-16",
+      "time": "09:58",
+      "account": "CyberBanshee",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user]: Я у тебя вроде уже спрашивал, ты специально убогим претворяешься или само так выходит.\nПочему у укронационалиста \"е*******я звезда\" в голове?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/651609/#12884457",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-16",
+      "time": "10:03",
+      "account": "CyberBanshee",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: я че–то думал, что украинцы всех вороватых м******й, которые страну разрушали, уже разогнали, и теперь строят цивилизованное, правовое общество. А оказалось, что украинцы такие же воры как и русские. А еще пели, что не братья... :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/651677/#12884483",
+      "archive": ""
+    }
+  ]
+}

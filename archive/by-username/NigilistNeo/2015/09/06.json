@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-06",
+      "time": "08:15",
+      "account": "NigilistNeo",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "Х***ы минусуют, завидуют!\nНо мы им тоже Путина не отдадим!\nПусть своей поросей давятся!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/829329/#15126323",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-06",
+      "time": "22:09",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Путин виноват во всем, даже в том, что х***ы — дегенераты!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/829519/#15132266",
+      "archive": ""
+    }
+  ]
+}

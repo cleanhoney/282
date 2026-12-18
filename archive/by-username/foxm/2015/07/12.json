@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-12",
+      "time": "15:15",
+      "account": "foxm",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Вы отлично проиллюстрировали правоту цитируемого вами поста. Это тот же самый аргумент, что вы имеете право обзываться х*****и, потому что кто–то вас называет ватой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/782730/#14629847",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-12",
+      "time": "16:53",
+      "account": "foxm",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: \"Хочешь — целыми днями лобызайся с интеллектуалыми сливками на вате или х*********е\"\n\"А я стараюсь не пользоваться подобными клише, чтобы не уподобляться всем этим заскорузлым ограниченным ватанам с Политикса, продажным лицемерным либерастам с Политоты, а особенно — унижающим китайцев черножопым расистам.\"\n\nИнтересно, кто это написал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/782730/#14630660",
+      "archive": ""
+    }
+  ]
+}

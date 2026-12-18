@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-17",
+      "time": "00:38",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: мёртвые дети: это про утонувшего ребёнка беженца с рекламой макдональдса и какой–то пакостной припиской.\nЧего ещё ты не знаешь про Шарли? Я расскажу:\n — Магомет, ебомый в жопу,\n — арабы ебут е****в,\n — е***и ебут арабов,\n — издевательство над Холокостом,\n — отрезанные причиндалы Олланда,\n — опять кого–то ипут в жопу,\n — и снова ипут\n — и опять\n — и снова — Шарли держится на гомосексуальном акте, у них фикс на этом.\n — etc.\nЕщё что–то рассказать? Разнообразия не будет — только хуи и жопы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/890151/#15801747",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-17",
+      "time": "20:42",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Останутся только русские и е***и.\nПитаться корешками в промёрзших землянках русским, увы, не привыкать, а е***и... Ну, что е***и: они е***и — с ними Яхве. Покруче Солнца, чай, будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/890811/#15809300",
+      "archive": ""
+    }
+  ]
+}

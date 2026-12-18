@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-02",
+      "time": "00:28",
+      "account": "dddnipro",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Гуглите русские марши, кричалки про х***й и смотрите другие сотни роликов. И что?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/644749/#12761396",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-02",
+      "time": "01:34",
+      "account": "dddnipro",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"Приезжали х*********и\" — буду краток, ты — дебил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/644749/#12761929",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-02",
+      "time": "03:10",
+      "account": "dddnipro",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Если против \"х***й\", то это нормально и не нацизм? Ты вообще в своём уме?\n\n\"Десятки тысяч\" — это в твоих влажных снах что–ли? Давай пруф на то, как десятки тысяч украинцев кричат \"м*******у на гилляку\", или ты — пиздобол.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/644749/#12762442",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-02",
+      "time": "04:14",
+      "account": "dddnipro",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: По этой ссылке десятки тысяч кричат \"м*******у на гилляку\"? Еще один пиздобол.\n\nБан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/644749/#12762613",
+      "archive": ""
+    }
+  ]
+}

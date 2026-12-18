@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-07",
+      "time": "15:35",
+      "account": "Ullis",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "Бедненькие е*******и.\nЖалко бедненьких е********в.\nПлавали–плавали, а потом умерли.\nНадо было сразу в Палестину плыть.\nБедные, несчастные е*******и.\nДаже гоев так не жалко,\nкак пассажиров парахода с бедными е*********и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/830249/#15137876",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-07",
+      "time": "15:39",
+      "account": "Ullis",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Их там никто не ждал, ибо своих е********в хватает.\nКонкуренция–с.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/830249/#15137921",
+      "archive": ""
+    }
+  ]
+}

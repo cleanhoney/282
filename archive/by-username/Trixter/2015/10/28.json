@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-28",
+      "time": "11:35",
+      "account": "Trixter",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user]: предупреждение за попытку создать х********ъ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/872841/#15616244",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-28",
+      "time": "14:52",
+      "account": "Trixter",
+      "community": "facts",
+      "kind": "comment",
+      "quote": "jack–stone: Это понятно, ж************ы во власти никогда не интересовались истинными нуждами рядовых гомо сапиенсов. Но это не отменяет того факта, что любое постороннее вещество, вносимое в организм, вызывает вредное воздействие в том или ином объёме. Вот и интересно было узнать о конкретике такого вреда по конкретному веществу. Пост не \"за\" или \"против\" легализации, пост немного о другом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/872892/#15618168",
+      "archive": ""
+    }
+  ]
+}

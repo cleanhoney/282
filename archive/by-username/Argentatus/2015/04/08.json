@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-08",
+      "time": "14:58",
+      "account": "Argentatus",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Ни хера вы не ждёте — 3 миллиона х****в уже тут, у нас, ждут работы или работают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/708217/#13682253",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-08",
+      "time": "14:59",
+      "account": "Argentatus",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Кому там нахер нужны лишние х***ы, привыкшие кушать фермерские продукты и ни хера не делать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/708217/#13682263",
+      "archive": ""
+    }
+  ]
+}

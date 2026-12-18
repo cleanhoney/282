@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-30",
+      "time": "12:00",
+      "account": "ckkpss",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: С чего вы определили меня в либералы? Я не либерал. У меня вообще нет какой–либо политической приверженности. Да, со мной и такими как очень тяжело, потому что записать меня в какую–либо группу нельзя, даже если очень хочется. Я одинаково легко высмеиваю американские власти и российские, китайцев и украинцев, негров и ж**********в. Когда человек подлец, я так прямо и говорю: подлец!\n\nЖаль конечно, что вам с нами тяжело. А вот нам с вами легко, даже очень.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/724614/#13906853",
+      "archive": ""
+    }
+  ]
+}

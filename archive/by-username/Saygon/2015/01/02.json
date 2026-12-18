@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-02",
+      "time": "00:13",
+      "account": "Saygon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Тут вы абсолютно правы. Х***ы совершенно безосновательно присвоили себе Севастополь никогда им не передававшийся документально, и брали у России за его \"аренду\" 100 млн долларов в год! Но вас это ни разу за прошедшие 23 года не возмутило. Странно, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/644749/#12761272",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-02",
+      "time": "01:23",
+      "account": "Saygon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Приезжали х*********и в Севастополь регулярно, ходили строем и пытались качать права, но получали по сусалам, хоть менты их и защищали.\nВсе  у нас об этом помнят и видео навалом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/644749/#12761843",
+      "archive": ""
+    }
+  ]
+}

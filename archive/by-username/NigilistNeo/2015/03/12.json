@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-12",
+      "time": "10:02",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: И это самое печальное!\nКак и все свидомиты — умирают, но не сдаются м******м, и очень себе нравятся.\nПиздец.\nКровавые каникулы–2 в рамках всей страны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/686865/#13413295",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-12",
+      "time": "13:34",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "А ведь реально м*****и виноваты — сбаловали — газ по–дешевке давали, рынок предоставляли, бандеровцев жестоко не наказывали.\nВсе проблемы украинцев — от гуманности м******й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/686963/#13414902",
+      "archive": ""
+    }
+  ]
+}

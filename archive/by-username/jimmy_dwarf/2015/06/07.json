@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-07",
+      "time": "05:32",
+      "account": "jimmy_dwarf",
+      "community": "leprozorijs",
+      "kind": "comment",
+      "quote": "[user]:\nУгу, знакомая риторика:\nКак мало е***я в России осталось, как много ж**а развелось...\n\nНикого ни за что не агитирую, лучше встану на стул и стишок расскажу.\n\nМне моя брезгливость дорога,\nмной руководящая давно:\nдаже чтобы плюнуть во врага,\nя не набираю в рот говно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/754301/#14270334",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-07",
+      "time": "08:47",
+      "account": "jimmy_dwarf",
+      "community": "leprozorijs",
+      "kind": "comment",
+      "quote": "[user]: Больше политоты! Х***ы, к****ы, укропы, салоеды, ватники, колорады! Так победим! Тьфу, блядь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/754301/#14270623",
+      "archive": ""
+    }
+  ]
+}

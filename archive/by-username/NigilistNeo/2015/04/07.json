@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-07",
+      "time": "15:23",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Украиль — есть такая страна\nЛично я против е****в ничего не имею.\nНо печальный опыт Великой Хазарии подсказывает, что нельзя пускать их во власть!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/707678/",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-07",
+      "time": "16:47",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: ну согласитесь, термин ж************ы таки имеет смысл, а не просто выдумка КиселевТВ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/707678/#13672498",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-07",
+      "time": "22:32",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: все не понарошку.\nНу вот ответьте, что есть Интернет \"на самом деле\"?\nВедь глупый вопрос, да. Для 15–го летнего Вани Интернет — это танчики. Для 20–ти летней Лены Интернет — это сайт знакомств. А для 23–х летнего Димы из Киева Интернет — это х*******ч.\nИ для каждого свой мир, и он реальный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/706615/#13675907",
+      "archive": ""
+    }
+  ]
+}

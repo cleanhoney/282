@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-02",
+      "time": "12:17",
+      "account": "Sly_Cooper",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: И идёшь жаловаться на политикс, где половина постов как раз про Украину, х*******ч, майдаунов и фашистобендеровцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/644749/#12763681",
+      "archive": ""
+    }
+  ]
+}

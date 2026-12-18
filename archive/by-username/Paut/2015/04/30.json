@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-30",
+      "time": "09:55",
+      "account": "Paut",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А, кстати, че там у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/725167/#13905817",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-30",
+      "time": "13:27",
+      "account": "Paut",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Точно х***ы (подозрительно)? Похоже на лиц кавказской национальности по стилю письма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/725167/#13907657",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-26",
+      "time": "17:49",
+      "account": "Antispam",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "Дык старый–старый анекдот же:\n\nОдин х***л другому говорит.\n–Мыкола, у тебя березка у хаты растет?\n–Ага.\n–Спили!\n–Зачем?\n–А то придет м*****ь и скажет \"Ишь–ты, как на родине!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/744571/#14155905",
+      "archive": ""
+    }
+  ]
+}

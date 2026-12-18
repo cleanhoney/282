@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-20",
+      "time": "12:45",
+      "account": "MegaXoxol",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ничто так хорошо не заставляет штудировать тонну литературы на английском языке свидомых, как х*******ч.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/673878/#13227767",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-20",
+      "time": "12:47",
+      "account": "MegaXoxol",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Кто о чем, а бомж о бане. Мы здесь о высоком, о самолетах, а ты о демографии.\n\nА то, что х***ы даже на стоянках самолеты ломают, действительно вызывает хорошее настроение :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/673826/#13227788",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-21",
+      "time": "16:30",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну..., крымчане отстали от Украины.\n\n... только чёт х****в не по–детски пучит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/951943/#16139435",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-21",
+      "time": "17:06",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Heck–Aitomix: Узок круг канадских х****в. Страшно далеки они от народа.\n\n... но дело их не пропало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/951943/#16139728",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-21",
+      "time": "21:25",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вы только е****м это не говорите, а то они что–то с Израилем замутили снова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/951943/#16142374",
+      "archive": ""
+    }
+  ]
+}

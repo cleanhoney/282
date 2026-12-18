@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-18",
+      "time": "12:05",
+      "account": "Krueger",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: с их точки зрения может. Ибо любой, кто с ними не согласен — русское имперское быдло и ватник. Даже если это е***й–израильтянин с тремя высшими. Следовательно, является не совсем человеком.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/949567/#16112239",
+      "archive": ""
+    }
+  ]
+}

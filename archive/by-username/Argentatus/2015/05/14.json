@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-14",
+      "time": "09:00",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: У х****в же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/735178/#14031029",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-14",
+      "time": "16:37",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: На самом деле, тут не обсуждают чё там у х****в — тут прикалываются. Кстати, здесь и Америцу обсуждают, и прочие европии — так что название политикс вполне корректно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/735705/#14035905",
+      "archive": ""
+    }
+  ]
+}

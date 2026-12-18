@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-30",
+      "time": "00:24",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Или вот ещё, на мове соловьиной (Полное собрание сочинений (ПОВНИЙ ЗБIРНИК ТВОРIВ), Т.Г. Шевченко, 1914 г. Издание Л.М. Ротенберга. Издание первое. Катеринослав,1914 г., 701 стр)\n\nХ***л залишиться х****м,\nХоч ти пусти його в Європу.\nДе треба діяти розумом,\nВін напружує тільки жопу.\nІ тому–то на Русі\nЗаповідано аж Мономахом:\n\"Зв'язатися Боже збав!\nЗ трьома — ж***м, х****м і ляхом \".\nПідступний ж*д, хоч і сліпий,\nЧванливий лях — гірше бляді,\nХ***л ж — з'їсть з тобою хліб,\nІ тут же в суп тобі нагадит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/848063/#15342072",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-30",
+      "time": "15:14",
+      "account": "Argentatus",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Carlos_Spicy–Weiner: Х***ы были таким, знаете, местечковым трендом. Даже в Сирии, маленькой и разрушенной, решается больше общемировых вопросов, чем у вас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/848523/#15346915",
+      "archive": ""
+    }
+  ]
+}

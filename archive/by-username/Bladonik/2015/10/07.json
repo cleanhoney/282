@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-07",
+      "time": "17:43",
+      "account": "Bladonik",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Ну так давай запили статью. И про нефть тоже расскажи.\n\nА то пока есть только эта ущербная статья на тему \"эй х***ы смотрите как могём\" они не заценят, у них нечем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/854266/#15415451",
+      "archive": ""
+    }
+  ]
+}

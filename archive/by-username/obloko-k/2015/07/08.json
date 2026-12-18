@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-08",
+      "time": "06:49",
+      "account": "obloko-k",
+      "community": "politics",
+      "kind": "post",
+      "quote": "В свете последних событий...\n... с блокированием постов со словом \"х***л\" на Facebook, предлагаю заменить это слово на толерантное \"у************ы\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/779786/",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-08",
+      "time": "12:46",
+      "account": "obloko-k",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А что обидного в \"х***е\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/779786/#14591683",
+      "archive": ""
+    }
+  ]
+}

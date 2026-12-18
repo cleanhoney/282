@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-18",
+      "time": "03:24",
+      "account": "libastral",
+      "community": "politika",
+      "kind": "comment",
+      "quote": "[user]: действительно, в модерации всегда сказывается человеческий фактор, и если смотреть, кого набираешь, то не всегда в худшую сторону даже. Но Вадимов — человек известный. Также, правильно ли я понимаю, что написание \"россиянских\" настолько оскорбительно, что бан наступает в экстренном порядке без предупреждения? В отличие от упоротых х****в, конечно.\n\nИ дайте, пожалуйста, этическую оценку, безусловно безграмотному написанию \"россиянских\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/738119/#14068574",
+      "archive": ""
+    }
+  ]
+}

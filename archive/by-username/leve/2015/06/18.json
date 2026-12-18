@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-18",
+      "time": "00:12",
+      "account": "leve",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: //Потому что е***и Солженицына анитисемитом не считают.\n\nВы говорите от лица всех е****в или только \"друзей Бродского\"?\nЯ внимательно прочел \"200 лет\" (труд Никитина не читал) и могу утверждать, что А.И. антисемит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/762590/#14370911",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-18",
+      "time": "02:14",
+      "account": "leve",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: // Злобные русские приходили\n\nНаверное и это было, но больше \"злобные администраторы\", которым эти \"ж******и\" были только помехой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/762590/#14371673",
+      "archive": ""
+    }
+  ]
+}

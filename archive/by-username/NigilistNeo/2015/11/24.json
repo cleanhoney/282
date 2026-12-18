@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-24",
+      "time": "15:53",
+      "account": "NigilistNeo",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: И таки не стоит забывать, что Майн Кампф Гитлер слизал с е*******й торы, и не стоит забывать про выданных 10 медалей е******о–фашистской дружбы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/896567/#15873844",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-24",
+      "time": "23:18",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Ну конечно же гордых детей аллаха, готовых мочить ненавистную р***ю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/896993/#15879777",
+      "archive": ""
+    }
+  ]
+}

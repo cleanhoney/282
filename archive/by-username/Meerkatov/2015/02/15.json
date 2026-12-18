@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-15",
+      "time": "22:40",
+      "account": "Meerkatov",
+      "community": "marty",
+      "kind": "comment",
+      "quote": "[user]: Нет, у меня обострённое чувство политической зоркости. Правый в профиль на меня чем–то похож.\nА меня некоторые е********м называли, и не раз. Что–то тут не то. Хотя корни у меня х***********е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/670710/#13186618",
+      "archive": ""
+    }
+  ]
+}

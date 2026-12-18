@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-05",
+      "time": "10:51",
+      "account": "hott_griff",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: второй ступени,  улетающего смысла, возбуждающего ненависть...\n\nВот берите пример с х****в, они  даже Этому возбужденно орут \"СУГС\". А тут реальный прорыв — нет, вам нужно обгадить зачем–то.\n\n\"Нет пророков в своем отечестве.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/907375/#15987046",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-05",
+      "time": "18:25",
+      "account": "hott_griff",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Не проверю, что на майдане скакали украинцы. Не украинцы расстреливают  Донбасс, а х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/907375/#15990030",
+      "archive": ""
+    }
+  ]
+}

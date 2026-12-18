@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-28",
+      "time": "10:03",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: У Беларуси всё хуже, да. Вот в Белоруссии ничего, нормально, тьфу–тьфу. Как только Белоруссия превратится в Беларусь — понесутся майданы и м********м будет предложено пройти на местный вариант гиляки — вот тогда настанет жопа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/846437/#15324500",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-28",
+      "time": "20:22",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "А нехуй было, простите мой французский, владельцу этих МАУ \"$10000 за м*****я\" предлагать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/847195/#15329834",
+      "archive": ""
+    }
+  ]
+}

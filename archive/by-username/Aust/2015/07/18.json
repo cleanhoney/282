@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-18",
+      "time": "00:37",
+      "account": "Aust",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: прости, боевых х****в троллить надоело еще в том году. Да и если желание опять возникнет — я этим займусь на лепре, там у х*********в хоть зачатки интеллекта есть, в отличии от тебя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/787831/#14684308",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-18",
+      "time": "12:29",
+      "account": "Aust",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: А ты почему еще не в зоне ато боевой х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/787831/#14686598",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-31",
+      "time": "22:03",
+      "account": "Pumpui",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:  а между способностью думать — и неспособностью\n\nНу если вы себя считаете мыслителем, то почему у вас какие–то претензии к подсайту, а не к людям, которые это написали? Здесь не колхоз и никто ответственности не несет, за то что другие пишут.\n\n на том же политиксе уважительнее\n\nПовторю еще раз мой вопрос, вы считаете, что на Союзе, х*********е и прочих проблем нет и проблемы только здесь на политоте?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/876036/#15651700",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-31",
+      "time": "23:20",
+      "account": "Pumpui",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да нет конечно, на Союзе все плохо, на х*********е все плохо. Если человек жалуется на недостаток политкорректности и демократии, он сразу сможет увидеть приятный контраст между политотой и геполитикой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/876036/#15652371",
+      "archive": ""
+    }
+  ]
+}

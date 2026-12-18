@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-10",
+      "time": "08:33",
+      "account": "Understander",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "— Сегодня ты жуешь свинину, а завтра славишь Украину!\n — Сегодня просишь камамбера, а завтра чествуешь Бандеру!\n — Сегодня жрешь ты пармезан, а завтра Крым вернешь х****м!\n — Сожги хамон и абрикосы, а то в Москву придут пиндосы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/806819/#14893341",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-10",
+      "time": "09:51",
+      "account": "Understander",
+      "community": "humor",
+      "kind": "comment",
+      "quote": "— Сегодня ты жуешь свинину, а завтра славишь Украину!\n— Сегодня просишь камамбера, а завтра чествуешь Бандеру!\n— Сегодня жрешь ты пармезан, а завтра Крым вернешь х****м!\n— Сожги хамон и абрикосы, а то в Москву войдут пиндосы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/806928/#14893657",
+      "archive": ""
+    }
+  ]
+}

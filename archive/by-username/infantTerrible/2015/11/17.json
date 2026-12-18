@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-17",
+      "time": "21:11",
+      "account": "infantTerrible",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "[user]: >> У нас тут интеллектуальное сообщество, знаете ли...\nВовсе нет. Здесь только один человек –sly2m — который самовыражается популяризацией науки, пытается писать что–то интеллектуальное.\nА кто еще интеллектуальное общество? Х***ы? Русофобствующие либерасты с политоты? Я вас умоляю.....\nЯ, к примеру, захожу на d3 троллить х****в. Потому, что х***ы –тупые и троллить их довольно легко и не трудозатратно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/888112/#15809534",
+      "archive": ""
+    }
+  ]
+}

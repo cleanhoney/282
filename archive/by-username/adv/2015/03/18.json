@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-18",
+      "time": "00:50",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А тебе надо чтобы он лично пару ж***в в печку запихнул? Так у него руки пока коротки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/685621/#13467828",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-18",
+      "time": "01:09",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну вот тебе про е****в, раз ты считаешь что черножопые недостаточно хороши. http://www.km.ru/v–rossii/2013/09/05/vybory–mera–moskvy/719927–istoriya–s–antisemitskimi–vyskazyvaniyami–navalnogo–po",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/685621/#13467956",
+      "archive": ""
+    }
+  ]
+}

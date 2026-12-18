@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-23",
+      "time": "20:30",
+      "account": "Pertsov",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user]: у меня длб, х********ь и кремлик — что за бред?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895823/#15864910",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-23",
+      "time": "20:35",
+      "account": "Pertsov",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "про меня: длб, х********ь и одновременно кремлик",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895823/#15864985",
+      "archive": ""
+    }
+  ]
+}

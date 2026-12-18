@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-23",
+      "time": "17:26",
+      "account": "amfibi9",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: [user]: для нас с тобой самое обидное — х***о, а остальное не играет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895773/#15862321",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-23",
+      "time": "18:00",
+      "account": "amfibi9",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: а может ему мама ругаться запрещает и поэтому он так завуалировал типа \"Х*********н жевать тебя в крот!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895773/#15862767",
+      "archive": ""
+    }
+  ]
+}

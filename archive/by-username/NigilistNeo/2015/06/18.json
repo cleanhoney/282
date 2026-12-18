@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-18",
+      "time": "10:18",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: е***и, хуле!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/761920/#14373220",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-18",
+      "time": "10:37",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: дык отож.\nПонятно теперь, почему х***ы русских журналистов к себе не пускают.\nТам такой репортаж можно сделать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/762169/#14373400",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-18",
+      "time": "11:38",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: с х*********и ылитками действительно такая новость может быть правдивой ;–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/763282/#14374064",
+      "archive": ""
+    }
+  ]
+}

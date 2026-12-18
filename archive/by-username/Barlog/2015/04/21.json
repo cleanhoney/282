@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-21",
+      "time": "16:50",
+      "account": "Barlog",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Это у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/718710/#13818908",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-21",
+      "time": "23:24",
+      "account": "Barlog",
+      "community": "politota",
+      "kind": "post",
+      "quote": "Степан Демура снова про российскую тленономику\nАктуальный на сегодняшний момент прогноз от Степана Демуры по поводу курса рубля, состояния экономики, будущего России плюс полное раскрытие темы: \"А что там у х****в?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/719252/",
+      "archive": ""
+    }
+  ]
+}

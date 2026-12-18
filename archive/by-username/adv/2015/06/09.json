@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-09",
+      "time": "06:10",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В пользу твоей версии говорит фраза в тексте о \"сером рынке\", такое понятие стало популярным примерно в девяностых прошлого века.\nНо оппонентов холодной войны ты зря переоцениваешь, фактуру им поставляли чаще всего еще белоэмигранты, знавшие лишь слухи о большевиках и сталинских ж************х. Перебежчиков времен ВОВ старалась к себе забрать разведка и контрразведка. А уж диссиденты–современники и подавно были штучным товаром.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/755421/#14287782",
+      "archive": ""
+    }
+  ]
+}

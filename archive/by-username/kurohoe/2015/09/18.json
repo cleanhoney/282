@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-18",
+      "time": "10:02",
+      "account": "kurohoe",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Так именно поэтому и не пускают е****в, потому что они склонны объединятся и выживать всех остальных.  Так что не за ними, а превентивно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/838320/#15235913",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-18",
+      "time": "10:04",
+      "account": "kurohoe",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Так–то да, но почему у человека нет права организовать свою академию с блэкджеком и шлюхами, но без е****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/838320/#15235925",
+      "archive": ""
+    }
+  ]
+}

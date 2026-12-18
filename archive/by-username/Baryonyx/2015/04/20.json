@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-20",
+      "time": "01:02",
+      "account": "Baryonyx",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: уже не раз встречаю этот комплекс у господ запутинцев — \"х***ы сами к нам попросятся!\". Ну, знаете, когда баба — натуральная дура, от неё уходит парень, а ей всё неймется и она начинает ему пакостить, да всё приговаривать \"я самая лучшая, ты еще вернешься кл мне, сссука!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/716961/#13801700",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-20",
+      "time": "01:41",
+      "account": "Baryonyx",
+      "community": "worldhistory",
+      "kind": "comment",
+      "quote": "[user]: именно поэтому весь мир поддерживает Украину, а Рашкостан — только банановые республики. Ибо известно, что ж************ы заховали весь мир, всю планету, даже небо, даже Аллаха.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/717514/#13801945",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-20",
+      "time": "03:01",
+      "account": "Baryonyx",
+      "community": "worldhistory",
+      "kind": "comment",
+      "quote": "[user]: все е***и так говорят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/717514/#13802230",
+      "archive": ""
+    }
+  ]
+}

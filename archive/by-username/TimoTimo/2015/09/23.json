@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-23",
+      "time": "16:53",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Ну слава богу, хоть здесь не м*****и, а ж**ы виноваты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/842366/#15283080",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-23",
+      "time": "17:03",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Короче, тема реально интересная, просьба к одноразовым х*********************м — не засорять бессмысленными высерами, а то читать сложно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/842647/#15283162",
+      "archive": ""
+    }
+  ]
+}

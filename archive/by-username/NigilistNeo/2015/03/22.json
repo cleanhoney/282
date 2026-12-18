@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-22",
+      "time": "11:08",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: но Украина такого не допусти.\nМ*****и не пройдут!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/692862/#13513040",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-22",
+      "time": "14:58",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: зато по существу!\nЯ например не знал что население \"оккупированной м*******и части Украины\" росло в 10 раз быстрее, чем \"свободное в лоне западных цивилизаций\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/694064/#13514989",
+      "archive": ""
+    }
+  ]
+}

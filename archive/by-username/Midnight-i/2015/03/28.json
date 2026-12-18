@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-28",
+      "time": "21:40",
+      "account": "Midnight-i",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Это вряд ли. Мне тут мама рассказала, что моя ныне покойная бабушка (её свекровь), родом из Макеевки, покинувшая родные места в 30–е годы, говорила, что их уже тогда называли \"к******и\" и ненавидели. Отрезвления не будет, во всём всегда будут виноваты клятi м*****i.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/699742/#13580260",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-28",
+      "time": "22:36",
+      "account": "Midnight-i",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Я и сам не знаю. Честь и совесть оставались в самых сложных времнах (я служил при СССРе, понятия о чести офицера уже тогда были м... сложными, воровали–то все)... А про остальное: наверное, стоит посмотреть на х*******й \"гламур\" — всё самое мерзостное из нашей \"гламурной тусовки\" они взяли и превратили в фарс. Полагаю, что Украина — это пародия на Россию в худшем виде.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/699742/#13580701",
+      "archive": ""
+    }
+  ]
+}

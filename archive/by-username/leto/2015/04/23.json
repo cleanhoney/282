@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-23",
+      "time": "22:07",
+      "account": "leto",
+      "community": "supercoolpics",
+      "kind": "comment",
+      "quote": "[user]: Российская пропаганда, украинская пропаганда — для меня это едино. И одинаково мерзко. Этот пост — не пропаганда ни одной из сторон и к пропаганде вообще не имеет отношения. Это пост об истории и о том, что на ошибках истории стоит учиться. Всем. И \"святым\" х****м и \"демоническим\" к*****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/720795/#13844230",
+      "archive": ""
+    }
+  ]
+}

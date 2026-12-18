@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-14",
+      "time": "19:22",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: по ходу х****м амеры танк новый на испытание дали. А те типа тупак корчат, мол какой такой танк?\nОполченцы этот танк прозвали \"Черной пантерой\", т.к. у сепаров устаревшие танки, и против современного оружия с ними хреново.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/713485/#13746717",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-14",
+      "time": "20:12",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: божья роса — это про ukrain.d3\nМы даем только 100% проверенную информацию, подтвержденную более чем из 130 источников!\n\np.s.: окстись, это х*********а — лол, хохм и пр.. Какие фейки?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/713697/#13747224",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-14",
+      "time": "20:51",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: ну что Вы, только для увроновешивания махровой ж**************ы и русофобии :–)\nИ не разжигания, а стебание!\nНу в самом деле, я же не призывают \"расстрелять Куев из ядерного оружия\"!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/713236/#13747646",
+      "archive": ""
+    }
+  ]
+}

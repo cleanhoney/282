@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-24",
+      "time": "19:57",
+      "account": "La_Junta",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Мусульманство же! Христианство это е*******я анархия!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/869601/#15581453",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-24",
+      "time": "22:32",
+      "account": "La_Junta",
+      "community": "366",
+      "kind": "comment",
+      "quote": "Ничего вы не поняли. Это ж****й график.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/869811/#15582817",
+      "archive": ""
+    }
+  ]
+}

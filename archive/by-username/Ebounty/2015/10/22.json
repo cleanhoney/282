@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-22",
+      "time": "19:11",
+      "account": "Ebounty",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "А мне кажется она вовсе не слабоумная. Правильно все говорит. Х***ы должны отъебаться от Донбасса, что не так?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/867591/#15562407",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-22",
+      "time": "19:30",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: М*****и. Тут и думать нечего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/867583/#15562570",
+      "archive": ""
+    }
+  ]
+}

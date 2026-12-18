@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-03",
+      "time": "10:16",
+      "account": "bq",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: спасибо за интересную идею, что, мож, и ВВП — е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/645241/#12769554",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-03",
+      "time": "10:30",
+      "account": "bq",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: х********и в интернете и в 1999 году были\n\nспасибо за зацепку для моего частного вопроса:\nнеадавно пересмотрел \"Брат–2\" Балабанова, который вышел в 2000 году.\nВ инете влегкую не нашел, чем ему украинцы не угодили.\nПро вырезанный эпизод с контролером в трамвае, про отношение к е****м в России — про это и так мне понятно, и он в виденных мною интервью рассказывал, а вот про отношение к украинцам в 2000 — мимо меня прошло полностью :(\nПросветите, а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/645257/#12769599",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-13",
+      "time": "15:01",
+      "account": "AlexSS",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Меня на сайтах доменной зоны.ru называли х****м/салоедом сколько себя помню. Это насколько правильно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/858615/#15472810",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-13",
+      "time": "17:16",
+      "account": "AlexSS",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Предлагаешь украинцам быть эльфами и не опускаться до уровня ватников? Или разубедить тебя что в Украине россиян называют исключительно \"р***я\"?\nНапример я использую три термина (в порядке от лучшего к худшему): россиянин–ватник–м*****ь. Без привязки к национальности, заметь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/858615/#15474390",
+      "archive": ""
+    }
+  ]
+}

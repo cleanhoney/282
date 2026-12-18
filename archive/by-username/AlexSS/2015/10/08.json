@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-08",
+      "time": "13:05",
+      "account": "AlexSS",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: среди граждан Украиньі очень много русских, которьіе ненавидят вас даже больше чем украинцьі\nВ данном случае человек явно презирает русских людей.\nТолько у меня не увязывается в голове твой ответ на его коммент?\n\nЗнаешь, ватная мать бывшей чуть не обосралась от злобы, когда я ей сказал что стоит разделять этнических русских и м******й, ибо первые норм а вторые — моральные уроды. Ну это так, чисто поржать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/854976/#15424222",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-08",
+      "time": "16:31",
+      "account": "AlexSS",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Сегодня друзья написали, что у них на Украине началась всеобщая мобилизация, по Крещатику ходят люди в камуфляжной форме, оружие в чехлах. Бой барабанов. \"Куда собрались?\" — \"М******й потрошить за Крым\".\nИ как после такого текста воспринимать человека всерьёз?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/854976/#15426538",
+      "archive": ""
+    }
+  ]
+}

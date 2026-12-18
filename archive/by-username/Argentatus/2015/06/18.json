@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-18",
+      "time": "14:44",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Расскажи лучше, что там с вашей стеной, с х*******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/763340/#14376248",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-18",
+      "time": "16:31",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: х***ы спиздили даже деньги на стену и, соответственно, стали ещё беднее. Это не радостно, мы ж х****в не ненавидим: младшие братья, всё–таки, непутёвые...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/763340/#14377376",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-27",
+      "time": "11:20",
+      "account": "Pisec",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "«что х***л — скорее всего, что мудак то точно»\n«1) Слюножопый ненавистник повторов про собак, свежелюб утонченный. 2) И подпиздыш хамов на Политоте» — мое любимое, человек даже список составил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/899061/#15906429",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-27",
+      "time": "17:23",
+      "account": "Pisec",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: е*******е фашисты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/899449/#15910517",
+      "archive": ""
+    }
+  ]
+}

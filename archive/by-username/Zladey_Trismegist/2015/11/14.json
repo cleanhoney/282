@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-14",
+      "time": "00:44",
+      "account": "Zladey_Trismegist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "PsoyНет вами, х***************и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/887702/#15776710",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-14",
+      "time": "00:52",
+      "account": "Zladey_Trismegist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: финоугров забыл, недоносок.  Они тоже не европейцы? У х****в распространена 3 группа крови, что сближает их с цыганами. Так что не суй свой свиной нос в калашный ряд.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/887702/#15776795",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-14",
+      "time": "11:00",
+      "account": "Zladey_Trismegist",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Да нет, бомбит бомбами. А у х****в бомбит пуканы от этого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/888063/#15779597",
+      "archive": ""
+    }
+  ]
+}

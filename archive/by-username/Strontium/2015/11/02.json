@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-02",
+      "time": "03:00",
+      "account": "Strontium",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Задумался. Не могу отделаться от восприятия того, что белорусы мне \"свои\", а украинцы — \"родные\". Со своим хорошим соседом я всегда буду вежлив и всё такое, а вот с родной сестрой в детстве ругались и дрались только в путь. И у жены с её братом та же фигня, и у моих детей прям сейчас...\nСамо существование х********а показывает, что мы родные...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/875600/#15661197",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-02",
+      "time": "13:25",
+      "account": "Strontium",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я думал, что для х********а нужно спорить с украинцами, а у нас тут междусобойчик",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/875600/#15663972",
+      "archive": ""
+    }
+  ]
+}

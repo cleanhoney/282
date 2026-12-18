@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-11",
+      "time": "04:16",
+      "account": "Putnik-ost",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "А во всём плохом всегда виноваты кляты м*****и, ватнеги, и самый главный ватенг — путен.\nВсё хорошее — восход Солнца, сало, горилка, гарны дивчины, борщ— исключительная заслуга свидомых.\nPSВсё население Украины — агенты Путина, безпощадно борящиеся с агентами Путина управляемые агентами Путина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/733211/#14001920",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-11",
+      "time": "09:34",
+      "account": "Putnik-ost",
+      "community": "vl",
+      "kind": "comment",
+      "quote": "На YouTube, в каментах, потриотиков он ненависти перекрывало.\nВетеран, неправильный оказался, про бесчисленные победы не рассказывал, Сталина не хвалил истошно. Не парадный ветеран, ещё и е***й, и из интеллигентов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/732944/#14002509",
+      "archive": ""
+    }
+  ]
+}

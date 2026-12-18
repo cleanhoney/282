@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-05",
+      "time": "05:02",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Шикарно! В реале проебали по тупости 4 танка, у х****в великая перемога: уничтожена танковая бригада из 27 танков!\n[image: https://cdn.jpg.wtf/futurico/b6/24/1423101756-b624249651a7fa161cb43ad8519fe743.jpeg]\nИ кто–то еще думает что это регулярная армия РФ, а не шахтеры так по идиотски просрали танки на минах?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/663762/#13079861",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-05",
+      "time": "09:10",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Лолват? Это копипаста с х********х агиток. Какой–то не шибко умный тролль попытался подсунуть ее в комменты, но был довольно быстро озалуплен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/663762/#13080331",
+      "archive": ""
+    }
+  ]
+}

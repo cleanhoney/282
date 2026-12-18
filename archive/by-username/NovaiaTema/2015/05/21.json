@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-21",
+      "time": "00:31",
+      "account": "NovaiaTema",
+      "community": "odessa",
+      "kind": "comment",
+      "quote": "Два е***я …таки срут. Один спрашивает:\n— Ви как считаете, мы сейчас совершаем труд физический или умственный?\n— Думаю, умственный.\n— И почему?!\n— Если бы это был физический труд, — можно было бы таки нанять человека.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/740069/#14100905",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-21",
+      "time": "00:33",
+      "account": "NovaiaTema",
+      "community": "odessa",
+      "kind": "comment",
+      "quote": "Одесса 1990 года. Разговор в очереди:\n— посмотрите вон на того гражданина. По–моему, он е***й!\n— не может быть! Все е***и давно уехали!\n— а мне кажется, е***й. Давайте спросим.\n— товарищ, извиняюсь, вы случайно не е***й?!\n— я?? Е***й?? Поц я, а не е***й!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/740069/#14100925",
+      "archive": ""
+    }
+  ]
+}

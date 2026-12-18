@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-12",
+      "time": "14:00",
+      "account": "lxmag",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: да, сатира и юмор — это хорошо, но уверяю Вас, сатира здесь даже рядом не стоит. А юмор, если и угадывается, то довольно однобокий, сводящийся к фразе \"нате вам, х***ы, за вашу независимость — жрите, не подавитесь\". Так что давайте быть честными хотя бы с самим собой. Страна 404 — это, стало быть, тоже юмор? Фу таким быть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/686867/#13415157",
+      "archive": ""
+    }
+  ]
+}

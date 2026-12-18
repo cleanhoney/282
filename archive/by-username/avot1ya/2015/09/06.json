@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-06",
+      "time": "12:46",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Никогда об этом не задумывался, но в чем–то вы, наверное, правы. Впрочем, это чувство более свойственно братьям нашим меньшим. Достаточно вспомнить поговорку \"Ничого, шо у мiне хата сгорiла, главное, шо у соседа корова сдохла\". Наверное во мне есть несколько капель крови х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/829345/#15127425",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-06",
+      "time": "16:00",
+      "account": "avot1ya",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Аплодирую стоя.\n\nУникальное абилити, присущее расе украинцев и е****в. Но этой расе нужно долго скил разума прокачивать, я бы не стал за них играть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/829461/#15128925",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-06",
+      "time": "22:48",
+      "account": "avot1ya",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: А х***ы–то тоже АТО не любят...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/829630/#15132705",
+      "archive": ""
+    }
+  ]
+}

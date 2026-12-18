@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-14",
+      "time": "09:42",
+      "account": "Kishechnaya_lapochka",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Пришла, блядь, и развалила... Вот после такого начинаешь понимать, что перед тобой просто функция ебашенья пальцами по клавиатуре, а не мыслящий человек. Что робот перед тобой, которого запрограммировали на то, что \"во всём виновата Россия, русские\". Что заблевав вкруг себя всё этот робот промычит \"кляти м*****и усё засрали!\".\nИ как вот с тобой, робот, разговаривать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/687452/#13431874",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-14",
+      "time": "11:51",
+      "account": "Kishechnaya_lapochka",
+      "community": "creative",
+      "kind": "comment",
+      "quote": "[user]: х*******а легко отличить, все свои сообщеньишки он смягчает либо тупыми смайликами, либо мажет красненьким, типа так они становятся меньшим дерьмом.\nДа, так ведь у вас в книжечке написано?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688269/#13432562",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-14",
+      "time": "11:59",
+      "account": "Kishechnaya_lapochka",
+      "community": "creative",
+      "kind": "comment",
+      "quote": "[user]: как будто территориальная принадлежность делает из тебя меньшего х*******а.\nНа маршик с табличкой \"Я украинец!\" ходил? Вот то–то же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688269/#13432601",
+      "archive": ""
+    }
+  ]
+}

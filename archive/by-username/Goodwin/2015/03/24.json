@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-24",
+      "time": "16:03",
+      "account": "Goodwin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Он предлагал мне сало, горилку лил в стакан.\nЧтоб я ему разведал свердловского завода план.\nРоссийская малина собралась на совет,\nРоссийская малина х***у сказала \"нет\"!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/696103/#13537173",
+      "archive": ""
+    }
+  ]
+}

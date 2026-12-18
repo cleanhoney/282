@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-14",
+      "time": "00:26",
+      "account": "Barukk",
+      "community": "politika",
+      "kind": "comment",
+      "quote": "[user]: Вышли тоже ссылки на подсайты. Надоело читать — Путин, Путин, ватник, сдохните к****ы\n\nПредупреждение, п.6 правил // [user]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/734867/#14029473",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-14",
+      "time": "00:29",
+      "account": "Barukk",
+      "community": "politika",
+      "kind": "comment",
+      "quote": "[user]: Надеюсь е***и ваш коммент не прочитают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/734867/#14029492",
+      "archive": ""
+    }
+  ]
+}

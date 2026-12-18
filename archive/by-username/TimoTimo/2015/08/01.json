@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-01",
+      "time": "06:34",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Опять Россия поможет, не даст замёрзнуть. Опять благодарные х***ы будут поливать Россию говном. Такова жизнь, таковы х***ы. Других х****в у нас нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/799635/#14812157",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-01",
+      "time": "14:04",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Спасибо, поправил метку в профиле нераба.\nИ почему–то я не удивился, что он оказался \"х***л сьебавший\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/799680/#14813964",
+      "archive": ""
+    }
+  ]
+}

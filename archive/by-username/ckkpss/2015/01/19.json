@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-19",
+      "time": "02:45",
+      "account": "ckkpss",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "но ведь это уловка!\n\nесли россия ответит \"ок\", то получится, что это россия и вела огонь по украине!!\n\nнадо чтобы путин усами пескова ответил что–то типа \"ну не знаю, я по украине не стрелял\", и пусть х***ы отлезут со своей дешёвой провокацией",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/653083/#12909811",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-19",
+      "time": "19:29",
+      "account": "ckkpss",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а что, будет крутяк если х***ы развалят нато. притом ненамеренно :)))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/653496/#12916529",
+      "archive": ""
+    }
+  ]
+}

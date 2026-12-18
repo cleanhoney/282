@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-06",
+      "time": "10:30",
+      "account": "olddays",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Но почему к****ы нелюбимые? Я огорчен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/646477/#12789624",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-06",
+      "time": "10:51",
+      "account": "olddays",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: х***ы мои любимые. и вас, к****ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/646477/#12789726",
+      "archive": ""
+    }
+  ]
+}

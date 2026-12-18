@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-30",
+      "time": "02:07",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  Предметом веры является 13% и \"дула автоматов\" х*************ы. 98% это не предмет веры, а просто факт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/963567/#16215326",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-30",
+      "time": "16:51",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Чувак вообще перепутал в разных куплетах воля и доля. Эх, тяжело быть м******м, который знает гимн Украины лучше свидомита...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/964923/#16219523",
+      "archive": ""
+    }
+  ]
+}

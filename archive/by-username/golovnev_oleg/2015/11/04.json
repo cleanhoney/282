@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-04",
+      "time": "16:19",
+      "account": "golovnev_oleg",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Вот вы тут все флудите, а человек тем временем выдал готовый рецепт построения Русского мира: \"Sergeant–1996: знаете, будь моя воля — я бы вас всех х****в и либерастов — в специальные лагеря, для переработки на мыло\". Мыло, вестимо, — на продажу, чтобы восполнить убытки от падения цен на нефть. А миновавшим мыловарню \"патриотам\" — удесятерить налоги во славу Великого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/878656/#15684261",
+      "archive": ""
+    }
+  ]
+}

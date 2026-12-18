@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-21",
+      "time": "12:20",
+      "account": "ironic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А что делать? Идти скакать на Красную площадь? Вон х***ы уже доскакались, Крым просрали, война на Донбассе и экономический кризис. Этого вы хотите? И если не путин то кот? И вообще, это не путин плохой, это бояре плохие а им с народом не повезло — замкнутый круг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/717804/#13816149",
+      "archive": ""
+    }
+  ]
+}

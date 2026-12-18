@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-02",
+      "time": "02:18",
+      "account": "ingermanland",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "тебе денег дать? чушок. извините вырвалось. уредактируйте как это х***ы делают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/800454/#14820211",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-02",
+      "time": "03:16",
+      "account": "ingermanland",
+      "community": "retablos",
+      "kind": "comment",
+      "quote": "не ну чо вы в конце концов. мы ж не дети. онубиса надо ещё позвать, и видимо пиквушу.и пару х****в. мне нравится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/800447/#14820365",
+      "archive": ""
+    }
+  ]
+}

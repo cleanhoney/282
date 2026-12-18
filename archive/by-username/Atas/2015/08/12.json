@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-12",
+      "time": "22:58",
+      "account": "Atas",
+      "community": "ekonomnota",
+      "kind": "comment",
+      "quote": "К*******й рубель двигается и достигнет 89.\n\nА все почему..?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/809337/#14919452",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-12",
+      "time": "23:00",
+      "account": "Atas",
+      "community": "oops",
+      "kind": "comment",
+      "quote": "К*******и что–то же должны кушать..?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/809324/#14919481",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-12",
+      "time": "23:08",
+      "account": "Atas",
+      "community": "wbc",
+      "kind": "comment",
+      "quote": "Увы, к*******и –рабы хуйла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/809216/#14919578",
+      "archive": ""
+    }
+  ]
+}

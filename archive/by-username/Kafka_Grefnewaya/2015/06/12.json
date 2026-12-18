@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-12",
+      "time": "05:42",
+      "account": "Kafka_Grefnewaya",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: В этом вся х*******я сущность. Вот они и пляшут и скачут, и отсосут если хозяева попросят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/758532/#14318167",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-12",
+      "time": "08:59",
+      "account": "Kafka_Grefnewaya",
+      "community": "antistalinist",
+      "kind": "comment",
+      "quote": "Очередная тупая х********я чтобы отмазать своих нацистских выблядков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/758566/#14318574",
+      "archive": ""
+    }
+  ]
+}

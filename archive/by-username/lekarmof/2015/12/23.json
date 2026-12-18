@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-23",
+      "time": "00:39",
+      "account": "lekarmof",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а что не так с мотивацией? М*******и нынче не те, или гиляки кончились?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/958134/#16154498",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-23",
+      "time": "00:45",
+      "account": "lekarmof",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Вообще конечно отчаянные черти х***ы. Ведь в случае реального замеса от них первых ничего не останется в первые же минуты. Ведь находятся между молотом и наковальней. И тем не менее провоцируют, выёбываются и всячески испытывают терпение. Отчаянные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/958134/#16154549",
+      "archive": ""
+    }
+  ]
+}

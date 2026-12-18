@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-07",
+      "time": "13:28",
+      "account": "Kotana",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: И м*******у у же не на гиляку?\nИ  Украина не понад усе?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/854032/#15411880",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-07",
+      "time": "13:52",
+      "account": "Kotana",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Поинтересуйтесь где Абрамович, Волошин, Березовский. И майдан не понадобился. Ж*******о там у вас всё вышло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/854032/#15412198",
+      "archive": ""
+    }
+  ]
+}

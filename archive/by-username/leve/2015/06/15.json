@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-15",
+      "time": "07:32",
+      "account": "leve",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user]: А откуда известно, что е******а?  Ты ей лоб циркулем мерил?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/760391/#14340814",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-15",
+      "time": "20:45",
+      "account": "leve",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: Е***и виноваты!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/761083/#14347398",
+      "archive": ""
+    }
+  ]
+}

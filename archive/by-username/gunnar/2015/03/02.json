@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-02",
+      "time": "10:00",
+      "account": "gunnar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Кто ентот далбаеб? С м********й заставкой ззади?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/680070/#13321816",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-02",
+      "time": "11:15",
+      "account": "gunnar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Как вы заебали м*****и!\n\nБан за безграмотность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/680257/#13322303",
+      "archive": ""
+    }
+  ]
+}

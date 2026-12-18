@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-27",
+      "time": "17:01",
+      "account": "Sipon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Почему все х***ы такие агрессивные?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/962178/#16194859",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-27",
+      "time": "17:23",
+      "account": "Sipon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А х***л все о сале.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/962119/#16194981",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-27",
+      "time": "18:17",
+      "account": "Sipon",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: Смешно наблюдать перманентный х*******й батхерт, и цирка не надо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/962017/#16195314",
+      "archive": ""
+    }
+  ]
+}

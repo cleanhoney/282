@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-20",
+      "time": "21:46",
+      "account": "Throttle",
+      "community": "rusukr",
+      "kind": "comment",
+      "quote": "[user]: Твое отношение к украинцам, с которыми ты надумал мириться, за глаза называя их х*****и, украми.\n[image: https://cdn.jpg.wtf/futurico/24/b6/1442774804-24b69b1631f690468aee5b12a971c949.JPG]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/840298/#15256421",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-20",
+      "time": "22:38",
+      "account": "Throttle",
+      "community": "rusukr",
+      "kind": "comment",
+      "quote": "[user]:  У мамы ты хоть спрашивал, на \"х******у\" не обижается? А папа твой, небось на \"к****а\" всю жизнь отзывался с радушием?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/840298/#15256808",
+      "archive": ""
+    }
+  ]
+}

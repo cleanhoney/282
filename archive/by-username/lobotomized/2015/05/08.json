@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-08",
+      "time": "08:11",
+      "account": "lobotomized",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: я бы согласился про 14–й год, но у поляков это устойчивый оборот, веков несколько уже\nи кстати не думаю, что поляки жгли посольство из–за событий на Украине, представители толпы, громящей посольство, с неменьшим удовольствием и х****в зовут курвами",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/731152/#13976721",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-08",
+      "time": "09:57",
+      "account": "lobotomized",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: давайте я не буду рассказывать, как в Египте отличаются в худшую сторону львовские х***ы (по крайней мере их самолет на Львов летел) от среднестатистических русских или киевлян, а? И как практически по европейски вели себя беларусы? Мудаков везде достаточно\nДа и ваши тут гожда полтора назад сильно обижались на \"х****в\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/731152/#13977286",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-08",
+      "time": "11:30",
+      "account": "lobotomized",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ну и мы русские, а не м*****и/к****ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/731152/#13978126",
+      "archive": ""
+    }
+  ]
+}

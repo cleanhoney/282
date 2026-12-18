@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-20",
+      "time": "15:38",
+      "account": "Antispam",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот именно. А то народ вдруг будет спрашивать — \"Петр Алексеевич, скажите, пожалуйста, а за что, собственно, погибли тысячи \"добровольцев\" во время \"АТО\", если Вы собираетесь сдать врагу все наши завоевания? А может Вы не лидер нации вовсе, а зрадник ж*************й?\"\nА из–под балаклав глаза как засверкают, стихнет хруст печенек, послышится повсюду скрип пенопласта и как зажурчит бензик по бутылкам, а вдали, в дыму появится силуэт ГИЛЯКИ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/740135/#14095348",
+      "archive": ""
+    }
+  ]
+}

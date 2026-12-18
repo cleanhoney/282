@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-02",
+      "time": "21:20",
+      "account": "netyar",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Повторю свой коммент из другой ветки. Я, кстати, тоже из Беларуси.\n\nДва дня назад я ездил в Россию, по дороге пришлось заехать на шиномонтаж. Город Себеж, Псковская обл. Шиномонтажник, начав возиться с моей машиной, вдруг неожиданно сказал: \"Да, вот же х***ы сволочи, на Россию напали\". Перед этим мы с ним обсуждали погоду. Люди–зомби.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/662247/#13057415",
+      "archive": ""
+    }
+  ]
+}

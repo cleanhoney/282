@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-16",
+      "time": "14:00",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Лично я пишу о том, что слышу вот уже с 08–00.\nВсе СМИ молчат как партизаны.\nКак я понял, наши корректировщик подняли в воздух.\nМожет подавят х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/889655/#15796429",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-16",
+      "time": "14:06",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Х***ы верят, что ополченцы обстреливают сами себя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/889655/#15796500",
+      "archive": ""
+    }
+  ]
+}

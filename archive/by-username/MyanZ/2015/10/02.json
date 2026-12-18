@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-02",
+      "time": "11:27",
+      "account": "MyanZ",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: >Если Иванов начнут жечь в клетках и подрывать на камеру — все это может плохо закончиться.\nВ россии это максимум закончится погромами \"бей х***й\", причём всех без разбору, а там и \"узкоглазые\" под раздачу попадут, а потом и про \"ж***в\", которые всю воду выпили, вспомнят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/849733/#15365066",
+      "archive": ""
+    }
+  ]
+}

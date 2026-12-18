@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-11",
+      "time": "21:08",
+      "account": "ADR4_2",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да, уже пару раз сталкивался с мнением, с одной стороны: на Донбассе русские, мы своих не бросаем, с другой стороны про беженцев: эти х***ы достали уже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/781492/#14624486",
+      "archive": ""
+    }
+  ]
+}

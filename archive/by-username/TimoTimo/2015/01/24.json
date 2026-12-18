@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-24",
+      "time": "08:42",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "А всё потому, что не надо было судить по себе. Состав направляется через границу в Гуково? — Взорвать нахуй, это м*****и уголь воруют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/655746/#12963137",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-24",
+      "time": "16:14",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Все вот эти воронки, стрелочки, расследования, они были актуальны, когда ещё в Луганске летом х***ы с самолёта ракетами разорвали мирных. Сейчас уже всем насрать, война в разгаре, дезинформация и ложь превысили допустимый предел.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/656257/#12965561",
+      "archive": ""
+    }
+  ]
+}

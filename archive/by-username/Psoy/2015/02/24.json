@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-24",
+      "time": "11:09",
+      "account": "Psoy",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Вы её случайно с пиздуном Путлером не перепутали, или с пиздуном Лавровым, или с пиздуном Ч******м, или с прочими вашими пиздунами — имя которому каиновый легион?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/676224/#13262240",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-24",
+      "time": "11:27",
+      "account": "Psoy",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Какое отношение сало и конфеты имеют к каину Гиркинду, которого вы нашим называете. Он такой же наш для нас, как Гитлер наш для е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/676224/#13262378",
+      "archive": ""
+    }
+  ]
+}

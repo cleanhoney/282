@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-26",
+      "time": "18:54",
+      "account": "expat",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "А вы знаете, что такое Дружба Народов? Нет, вы не знаете, что такое Дружба Народов!\nЭто когда русский берет за руку чеченца, чеченец берет за руку бурята, бурят берет за руку якута, якут берет за руку е***я, е***й берет за руку татарина... и все вместе едут в Украину убивать своих братьев!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/677839/#13287097",
+      "archive": ""
+    }
+  ]
+}

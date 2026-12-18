@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-12",
+      "time": "01:17",
+      "account": "Raniel",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: за х***а я в реале могу и по лицу настучать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/648709/#12839201",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-12",
+      "time": "01:54",
+      "account": "Raniel",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: у меня с курицей, х*******й, порода такая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/648709/#12839434",
+      "archive": ""
+    }
+  ]
+}

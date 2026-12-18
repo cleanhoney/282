@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-17",
+      "time": "12:24",
+      "account": "YNK",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: вот примерно тоже, только гораздо более емко заявил мне киевский зятёк Ростя(уж он то похохлей и позлей тебя будет раз в сто): \"сегодня х***ы в Украине влияют на политику государства с тем же успехом, что тараканы в Антарктиде\". Проебали вы свое совсем по другому когда легли под американей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/652178/#12894783",
+      "archive": ""
+    }
+  ]
+}

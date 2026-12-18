@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-05",
+      "time": "12:30",
+      "account": "NamVidnee",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "морпехи — парниковые овощи. им для тренировок даже х****в с русскими выписывают, чтобы похоже было, по–другому они не могут тренироваться. Ебаки грозные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/682504/#13355238",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-05",
+      "time": "18:04",
+      "account": "NamVidnee",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "\"на улице Русской\"\n\nКлятi м*****i",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/682882/#13358458",
+      "archive": ""
+    }
+  ]
+}

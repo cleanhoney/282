@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-09",
+      "time": "13:33",
+      "account": "lobachevsky",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Да и пёс с ними, пусть сгорит до тла.\nХ****в сейчас беспокоит чё там у м******й — наш самолет выкатился за пределы взлетно–посадочной полосы... у х****в праздник, переживают за нас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/756178/#14290485",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-09",
+      "time": "16:50",
+      "account": "lobachevsky",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Да вообще без разницы, чё там у х****в.\nПусть в своём говне варятся.\nНо они же лезут к нам. Им же надо сообщить нам рабам, как у низ все там свидомо и незалежно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/756178/#14292600",
+      "archive": ""
+    }
+  ]
+}

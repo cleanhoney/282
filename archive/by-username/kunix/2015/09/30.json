@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-30",
+      "time": "11:15",
+      "account": "kunix",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Просто Путин решил, что вот сейчас ему наконец–то можно безнаказанно мочить ч***к, и решил сделать это на совершенно новом уровне.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/848340/#15344508",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-30",
+      "time": "11:20",
+      "account": "kunix",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Эти ч***и слишком близко и поэтому опасны, их нельзя трогать.\nОднако есть такая проблема, что сирийские ч***и и местечковые ч***и могут быть в чем–то солидарны друг с другом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/848340/#15344564",
+      "archive": ""
+    }
+  ]
+}

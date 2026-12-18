@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-11",
+      "time": "21:30",
+      "account": "jimmy_dwarf",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]:\nА у слова \"х***л\", конечно, сугубо однозначное?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/782730/#14624690",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-11",
+      "time": "22:10",
+      "account": "jimmy_dwarf",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Да–да, а вот \"ч***и\" в значении \"кусок дерева\" — это то, с чем современный человек сталкивается буквально на каждом шагу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/782730/#14625055",
+      "archive": ""
+    }
+  ]
+}

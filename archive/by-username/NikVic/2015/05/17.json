@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-17",
+      "time": "11:05",
+      "account": "NikVic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты разработал язык уже до бровей, молодец. Что следком тебя волнует больше своего президента, ты не замечаешь. Действительно, что там вольному х***у какой–то президент, когда в стране–агрессоре есть следком. Прыг–прыг в Европу, тебя там ждут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737052/#14060857",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-17",
+      "time": "13:47",
+      "account": "NikVic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну так правь свою нацiональную педивикию — она, получается, как бы с тобой несогласна, дура эдакая. \"Екзонім росіян\", понимаешь, \"іронічна назва громадян Росії\" — ну точно про е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737052/#14062030",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-17",
+      "time": "15:13",
+      "account": "NikVic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: То есть вам надо хранить м******к, но \"доебались\" до вас мы. Угу–угу, продолжай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737052/#14062692",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-17",
+      "time": "23:36",
+      "account": "NikVic",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: У нас как минимум серебро, а что у тебя, х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737899/#14067256",
+      "archive": ""
+    }
+  ]
+}

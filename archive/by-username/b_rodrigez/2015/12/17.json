@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-17",
+      "time": "00:25",
+      "account": "b_rodrigez",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Почему завсегдатаи политикса, массово шовинисты? Грызуны, х***ы, нигеры, пиндосы и т.п. Хотя, поэтому вы и завсегдатаи политикса.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/941779/#16100490",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-17",
+      "time": "00:40",
+      "account": "b_rodrigez",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Предпочитаемые сообщества:\nIT, SPROSI, POLITICS\nЭто не считая автора поста, х***а параома.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/941779/#16100605",
+      "archive": ""
+    }
+  ]
+}

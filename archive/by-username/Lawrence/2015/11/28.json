@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-28",
+      "time": "16:01",
+      "account": "Lawrence",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Причем тут возврат/невозврат? Меня уже не удивляет ватная позиция, мол, мы вас, х****в, ненавидим, а теперь, когда вы нам свет выключили, еще больше ненавидеть будем. Да ради бога — недавидьте, только, пожалуйста, не за мой счет. Да и вообще, как–то странно ненавидеть и требовать то воду, то электричество.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/900266/#15918994",
+      "archive": ""
+    }
+  ]
+}

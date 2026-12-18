@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-18",
+      "time": "01:28",
+      "account": "Larqivel",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Так он агент Китая, США или Европы? Просто тут Украине столько агентов Путина разом вредят, что становится интересно, кто же за всеми ними стоит? А то есть подозрение, что х****т жестко наё обманывают!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/652597/#12900997",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-18",
+      "time": "21:15",
+      "account": "Larqivel",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Ну так они за мир. За мир без м******в. Когда уже стену свою построят и перережут там друг друга?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/652953/#12907146",
+      "archive": ""
+    }
+  ]
+}

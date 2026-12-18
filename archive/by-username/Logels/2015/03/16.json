@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-16",
+      "time": "15:35",
+      "account": "Logels",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Как сопоставляется п.1 с \"М*******у на гиляку\" и \"М******й на ножи\". Давайте уж обсудим все. С п.2 и 3 — соглашусь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/689465/#13449996",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-16",
+      "time": "20:47",
+      "account": "Logels",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: т.е. все м*****и мудаки кроме Геннадия? Минус за огульное обобщение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/689465/#13453121",
+      "archive": ""
+    }
+  ]
+}

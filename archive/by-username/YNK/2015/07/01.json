@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-01",
+      "time": "09:36",
+      "account": "YNK",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А ты завистливый м******к, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/774672/#14520886",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-01",
+      "time": "09:50",
+      "account": "YNK",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  Мне это доказывать проще простого, моя мама украинка, мой отец русский с украинскими корнями. Вся история моей семьи в той части которая мне известна начиная с 18 века неразрывно связана и с Россией, и с Украиной. И таких как я сородичей более 50% на Украине и 30% в России мы и есть истинные русские, это крайние из нас х***ы да м*****и те кто истории своего рода не знает или по какой–то надуманной причине отвергает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/774672/#14520958",
+      "archive": ""
+    }
+  ]
+}

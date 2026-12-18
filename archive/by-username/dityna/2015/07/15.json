@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-15",
+      "time": "21:00",
+      "account": "dityna",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Спор х***а с м******м должен находится в плоскости \"кто пизже в историческом плане\", кмк.\nА здесь немного иная тема. Так что — звыняйте — на х***а не тяну.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/785187/#14662486",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-15",
+      "time": "21:47",
+      "account": "dityna",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Я уже уточнял, что до цен РФ мне нет никакого интересу.\nПросто \"м*****ь\" немного, от слова \"наглухо\", упорот и побочными эффектами своей упоротости может ввести в заблуждение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/785187/#14663116",
+      "archive": ""
+    }
+  ]
+}

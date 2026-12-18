@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-25",
+      "time": "13:32",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Кстати не исключено, что это подсуетились польские представители вида \"х***л съебавший\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/844425/#15301611",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-25",
+      "time": "18:00",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Походу становится понятно, почему 404 в жопе и не скоро из неё выберется.\nВесь тот мощный задор и энтузиазм, который можно было бы использовать на возрождение страны, уходит на безуспешные попытки подгадить м******м. Бедная несчастная страна.\nХ***ы, выбивайте из своих бестолковок антимоскальские идеи, а вместо них заполняйте черепные коробки идеями по выживанию вашего государства. Аминь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/844682/#15304375",
+      "archive": ""
+    }
+  ]
+}

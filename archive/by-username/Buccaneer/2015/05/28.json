@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-28",
+      "time": "16:25",
+      "account": "Buccaneer",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А еще кроме хорватов сербы не любят, албанцев, турок, боснийцев, словенцев, македонцев, болгар, поляков и других всяких пиндосов и прочих ч***к... ну вы поняли",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/746129/#14177686",
+      "archive": ""
+    }
+  ]
+}

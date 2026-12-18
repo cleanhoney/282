@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-06",
+      "time": "11:14",
+      "account": "NigilistNeo",
+      "community": "religion",
+      "kind": "comment",
+      "quote": "[user]: Да мне похер на креационизм как и на все остальные измы вместе взятые.\nЕсли мой разум видит программу, то он мне говорит, что у нее есть автор/авторы.\nТот же разум, который утверждает что у программы (сверхсложной кстати) нет автора/авторов — и все случайно само–собой. То к такому разуму у меня отношения как к мягко говоря неадекватному.\nНу как к тем х****м, что утверждают, будто ополченцы на Донбассе сами себя обстреливают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/879173/#15700863",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-06",
+      "time": "17:25",
+      "account": "NigilistNeo",
+      "community": "stihi",
+      "kind": "comment",
+      "quote": "[user]: Новороссию сливают х***ы и всепропальщики уже со Славянска. Не наскучило?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/881178/#15704697",
+      "archive": ""
+    }
+  ]
+}

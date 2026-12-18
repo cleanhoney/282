@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-26",
+      "time": "00:25",
+      "account": "lessnick",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: на Громадськом в середине года было обсуждение этой темы. Была озвучена позиция польской стороны:\n — мы спонсируем программы беженцев на Украине;\n — украинское правительство рапортует, что успешно реализует программы помощи для переселенных;\n — военные действия не ведутся, только АТО;\n — как утверждает правительство, СМИ и рейтинги мировых агентств, Украина — свободная страна. Ущемления прав нет, беженцев быть не должно.\nПоэтому и заворачивает хитросделанных х****в обратно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/656903/#12979036",
+      "archive": ""
+    }
+  ]
+}

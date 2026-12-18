@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-02",
+      "time": "00:43",
+      "account": "djraf",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: туда зайти не могу. не пускают х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/775325/#14529437",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-02",
+      "time": "20:37",
+      "account": "djraf",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "х***ы кайфуют :)\n[image: https://cdn.jpg.wtf/futurico/96/ac/1435858635-96ac0e0c70aa9e6bdc9bc69e50365137.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/775978/#14538011",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-21",
+      "time": "17:28",
+      "account": "Geffixe",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: То, что х***ы страдают сильнее, мне монопенесуально. Я просто разместил новость.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/866706/#15550563",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-21",
+      "time": "21:49",
+      "account": "Geffixe",
+      "community": "syrian",
+      "kind": "comment",
+      "quote": "[user]: Ты аж спать не можешь, как тебя Путин волнует. Но российского гражданства тебе не видать. Быть тебе х****м до конца твоих дней.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/866384/#15553650",
+      "archive": ""
+    }
+  ]
+}

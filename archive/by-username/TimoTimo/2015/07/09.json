@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-09",
+      "time": "04:52",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Да ладно, х***ы говорят — нормальный президент, только реформы проводил бы решительней.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/780193/#14599845",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-09",
+      "time": "08:23",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Запомни наконец, продолжал я, что это полный абсурд — воевать за сохранение в своем составе земель, заселенных людьми, которые нам никогда не дадут нормально жить.\n — До тех пор, пока х***ы не перестанут постоянно находить кого–то, кто не дает им нормально жить — из жопы не вылезут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/780030/#14600303",
+      "archive": ""
+    }
+  ]
+}

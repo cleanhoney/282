@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-14",
+      "time": "20:28",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты даже представить себе не можешь, какая это \"слава Богу\"!\n\n... апропо, почему не \"слава Украине\"?... начинают закрадываться сомненния: а ни м*****ь ли ты часом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688196/#13435867",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-14",
+      "time": "21:49",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Два канадских х***а:\n\n — Псой, ты березку–то во дворе сруби, а то Иван придет и скажет \"Родина!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688196/#13436555",
+      "archive": ""
+    }
+  ]
+}

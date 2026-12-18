@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-02",
+      "time": "13:56",
+      "account": "Werdo",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user]: вот оно и есть — Святым Американцам все можно, а глупой р***е — нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/726502/#13923841",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-02",
+      "time": "14:27",
+      "account": "Werdo",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user]: Я не понял, у них вся техника — ровесник В–52?\nНет, но в каком месте есть технлогическое превосходство почти в столетней машине, которую можно использовать только против противника без ПВО?\nЗачем глупую р***ю пихать всем подряд, кроме вас тут о ней никто не говорит.\nЗатем, что это подразумевается.\nВыше один уже рассказал, как там у белых людей.\nТак что там с процентом удачных исследований?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/726502/#13924000",
+      "archive": ""
+    }
+  ]
+}

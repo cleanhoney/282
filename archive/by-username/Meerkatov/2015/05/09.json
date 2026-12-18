@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-09",
+      "time": "02:01",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не, ну ты–то добавил позитива, конечно. Пост — отвратительного качества перевод одиозной статьи. И ты, такой красивый, прискакал, порезвился, черту подвёл. Ну сиди, красуйся, х*****к птицы–секретарь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/731566/#13986413",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-02",
+      "time": "10:16",
+      "account": "Andreich",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Но винить–то во всех своих грехах будут \"клятых м******й\".\nНедавно в заповеднике на политоте был пост, что это Россия на Украину напала.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/749899/#14219837",
+      "archive": ""
+    }
+  ]
+}

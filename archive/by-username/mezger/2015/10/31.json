@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-31",
+      "time": "17:24",
+      "account": "mezger",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: О, написал — всё, это уже факт.\nТеперь увидим, как будут тиражироваться \"знания\", \"я сам видел\", \"мне знакомая сестры\" про то, как все х***ы радовались падению русского пассажирского самолёта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/875676/#15649736",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-31",
+      "time": "17:25",
+      "account": "mezger",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:  Теперь нам, х****м, не удобно радоваться, да? Ты же это имеешь в виду?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/875676/#15649745",
+      "archive": ""
+    }
+  ]
+}

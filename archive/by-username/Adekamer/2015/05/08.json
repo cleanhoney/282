@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-08",
+      "time": "13:52",
+      "account": "Adekamer",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "мораль:\nКрым Русским был и Русским остался! а х***ы — могут только масло колупать в магазинах!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/731341/#13979548",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-08",
+      "time": "14:19",
+      "account": "Adekamer",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "дурачок какой то — по моему все хорошо и он наоборот разрекламировал, как теперь хорошо в крыму....\nа х***ы пусть дальше скачут..... перемога!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/731352/#13979851",
+      "archive": ""
+    }
+  ]
+}

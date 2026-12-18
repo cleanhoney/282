@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-14",
+      "time": "09:24",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "О х*********х",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688253/",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-14",
+      "time": "17:19",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: Приват — типичнейший пример сращивания е********о нацизма с диктатом крупного капитала (фашизма).\nФашизм — это власть крупного капитала.\nСША — фашистский гегемон современного мира. Даже президенты там назначаются только крупным капиталом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688455/#13434394",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-14",
+      "time": "17:24",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: Беня таки х***л?\nНе смешите меня!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688455/#13434430",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-14",
+      "time": "21:19",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: самое главное — к****ы должны прекратить вывозить шлюх. А то без женской ласки какой экономический подъем?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688450/#13436261",
+      "archive": ""
+    }
+  ]
+}

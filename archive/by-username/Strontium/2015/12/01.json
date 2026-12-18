@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-01",
+      "time": "13:46",
+      "account": "Strontium",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Факт остаётся фактом: Россия не умеет делать бизнес, в качестве решения предлагаю добавить в правительство побольше е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/902697/#15946351",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-01",
+      "time": "13:55",
+      "account": "Strontium",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Эту программу тоже с недостатком е****в разрабатывали, вот и не работает.\nЗамкнутый круг, однако.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/902697/#15946428",
+      "archive": ""
+    }
+  ]
+}

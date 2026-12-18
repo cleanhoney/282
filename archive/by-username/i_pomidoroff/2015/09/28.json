@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-28",
+      "time": "14:27",
+      "account": "i_pomidoroff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"не для своих х**********в\", а для храбрых к*****д, убежавших из зала?\n\nБан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/846846/#15326820",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-28",
+      "time": "14:34",
+      "account": "i_pomidoroff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Скачи, к***п, смазку не забывай.\n[image: https://cdn.jpg.wtf/futurico/a8/bf/1443440054-a8bf6debe93e35ba70c2653df0561c2d.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/846846/#15326900",
+      "archive": ""
+    }
+  ]
+}

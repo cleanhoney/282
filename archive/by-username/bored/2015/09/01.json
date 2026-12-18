@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-01",
+      "time": "12:16",
+      "account": "bored",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: не совсем согласен, но понравилось: Ненавидеть х****в, грузин, молдаван, азиатов, прибалтов\nи одновременно хотеть вернуть СССР могут только русские.\nЗагадочная у них душа…\n©",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/825273/#15081064",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-04",
+      "time": "00:05",
+      "account": "Kichigin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нет, на конкретные посты с ненавистью. Любой. К ватникам, батникам, ж**о–бандеровцам, Путину, Порошенко, Ламочку. Любой ненавистью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/644749/#12773829",
+      "archive": ""
+    }
+  ]
+}

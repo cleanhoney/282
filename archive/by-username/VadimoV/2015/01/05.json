@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-05",
+      "time": "20:59",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Он укр, он даже не х***л, к сожалению.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/646192/#12785969",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-05",
+      "time": "22:06",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: С русскими, что рядом скачут, и ненавидят всё русское и Россию, согласен, бухают, со мной не бухают, хотя я даже украинец, но я не настоящий украинец, я с Приднестровья родом и не скачу вопя \"Слава нации!\", я ворог и м*****ь, ещё и на половину чеченец, вообще расстрелять нахер, подвесив на гиляке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/646192/#12786574",
+      "archive": ""
+    }
+  ]
+}

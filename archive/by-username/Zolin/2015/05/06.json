@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-06",
+      "time": "04:43",
+      "account": "Zolin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: >Все говорят по–русски\n\nНу так и сделали бы второй официальный язык, как в Швейцарии или Канаде. Но нет упёрлись тупым рогом — \"м*******у на гиляку\", \"маша должна быть маричкой или уехать\" и \"никогда мы не будем братьями\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/729596/#13954417",
+      "archive": ""
+    }
+  ]
+}

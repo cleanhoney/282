@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-30",
+      "time": "13:41",
+      "account": "highlyillustrative",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: вот у тебя пуканчик–то подгорел! Ты не х***л случаем? Это бы многое обьяснило.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/724282/#13907802",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-30",
+      "time": "14:01",
+      "account": "highlyillustrative",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Х***ы просто охуели, по–другому никак не сказать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/725865/#13908022",
+      "archive": ""
+    }
+  ]
+}

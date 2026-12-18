@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-22",
+      "time": "12:00",
+      "account": "barmalini",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: так х***ы же довели",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/841567/#15270310",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-22",
+      "time": "18:45",
+      "account": "barmalini",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: вы правы только в том, что блокаду должны делать не татары а русские. Вот этот момент стоило бы проработать, и усилить границу добровольческим батальоном русских националистов под рабочим названием: \"Душевные к****ы\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/841727/#15274131",
+      "archive": ""
+    }
+  ]
+}

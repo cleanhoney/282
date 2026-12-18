@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-13",
+      "time": "02:52",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Кто такие к****ы?\nЧто за дилема — или под пиндосами, или при к*****х? Мозг х***а, я так понял, третьего варианта не выдаёт. (это не китайцы)\n\nОднако, ход мыслей интересен. В тренде.\nНо учтите, ваши долги — это ваши долги. М*****и за вас горбатиться не будут. Отберут у вас все опасные игрушки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/886739/#15765197",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-13",
+      "time": "07:16",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Про \"горбатиться\" в будущем времени писалось. Дураки, конечно, х***ы — это очевидно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/886739/#15765702",
+      "archive": ""
+    }
+  ]
+}

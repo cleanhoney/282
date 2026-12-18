@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-08",
+      "time": "01:34",
+      "account": "Autumn_dragons",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "ваши ни разу не орали — м******й на ножи? Лживые ублюдки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/854032/#15420509",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-08",
+      "time": "01:39",
+      "account": "Autumn_dragons",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: как же я ненавижу вас уродов..\nпочему же вы тупые такие..\nВы ведь не просто беспорядок навели. Вы ведь людей убили, страну угробили.\nКаким местом к этому Путин?\nКак же устроен ваш \" мозг \"?\nВы скачете, орёте — м******й на ножи, сжигаете людей.\nА виноват во всёи Путин?\nВы же нахрен упоротые идиоты..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/854032/#15420525",
+      "archive": ""
+    }
+  ]
+}

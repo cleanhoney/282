@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-24",
+      "time": "20:00",
+      "account": "Voen47",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: авторитетность ресурса зависит от наличия у него регистрации в американском \"Госдепе\"? Или от числа сторонних ссылок на его страницы? Или ещё от каких циферок из поисковиков? Или от идеологической направленности представленного на нём материала? Или от вашего настроения?\n\n\"Фейсбук\" удаляет посты и блокирует пользователей за обычные слова — такие как \"х***л\". Это факт. Знаете почему и каким образом это происходит? Добро пожаловать в жестокий и беспощадный мир украинских хакеров.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/792872/#14744120",
+      "archive": ""
+    }
+  ]
+}

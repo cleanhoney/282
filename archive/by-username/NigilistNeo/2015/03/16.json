@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-16",
+      "time": "00:08",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: да не фига, российская власть считала что убеждать х****в не нужно :–)\nпотому и война.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688457/#13445248",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-16",
+      "time": "22:21",
+      "account": "NigilistNeo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: не!\nСмысл поста — что есть проблемы, и их надо думать!\nА не х************я.\nИ хозяин подсайта это отметил в своем выступлении и запрете недельном обсуждения 404.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/689762/#13454132",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-16",
+      "time": "22:37",
+      "account": "NigilistNeo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я что–то упустил, посты про Украину и х*******ч уже можно на политиксе?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/689762/#13454304",
+      "archive": ""
+    }
+  ]
+}

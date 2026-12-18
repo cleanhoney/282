@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-15",
+      "time": "01:28",
+      "account": "globster",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А обосрався вин нэ з пэрэляку, а вид лютои нэнавищи до м******в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/670132/#13179683",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-15",
+      "time": "02:50",
+      "account": "globster",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Обиделся за вождя? А, действительно, он скорее упорот, чем пьян.\nЯ бы, будучи патриотом эдынои краыны, обиделся бы тоже!\n Таких вещей нэ бачыты можэ тильки м*****ь якысь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/670428/#13180047",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-23",
+      "time": "14:44",
+      "account": "Putnik-ost",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Всё как этим дебилам и предсказывали — сами же х***ы и продают друг друга. Зробляють хроши. Украинские офицеры презирают серое быдло и при первой возможности бросают подразделения и сваливают куда подальше. А идиоты дохнут в котлах.\nСвидомые — существа на редкость тупые и упёртые, куда гонят — туда и прут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/818069/#15005205",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-23",
+      "time": "15:54",
+      "account": "Putnik-ost",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Кляты м*****и, ессено. Быдлозамкадыши — вот это всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/817764/#15005618",
+      "archive": ""
+    }
+  ]
+}

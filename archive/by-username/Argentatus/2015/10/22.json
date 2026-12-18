@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-22",
+      "time": "20:59",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Испокон века все использовали это слово без всяких минусов. Вы на подсайте наших партнёров ставите минусы за м*****я и к****а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/867819/#15563392",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-22",
+      "time": "21:03",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я не кремлебот, честно. Я антиквар. Но острое словцо вставить могу легко. А в слове \"х***л\" вы что острого увидели?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/867819/#15563440",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-22",
+      "time": "22:05",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ещё в 91–м бегали с квадратными вообще глазьями: как же, от м******й освободились, ща заживём.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/867819/#15564054",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-22",
+      "time": "22:21",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А в фейсбуке ещё не запрещены к***п и м*****ь, как х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/867819/#15564242",
+      "archive": ""
+    }
+  ]
+}

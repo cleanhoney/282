@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-01",
+      "time": "18:26",
+      "account": "Kaczapudlo",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user]: Лол. Это же к****ы были, а не х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/876596/#15657384",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-01",
+      "time": "19:15",
+      "account": "Kaczapudlo",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user]: Я не так категоричен. Но многие тоже не считают к*****в за людей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/876596/#15657752",
+      "archive": ""
+    }
+  ]
+}

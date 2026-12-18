@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-02",
+      "time": "18:19",
+      "account": "dipiopol",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Давайте. Ополченцы взрывают нацгвардейцев в Киеве? Режут христиан на берегу Черного моря? Сжигают людей в клетках? Ах да, они посмели сказать нет х******у.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/826708/#15093860",
+      "archive": ""
+    }
+  ]
+}

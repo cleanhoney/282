@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-28",
+      "time": "13:42",
+      "account": "Bromka",
+      "community": "football",
+      "kind": "comment",
+      "quote": "[user]: Я что то не понял, вы что, сомневаетесь, что у нас отличная внешняя политика? А Черногорцы, небось, ж************ы просто, раз так поступают с братским народом. Либо автор поста из 5 колонны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/699325/#13576877",
+      "archive": ""
+    }
+  ]
+}

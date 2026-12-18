@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-12",
+      "time": "15:46",
+      "account": "atlakatl",
+      "community": "mn",
+      "kind": "comment",
+      "quote": "[user]: Противоположным смысл поста делает надпись \"Е***и стоят возле тел убитых аскарей\"\nА это просто искажение, — с антиукраинским душком.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/886546/#15759341",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-12",
+      "time": "16:19",
+      "account": "atlakatl",
+      "community": "mn",
+      "kind": "comment",
+      "quote": "Mista–twista: Е***и туда же...\nНе, давайте сначала.\nЯ прочитал пост. Затронувшие меня тезисы в нём я привёл. К моей логике претензии есть?\nГугл на запрос \"аскари\" ничего похожего не даёт. — Поправьте, если я неправ.\nОстаётся верить автору: 1. Аскари это... и 2. Оригинальная немецкая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/886546/#15759720",
+      "archive": ""
+    }
+  ]
+}

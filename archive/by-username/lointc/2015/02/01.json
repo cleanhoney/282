@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-01",
+      "time": "21:05",
+      "account": "lointc",
+      "community": "grammarnazi",
+      "kind": "comment",
+      "quote": "[user]: он еще и пришел и в личку мне насрал. К***п, что с него возьмешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/659031/#13046700",
+      "archive": ""
+    }
+  ]
+}

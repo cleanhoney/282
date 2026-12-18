@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-10",
+      "time": "06:33",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Польза от этой тётки в том, что будучи очевидно, карикатурно ебанутой, она высвечивает ебанутость тех х****в, которые её на полном серьёзе слушают и цитируют. Этакий индикатор психического здоровья украинского общества.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/648308/#12823230",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-10",
+      "time": "12:48",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Меня каждый раз забавляет реакция х****в, когда их мордой возят по столу. Сразу в ход идёт чеченская последняя соломинка. И каждый раз безрезультатно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/648292/#12824410",
+      "archive": ""
+    }
+  ]
+}

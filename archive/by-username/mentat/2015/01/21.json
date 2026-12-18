@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-21",
+      "time": "18:42",
+      "account": "mentat",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Тех русских, которые освобождали и нет больше. А те, что сейчас несут \"русский мир\", во всеуслышание заявляют о борьбе с ж****и.\nЯ таки думаю, что у европейцев немного диссонирует от этого. Как приглашать на празднование освобождения людей, которые декларируют войну с мировым ж********м?\nВы бы как поступили?\n\nДецимация. Мозговой слизень.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/654575/#12937321",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-21",
+      "time": "20:15",
+      "account": "mentat",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: т.е. для вас сюрприз, что разные казаки, любители новороссии и днровцы веду русско–ж*******ю войну? Ну зайдите в ютуб, наберите \"новороссия — ж**ы\", найдете много вкусного.\nХотя вы скорее всего начнете юродствовать и говорить, что этого ничего не существует.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/654575/#12938164",
+      "archive": ""
+    }
+  ]
+}

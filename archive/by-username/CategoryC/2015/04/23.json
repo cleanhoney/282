@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-23",
+      "time": "00:17",
+      "account": "CategoryC",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: У \"х****в\" первая ступень falcon9 опять уебалась со всей дури на посадочную площадку и \" не выжила\"... Зрада...;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/718113/#13834428",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-23",
+      "time": "14:23",
+      "account": "CategoryC",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Такие времена. Два х***а чеченскую войну замутили, один Гиркин –украино–донбасскую.\nКиборги, хуле;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/719906/#13839336",
+      "archive": ""
+    }
+  ]
+}

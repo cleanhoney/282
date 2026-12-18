@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-20",
+      "time": "16:18",
+      "account": "PonyShock",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Он очень популярен среди россиян и сепаратистов. Очень.\nРассказывает приятные ухо фейки (и не только) при этом сам украинец, служит примером \"настоящего х***а патриота, а не как эти майданутые\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/718139/#13807218",
+      "archive": ""
+    }
+  ]
+}

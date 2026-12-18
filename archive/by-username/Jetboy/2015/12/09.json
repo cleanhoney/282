@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-09",
+      "time": "09:27",
+      "account": "Jetboy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Но–но–но. Украинцы — тюрки, а не славяне. Не путайте. Чернобровые, черноокие, з м*******и главное не кохаться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/910829/#16024523",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-09",
+      "time": "21:24",
+      "account": "Jetboy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Сколько там веков е***и были в рабстве у черноволосых смуглых египтян? Сомневаюсь, что в том климате могли существовать столь разные антропоморфически народы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/911799/#16031549",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-25",
+      "time": "04:35",
+      "account": "Putnik-ost",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "[user]: Карточки на продукты для украинцев, землицы для украинцев, потом винтовочку украинцу в руки и пусть отрабатывает всё полученное — стреляет клятым мокалям в затылок. Или доносы пишет — в чём м*****ь перед Новым Порядком провинился, написал донос — пайку увеличили. А м*****я в концлагерь, а потом в печку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/843982/#15297973",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-25",
+      "time": "07:39",
+      "account": "Putnik-ost",
+      "community": "syrian",
+      "kind": "comment",
+      "quote": "[user]: Ничего святого уOldnickus нет. Разве что ненависть к клятым м******м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/843912/#15298375",
+      "archive": ""
+    }
+  ]
+}

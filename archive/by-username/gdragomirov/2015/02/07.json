@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-07",
+      "time": "23:52",
+      "account": "gdragomirov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Мне кажется, что ненависть к своей стране, в которой ты живешь, есть только у отдельных представителей только нашей страны, а также соседней страны, где не умеют работать, а только во всем винят клятых м******й. Чисто принципиально не буду нанимать украинских гастарбайтеров моложе 30 лет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/665578/#13106669",
+      "archive": ""
+    }
+  ]
+}

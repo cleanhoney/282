@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-11",
+      "time": "11:27",
+      "account": "Kaiser",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Меня не интересует, что там у х****в и что они думают о нас! Я спрашиваю, зачем внутренние украинские новости тут на российском сайте?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/807937/#14903820",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-11",
+      "time": "11:31",
+      "account": "Kaiser",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Предлагаю снизить количество украинских новостей и \"что там у х****в?\" порядок, запретить употребление украинских слов к месту и без места, потом можно обсуждать реформы, которые нужны России. Ну и войну на Донбассе нужно как можно быстрее сворачивать.\n\nВойной там уже ничего не доказать, военной победы там не будет, придется договариваться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/807937/#14903857",
+      "archive": ""
+    }
+  ]
+}

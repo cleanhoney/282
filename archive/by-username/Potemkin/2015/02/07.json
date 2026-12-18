@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-07",
+      "time": "11:01",
+      "account": "Potemkin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Молдавский эксперд [X] учит русских воевать. Бугага.\n\nМы же не рассказываем вам как надо класть плитку или чистить толчки, вы так же как и х***ы с работягами справиться не смогли в свое время, на территории 10км×30км, а туда же, лезете рассуждать о мировых войнах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/665279/#13101448",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-24",
+      "time": "21:42",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Чтобы было понятнее о какой стране речь можно перефразировать: Путин весело хохочет — на него х***ы все дрочат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/743138/#14136760",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-24",
+      "time": "21:50",
+      "account": "Almostdivine",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Да какие ссылки он вам даст, достаточно погуглить обмен пленными между х*****и и ополченцами и посмотреть состояние тех и тех, сразу все вопросы отпадут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/742185/#14136845",
+      "archive": ""
+    }
+  ]
+}

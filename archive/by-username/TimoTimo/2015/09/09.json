@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-09",
+      "time": "11:12",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Ты пришел сюда страдать? Ты странный.\nДа, ваши радостные скотские вопли про \"жареных колорадов\", \"тушки лугандонов\" итд будут ещё долго помнить. Х***л и нацистская мразь долго ещё будут синонимами.\nРепутация есть репутация.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/831651/#15155215",
+      "archive": ""
+    }
+  ]
+}

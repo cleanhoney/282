@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-26",
+      "time": "12:11",
+      "account": "Krueger",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "В свете этой истории как–то сама собой вспоминается ситуация с расово ж*******м \"Лави\". Там, разумеется, наносители демократии тоже не при делах были.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/870950/#15595729",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-26",
+      "time": "12:56",
+      "account": "Krueger",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: Звук \"в\" разве что в качестве ёрничания некого иногда выговаривается.\n\nИ правда что. Мы, ж**ы, любим поёрничать и поглумиться над гоями.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/870856/#15596229",
+      "archive": ""
+    }
+  ]
+}

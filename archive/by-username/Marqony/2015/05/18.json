@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-18",
+      "time": "17:01",
+      "account": "Marqony",
+      "community": "sportnews",
+      "kind": "comment",
+      "quote": "[user]: очень типично для русской культуры вообще.\nНаполеон у них идиот, немцы были идиоты, теперь американцы — пендосы и х***ы — фашисты....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/738582/#14073568",
+      "archive": ""
+    }
+  ]
+}

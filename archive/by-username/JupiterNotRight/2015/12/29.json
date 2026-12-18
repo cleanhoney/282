@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-29",
+      "time": "10:36",
+      "account": "JupiterNotRight",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Подробности не стали известны — потому что они из года в год публикуемы. Обнародовать информацию опять же не приходится — потому что см. выше.\n\nВас не устраивает слово \"предупредила\"? Ну так сравните с \"случилось страшное\", \"засуетились\" и \"флот у м******й утонул\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/964012/#16208317",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-29",
+      "time": "10:38",
+      "account": "JupiterNotRight",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А теперь сравните эти ваши персональные фантазии с таки реально опубликованным вами же \"Каждому неоевропейцу же известно, что флот у м******й утонул при Цусиме, а тот, что остался гниет у причальной стенки\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/964012/#16208329",
+      "archive": ""
+    }
+  ]
+}

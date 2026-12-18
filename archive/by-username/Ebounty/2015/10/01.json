@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-01",
+      "time": "04:21",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Но ведь х***ы визжат именно о \"регулярной армии\". Это же не мы придумали, они.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/848846/#15352926",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-01",
+      "time": "18:04",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Тут такая проблема получается. Чем холоднее зима, тем хуже м******м, но тем хуже и вам. Чем теплее зима, тем лучше вам, но тем лучше и м******м.\nБлин, реально, не знаю что вы будете с этим делать ) Как бы не порвало ))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/849489/#15358912",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-01",
+      "time": "18:17",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да чего ему готовится. Проклятые м*****и как обычно не дадут замерзнуть. Можете считать меня антигуманным, но я против такого снисхождения к ебанутым соседям. Имело бы смысл оставить их без халявы хотя бы одну зиму, чтобы прочувствовали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/849489/#15359050",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-20",
+      "time": "16:30",
+      "account": "SuperNatural",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Петр Алексеевич, скажите, пожалуйста, а за что, собственно, погибли тысячи \"добровольцев\" во время \"АТО\", если Вы собираетесь сдать врагу все наши завоевания? А может Вы не лидер нации вовсе, а зрадник ж*************й?\nА то шо, сука? — скажет Петр Алексеевич.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/740135/#14095975",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-20",
+      "time": "23:08",
+      "account": "SuperNatural",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: какие именно движения профашистские поддерживает власть\nСоциал–национальная ассамблея(Патриот Украины),\nБелый Молот,\nТризуб Степана Бандеры,\nКарпатская Сечь,\nУНА–УНСО.\nПервые два чистые беспримесные нацисты. Остальные классические бандеровцы — против м******в та ж***в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/740177/#14100231",
+      "archive": ""
+    }
+  ]
+}

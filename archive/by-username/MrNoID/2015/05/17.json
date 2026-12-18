@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-17",
+      "time": "00:23",
+      "account": "MrNoID",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: на данный момент каким–никаким КАЗ оснащены в мире только небольшое количество ж**********ц и всё. Толстый троллинг толст.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/736986/#14059080",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-17",
+      "time": "02:38",
+      "account": "MrNoID",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: каков х******т.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/736986/#14059792",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-06",
+      "time": "20:51",
+      "account": "LenarM",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Вот х***ы как есть — пидарасы американские..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/881321/#15706886",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-06",
+      "time": "20:55",
+      "account": "LenarM",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Не надо опять х****в приклеивать!!!!!!\nДаня Хармс не об этом писАл!!\n\nбабушка упала из окна..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/881328/#15706917",
+      "archive": ""
+    }
+  ]
+}

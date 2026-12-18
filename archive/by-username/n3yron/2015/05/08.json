@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-08",
+      "time": "12:59",
+      "account": "n3yron",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: лол, пост про армату, где ее многие обсирают, ты пихаешь сюда левое видео с фэйлом украинских военных. Классическое \"что там у х****в\", когда нечем крыть свои фэйлы :–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/730433/#13978989",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-08",
+      "time": "22:42",
+      "account": "n3yron",
+      "community": "guns",
+      "kind": "comment",
+      "quote": "[user]: боже... и сюда обязательно нужно притащить х*******ч. Я не понимаю, чувство собственной ущербности от осознавания себя частью отсталого сырьевого придатка так не дает покоя, что ищутся постоянно примеры в соседях, на которых можно ткнуть пальцем и показать что божечки, моя банановая республика лучше хоть кого–то, спасибо тебе. Так?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/730433/#13984574",
+      "archive": ""
+    }
+  ]
+}

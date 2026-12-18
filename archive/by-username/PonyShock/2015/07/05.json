@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-05",
+      "time": "19:15",
+      "account": "PonyShock",
+      "community": "bratstvo",
+      "kind": "comment",
+      "quote": "[user]: > у вас же опять х********ь получается.\n\nА это, видимо, на политексе \"к*********ъ\"?\n\n\"Не считаю этично правильным поднимать укр.флаг после майдана. Размахиваешь флагом чужой страны? Значит поддерживаешь майскую бойню в Одессе, бесчисленные убийства на Донбассе и вообще, всю ту мерзость, которую обильно изливает установившийся режим внаукраине. \"\n11 заплюсовавших и все такое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/777794/#14562530",
+      "archive": ""
+    }
+  ]
+}

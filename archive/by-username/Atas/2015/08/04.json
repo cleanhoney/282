@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-04",
+      "time": "00:00",
+      "account": "Atas",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Гласное, чтобы нацики–к****ы дохли как мухи — остальное хуйня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/801852/#14834986",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-04",
+      "time": "05:17",
+      "account": "Atas",
+      "community": "wine",
+      "kind": "comment",
+      "quote": "[user]: Судьба к****а...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/802005/#14836026",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-28",
+      "time": "03:30",
+      "account": "Crain",
+      "community": "humanism",
+      "kind": "comment",
+      "quote": "з к*****м за стіл. воно ж нажереться. почне слиною бризкати. щоки надувать. під столом ногами шпиняти і говорити : \" да наги маей там нет, ета тьі сам себя\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/701351/#14490206",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-28",
+      "time": "18:53",
+      "account": "Crain",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: да не м*****и, а К*****І. К*****І. трудно запомнить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/772431/#14494793",
+      "archive": ""
+    }
+  ]
+}

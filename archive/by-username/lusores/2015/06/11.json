@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-11",
+      "time": "18:47",
+      "account": "lusores",
+      "community": "trollitota",
+      "kind": "post",
+      "quote": "Вы все — пидарасы 3!\nНу типа три. Там по ссылке поют пиздато. Ну и наконец новинка сезона — арфы нет, возьмите бубен.\nОхуенно красивые люди. Чо х***ы их ненавидят? За красивых женщин? За красивых мужчин? Твари не любят красивых людей? А чо памятники уничтожают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/758187/",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-11",
+      "time": "18:56",
+      "account": "lusores",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Ну вот вылитая моя жена. Красивая, умная, желанная х******а. Охуенная, чо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/758187/#14314537",
+      "archive": ""
+    }
+  ]
+}

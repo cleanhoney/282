@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-10",
+      "time": "21:03",
+      "account": "C-licker",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну вообще–то они всегда приглашают разные стороны. Это же не Россия24, тут разные точки зрения слушают.\nЯ РС постоянно слушаю, пару раз в месяц приходит кто–то из пропагандонов и начинает рассказывать про ж**************ю хунту. Иногда бывает даже смешно, но чаще — уныло, потому что фразы у них не меняются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/832935/#15171461",
+      "archive": ""
+    }
+  ]
+}

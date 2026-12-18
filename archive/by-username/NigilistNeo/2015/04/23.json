@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-23",
+      "time": "17:03",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Нон грата на Украине\nОтношение к Георгиевской ленточки, х***ы перенесли вообще на ВСЁ!\nПчелам, на Укр–е, лучше не появляццо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/720720/",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-23",
+      "time": "20:06",
+      "account": "NigilistNeo",
+      "community": "ruidea",
+      "kind": "comment",
+      "quote": "[user]: теперь о геноциде — геноциду со стороны фашистов в ВОВ подвергались все русские. Стоило тебе заявить, что ты 100% украинец и не любишь м******й, то немцы тут же давали пайку, должность в концлагере или еще что!\n\np.s.: укроп [user] — ты что молчишь? Хотел же подискутировать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/720820/#13842968",
+      "archive": ""
+    }
+  ]
+}

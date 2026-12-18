@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-09",
+      "time": "17:14",
+      "account": "MyxomopbI4",
+      "community": "wordakadabra",
+      "kind": "comment",
+      "quote": "ж**ы в ж******и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/666717/#13122181",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-09",
+      "time": "18:39",
+      "account": "MyxomopbI4",
+      "community": "wordakadabra",
+      "kind": "comment",
+      "quote": "[user]: ряды пожидели, а ж**ы — поредели",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/666717/#13123325",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-09",
+      "time": "18:49",
+      "account": "MyxomopbI4",
+      "community": "wordakadabra",
+      "kind": "comment",
+      "quote": "[user]: ж*д дрожит",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/666717/#13123435",
+      "archive": ""
+    }
+  ]
+}

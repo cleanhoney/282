@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-01",
+      "time": "17:15",
+      "account": "Atas",
+      "community": "facts",
+      "kind": "comment",
+      "quote": "Обычный к*******й пиздёж.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/825876/#15083890",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-01",
+      "time": "17:16",
+      "account": "Atas",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "М*****и. Что с них кроме анализа не возьмешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/825864/#15083907",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-01",
+      "time": "17:47",
+      "account": "Atas",
+      "community": "rightmusicvideo",
+      "kind": "comment",
+      "quote": "[user]: Где вы видели е***я с лопатой?!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/825769/#15084221",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-01",
+      "time": "18:05",
+      "account": "Atas",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Тем не менее, к****ы сосут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/825884/#15084461",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-15",
+      "time": "20:54",
+      "account": "headshaker",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: если уж м*****и, то не с украинцем, а с х****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/785187/#14662416",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-15",
+      "time": "21:43",
+      "account": "headshaker",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Для меня любой спор, в котором обозначаются национальности спорящих — это классический спор х***а с м******м, вне зависимости от национальности спорящих. Равно как и любой спор, предусматривающий сравнение двух стран.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/785187/#14663060",
+      "archive": ""
+    }
+  ]
+}

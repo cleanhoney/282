@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-04",
+      "time": "16:27",
+      "account": "Potemkin",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: помнится эта же Хвыля с её экспертами, да и в целом х***ы все уши прожжужжали про Великую Украинскую Контрактную Армию, а оно вон оно чё вышло, какие–то охранники и автомойщики, два раза показательно отдрючили непобедимую на глазах всей планеты.\n\nПо поводу ГБУ (почти ГБО), у США большие проблемы с носителями и ЯО в целом. Проблемы не решаемые простым вливанием бабла и их вемя их решения это месяцы, это годы. А картинки для ебанатов можно рисовать красивые, это просто.\nПиздеть, не мешки ворочать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/705270/#13644582",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-04",
+      "time": "22:49",
+      "account": "Potemkin",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/705699/",
+      "archive": ""
+    }
+  ]
+}

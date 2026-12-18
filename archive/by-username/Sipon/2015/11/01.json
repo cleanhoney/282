@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-01",
+      "time": "11:51",
+      "account": "Sipon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: И думаете, что вызываете этим вселенский батхерт. Только вот русские не х***ы, обижаться и требовать не будут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/875600/#15654757",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-01",
+      "time": "17:44",
+      "account": "Sipon",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user]: Х***ы любят за весь мир попиздеть. Х***ы думают, что во всем мире такие же людоеды — нелюди.\nUpd. Опять пообщался с ебаным ботом с 1 комментом. Администрация подсайта, сделайте с этим наплывом хоть что–нибудь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/876596/#15657081",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-01",
+      "time": "17:50",
+      "account": "Sipon",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "[user]: Это хорошо, что вы понимаете, что вы, х***ы, такие же пидорасы, как и эти на скрине.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/876596/#15657125",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-01",
+      "time": "18:19",
+      "account": "Sipon",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "Heck–Aitomix: кучи скринов с людоедским восторгом от х****в. Ищущий да обрящет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/876596/#15657332",
+      "archive": ""
+    }
+  ]
+}

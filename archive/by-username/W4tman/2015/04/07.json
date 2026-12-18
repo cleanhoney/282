@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-07",
+      "time": "22:23",
+      "account": "W4tman",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: понял, пишешь плохо про россию — х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/707970/#13675755",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-07",
+      "time": "22:55",
+      "account": "W4tman",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: ехал х***л через реку видит х***л в реке х***л сунул х***л руку в реку х***л х***л х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/707970/#13676207",
+      "archive": ""
+    }
+  ]
+}

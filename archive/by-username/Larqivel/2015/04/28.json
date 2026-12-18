@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-28",
+      "time": "18:27",
+      "account": "Larqivel",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "А диван на кого оставить? М*****и же прорвутся!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/724338/#13890319",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-28",
+      "time": "18:27",
+      "account": "Larqivel",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Торжественно обещаю, что как только добровольческие формирования х****в вступят с оружием в руках на территорию Крыма, мы, позорные к****ы, сразу сдадимся без боя, отдадим Крым, еще любой регион на выбор в придачу и в течение недели начнем выплату Окраине репараций в установленном ими размере.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/724346/#13890314",
+      "archive": ""
+    }
+  ]
+}

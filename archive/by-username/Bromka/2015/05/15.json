@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-15",
+      "time": "01:40",
+      "account": "Bromka",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да мне, честно говоря, пофик что там у х****в. Просто вы написали неточность, я поправил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/736028/#14041272",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-15",
+      "time": "23:13",
+      "account": "Bromka",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "А вы в курсе че там у х****в то творится?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/736966/#14049806",
+      "archive": ""
+    }
+  ]
+}

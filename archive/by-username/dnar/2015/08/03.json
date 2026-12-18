@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-03",
+      "time": "11:15",
+      "account": "dnar",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: я не понимаю о какой линии вы говорите, у нас начиналась вполне предметная дискуссия.\nВы мне пожелали под выстрелами посидеть, вам отписали: \"Узнаю х***а — главное, чтобы соседу плохо было.\"\nВы, в свою очередь, отписали: \"Бля, вот где я написал чтобы было соседу плохо?\". То есть сначала пишете одно, потом от своих слов отказываетесь.\nПочему вы себя ведете подобным образом, мне не понятно. Не хотите вести конструктивную беседу, так и скажите, что же вы как маленький.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/800509/#14828688",
+      "archive": ""
+    }
+  ]
+}

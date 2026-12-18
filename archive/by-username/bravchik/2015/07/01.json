@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-01",
+      "time": "19:45",
+      "account": "bravchik",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: [image: https://cdn.jpg.wtf/futurico/19/cf/1434871378-19cf7e0854e9e2eb1f7335e3fddf6c38.jpeg]\n\nЯ эту картинку не устану постить. Вот он, верх мечтаний — чтоб не работать, всей страной свалить в Москву и бить там м******й.  Причем, ничего нереального они в этом не видят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/775075/#14526685",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-01",
+      "time": "19:53",
+      "account": "bravchik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я всегда думал, что \"х***л\" — это потому что чубы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/774672/#14526753",
+      "archive": ""
+    }
+  ]
+}

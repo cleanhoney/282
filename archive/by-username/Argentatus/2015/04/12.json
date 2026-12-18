@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-12",
+      "time": "15:38",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вася Ложкин — известная проститутка... Теперь вот ему х***ы чем–то неугодили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/711681/#13723255",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-12",
+      "time": "18:50",
+      "account": "Argentatus",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Интересно, что не понравилось минусующим этот пост: слово \"х***ы\" или словосочетание \"сошли с ума\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/712037/#13724714",
+      "archive": ""
+    }
+  ]
+}

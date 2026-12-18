@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-18",
+      "time": "20:35",
+      "account": "Mori",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вот вам еще ролик от того же автора.\n\nТут тоже с кодеком проблемы, судя по названию — \"ЖЕСТЬ!!ЭТО УДАЛЯЮТ СИОН..ИСТЫ Е***И..ХА..ББАД ГОВОРЯТ САМИ О СЕБЕ!! \"\nЭто вырвиглазный пиздец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/863633/#15523499",
+      "archive": ""
+    }
+  ]
+}

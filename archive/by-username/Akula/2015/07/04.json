@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-04",
+      "time": "15:35",
+      "account": "Akula",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Ну, да, шутить над вами опасно, не то, что вам, вот несколько примеров (цитаты из комментов выше):\n\nу рашистов ожидаемо начало припекать\nкремлевская вата\nспорить с к******и бесполезно, проще оставить их подыхать в своем болоте, а умные россияне рано или поздно свалят из этой клоаки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/777262/#14553088",
+      "archive": ""
+    }
+  ]
+}

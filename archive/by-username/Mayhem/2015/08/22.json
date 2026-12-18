@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-22",
+      "time": "04:11",
+      "account": "Mayhem",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А откуда же тогда взялась знаменитая фраза \"чо там у х****в?\" Неужто задающие этот вопрос реально сопереживают братскому народу?\nНикогда не приписывайте нациям каких–то абсолютных качеств.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/817065/#14996943",
+      "archive": ""
+    }
+  ]
+}

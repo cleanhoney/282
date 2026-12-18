@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-20",
+      "time": "10:06",
+      "account": "logothet",
+      "community": "natgas",
+      "kind": "comment",
+      "quote": "[user]: не стесняйся, начинай сразу про \"к*****в\"...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/673631/#13226425",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-20",
+      "time": "10:07",
+      "account": "logothet",
+      "community": "natgas",
+      "kind": "comment",
+      "quote": "[user]: и ты тоже можешь спокойненько про \"к*****в\" начинать писать...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/673631/#13226432",
+      "archive": ""
+    }
+  ]
+}

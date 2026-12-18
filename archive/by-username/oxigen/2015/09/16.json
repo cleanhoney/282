@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-16",
+      "time": "13:35",
+      "account": "oxigen",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Православие, оно такое. Исконно русское.\nА вы тут каких–то древних ж***в цитируете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/836967/#15219145",
+      "archive": ""
+    }
+  ]
+}

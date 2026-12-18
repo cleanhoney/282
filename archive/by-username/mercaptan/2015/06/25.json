@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-25",
+      "time": "14:54",
+      "account": "mercaptan",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: это не тема для спора. Но \"м*****и\" сохранили те традиции. И когда киевские земли были разорены и потом заселены уже совсем другими людьми, \"м*****и\" сохранили и преумножили те традиции и вернули их на родину. Вам бы уважать и ценить это, а вы упарываетесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/769415/#14463152",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-25",
+      "time": "21:35",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: на таком уровне — нет. Тем более если ещё как–то можно представить, что поляки и м*****и сообща изводили чем–то неугодных х****в, то румыны–то кого могли геноцидить? молдаван? а за что?\nПочитай вот ещё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/762228/#14467205",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-11",
+      "time": "17:11",
+      "account": "chenrezig",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:  а \"х*******я\" это во внешне или внутреннеполитическом значении что отражает? я бы согласился с вышивашкой, разделяшкой, воевашкой, майданяшкой наконец. не вижу аналогии",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/648709/#12834544",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-11",
+      "time": "17:55",
+      "account": "chenrezig",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: вы говорили, что можно употреблять х*******я, если можно рашка.  Но это термины не одного порядка. вот к*******н и х*******я — одного. рашка же редуцированное рашка–парашка, термин появившийся в среде недовольных политикой властьимуших россиян и никакого отношения к прическам не имеет.  вот где нет аналогии",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/648709/#12834872",
+      "archive": ""
+    }
+  ]
+}

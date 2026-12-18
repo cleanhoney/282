@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-28",
+      "time": "12:32",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Х***ы, следите за руками:\nВы в жопе не благодаря действиям Порошенко и компании в Киеве, а благодаря действиям России на Донбассе.\nЗапомните это хорошенько.\nЗапомнили?\nНу и молодцы, скачем дальше!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/846846/#15325809",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-28",
+      "time": "12:38",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Капец. Походу спичрайтеры забыли, что это же речь не для своих х**********в, ну нельзя же так.\n\nБан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/846846/#15325867",
+      "archive": ""
+    }
+  ]
+}

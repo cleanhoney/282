@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-24",
+      "time": "20:36",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ну так последовательность такая была, что сначала небратики возомнили себя немоскалями и скакали за это по–всякому, а потом м******м стало понятно, что с этими небратиками лучше на одном поле срать не садиться. До этого же м*****и считали их некоей частью себя. Дела семейные, в общем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/656257/#12967675",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-24",
+      "time": "21:00",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: отнюдь, обычная причинно–следственная связь. Скакали бы против Янука, а не против м******й, учитывали бы мнение всех, а не мнение евромайданцев — и не было бы ответки. А так — жрите полной ложкой, селюки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/656257/#12967860",
+      "archive": ""
+    }
+  ]
+}

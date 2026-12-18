@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-16",
+      "time": "00:17",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты хоть понимаешь, что для тебя был единственный способ избежать вступления в клуб х***********и, это пройти мимо этого поста? Не понимаешь? Ну тогда добро пожаловать в клуб )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/810837/#14945007",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-16",
+      "time": "00:28",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Когда распался СССР, от Украины отвалился гораздо больший кусок, мешавший ей \"развиваться\". И хули толку?\nНе, я конечно обеими руками за, если х***ы забудут про Крым.\nНо тут кажется тот случай, когда плохому танцору мудэ мешает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/811933/#14945062",
+      "archive": ""
+    }
+  ]
+}

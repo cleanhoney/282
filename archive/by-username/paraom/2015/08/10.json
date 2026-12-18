@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-10",
+      "time": "17:07",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Чудо ты чудное. Много РФ аннексировала за последнее время?\nКрым не предлагай.  Он сам свалил от вас,  головорезов и воинов \"света\". Чем я очень доволен. Х*******я истерика мне прямо бальзам на душу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/807289/#14897091",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-10",
+      "time": "19:01",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Даже Путин медали... Понятно.  Бог х****в в авторитете у оппонента.\nА что,  не видел ли ты медалей \"За освобождение Киева\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/807289/#14898198",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-10",
+      "time": "19:22",
+      "account": "paraom",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Оккупанты м*********е,  дайте газу,  электричества и угля,  а то мы так не играем. У нас еще не члены правительства миллиардерами стали. Народишко опять же волнуется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/807454/#14898399",
+      "archive": ""
+    }
+  ]
+}

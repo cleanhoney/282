@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-23",
+      "time": "18:21",
+      "account": "3-DenTessier-Ashpool",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user]: я вот думаю, что можно запилить пост на юкрейн, например, чтобы узнать кто больше х***л. у кого таких званий больше — тот следующий президент подсайта. а вообще, я горжусь этими ачивками прям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895823/#15863072",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-23",
+      "time": "18:29",
+      "account": "3-DenTessier-Ashpool",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "3–DenTessier–Ashpool: вот чо еще нашел. я теперь и х***л, и м*****ь в одной упаковке. Catch' Em all!\n\n«укр» написал некто 14.02.2015",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895823/#15863190",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-23",
+      "time": "20:35",
+      "account": "3-DenTessier-Ashpool",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user]: х***********й и у меня есть.\n[image: https://cdn.jpg.wtf/futurico/e9/d3/1448300135-e9d3a42acefcdb2f4617c9a4ffa261b8.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895823/#15864987",
+      "archive": ""
+    }
+  ]
+}

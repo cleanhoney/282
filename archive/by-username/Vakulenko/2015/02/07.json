@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-07",
+      "time": "09:23",
+      "account": "Vakulenko",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:   Почему, если Украина воюет с Россией, то х***ы бегут в Москву, а не в свой военкомат?\nА кто же тогда в АТО воюет? Порошенко с чеченцами?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/665279/#13101035",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-07",
+      "time": "09:29",
+      "account": "Vakulenko",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Могу подтвердить слова о том, что многие бежавшие от войны в ДНР русскоязычные (х***ы или не х***ы не важно), да... ведут себя именно так. Т.е. вы тут нас примите, дайте где жить, накормите и работу, пожалуйста. Мы же беженцы, братья же славяне и все такое. И еще условия могут не понравится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/665279/#13101058",
+      "archive": ""
+    }
+  ]
+}

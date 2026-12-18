@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-23",
+      "time": "15:45",
+      "account": "lessnick",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "27.01.2015 г. Освенцим, празднование освобождения.\nЕ***и: Мы сидели в этом лагере. Это наш праздник.\nПоляки: Мы выдавали е****в гестапо. Это наш праздник.\nНемцы: Мы держали здесь е****в. Это наш праздник.\nУкраинцы: Наши бандеровцы были надзирателями. Это наш праздник.\nРусские: А мы?\nВсе хором: А вы пришли без приглашения и всё испортили!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/655563/#12956298",
+      "archive": ""
+    }
+  ]
+}

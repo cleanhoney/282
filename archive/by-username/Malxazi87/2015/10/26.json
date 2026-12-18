@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-26",
+      "time": "11:44",
+      "account": "Malxazi87",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "а я с лёту прочитал как \"ВОССТАНОВИМ Е*******Й ФАШИЗМ\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/869601/#15595487",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-26",
+      "time": "23:24",
+      "account": "Malxazi87",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Большего им и не надо.\nЗато за застольем будут громко говорить: а) Все нас боятся б) ВВХ всех переиграл 3) А что там у х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/871512/#15602975",
+      "archive": ""
+    }
+  ]
+}

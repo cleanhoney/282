@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-15",
+      "time": "20:35",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: эх, какой же русский не любит хорошего, толстого х********а!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688949/#13443497",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-15",
+      "time": "20:38",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: типа того, что из РСЗО по Донецку — шутка такая, чтоб м*****и испугались!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688949/#13443526",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-15",
+      "time": "23:01",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: а при чем тут Ольгино?\nхотя я бы на месте руководства Ольгино Вас х****в еще бы два года тому назад убедил Вас в том, что Вы малороссы, и никакой бы войны не было!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/688457/#13444605",
+      "archive": ""
+    }
+  ]
+}

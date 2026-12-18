@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-22",
+      "time": "12:34",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ушлёпки сплелись в братской борьбе с ушлёпками — вот как выглядит для мира борьба укр.силовиков с укр.экстремистами.\n\nХ***ы ни в чём не виноваты перед Россией, им всё прощается (пока они, по крайней мере, на своей территории сплетаются клубками в братской любви к соседнему народу). Ну, не обижаться же, в конце концов. Солдат ребёнка не обидит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/894754/#15851054",
+      "archive": ""
+    }
+  ]
+}

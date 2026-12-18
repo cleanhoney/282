@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-08",
+      "time": "16:41",
+      "account": "BusyFlamingo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Избавляются потихоньку от российских террористов, которые посягают на целостность великой Украины!\nМолодцы х***ы, поюзали и выкинули на помойку...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/780131/#14594442",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-08",
+      "time": "16:59",
+      "account": "BusyFlamingo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Tex–Mex: Посланник клятых М******й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/780131/#14594624",
+      "archive": ""
+    }
+  ]
+}

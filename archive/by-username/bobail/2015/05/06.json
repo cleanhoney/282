@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-06",
+      "time": "09:21",
+      "account": "bobail",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user]: Это как в старом анекдоте, как два х***а (из песни слова не выкинешь) на рельсах — подвинься, я сяду. Хитрый, на нагретое сесть хочешь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/729611/#13955130",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-15",
+      "time": "15:19",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Еще пару сотен х****в загнать в сарай и сжечь живьем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/836141/#15210559",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-15",
+      "time": "15:31",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Расстреливать — это не по–европейски! Надо было всю Болотную загнать в редакцию Эха Москвы и подпалить с четырех углов. А потом еще шутки про горелых ж***в рассказывать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/836141/#15210671",
+      "archive": ""
+    }
+  ]
+}

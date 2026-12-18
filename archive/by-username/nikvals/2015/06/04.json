@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-04",
+      "time": "17:20",
+      "account": "nikvals",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Хаха.\nДва козака на Майдане. Шаровары, вышиванка и всё такое. Но один — негр.\nКозак:\n — Ты кто?\nНегр:\n — Я — козак!\nКозак:\n — А я, по–твоему, кто?\nНегр:\n — Ты либо ж***к, либо м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/752161/",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-04",
+      "time": "18:15",
+      "account": "nikvals",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: извини, пришлось на м*****е–ж*******й адаптировать :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/752161/#14246802",
+      "archive": ""
+    }
+  ]
+}

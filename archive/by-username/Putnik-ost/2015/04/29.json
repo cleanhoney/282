@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-29",
+      "time": "13:58",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не скоро. –с\n\nДа Вы оптимист.\nУкраинское школоло почти поголовно ненавидит м******й, до смешного — гражданин Украины, фамилия Лазарев, Кошелев, Соболев — м******й ненавидит, события на Донбассе считает агрессией России.\nЭто отчасти настоящее и особенно будущее межнациональных отношений",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/725017/#13898062",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-29",
+      "time": "21:15",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Просто потому что во всём что бы ни случилось — украинцы обвинят жителей России. Дождик пошёл — кляты м*****и применили климатическое оружие, Майдан устроили — русский спецназ в Киеве украинцев  уничтожал, газ слишком дорог, и тд.\nЕсли отправить на Украину пожарные части — украинцы немедленно обвинят Россию в массовых поджогах лесов.\n\nНет смысла пытаться строить диалог в подобных условиях.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/725167/#13902029",
+      "archive": ""
+    }
+  ]
+}

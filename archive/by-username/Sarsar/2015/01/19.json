@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-19",
+      "time": "22:18",
+      "account": "Sarsar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Так Вас \"к*****в\" понять невозможно. То Вы делаете страну, талдычите о ее соборности, проводите насильственную украинизацию, вводите в состав ООН как отдельную республику, потом отпускаете на все четыре стороны, а теперь еще и недовольно рычите. Чё это с вами?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/653427/#12918476",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-19",
+      "time": "22:57",
+      "account": "Sarsar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я живу в центре ж***************о нацисткого края, но так и не понял кто меня тут угнетает. Х***ы были всегда. Местечковые, жадные,  недалекие, но другие. Нацизма ноль. Ума тоже не особо. Если бы не маленький, но гордый, полуостров то все бы кончилось как всегда — шахтеры стучали бы красками в Киеве. Получили бы колбасы и пошли домой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/653427/#12918904",
+      "archive": ""
+    }
+  ]
+}

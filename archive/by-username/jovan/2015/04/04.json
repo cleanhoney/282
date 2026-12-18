@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-04",
+      "time": "23:00",
+      "account": "jovan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: так а вы на что жалуетесь–то? На х*********у? Потому что если по инбоксу судить, это у нас самое нынче возмутительное. А вы на что? Еще, если коллективно надо — очень удобно сообщество прямо тут завести, собрать всех, договориться. Вместе можно все.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/705630/#13647823",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-04",
+      "time": "23:04",
+      "account": "jovan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а я в гостях или дома? Почему сообщество х****в у вас дома? Что у вас в голове? И почему вам не пофигу что они там пишут, ну, в самом деле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/705630/#13647862",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-24",
+      "time": "17:21",
+      "account": "VnukVertukhaya",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "а что он сам себя постоянно переспрашивает — \"да?\"\nон е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/793412/#14742762",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-24",
+      "time": "19:27",
+      "account": "VnukVertukhaya",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: шендерович тоже входит в подмножество \"е***и\" и подмножество \"переспрашивающих самих себя\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/793412/#14743787",
+      "archive": ""
+    }
+  ]
+}

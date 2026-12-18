@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-21",
+      "time": "00:20",
+      "account": "Potemkin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Х***ы упоротые, надо на это поправку делать.\n[image: https://cdn.jpg.wtf/futurico/23/f0/1424467221-23f0bdafda6c9fe686f97a32436e0323.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/674296/#13234119",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-21",
+      "time": "23:27",
+      "account": "Potemkin",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Х***ы, а вы в курсе, что вы с такими воевать собрались? Бггг...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/674915/",
+      "archive": ""
+    }
+  ]
+}

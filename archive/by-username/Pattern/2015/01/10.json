@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-10",
+      "time": "08:58",
+      "account": "Pattern",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ладно,оставьте надежду бандерлогам...пусть хоть один герой нации у х****в будет,какловатникам без этого не выжить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/648292/#12823417",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-10",
+      "time": "16:46",
+      "account": "Pattern",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Х*******к,новый сезон.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/648418/#12826436",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-10",
+      "time": "21:18",
+      "account": "Pattern",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Для х***********в,самое то! Вот, так–вот хочется взять за шкирку обоих и посадить на поезд Питер–Владивосток...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/648513/#12828727",
+      "archive": ""
+    }
+  ]
+}

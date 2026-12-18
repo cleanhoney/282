@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-31",
+      "time": "04:04",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: О как заёрзали–то! Нет уж ребята — х****м виднее, кто вы))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/798680/#14802392",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-31",
+      "time": "05:19",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Что самое хреновое, проблемы Украины опять будет решать Россия, под завывания х****в о \"стране–агрессоре\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/798895/#14802469",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-31",
+      "time": "14:57",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Ты почему не в АТО, офисная крыса? Тебе кто разрешил рот разевать? Хлопцы кровь проливают, в окопах гниют, а ты отмазался и каменты строчишь на м*********х сайтах?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/799257/#14806311",
+      "archive": ""
+    }
+  ]
+}

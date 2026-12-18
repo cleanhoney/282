@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-15",
+      "time": "14:30",
+      "account": "Antispam",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну конечно! Украина–то ни в чем не может быть виновата! Виновата у них может быть только вата. Только вот имущество, о котором идет речь, находится на территории современной Украины. Может пусть РФ даст денег, чтобы х***ы заплатили за присвоенное имущество полякам?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/714337/#13754925",
+      "archive": ""
+    }
+  ]
+}

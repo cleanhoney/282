@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-28",
+      "time": "11:16",
+      "account": "CEPBAHT",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Мы тут посовещались и решили тебе разрешить быть тем, кем хочешь.\nХочешь — белорусом, хочешь — немцем, хочешь русским.\nВ принципе можно даже и украинцем себя считать, мы не против.\nИ даже малороссом — тоже вполне вариант.\n\nТолько е****м не получится. У них отбор строже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/846280/#15325083",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-28",
+      "time": "11:20",
+      "account": "CEPBAHT",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Всё уже давно исследовано видными историками, разжевано, высечено в камне и скреплено древними печатями с трезубом.\nСлова \"Русь\" и \"русский\" были незаконно отжаты м*******и в 12 веке, и истинным русским пришлось выдумать себе название \"Украина\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/846280/#15325115",
+      "archive": ""
+    }
+  ]
+}

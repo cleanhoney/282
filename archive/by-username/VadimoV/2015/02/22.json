@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-22",
+      "time": "10:56",
+      "account": "VadimoV",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Ну всё, через десять комментариев мы узнаем таки, що цего хлопця звати Микола, вiн з Львiва, герой АТО, без всяких сомнений и страха, рискуя жизнью бросился  в ледяную воду геройски спасать бедную украинскую собачку, жестоко брошенную клятими м*******и в воду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/674915/#13244985",
+      "archive": ""
+    }
+  ]
+}

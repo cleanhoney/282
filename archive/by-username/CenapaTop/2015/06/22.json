@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-22",
+      "time": "17:37",
+      "account": "CenapaTop",
+      "community": "exodus",
+      "kind": "comment",
+      "quote": "[user]: Как вы тогда объясните вот эти вот два пункта?\n\nПочему «Брудно» лучше, чем d3?\n1. Потому что никто не будет выпиливать ваш контент просто потому что «эти х***ы из меня националиста сделают».\n2. Потому что администрация не будет искусственно модерировать контент. Все будут решать пользователи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/766996/#14426194",
+      "archive": ""
+    }
+  ]
+}

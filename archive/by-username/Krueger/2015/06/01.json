@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-01",
+      "time": "16:11",
+      "account": "Krueger",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: вот интересно — самостоятельными государствами стали бывшие 15 республик, а флаги от 18 (можно уже сказать, от 19) государств...\nТо есть венгерцы, итальянцы, словаки, румыны, финны, японцы — это всё жертвы сталинских репрессий. Ни разу не гопота, которая в составе Оси с нами (и не только) воевала. У меня от охуевления уже скупая ж*******я слеза начинает выступать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/749132/#14212782",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-01",
+      "time": "22:43",
+      "account": "Krueger",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: ни разу не обоюдный. Арабы навалились толпой, в расчёте тупо задавить количеством. Е***и начали урывать куски территорий уже в ходе конфликта, развязанного арабами. И совершенно правильно делали — нехер нападать, если не научился хотя бы туалетной бумагой пользоваться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/749142/#14216481",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-19",
+      "time": "01:04",
+      "account": "mezger",
+      "community": "politika",
+      "kind": "comment",
+      "quote": "[user]: А что у вас по этому поводу есть какие–то факты или другая информация? Или это выстрел наугад?\nТам весь подсайт — сплошное \"Радио тысячи х****в\" и меня там почти ничего не удивляет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/738119/#14078486",
+      "archive": ""
+    }
+  ]
+}

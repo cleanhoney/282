@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-23",
+      "time": "08:40",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Справжний галичанин и к м******м и к ляхам пидготовится. И даже к ж***е, на всякий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/766428/#14433858",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-23",
+      "time": "16:50",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: \"Рююзке мир\" говоришь?\nОднако, начинает становиться заметно, что х***********к на д3 прикрыли.\nПошёл в игнор.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/767849/#14439678",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-23",
+      "time": "16:53",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: У них же ЮАР–уголь не подошёл прошлой зимой? Кляты м*****и составами гнали, чтобы небратья ТЭС не заморозили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/767955/#14439722",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-18",
+      "time": "00:46",
+      "account": "helldoll",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Эй, с каких это пор х***ы на этом подсайте ненавидят пидаров?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/946202/#16109572",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-18",
+      "time": "15:22",
+      "account": "helldoll",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Да, но я–то имел в виду не любой, а этот. На этом хочется отдохнуть от политоты, х*********й и разговоров про крымчей. И пидорасы тут должны быть только в хорошем смысле. Такие вот у меня иллюзии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/946202/#16114279",
+      "archive": ""
+    }
+  ]
+}

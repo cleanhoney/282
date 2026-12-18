@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-29",
+      "time": "12:07",
+      "account": "highlyillustrative",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х***ы–с.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/724516/#13896972",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-29",
+      "time": "13:50",
+      "account": "highlyillustrative",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: скоро х****м введут гомосяцкие субботники, типа все госслужащие должны раз в неделю по обязаловке долбиться в сраку, ибо це ж Эуропа. А инициативу возглавят своим примером братья Кличко, им ведь не привыкать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/725000/#13897990",
+      "archive": ""
+    }
+  ]
+}

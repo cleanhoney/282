@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-23",
+      "time": "17:15",
+      "account": "September66",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: А как же знаменитая е*******я фригидность? Сплошные  ролевые игры. Не каждый выдержит..)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/655284/#12957259",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-23",
+      "time": "17:31",
+      "account": "September66",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: лично приглашают на дачу к тёще на блине, а на официальные мероприятия приглашают официально : главу государства или правительственную делегацию.\nА поляки — привычно ведут себя, как говнюки, что отлично показали ещё на ЧМ по футболу. Кстати, х****в им любить особо то и не за что — исторически резали друг друга, но вот момент сейчас такой политический — поэтому лучшие друзья. Но это всё до поры до времени, пока не придётся что то делить в рамках Евросоюза.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/655563/#12957464",
+      "archive": ""
+    }
+  ]
+}

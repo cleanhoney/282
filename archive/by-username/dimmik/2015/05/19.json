@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-19",
+      "time": "17:12",
+      "account": "dimmik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "Дефолт — это когда должен хорошему человеку и не отдаешь.\nА тут же взяли у ненавистных м******й (что правильно), а теперь отдавать шоле? Они ж плохие. Ватная р***я, еще какие–то бумажки, а им денег отдавать?\nНе, это недостояно великой европейской богатой страны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/739358/#14085418",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-19",
+      "time": "18:02",
+      "account": "dimmik",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: И навсегда отдавать. Навсегда! М*****и–то хоть на время давали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/739358/#14086066",
+      "archive": ""
+    }
+  ]
+}

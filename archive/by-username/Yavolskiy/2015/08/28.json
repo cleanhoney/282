@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-28",
+      "time": "11:02",
+      "account": "Yavolskiy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "пост надо было назвать: Чо там у к*****в? ))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/822216/#15050848",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-28",
+      "time": "13:00",
+      "account": "Yavolskiy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: просто забавно как люди переживают за Украину\nследят за политикой соседнего независимого государства\nзнают всех политиков, даже знают как нужно управлять государством и как им жить\nдаже готовы в порыве любви взять оружие в руки и пойти наводить порядок у х****в\nзабыв о всех своих невзгодах\n\nкакие хорошие люди....мммм",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/822216/#15051885",
+      "archive": ""
+    }
+  ]
+}

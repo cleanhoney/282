@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-13",
+      "time": "09:35",
+      "account": "bobail",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]:  Лично я, будучи большим и важным модератором, удалял бы посты содержащие задорные названия групп людей — х***ы, ватники, укропы, ж**ы, черножопые, и весёлые названия стран — Роисся, Укропия, Даунбасс, Пиндостан и так далее. А самих писателей толерантно бы пиздил палкой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/734763/#14020665",
+      "archive": ""
+    }
+  ]
+}

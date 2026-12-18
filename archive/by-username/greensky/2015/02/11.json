@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-11",
+      "time": "22:32",
+      "account": "greensky",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: так и русских народных пословиц немало... типа где х***л прошел, там е***ю делать нечего. однако ж в дискуссиях их не применяем, ибо моветон.\nне, мне не жалко, т.к. я слово \"м*****ь\" обидным не считаю, но все же правила пишутся для всех.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/668170/#13148820",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-20",
+      "time": "11:58",
+      "account": "kabanista",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: А зачем им такой гемор? У них под боком нефтяная Венесуэла, которую отжать еще проще, чем Крым у х****в.\nИ если им нужна дешевая ближневосточная нефть, то зачем им было эмбарго на нефть Ирака? Из–за этого эмбарго цены взлетели. Вы уж определитесь, что американцам нужно – дешевая нефть или дорогая нефть? А потом и посмотрим...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/789044/#14700601",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-20",
+      "time": "23:27",
+      "account": "kabanista",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Ба! Как много в этом звуке для сердца русского слилось...\nТут и свастика, и правый сектор, и пендосия, и даже тевтонские рыцари с готическими шрифтами! Жаль, ж*******х символов не наблюдается.\n\n[image: https://cdn.jpg.wtf/futurico/b8/ec/1437424030-b8ec75fcec88f5168905017e1c17688e.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/789974/#14706679",
+      "archive": ""
+    }
+  ]
+}

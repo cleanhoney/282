@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-20",
+      "time": "19:39",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а всего делов–то — 50–60 ойро за визу. У меня впечатление, что стародавние ещё байки об исконной х****************и нашли своё отражение на майдане. Проще, блядть, оказалось жечь покрышки и годами скакать, чем заплатить за визу 50 ойро и ехать с вантузом куда хошь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/740177/#14098103",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-20",
+      "time": "19:47",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Надо было назвать украинским, или грузинским, да. Ведь у внуков начлаба нянечка — х******а, а у грузина он покупет мандарины.\nТолько один вопрос на засыпку: Роллс–Ройс — чей автомобиль. Скажем, последний Фантом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/740170/#14098180",
+      "archive": ""
+    }
+  ]
+}

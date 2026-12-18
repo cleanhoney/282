@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-16",
+      "time": "01:15",
+      "account": "HuHKa_KapTuHKa",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]:  >>Вы будете поражены непреклонностью карательной позиции во всех этих вопросах.\nЕ***и — похуй, кавказцы — похуй, наркоманы — наркоманы?, американцы — заебали, х***ы — куку, путин — нормально, война/кузькина мать — нахуй войну. Это вы бы были поражены, насколько все неоднозначно. Не надо мыслить шаблонами и стереотипами, и людей за идиотов держать — по разному бывает, но вот к пидорам отношение резко негативное, и еще не факт, что это неправильно — неспроста это отвращение сидит в людях само по себе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/759848/#14350121",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-16",
+      "time": "13:13",
+      "account": "HuHKa_KapTuHKa",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  угу, а жили там мордва, и вообще \"москва\" какое–то финно–угорское слово. Так что х***ы — в очередь, пока никто больше не подошел, будете третьими после мордвы стоять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/761378/#14353588",
+      "archive": ""
+    }
+  ]
+}

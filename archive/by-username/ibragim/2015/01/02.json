@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-02",
+      "time": "00:21",
+      "account": "ibragim",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nВы себя к россиянам причисляете или к м******м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/644749/#12761341",
+      "archive": ""
+    }
+  ]
+}

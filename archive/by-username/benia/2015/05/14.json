@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-14",
+      "time": "17:07",
+      "account": "benia",
+      "community": "marty",
+      "kind": "comment",
+      "quote": "[user]: Не беспокоит это сильных. Но ужасно свербит у слабых. Это как х***л и к***п.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/735202/#14036230",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-14",
+      "time": "21:51",
+      "account": "benia",
+      "community": "marty",
+      "kind": "comment",
+      "quote": "[user]: Речь об объекте — республике, а не об острове Мальта.\n\nP.S. Х***ы — лохи, надо было Республику Украину столбить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/735202/#14039240",
+      "archive": ""
+    }
+  ]
+}

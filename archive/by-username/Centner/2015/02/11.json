@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-11",
+      "time": "22:21",
+      "account": "Centner",
+      "community": "realreality",
+      "kind": "comment",
+      "quote": "[user]: В цинизме, как в одной из античных философских школ, нет ничего плохого. \"Х****м\" (в кавычках, потому как сам, в некотором роде) надо было строить нормальное сильное государство, а не заигрывать то с одними то с другими, выторговывая себе плюшки с печеньками. А так, поведение как у шпаны с района — самый мелкий выеживается и задирается, в надежде, что большие ребята впишутся, а когда по шапке получил и никто не спешит на помощь — \"ай–яй–яй, милиция!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/668266/#13148677",
+      "archive": ""
+    }
+  ]
+}

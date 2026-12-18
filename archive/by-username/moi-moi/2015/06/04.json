@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-04",
+      "time": "23:48",
+      "account": "moi-moi",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Я специально рассказала эту историю как пример, когда \"бояться\" и \"не доверять\" нет никакой причины, а кнопка внутреннего расизма включается автоматически: ч***а — значит тупой.\n\nВ этой истории плюнули в душу мне, оскорбили мою знакомую, поставили под сомнение компетенцию институтов — мест, где Фарида училась, работала и преподавала, и человек, герой истории, перестал быть для меня неким личным авторитетом (а он был им).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/748460/#14250237",
+      "archive": ""
+    }
+  ]
+}

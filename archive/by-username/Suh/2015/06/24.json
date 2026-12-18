@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-24",
+      "time": "22:14",
+      "account": "Suh",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Рядовой Рабинович пожаловался на кражу сала из его тумбочки. Прапорщик удивлённо спросил: разве е***и сало едят?\nНет, ответил Рабинович, не едят, и я не ем. Я им мозоли на ногах смазывал...\nИ тут рядового Петренко стошнило​.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/768926/#14455954",
+      "archive": ""
+    }
+  ]
+}

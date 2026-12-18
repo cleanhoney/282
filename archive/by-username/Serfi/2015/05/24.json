@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-24",
+      "time": "23:14",
+      "account": "Serfi",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user]: \"Переполненный автобус в Киеве. Стоит х***л в шароварах с гарными усами. На сиденье напротив сидит 100%–ный негр и читает газету \"Жовтневий прапор\" на украiiнской мовi.\nХ***л его так осторожно спрашивает: А шо, пан розумие нашу мову?\nНегр: А як же.\nХ***л, после раздумья: Так може пан ще й х***л?\nНегр: А як же.\nХ***л, после долгого раздумья : А я тоди кто ж?\nНегр: Та може ж*д чи м*****ь.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/743162/#14137641",
+      "archive": ""
+    }
+  ]
+}

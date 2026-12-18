@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-30",
+      "time": "23:34",
+      "account": "m2",
+      "community": "politnews",
+      "kind": "comment",
+      "quote": "[user]: ты смешон, и твои сраные \"боты–х*********я\" смешны. Вас можно вычислять пачками. Сраный ты еблан. Пришел на российский сайт — уважай страну, или съеби уже, христа–ради. Иди еблань на салолюбивые сайты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/824282/#15069131",
+      "archive": ""
+    }
+  ]
+}

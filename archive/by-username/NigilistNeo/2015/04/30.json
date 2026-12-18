@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-30",
+      "time": "13:13",
+      "account": "NigilistNeo",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: надо срочно избавиться от м*********о наследства!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/725806/#13907547",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-30",
+      "time": "22:05",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Че там у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/726240/",
+      "archive": ""
+    }
+  ]
+}

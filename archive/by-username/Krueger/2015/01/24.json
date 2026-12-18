@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-24",
+      "time": "00:35",
+      "account": "Krueger",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "[user]: даже в те годы вряд ли мог бы. Нам, ж***м, такое во все времена не понять было.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/656034/#12961566",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-24",
+      "time": "23:12",
+      "account": "Krueger",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: можно даже просто \"атомщики\" — и так понятно будет, что е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/656079/#12969229",
+      "archive": ""
+    }
+  ]
+}

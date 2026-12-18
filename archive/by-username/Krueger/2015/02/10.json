@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-10",
+      "time": "02:15",
+      "account": "Krueger",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: понятно, не буду. Буду \"Эй, Вы, негр\". Мы, ж**ы, народ воспитанный.\n\nP.S. : ой, я Вас правильно понял — для украинцев вопрос \"в/на\" равнозначен вопросу \"афроамериканец/негр\"?\n\nP.P.S. : \"по тем же причинам\" — это по тем, что Вы так красочно описать изволили? Из–за страха оказаться \"отпизженным телом\"?? На Серпуховской ветке московского метрополитена??? Ойбля...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/667005/#13127753",
+      "archive": ""
+    }
+  ]
+}

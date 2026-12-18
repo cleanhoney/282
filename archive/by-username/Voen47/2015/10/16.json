@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-16",
+      "time": "08:00",
+      "account": "Voen47",
+      "community": "weirdrussia",
+      "kind": "comment",
+      "quote": "[user]: у русских есть своя страна (да ещё какая!), у е****в — нет. Кто из нас сидит на жопе ровно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/861718/#15501330",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-16",
+      "time": "10:22",
+      "account": "Voen47",
+      "community": "weirdrussia",
+      "kind": "comment",
+      "quote": "[user]: т.е. русские как–то удосужились создать себе страну. А \"суетящиеся и хотящие жить лучше е***и\" сидели на жопе ровно и ничего не добились.\nИли не сидели на жопе ровно и добились? Но тогда за чей счёт они этого добились?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/861718/#15502254",
+      "archive": ""
+    }
+  ]
+}

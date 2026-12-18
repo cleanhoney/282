@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-13",
+      "time": "06:15",
+      "account": "paraom",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: А вот писал бы автор про бога х****в,  был бы рукопожатен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/914968/#16064369",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-13",
+      "time": "06:22",
+      "account": "paraom",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Справедливости ради,  хоть триста было бы х****в.  Но с голыми руками на десяток автоматов и башенный КПВТ? Ну нахер.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/914933/#16064384",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-13",
+      "time": "10:57",
+      "account": "paraom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Ну теперя наши бляди поломятся на курорты Одессы и Херсона,  очевидно. Всем же известно, яки козаки гарны ебари. На словах.  Сам слышал от николаевских дивчин. Только вот спали они с м*******и в Крыму,  пока хлопцы–заробитчане в Вологде плитку клеили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/914966/#16065008",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-28",
+      "time": "15:57",
+      "account": "gde_pravda",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да временный/запасной, это давно уже было озвучено. К 20–22му году в Крыму планируется построить свою генерацию, как минимум 2 крупные ТЭЦ, которые потом и х****м излишки мощностей продавать будут.\n\nБыстро оно делается только у дебилов, вон уже 2 года как в цеевропе с европейским уровнем жизни скачут, достаточно же было только Януковича прогнать, а у людей все делается много дольше и сложнее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/900226/#15918944",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-28",
+      "time": "19:00",
+      "account": "gde_pravda",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "х***ы сосут турецкому султану, казаки в гробу вертятся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/900424/#15920515",
+      "archive": ""
+    }
+  ]
+}

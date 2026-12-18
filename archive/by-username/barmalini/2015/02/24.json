@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-24",
+      "time": "15:18",
+      "account": "barmalini",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Такий М*****ь кожного навчить Україну любити",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/676509/#13265054",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-24",
+      "time": "18:03",
+      "account": "barmalini",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: всё–же, хотелось бы примеры, когда М*****ь поступал во вред Украине, ну хоть один?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/676509/#13266818",
+      "archive": ""
+    }
+  ]
+}

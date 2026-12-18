@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-08",
+      "time": "04:14",
+      "account": "SergKz",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Ставишь клавиатурный драйвер с автозаменой.\nИ заменяешь \"х***л\" на \"xoxoʌ\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/779765/#14588677",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-08",
+      "time": "10:35",
+      "account": "SergKz",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Нормы сообщества Faceboook ™ позволяют угрожать убийством, но не позволяют писать слово \"х***л\"\nКак вчера–сегодня уже неоднократно упоминали, Facebook банит употребляющих слово \"х***л\".\nА вот высказывание \"Ещё один прокацапский выблядок которого уконтропупили на территории Украины. Семью террориста дорежем позже. Смерть к*******м оккупантам!\" сообщество Facebook считает вполне соответствующим своим высоким моральным нормам. Непонятно только — европейским или американским.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/779867/",
+      "archive": ""
+    }
+  ]
+}

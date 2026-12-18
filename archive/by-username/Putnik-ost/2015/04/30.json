@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-30",
+      "time": "07:24",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вопросы у Вас какие то наивные.\n\nСм методичку — кляты м*****и. чорныйпутен, ещё раз чорныйпутен, вато, быдло, вато тлеет.\nТермин быдло они отзеркалили, ваще так высокодуховные польские аристократы ласково величали своих украинских подданых. Потом эти два брацких народа маленько разосрались, но на фоне клятых м******й это уже не важно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/725167/#13905052",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-30",
+      "time": "07:36",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а такая специальная организованность у них в крови — селюки потому что. Два х***а=три гетмана. Так уж повелось.\nИскренне жду когда этот цирк примут в ЕС. Это будет дичайшее по своей фееричности шоу, греки локти искусают от зависти",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/724840/#13905088",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-06",
+      "time": "18:39",
+      "account": "nadoelo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: А ну то есть опять \"для своих\", \"по знакомству\", а экстраполируем на всю Россию. Вот, мол, х***ы, смотрите как хорошо у нас на рублёвке жить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/706615/#13663847",
+      "archive": ""
+    }
+  ]
+}

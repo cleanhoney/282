@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-25",
+      "time": "22:48",
+      "account": "iangel",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Разговаривал с одним клиентом, чисто кавказкой внешности. В процессе разговора, тот сказал про неких азербайджанцев \"ч***и\". Я думаю, у меня еще никогда таких больших глаз не было. Когда я поднял с пола свою челюсть и смог говорить, то спросил — \"Ты армянин что–ли?\". На что он с гордостью ответил — \"Я — ассириец!\". Кстати, говорил СОВСЕМ без акцента.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/743909/#14147350",
+      "archive": ""
+    }
+  ]
+}

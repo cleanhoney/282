@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-23",
+      "time": "08:40",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "post",
+      "quote": "Кляти м*****и и правый сектор...\nВсе правильно сделали...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/694795/",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-23",
+      "time": "10:29",
+      "account": "DonAnton",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Да она осталась сателлитом и будет им всегда, только зашоренные видят ее \"независимой\"... Половина рынка, большая, заточена на РФ/СНГ... 5 млн х****в работают в Московии...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/694853/#13523110",
+      "archive": ""
+    }
+  ]
+}

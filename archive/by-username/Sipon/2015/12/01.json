@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-01",
+      "time": "13:17",
+      "account": "Sipon",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Про гиви и моторолу очень важное замечание. Ведь пост об Украине, да? Без вазелина в любую дырку пролезете, х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/902460/#15946097",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-01",
+      "time": "16:03",
+      "account": "Sipon",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Валерьянки попей, неватник. Где ты в посте про Украину увидел? Но х****м надо ввернуть про свое горе, иначе забудут, бедненьких. И не были мне х***ы свидомые никогда братьями, только украинцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/902460/#15947675",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-10",
+      "time": "22:54",
+      "account": "Atas",
+      "community": "goodwin",
+      "kind": "comment",
+      "quote": "Чего только не сделает к******г чтобы соврать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/833030/#15172516",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-10",
+      "time": "23:56",
+      "account": "Atas",
+      "community": "diary",
+      "kind": "comment",
+      "quote": "Жаль, что очередной \"оппозиционный\" к******г оказался продолжением нацистского хуйла...\n\nНе приветствуется такая лексика тут совсем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/833068/#15173091",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-08",
+      "time": "00:02",
+      "account": "Voen47",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "menzi–muck: чёт я не понимаю. Як–40 до поляков прилетел и приземлился невзирая ни на какие мифические русские \"лажи\".\nА героическим польским авитаторам с бухими посторонними в кабине пилотов это не удалось. Получается, русские как–то специально поднапряглись и нагадили побольше полякам, да? Облаков нагнали, деревья понасаживали... Кляты м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/707751/#13676993",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-08",
+      "time": "14:36",
+      "account": "Voen47",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Злоумышленники покрошили незнамо кого в больнице и скрылись на BMW темного цвета. Это м*****и–террористы беспределят, причём тут СБУ и доблестные менты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/708394/#13681980",
+      "archive": ""
+    }
+  ]
+}

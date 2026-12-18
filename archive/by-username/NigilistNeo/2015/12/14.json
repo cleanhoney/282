@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-14",
+      "time": "09:29",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Тебе так жалко русских солдат, что убивают поганых х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/915179/#16072698",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-14",
+      "time": "12:02",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Просрали х***ы флот, как и всю усраину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/915246/#16073753",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-14",
+      "time": "12:28",
+      "account": "NigilistNeo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Национальные субъекты политики на Украине становятся все слабее и все более зависимы от западных подачек.\nСейчас ЕС будут давать 6000 евро за беженца, так что пусть х***ы готовятся к дружбе с исламистами!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/915932/#16073990",
+      "archive": ""
+    }
+  ]
+}

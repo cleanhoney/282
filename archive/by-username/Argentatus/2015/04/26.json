@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-26",
+      "time": "00:09",
+      "account": "Argentatus",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Sher–Khan: Мы ж про термин война говорим, или как?\nИ да: в следующий раз ссылки на х**********ы не давай, сразу на сайт ООН.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/722088/#13864288",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-26",
+      "time": "00:39",
+      "account": "Argentatus",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: не–не, не приезжай — тут и так х*************в больше миллиона, скоро таджиков обгонят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/721975/#13864516",
+      "archive": ""
+    }
+  ]
+}

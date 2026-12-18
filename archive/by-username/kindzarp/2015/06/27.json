@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-27",
+      "time": "16:23",
+      "account": "kindzarp",
+      "community": "kolob",
+      "kind": "comment",
+      "quote": "[user]: Не кажи «гоп», доки не перескочив. Х***ы виноваты, нужно добавить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/771603/#14485362",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-27",
+      "time": "18:47",
+      "account": "kindzarp",
+      "community": "kolob",
+      "kind": "comment",
+      "quote": "[user]: Ладно, х***ы не виноваты, гопник — исконно русское понятие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/771603/#14486322",
+      "archive": ""
+    }
+  ]
+}

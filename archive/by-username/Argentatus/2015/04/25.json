@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-25",
+      "time": "12:57",
+      "account": "Argentatus",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Я ещё по советской армии помню, что главные стукачи в части — х***ы и... ну и м*****и, чего уж там. Так москвичей тогда называли, а не всех русских.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/722017/#13859277",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-25",
+      "time": "18:41",
+      "account": "Argentatus",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Sher–Khan: Больше миллиона х*************в в России, с этим–то спорить не станешь? Двоих в прошлом году лично нанимал. Хорошо работали, кстати.\nИ это не считая того миллиона, которые переехали подальше от украiньского мiра за последний год.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/722017/#13861591",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-25",
+      "time": "22:29",
+      "account": "Argentatus",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Sher–Khan: Ну запили репортаж, желательно на Политикс. Много к*****и покосил? Бурятов видел?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/722088/#13863323",
+      "archive": ""
+    }
+  ]
+}

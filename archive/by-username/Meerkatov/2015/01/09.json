@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-09",
+      "time": "00:32",
+      "account": "Meerkatov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Джаззи аж поплыл — \"кляты м*****и, неверно перевели, дайте оригинал!\"\nОбтекал бы уж молча.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/647701/#12813791",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-09",
+      "time": "02:54",
+      "account": "Meerkatov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Для масквичей, все, кто не арийского вида, ч***и. Им что казах, что адыг, что мингрел, что кабардинец, что киргиз, что бурят. Они полагают, что дагестанец — это национальность, этническая принадлежность. Что даги метут улицы наравне с таджиками. Тёмный народ, дремучий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/647701/#12814562",
+      "archive": ""
+    }
+  ]
+}

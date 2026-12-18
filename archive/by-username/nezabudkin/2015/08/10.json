@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-10",
+      "time": "21:20",
+      "account": "nezabudkin",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Так таки в ГДР нормальная жизнь стала? Про уровень безработицы напомнить? Ничего, что сами осси говорят, что при приёме на работу — они в очереди четвёртые, после е***я, курда и западногерманца?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/804185/#14899574",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-10",
+      "time": "23:49",
+      "account": "nezabudkin",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Sher–Khan: Осси работать не хотят? Ну это ты..совсем того.. наверное.\nМеркель — осси, да. Сталин — грузин, Хрущёв — х***л. Пётр I — чуть ли не последний москвич у руля. И что это доказывает?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/804185/#14901070",
+      "archive": ""
+    }
+  ]
+}

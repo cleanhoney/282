@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-05",
+      "time": "04:14",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:максимум пару часов до бана продержишься.–с\n\nЦэ Еуропа а не сраная рашка.\n\nPS х***ы действительно существа феноменально безответственные — а нас за шо? А украинцев — совсем не много осталось",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/728608/#13944640",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-05",
+      "time": "15:53",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Исключительно кляты м*****и не гордятся тем как стремительно улучшается ситуация в Украине.\nПрогресс очевиден.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/728943/#13948751",
+      "archive": ""
+    }
+  ]
+}

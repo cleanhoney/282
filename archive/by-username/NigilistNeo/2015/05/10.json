@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-10",
+      "time": "14:12",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: русский — это политическая нация.\nДаже эту идею х***ы спиздили ;–)\nИмперцы хреновы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/732139/#13995774",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-10",
+      "time": "14:19",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: а че, за \"вильну Украину без м******в\"!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/732139/#13995825",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-10",
+      "time": "20:49",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: зачем менять символ на не Ваш спустя 70 лет после события, если есть Ваш?\nИ зачем вместо победы отмечать день печали?\nПечали из–за того, что был уничтожен фашизм, и что м*****и таки выжили?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/732921/#13999091",
+      "archive": ""
+    }
+  ]
+}

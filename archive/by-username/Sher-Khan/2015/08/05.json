@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-05",
+      "time": "16:30",
+      "account": "Sher-Khan",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Это точно такое же, как true_ukraine.d3.ru Для видимости, что в Украине катастрофический раскол в обществе. Загляни на тот подсайт, там все из России и все с Политикса. Имитируют кипучуюю деятельность.\n\nИ вот среднестатистический российский пользователь, наслушавшись баек и телевизора где будет черпать #чотамухохлов? Правильно! Не у «х****в», а на проверенных и расово верных ресурсах. За свои же деньги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/802612/#14851371",
+      "archive": ""
+    }
+  ]
+}

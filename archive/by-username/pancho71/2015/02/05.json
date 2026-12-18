@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-05",
+      "time": "13:30",
+      "account": "pancho71",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х***ы сэр!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/663114/#13082160",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-05",
+      "time": "20:35",
+      "account": "pancho71",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  Вы прикидываетесь или в х***а играете?\nЗольдатен в обносках другой армии и не в ботинках или трусах, а именно в кителе.\nЧеловек спросил ПОЧЕМУ?\nТак понятнее?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/664268/#13086569",
+      "archive": ""
+    }
+  ]
+}

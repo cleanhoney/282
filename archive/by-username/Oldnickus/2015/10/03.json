@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-03",
+      "time": "04:45",
+      "account": "Oldnickus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Хитрые х***ы, про себя вычеркивают, а про Русь–матушку пишут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/850129/#15372869",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-03",
+      "time": "04:50",
+      "account": "Oldnickus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нет, это вам так хочется верить. На самом деле не разделяющих правильную точку зрения мы делим на \"м******в\" и \"к*****в\".\nИмперцев еще не встречал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/850129/#15372875",
+      "archive": ""
+    }
+  ]
+}

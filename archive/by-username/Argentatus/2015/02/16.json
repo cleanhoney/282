@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-16",
+      "time": "01:32",
+      "account": "Argentatus",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Венедиктов либеральной своею рукою пытается остановить могутную лапу Вольфыча, неуклонно прибавляющую территорию Польши...\nИ да, кстати, какого чёрта Киев написан в х*************й транслитерации? Kiev же, а не так, как мстится еурохохлам — не Kijow.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/670927/#13187973",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-16",
+      "time": "17:04",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: клятi ж**i...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/671098/#13192844",
+      "archive": ""
+    }
+  ]
+}

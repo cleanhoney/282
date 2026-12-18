@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-11",
+      "time": "00:01",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Путин троллит х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/733180/",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-11",
+      "time": "08:34",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: но поют ему песни народные только х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/733180/#14002305",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-11",
+      "time": "14:46",
+      "account": "NigilistNeo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: они верят, что это сделала одна (!) старая больная цыганка! Со своими детьми! А польские историки все как один ошибаются, приписывая сие бандеровцам. Ибо все бандеровцы — из сериала розовые пони, они белые и пушистые, и любили детей, особенно е*******х и польских!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/732139/#14004460",
+      "archive": ""
+    }
+  ]
+}

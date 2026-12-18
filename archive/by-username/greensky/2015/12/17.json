@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-17",
+      "time": "21:41",
+      "account": "greensky",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:\nСила ж************о заговора состоит именно в том, что никто о нем толком ничего не знает. Участники даже под пытками не сознаются.\nА те, кто узнает лишнее — сразу гибнут при подозрительных обстоятельствах. Так что лучше не задавайте такие вопросы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/945396/#16107895",
+      "archive": ""
+    }
+  ]
+}

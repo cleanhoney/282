@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-19",
+      "time": "11:16",
+      "account": "kurator_d3",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Всегда удивляло, почему патриоты незалежной кличат Путина \"путлером\" — видимо по аналогии с Гитлером? Ведь по их версии исторических событий Советский Союз вероломно напал на Украину и  Гитлера, который совместно с такими хероями как Бандера, самоотверженно освобождал Украину от ж**о — советских захватчиков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/653050/#12911288",
+      "archive": ""
+    }
+  ]
+}

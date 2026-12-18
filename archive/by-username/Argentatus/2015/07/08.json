@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-08",
+      "time": "20:43",
+      "account": "Argentatus",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Ну, что ж, пенис в руках у х***а — не самая худшая картинка. Желательно, конечно, свой, но ведь Цеевропа же, кто знает...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/780261/#14596777",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-08",
+      "time": "21:17",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Пост поприкалываться над мудрыми решениями начальников х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/780331/#14597149",
+      "archive": ""
+    }
+  ]
+}

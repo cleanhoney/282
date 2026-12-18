@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-15",
+      "time": "00:41",
+      "account": "efreytorOsvald",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/760634/#14339912",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-15",
+      "time": "12:32",
+      "account": "efreytorOsvald",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: я тебя,клоун,спросил–ты то кто?\nх***л или местный педик из недовольных?)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/760634/#14342587",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-20",
+      "time": "20:10",
+      "account": "OVOSH",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: То есть тебя забанить, что ли? ты ведь хамишь, в то время как комментарий юзернейма [user] не направлен кому либо конкретному, а как бы мысли вслух с выводами, которые делает Гена М*****ь, между прочим губернатор и учитель Сени \"кровавого чечена\" Яценюка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/865086/#15541820",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-06",
+      "time": "04:23",
+      "account": "SergKz",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да пожалуйста, при чём тут \"шантаж\"? покупайте наш же газ у демократичных европейцев, только с их наценкой, разве кто–то против? у них вы почему–то скидку не просите, и на \"справедливость цены\" не напираете — знаете, что дулю вам покажут с хреном. Это как всегда — хуже подгадить, чем свой родич, не сможет никто. А уж если родич х***л....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/828317/#15126056",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-06",
+      "time": "18:13",
+      "account": "SergKz",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ну да, 240 конечно больше чем 257. Такая незалежная коммерческая арифметика.\nХотя какая может быть торговля с государством, которое в военной доктрине объявлено главным врагом?\nТут понятно, хоть по 800, абы не м*********й...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/828317/#15129917",
+      "archive": ""
+    }
+  ]
+}

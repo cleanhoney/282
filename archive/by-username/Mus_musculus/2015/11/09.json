@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-09",
+      "time": "09:55",
+      "account": "Mus_musculus",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: > Вот когда обретём наконец независимость, тогда и забьём на российский дурдом, как восточные европейцы.\n\nИ что мешают вам зажить как европейцы?  Конечно же кляты м*****и, сначала пожравшие усэ сало, а теперь жующие всю бульбу и драники.\nА то бы вы все вместе стали Цэеуропой.\nКстати, а чего вы Цээуропой в 1991 году не стали, как все нормальные жители Восточной Европы? Клятый Ельцин не пустил?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/883263/#15726831",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-09",
+      "time": "09:58",
+      "account": "Mus_musculus",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: И награждение непричастных.\nКлассика же. Поучительная классика, как строили, то и построили. Или международные ж**ы виноваты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/883263/#15726848",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-11",
+      "time": "12:19",
+      "account": "JoeHarper",
+      "community": "science",
+      "kind": "comment",
+      "quote": "Напомнило аргументацию \"я поехал на Донбасс мочить х****в, потому что я патриот\". Выдумывая объяснение своим поступкам, человек выбирает не любое из них, а такое, которое ему приятнее всего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/743366/#14310731",
+      "archive": ""
+    }
+  ]
+}

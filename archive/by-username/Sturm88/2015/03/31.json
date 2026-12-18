@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-31",
+      "time": "14:19",
+      "account": "Sturm88",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вот видите, х***ы сволочи — константа в пропаганде. Это и откладывается в голове.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/701169/#13604342",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-31",
+      "time": "20:26",
+      "account": "Sturm88",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Злобные х***ы сбили самолет и решили всё на Россиюшку свалить. Взломали твитер Гиркина и всяких гадостей на постили. Но наши органы быстро спохватились и чепуху удалили.\n[image: https://cdn.jpg.wtf/futurico/ff/d7/1427822771-ffd779d5a4b95dd4bb60f1f166cbd0b8.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/701169/#13608251",
+      "archive": ""
+    }
+  ]
+}

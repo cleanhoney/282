@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-06",
+      "time": "13:26",
+      "account": "Argentatus",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: А теперь стоянку около Рады можно? А то заебал этот х*******й метод ведения дискуссий: речь про Украину — а бот с Юкрейна непременно принесёт что–то российское.\nИ да: что там, всё–таки, у Кийыве насчёт кортеже?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/683353/#13365773",
+      "archive": ""
+    }
+  ]
+}

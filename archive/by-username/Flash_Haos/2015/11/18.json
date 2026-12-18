@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-18",
+      "time": "12:43",
+      "account": "Flash_Haos",
+      "community": "politru",
+      "kind": "comment",
+      "quote": "[user]: Это фанаты. У наших принято вместо \"Аллах Акбар\" орать \"слава Руси\", \"е***ь х***й\" или что–то около этого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/891348/#15814451",
+      "archive": ""
+    }
+  ]
+}

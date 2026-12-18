@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-01",
+      "time": "12:07",
+      "account": "babaca",
+      "community": "economics",
+      "kind": "comment",
+      "quote": "а чо там у х****в?\n\n[бан]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/749172/#14210611",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-01",
+      "time": "12:14",
+      "account": "babaca",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "ж**о–бандеровцы, другими словами. не ново",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/749164/#14210667",
+      "archive": ""
+    }
+  ]
+}

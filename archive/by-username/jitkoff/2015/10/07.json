@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-07",
+      "time": "21:24",
+      "account": "jitkoff",
+      "community": "politics",
+      "kind": "post",
+      "quote": "В списке лиц, попадающих под закон о декоммунизации\nоказался прадедушка заместителя председателя Одесской областной государственной администрации.\n\nНаши партнеры весьма нервно реагируют на внимание к тому, что у них происходит. Даже мем придумали — \"А что там, у х****в?\"\nРебята, вы генерите реально смешной контент, на который нельзя не обращать внимание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/854540/",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-07",
+      "time": "23:53",
+      "account": "jitkoff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Злые вы. Наши партнеры из последних сил надеются, что судьба их страны кого–то волнует. Даже мем про \"А что там у х****в?\" придумали.\nНу что за жизнь...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/854608/#15419744",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-09",
+      "time": "17:01",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это кляти м*****и маданили вна майдане?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/831967/#15159072",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-09",
+      "time": "23:56",
+      "account": "hott_griff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: На троллитоте нахватались х************ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/832027/#15162950",
+      "archive": ""
+    }
+  ]
+}

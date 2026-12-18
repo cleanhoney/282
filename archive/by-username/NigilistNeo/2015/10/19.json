@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-19",
+      "time": "08:19",
+      "account": "NigilistNeo",
+      "community": "ruidea",
+      "kind": "comment",
+      "quote": "[user]: Тем более Крым к Украине не имеет никакого отношения!\nЧто ж тогда х***ы так взвыли после воссоединения Крыма и России?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/863993/#15526390",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-19",
+      "time": "14:18",
+      "account": "NigilistNeo",
+      "community": "ruidea",
+      "kind": "comment",
+      "quote": "[user]: Особенность х*********о мировосприятия есть популизм доходящий до идиотизма.\nТут я согласен, турки несколько умнее х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/863993/#15528966",
+      "archive": ""
+    }
+  ]
+}

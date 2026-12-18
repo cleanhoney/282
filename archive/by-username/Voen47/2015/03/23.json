@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-23",
+      "time": "11:16",
+      "account": "Voen47",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: от кого \"свободной и независимой\"? Вы хоть своё новое правительство видели? Сколько там местных, х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/694853/#13523537",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-23",
+      "time": "11:28",
+      "account": "Voen47",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: все патриоты Украины поддерживают люстрации. Кто не поддерживает — тот м*****ь, вата и террорист.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/694793/#13523647",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-23",
+      "time": "12:03",
+      "account": "Voen47",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: ты вот сейчас всех киевских потомственными рабами нарёк. А у м******й подметил экономическую прозорливость и незашоренность, традиционную тягу к перениманию прогрессивного иностранного опыта.\nМда, как–то непатриотично вышло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/694853/#13523985",
+      "archive": ""
+    }
+  ]
+}

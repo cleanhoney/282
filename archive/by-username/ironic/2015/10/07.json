@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-07",
+      "time": "10:17",
+      "account": "ironic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Украинский канал 1+1 транслирует \"х*******ю залепуху\", про \"Минобороны заявило что боинг был сбит штурмовиком\".\n\nВСУ сообщает каналу Интер, что сбили боинг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/853817/#15409360",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-10",
+      "time": "20:11",
+      "account": "demonhr",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user]: Так прикольно, тебя все адепты заплюсовали, типа да!!! наши бля*и самые бля*ющие!!!! сами не успеваем обрабатывать нам х**и помогают, не зря ж Чечне столько платим. Так гордимся же во имя великого путина!!!\n\nМолодцы короче.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/667279/#13136350",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-10",
+      "time": "20:39",
+      "account": "demonhr",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Кто они? м*****и м******й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/667517/#13136621",
+      "archive": ""
+    }
+  ]
+}

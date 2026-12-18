@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-08",
+      "time": "15:04",
+      "account": "jitkoff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Добро пожаловать в сказочный мир политкорректности, котаны!\nЛично меня немного смущает, что за слово \"пидорас\" не банят, а за \"х***л\" — да. Получается, последнее — более ругательное, что ли, с точки зрения Фейсбука?! Обидно должно же быть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/779786/#14593479",
+      "archive": ""
+    }
+  ]
+}

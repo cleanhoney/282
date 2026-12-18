@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-05",
+      "time": "13:39",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "Никто не заметил главный троллинг — что американский корабль называется \"Росс\" — т.е. русский :–)\nЭто еще с тех времен привет, когда США была оккупирована м*******и ;–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/752851/#14254429",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-05",
+      "time": "19:38",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: а че — насолили бы м******м!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/753185/#14258106",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-05",
+      "time": "20:47",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: примерно 60%. Остальные — е***и. Но виноваты \"кляти м*****и\"!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/752999/#14258808",
+      "archive": ""
+    }
+  ]
+}

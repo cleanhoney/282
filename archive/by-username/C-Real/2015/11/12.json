@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-12",
+      "time": "20:31",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "2 года назад им это пытался объяснить Азаров. Но х***ы есть х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/886739/#15762107",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-12",
+      "time": "20:42",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Года 2 назад politics был весьма культурен и вполне доходчив, но х***ы и рагули решили, что ухватили б–га за яйцы. Сейчас объяснять уже поздно, остается лишь глумиться. Увы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/886786/#15762235",
+      "archive": ""
+    }
+  ]
+}

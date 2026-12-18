@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-29",
+      "time": "14:42",
+      "account": "Justin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Очевидно их до смерти одолевали злостные х***ы, которые имели дерзость ни толкьо приезжать к ним в отпуска, так еще и разговаривать с ними на мове.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/900653/#15927558",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-29",
+      "time": "19:20",
+      "account": "Justin",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]:\n\nАнекотдот:\n\n — Сарочка, а ты знаешь почему утонул Титаник,\n — И почему же Хаим?\n — Во всех газетах пишут, что во всем виноват Айсберг...\n — Я так и знала!, что опять во всем обвинят е****в, Хаим!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/900964/#15929839",
+      "archive": ""
+    }
+  ]
+}

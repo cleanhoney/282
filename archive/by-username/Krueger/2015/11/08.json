@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-08",
+      "time": "16:26",
+      "account": "Krueger",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Или ты либераст, ж**********в жалеешь?\n\nНу я так–то сам в некотором роде ж********т. По праву рождения.\n\nЧё кипишишь тогда?\n\nНе кипишую. Просто спросил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/882424/#15721253",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-08",
+      "time": "18:42",
+      "account": "Krueger",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: я расист, а негры тупые. Со всей ж*******й ответственностью заявляю. Даже фалаши — и те не Эйнштейны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/882424/#15722297",
+      "archive": ""
+    }
+  ]
+}

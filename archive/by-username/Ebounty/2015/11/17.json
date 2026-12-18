@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-17",
+      "time": "08:24",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот вот. Я до этого видео думал, что \"это очень по европейски\" только ватники используют, глумясь над х*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/890115/#15802903",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-17",
+      "time": "08:28",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Снова х***ы путают. Не буратин, а чебурашек.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/890115/#15802914",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-17",
+      "time": "09:07",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Да вроде нормально. Долг будет гарантирован серьезными дядями. Платить х***ы будут поэтапно в течение трех лет, за эти годы будут проценты, их же вроде не отменяли, а стало быть подкинут нам чуть больше грошей. Дефолта на Украине пока что не будет, им будет наверное приятно. Ну а если серьезные дяди не примут предложение и не поручатся за долг, то опять же хорошо — дяди плохие, мы хорошие.\nКак ни крути, польза предложения очевидна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/890093/#15803055",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-03",
+      "time": "09:55",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "По ссылке, в стремлении убедительнее высраться, х******и не побрезговали даже курс своей гривны почти вдвое занизить)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/681149/#13333777",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-03",
+      "time": "12:44",
+      "account": "TimoTimo",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Только вот непонятно, что за два МиГа–29? Это когда? Х***ы, что, пытались использовать перехватчики для атаки наземных целей?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/681245/#13335403",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-23",
+      "time": "09:25",
+      "account": "TommyGun",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:\n— Нигде, Йосенька, нас не любят: всю жизнь в меня тыкали пальцем — \"ж*д\"! И вот на старости лет я таки переехал в Израиль, а тут на меня показывают и говорят — \"русский\"...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/675545/#13253041",
+      "archive": ""
+    }
+  ]
+}

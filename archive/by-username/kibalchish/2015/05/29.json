@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-29",
+      "time": "00:50",
+      "account": "kibalchish",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: О, да ты еще и психоаналитик. Сколь многогранен этот человек, е***и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/744911/#14182989",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-29",
+      "time": "06:15",
+      "account": "kibalchish",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Это ты–то умный? Че–то где–то тебя наебали. Я надеюсь, этот ставший дерьмом ресурс закроют к ебеням из–за таких ебанько, как ты. Вас тут, дебилов, теперь большинство. А когда–то dirty была достойной площадкой. Но потом набежали х*********и и всё, как всегда засрали. Вы правильно там в Укропии себя огораживаете. Таких буйных помешанных надо держать отдельно, ведь именно потому, что вы ебаньки, вас в Евросоюз и не берут. Тупорылые вы селюки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/738883/#14183762",
+      "archive": ""
+    }
+  ]
+}

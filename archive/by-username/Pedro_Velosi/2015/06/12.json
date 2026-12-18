@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-12",
+      "time": "17:38",
+      "account": "Pedro_Velosi",
+      "community": "conspirasy",
+      "kind": "comment",
+      "quote": "[user]: Вы ж****й гранит видели хоть раз? А ж****й бетон? Почитайте про свойства гранита, откуда он берётся, а потом оцените гениальность предложенной идеи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/758893/#14322239",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-12",
+      "time": "18:29",
+      "account": "Pedro_Velosi",
+      "community": "conspirasy",
+      "kind": "comment",
+      "quote": "[user]: НЕЕЕТ! ЛИЛИ ИЗ Ж*****О ГРАНИТА! Вы ж****е гвозди видели в магазине? А это из гранита! НЕТ НИ ЕДИНОГО РАЗРЫВА, ЭТО ЛИТЬЁ!!!1111одинодин",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/758893/#14322654",
+      "archive": ""
+    }
+  ]
+}

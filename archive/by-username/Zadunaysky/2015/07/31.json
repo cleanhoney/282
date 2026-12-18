@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-31",
+      "time": "11:27",
+      "account": "Zadunaysky",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Но ведь Россия — это огромная, Великая, сверх держава, которая сама, если надо, всех в ядерный пепел. Вы оскорбляете Россию! Да что тупые пендосы, х***ы и гейропейцы вообще могу противопоставить такому величию?! Как можно даже предположить, что Россия может быть слаба?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/797967/#14804152",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-31",
+      "time": "19:59",
+      "account": "Zadunaysky",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: как говорят у нас на раёне: дружок у тебя в штанах.\nНо вообще коммент годный, ты признал, что Донбасс — это Украина. А как же ЛДНР? Или как мочить х****в — так новороссия, а как за самолет отвечать — так Украина?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/797967/#14808958",
+      "archive": ""
+    }
+  ]
+}

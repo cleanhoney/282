@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-03",
+      "time": "09:10",
+      "account": "Plaletyanka",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Так если на крыше пулеметы, кто кого тронет! Ну а на окраине и в предместьях? И еще Вахидов на Маяке то и дело рассказывает, каково ему жилось, он наполовину русский, так что таджики его русской собакой звали, а русские ч****й, потому что внешне все же на таджика похож. Был национализм, не отрицай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/850767/#15373321",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-13",
+      "time": "09:59",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: нет. Русский — значит царский.\nА вот е*******й президент Украины да, это здобулы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/687172/#13422471",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-13",
+      "time": "12:24",
+      "account": "NigilistNeo",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: Вы к тому идиоту что на картинке обращаетесь?\nЕсли так, то вынужден Вас огорчить, он русского не знает, т.к. м*********й язык в стране 404 знают безграмотно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/687610/#13423425",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-13",
+      "time": "23:22",
+      "account": "NigilistNeo",
+      "community": "psychology",
+      "kind": "comment",
+      "quote": "[user]: у Вас тама холодно, и клещи энцефалитные.\nА я уже у себя в доме ремонт сделал, а тут х***ы из градов фигячат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/687740/#13429644",
+      "archive": ""
+    }
+  ]
+}

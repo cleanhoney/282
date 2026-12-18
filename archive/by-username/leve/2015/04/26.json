@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-26",
+      "time": "01:51",
+      "account": "leve",
+      "community": "mountaineering",
+      "kind": "comment",
+      "quote": "[user]: А злые е***и выслали самолет своих забрать. И чтобы порожняком не гонять из Израиля туда военный госпиталь повезли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/722173/#13864899",
+      "archive": ""
+    }
+  ]
+}

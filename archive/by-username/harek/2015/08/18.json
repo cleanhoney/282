@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-18",
+      "time": "18:17",
+      "account": "harek",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:  Никогда ни под кого не маскировался. Говорю, что думаю.\nОк–ок. Что там у х****в? Кто там войну на юго–востоке Украины развязал? Майдан был логичен?  Америка развязала войну и революцию на Украине? Могу продолжить, но, думаю, что и этого хватит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/813860/#14966765",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-18",
+      "time": "18:28",
+      "account": "harek",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А я не писатель а читатель, но когда вижу что чел. лицемерит, то меня \"коробит\".\nТак что там у х****в то и кто войну на юго — востоке затеял? Америка гадит?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/813860/#14966874",
+      "archive": ""
+    }
+  ]
+}

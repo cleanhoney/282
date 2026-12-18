@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-07",
+      "time": "17:46",
+      "account": "Meerkatov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не надо бредить так горячечно. Браття–молодцы. И звезду не смеши, у неё лучи отпадут.\nПредположить он не мог. Х***л — это гражданство, или этническая принадлежность?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/754593/#14274063",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-07",
+      "time": "22:40",
+      "account": "Meerkatov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Предположить, что ты х***л я не мог, поскольку о гимне ты сказал \"у вас\"\n\nА х***ы могут быть гражданами других стран или нет? Ответствуй, отрок.\nИли все х***ы обязательно граждане Украины?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/754593/#14276358",
+      "archive": ""
+    }
+  ]
+}

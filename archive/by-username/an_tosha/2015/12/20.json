@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-20",
+      "time": "10:26",
+      "account": "an_tosha",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Учу читать, недорого, нацист вы наш доморощенный.\n Первый комментарий, с которого началось обсуждение:\n\nЕсли мне не изменяет память, то по–чешски, равно как и по–польски, е***й — это \"žyd\" (ž читается как ж).\nИ дальнейшая ветка посвящена именно чешскому и польскому языку.\nТак же хочу отметить, что слова из разных языков хоть и бывают созвучны, но зачастую могут иметь весьма разный смысл и оттенок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/954244/#16127965",
+      "archive": ""
+    }
+  ]
+}

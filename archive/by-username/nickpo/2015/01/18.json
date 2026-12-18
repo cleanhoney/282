@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-18",
+      "time": "01:29",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Угу, неважно, что Красная Армия проводила в Берлине. Молодец, е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/652367/#12900999",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-18",
+      "time": "07:41",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: То есть ты за то, что делала Советская Армия в Берлине — но что она там делала, это неважно. Е***й, да ты мастер художественного отполза.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/652367/#12901862",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-18",
+      "time": "09:15",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Какая дискуссия, е***й? Вчера в 18.58 я написал тебе то же самое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/652367/#12902028",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-18",
+      "time": "12:30",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это мой пост. Ступай отсюда уже, е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/652367/#12902859",
+      "archive": ""
+    }
+  ]
+}

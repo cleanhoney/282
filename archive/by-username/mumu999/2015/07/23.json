@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-23",
+      "time": "18:37",
+      "account": "mumu999",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: 8.8% и есть х***ы.\nвам тоже. Вместе два уже на двоих. [user]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/792547/#14732428",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-23",
+      "time": "18:58",
+      "account": "mumu999",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А я сам себя считаю х****м, не вижу в этом ничего оскорбительного, скорее наоборот. Есть такая поговорка: украинцы живут в Украине, а х***ы там где лучше.\nзаминайте, это последнее предупреждение. Иначе нам придется разрешить к*****в тоже, а мы не можем на это пойти. [user]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/792547/#14732655",
+      "archive": ""
+    }
+  ]
+}

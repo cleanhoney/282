@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-20",
+      "time": "01:28",
+      "account": "Atas",
+      "community": "kyiv",
+      "kind": "comment",
+      "quote": "Не оккупировали, а освободили от ж************й красной чумы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/839922/#15250643",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-20",
+      "time": "06:15",
+      "account": "Atas",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "Е*******е недобитки крошат немцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/840045/#15251259",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-20",
+      "time": "09:28",
+      "account": "Atas",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "Putnik–ost: К********о нациста никто и не спрашивает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/840045/#15251625",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-01",
+      "time": "05:15",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: обычно в разговоре.\n\nА да, совсем х***ы ухи ели. Нахера им это надо? Да и.уй на них.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/726330/#13914631",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-01",
+      "time": "17:48",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Они ыпанулись на отличненько — в случае реальных столкновений ПТУРами и РПГ они навалят кучу гражданских трупов.\nВпрочем им по барабану — привычно затрут населению в уши сказку про то как кляты м*****и всех поубивали, в этот раз из гранатомётов и противотанковыми ракетами. Население привычно–озлобленно впадёт в очередной буйный припадок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/726571/#13917952",
+      "archive": ""
+    }
+  ]
+}

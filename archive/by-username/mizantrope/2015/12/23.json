@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-23",
+      "time": "08:00",
+      "account": "mizantrope",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну, теперь пофиг кто и что взорвет, главное, что х***ы отгребать будут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/958134/#16155709",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-23",
+      "time": "23:50",
+      "account": "mizantrope",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну и отлично, уже есть за что можно х****в и без взрывов мочить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/958134/#16163796",
+      "archive": ""
+    }
+  ]
+}

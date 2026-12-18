@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-25",
+      "time": "08:46",
+      "account": "avialn",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Никто не показал, в каком месте и как он летел. Видимо, как и у х****в, все радары внезапно сломались. Зато все видели где он упал, это ни разу не территория Турции.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/960415/#16175862",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-25",
+      "time": "10:43",
+      "account": "avialn",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Не надо ля–ля, турецкий Генштаб потом заявил, что первый раз в жизни видит эту картинку и вообще это не его.\nЭто как х***ы сначала кричали по данные радара, а сейчас Голландия вдруг говорит, что нет никаких данных — не дают. Радары на техобслуживании были. Всех за идиотов держат. Видимо, это заразное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/960415/#16176551",
+      "archive": ""
+    }
+  ]
+}

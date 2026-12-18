@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-26",
+      "time": "11:42",
+      "account": "Nolan",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: да пусть порадуется человек. это ж главная радость у русского человека — чтобы х***у было хуже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/657187/#12981737",
+      "archive": ""
+    },
+    {
+      "date": "2015-01-26",
+      "time": "12:08",
+      "account": "Nolan",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]:  фраза \"х****м — жопа\" может являться \"аргументом\" разве что у ватников. у них примерно такой же принцип построения логических цепочек: входные и выходные данные соединяются при помощи тире.\nи не дай бог украинцам \"исцелиться\" до вашего состояния здоровья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/657187/#12981984",
+      "archive": ""
+    }
+  ]
+}

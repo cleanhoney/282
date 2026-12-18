@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-14",
+      "time": "14:05",
+      "account": "mr_alk",
+      "community": "labs",
+      "kind": "comment",
+      "quote": "И к этому прикрутить уведомление по смс, \"ей, чувак, тут в %таком–то посте% х***ы распоясались, ай–да валить супостатов, а то терпеть изуверов мочи нету!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/709253/#13742896",
+      "archive": ""
+    }
+  ]
+}

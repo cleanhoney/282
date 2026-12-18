@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-25",
+      "time": "10:58",
+      "account": "blackbox",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: Пользуюсь украинской раскладкой клавиатурьі. (на украинском м*****и меня не поймут)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/769415/#14460074",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-25",
+      "time": "15:03",
+      "account": "blackbox",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: бу–га–га )) пздц)) и кем же бьіли разореньі и заселеньі киевские земли и когда?\nа м*********е традиции вот:\n\nи вот:",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/769415/#14463276",
+      "archive": ""
+    }
+  ]
+}

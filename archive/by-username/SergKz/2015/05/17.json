@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-17",
+      "time": "12:26",
+      "account": "SergKz",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Фейк в факте разбрасывания листовок или в том, что в них написано?\nПо поводу содержания — явно издевательство, даже нынешняя украинская власть до такого идиотизма не дойдёт.\nХотя кто его знает, когда год назад начинали стрелять из \"градов\" и бомбить авиацией Донецк и Славянск — тоже всем казалось, что \"х***ы совсем охренели\". Вот только потом оказалось, что тогда ещё не совсем. Так что уже чего угодно ожидаешь. Вплоть до подрыва собственных АЭС и ГЭС, \"шоб м******м хуже стало\".\n\nСам–то факт разбрасывания таких листовок был или нет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737727/#14061411",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-17",
+      "time": "16:47",
+      "account": "SergKz",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "piton–vas: Нет, не любая. Только те, где про–х********е комментаторы публикуют обязательный набор про \"прекрасную Америку\" и \"гадкую Россию\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737400/#14063479",
+      "archive": ""
+    }
+  ]
+}

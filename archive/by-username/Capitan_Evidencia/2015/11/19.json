@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-19",
+      "time": "06:29",
+      "account": "Capitan_Evidencia",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Просто не в нашей традиции. Для е****в нет запретных тем для шуток.\nХолокост это действительно национальная трагедия, касающаяся всех.\nНе совсем. Неужели не слышали про \"Сухие ветви обрубают\", об ортодоксальных е****х — отрицателях холокоста, что послевоенных репатриантов из Европы в Стране Израиля дружно звали «сабоним» — мыло?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/891741/#15821981",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-19",
+      "time": "19:49",
+      "account": "Capitan_Evidencia",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Ж************ы голосуют за иврит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/892360/#15827967",
+      "archive": ""
+    }
+  ]
+}

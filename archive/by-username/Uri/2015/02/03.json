@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-03",
+      "time": "01:56",
+      "account": "Uri",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: Ну хорошо, хорошо. Нет вокруг никаких х****в, ч***к и т.д. И даже анекдотов про них нет.\n\nСектантство мне, конечно, не надо. Но воспитывать чем–то народ надо. Без правильного воспитания видишь как все обернулось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/658647/#13059919",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-03",
+      "time": "23:17",
+      "account": "Uri",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "[user]: Тем же, чем чорножопый, ч***а, и т.д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/658647/#13068417",
+      "archive": ""
+    }
+  ]
+}

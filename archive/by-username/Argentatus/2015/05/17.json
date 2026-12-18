@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-17",
+      "time": "18:44",
+      "account": "Argentatus",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: и объявили Суворова уроженцем Жмеринки, а Хмельницкого — к*******й подстилкой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737916/#14064575",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-17",
+      "time": "23:38",
+      "account": "Argentatus",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: А х****м в высшую лигу нельзя — рылом не вышли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737899/#14067283",
+      "archive": ""
+    }
+  ]
+}

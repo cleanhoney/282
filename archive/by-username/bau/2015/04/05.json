@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-05",
+      "time": "03:53",
+      "account": "bau",
+      "community": "xepnya",
+      "kind": "comment",
+      "quote": "[user]: да, смеёмся. Вот я — москвич, в Москве смеюсь над х*****и. Проблемы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/705821/#13649555",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-05",
+      "time": "18:19",
+      "account": "bau",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "М–1–11: я ещё и фотожабы могу!\n\nА вообще, я, конечно, удивлён. Это вроде как подсайт х*********ы, мы тут шутки шуткуем, не? А всякие псевдо–серьёзные тёрки предлагаю для политоты с политиксом оставить. Ну а на юмористических подсайтах тралить друг друга ко взаимному удовольствию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/706092/#13654081",
+      "archive": ""
+    }
+  ]
+}

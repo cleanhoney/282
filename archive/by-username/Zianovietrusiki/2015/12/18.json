@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-18",
+      "time": "12:52",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Для основной массы х****в это все одно и то же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/948979/#16112723",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-18",
+      "time": "13:15",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не поверишь, в Москве х****в угрожающее количество. Я бы проредил если честно.\nНапример США находясь в состоянии войны с Японией, всех японцев тупо загнали в лагеря.\nА тут Украина заявляет, что она с нами воюет.\nТак и карты в руки.\nНе? Мы не такие как США?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/948979/#16112941",
+      "archive": ""
+    }
+  ]
+}

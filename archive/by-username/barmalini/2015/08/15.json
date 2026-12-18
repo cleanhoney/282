@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-15",
+      "time": "14:38",
+      "account": "barmalini",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: это самое лучшее что может случиться со страной. К вашему списку добавлю Израиль, е***и тоже любому пизды дадут за свою родину, даже если сами никогда не собираются в ней жить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/811038/#14941730",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-15",
+      "time": "23:32",
+      "account": "barmalini",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Корчагинд, известный ж*******н.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/811887/#14944758",
+      "archive": ""
+    }
+  ]
+}

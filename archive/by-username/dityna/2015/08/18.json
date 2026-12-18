@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-18",
+      "time": "14:01",
+      "account": "dityna",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Тогда почему \"украинцы\" насмешливо отзываются о приглашенных на трон варягах? Мол предки к*****и такие тупые, шта...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/813406/#14964415",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-18",
+      "time": "15:58",
+      "account": "dityna",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Суть такая: к*****я пригласила варягов править потому что тупая, а украинцы иностранцев потому что умные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/813406/#14965442",
+      "archive": ""
+    }
+  ]
+}

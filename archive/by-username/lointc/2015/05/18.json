@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-18",
+      "time": "00:11",
+      "account": "lointc",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "В процессе обсуждения этой темы на сайте \"Политика\" поймал бан за слово \"россиянских\". Слова \"упоротые х***ы\" на этом же сайте считаются нормальными. Думаю с модерацией все понятно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/737937/#14067606",
+      "archive": ""
+    }
+  ]
+}

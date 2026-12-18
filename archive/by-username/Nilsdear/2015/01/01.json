@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-01-01",
+      "time": "23:42",
+      "account": "Nilsdear",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: нет. мне просто грустно, что, возможно, те люди с кем я когда–то находился в дружеских отношениях, сейчас могли кричать \"м*******у на гилиляку\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/644749/#12761030",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-07",
+      "time": "15:32",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Сотый пост \" как х***ы Нью–Йорк взорвали\" на d3.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/707681/#13671704",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-07",
+      "time": "19:17",
+      "account": "VadimoV",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: Газ тоже российский, но Украина за него не всегда платит, иногда пиздит, и с невинными глазами говорит Европе — \"та то к*******й газ, а нас–то за що!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/707719/#13674081",
+      "archive": ""
+    }
+  ]
+}

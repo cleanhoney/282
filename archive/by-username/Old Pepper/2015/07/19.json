@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-19",
+      "time": "21:51",
+      "account": "Old Pepper",
+      "community": "seti_prinesli",
+      "kind": "comment",
+      "quote": "Спускаетса Моисей с Горы:\n — Е***и, у меня для вас две новости, одна плохая, другая\nхорошая, какую сначала?\n — Давай хорошую.\n — Сошлись на десяти...\n — Ооо, ну давай теперь плохую.\n — Прелюбодеяние вошло...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/789093/#14696999",
+      "archive": ""
+    }
+  ]
+}

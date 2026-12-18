@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-12-03",
+      "time": "09:52",
+      "account": "CEPBAHT",
+      "community": "syrian",
+      "kind": "comment",
+      "quote": "У х****в на колесе генотьбы выпал сектор \"перемога\".\nЭтот сектор будет держаться ровно до тех пор, пока диванные иксперты изучают нюансы обмена радиоданными в комплексе С–400.\nСразу после этого колесо повернётся на сектор \"зрада\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/904148/#15964815",
+      "archive": ""
+    },
+    {
+      "date": "2015-12-03",
+      "time": "10:05",
+      "account": "CEPBAHT",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Всё в порядке, ребята.\nЭто награда воину, который защищая ридну краину, убил м*****я, забрал его винтовку, и захватил трофейный танк.\nСУГС! СУГС! СУГС!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/903910/#15964897",
+      "archive": ""
+    }
+  ]
+}

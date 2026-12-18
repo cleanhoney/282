@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-24",
+      "time": "17:03",
+      "account": "Pavol",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Простите, а кто такие \"м*****и\"? Последний раз меня м******м называли в Мурманской области такие же русские.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/696109/#13537890",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-24",
+      "time": "17:32",
+      "account": "Pavol",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: полагаю, что имеются ввиду совершенно конкретные м*****и, к которым ни у кого нет особого почтения",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/696109/#13538241",
+      "archive": ""
+    }
+  ]
+}

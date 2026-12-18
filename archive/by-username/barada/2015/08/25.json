@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-25",
+      "time": "15:21",
+      "account": "barada",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Никогда вам, к****ы, от этого не отмыться. Никогда.\nЭто раньше можно было неугодных сгноить, архивы сжечь, энциклопедии переписать.\nТеперь другие времена, мир все видит, все помнит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/820087/#15023479",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-25",
+      "time": "15:47",
+      "account": "barada",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: кроме как оскорбляться \"преимущественно нормальная публика\" что–то умеет? Голос подавать?\nЭто так называемое государство с его так называемым правосудием — результат деятельности преимущественно ненормальной публики и молчаливого согласия преимущественно нормальной публики.\n\nЕсли кто–то незаслуженно оскорбился на \"к****а\", то может не стоит на себя примерять все подряд оскорбительные прозвища?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/820087/#15023805",
+      "archive": ""
+    }
+  ]
+}

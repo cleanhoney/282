@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-05",
+      "time": "00:10",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: к*******й шпигун та запроданець! Який тоби хуй, коди вин тютюн!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/748285/#14250414",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-05",
+      "time": "02:32",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: это действительно его фейс? Такой характерный голодно–молящий чернобровый взгляд встречал только у х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/748285/#14251162",
+      "archive": ""
+    }
+  ]
+}

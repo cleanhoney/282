@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-10-14",
+      "time": "13:45",
+      "account": "Potemkin",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]:\nэто если смотреть с х***о–хуторянской колокольни. А если посмотреть чуть дальше своего огорода, то это  террористы, которые несут угрозу прежде всего именно суннитам. Там, как вы х***ы любите выражаться, всё не так однозначно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/860071/#15482762",
+      "archive": ""
+    },
+    {
+      "date": "2015-10-14",
+      "time": "19:25",
+      "account": "Potemkin",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: т.е. ты х***л–салофит, но не бандеровец. Ок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/860071/#15485872",
+      "archive": ""
+    }
+  ]
+}

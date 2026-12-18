@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-06",
+      "time": "06:41",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: основная масса уверена что — х***ы ёпнулись совсем, Америка идёт войной, крым наш,  ну и тд и тд. Но при этом — власть нас грабит.\n\nКак были стихийные анархисты, так и остались, телевизор немного их испортил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/682994/#13363462",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-06",
+      "time": "14:37",
+      "account": "Putnik-ost",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "отсутствие серьёзных реформ в течение последних 25 лет.\n\nв этом совершенно точно виноваты м*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/683316/#13366506",
+      "archive": ""
+    }
+  ]
+}

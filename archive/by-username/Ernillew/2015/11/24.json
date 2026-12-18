@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-11-24",
+      "time": "05:55",
+      "account": "Ernillew",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user]: у вас еще ничего. Я тоже узнал про себя\n\n«не достоин жизни.»\tнаписал некто 15.11.2014\n\nТо есть вата еще и берет на себя смелость решать кто жизни достоен.\n\n«Либераст–мудак»\tнаписал некто 10.11.2014\n«человек дрянь, русофоб–путононенавистник»\tнаписал некто 28.09.2015\n«х*********л»\tнаписал некто 08.10.2015\n\nИ так далее. В принципе раз рашисты визжат, значит моя позиция правильная.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895823/#15869071",
+      "archive": ""
+    },
+    {
+      "date": "2015-11-24",
+      "time": "05:59",
+      "account": "Ernillew",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user]: о! Тоже имеете запись про «фашистская подстилка»? Меня умиляет рашист который это у меня написал, сейчас не нашел, видел еще днем, там что–то типа «Либераст. Фашистская подстилка. Ж*д». Я теперь буду мучаться и пытаться понять как это одновременно либерал и е***й, а при этом фашистская подстилка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/895823/#15869080",
+      "archive": ""
+    }
+  ]
+}

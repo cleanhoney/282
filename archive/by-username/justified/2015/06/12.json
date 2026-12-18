@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-12",
+      "time": "12:03",
+      "account": "justified",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Вот все цитируют Булгакова, и ржут над \"смешными х*****и\", но почему–то никто не удосуживается глянуть в словарь.\n\n\"Кот\" — по–украински будет \"кiт\" (читается \"кит\"). А \"кит\" на украинском будет \"кит\" (читается \"кыт\").",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/758419/#14319772",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-19",
+      "time": "22:14",
+      "account": "algarnak",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Такой был вы. Не зачем разводить всю эту хрень про \"закон\" (ну кроме как для поддержания фирстиля РФ). Просто скажите уже честно, что не любите вы этих х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/764730/#14393993",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-19",
+      "time": "22:26",
+      "account": "algarnak",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Потому что х***ы — плохие, а русские — они почти такие же хорошие как сербы. И по необходимости это становится законом РФ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/764730/#14394158",
+      "archive": ""
+    }
+  ]
+}

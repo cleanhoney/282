@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-17",
+      "time": "09:21",
+      "account": "Kafka_Grefnewaya",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Конечно не узнаем, сколько там х****в без вести пропало чтобы пособие не платить?\nВы пушечное мясо, бегите скорее в Россию, здесь вас отмажут от выдворения, даже если нелегально приедете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/762063/#14362163",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-17",
+      "time": "21:02",
+      "account": "Kafka_Grefnewaya",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Да, в Мариуполе х**********в пять калек поддержали, да и тех, скорее всего, насильно согнали, для картинки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/762914/#14368887",
+      "archive": ""
+    }
+  ]
+}

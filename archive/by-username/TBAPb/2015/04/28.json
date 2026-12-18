@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-04-28",
+      "time": "09:06",
+      "account": "TBAPb",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ж******о.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/723856/#13884253",
+      "archive": ""
+    },
+    {
+      "date": "2015-04-28",
+      "time": "16:00",
+      "account": "TBAPb",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ж***************о с галушками?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/724292/#13888849",
+      "archive": ""
+    }
+  ]
+}

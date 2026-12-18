@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-08-15",
+      "time": "06:36",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Хороший пост. Пост радости нашим успехам и пост–коллектор х********й жопоболи. Этот и еще раньше про Артек такой был. Страдайте панове, вы это заслужили )))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/810837/#14939847",
+      "archive": ""
+    },
+    {
+      "date": "2015-08-15",
+      "time": "15:18",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот это весьма показательно. Вместо того, чтобы поклониться до земли тем, благодаря кому ты, сученок не замерз, ты продолжаешь плевать им в борщ. Х***********ь как она есть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/810837/#14941969",
+      "archive": ""
+    }
+  ]
+}

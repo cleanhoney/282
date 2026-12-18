@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-11",
+      "time": "21:54",
+      "account": "Aust",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Heck–Aitomix: хм... \"Предпочитаемые сообщества: politota\"\nДавай послушаем от тебя истории как на политоте адекватно воспринимается любое мнение которое не совпадает с мнением ебанутых х****в из всех стран мира или отечественных либерастов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/733694/#14007829",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-11",
+      "time": "22:10",
+      "account": "Aust",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ох сколько неравнодушных х*****в–то повылезало. И что вам болезным на политоте не сидится...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/733694/#14007988",
+      "archive": ""
+    }
+  ]
+}

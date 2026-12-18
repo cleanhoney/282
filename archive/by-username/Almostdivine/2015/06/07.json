@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-07",
+      "time": "21:35",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: У тебя слишком много опечаток во фразе: наконец–то в х********в, имитирующих кремлеботов загрузили новую фразу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/754092/#14275779",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-07",
+      "time": "21:41",
+      "account": "Almostdivine",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Жертвы 23летней х********й оккупации же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/752897/#14275837",
+      "archive": ""
+    }
+  ]
+}

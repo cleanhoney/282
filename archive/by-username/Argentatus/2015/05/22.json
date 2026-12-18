@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-22",
+      "time": "09:36",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Только дай. Два миллиона х*************в в России чай не в гривнах получают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/741361/#14113338",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-22",
+      "time": "10:03",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Со вкусом сала — кавуны, неужто на м******й ещё вкус сала расходовать...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/741361/#14113592",
+      "archive": ""
+    },
+    {
+      "date": "2015-05-22",
+      "time": "23:10",
+      "account": "Argentatus",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: Нормальный х***л вообще бы не обратил внимания на этот подсайт, а вот щирый еврохохол сразу возбуждается и мелко попукивает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/741481/#14121037",
+      "archive": ""
+    }
+  ]
+}

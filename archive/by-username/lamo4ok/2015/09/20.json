@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-09-20",
+      "time": "08:58",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Putnik–ost: насчет того, какое у них настроение, ты лукавишь — еще как не безразлично, обеим сторонам. Иначе х********и бы давно закончились.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/838290/#15251526",
+      "archive": ""
+    },
+    {
+      "date": "2015-09-20",
+      "time": "09:19",
+      "account": "lamo4ok",
+      "community": "glav",
+      "kind": "comment",
+      "quote": "[user]: десант остроумных х****в снова показывает класс.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/834742/#15251597",
+      "archive": ""
+    }
+  ]
+}

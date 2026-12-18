@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-18",
+      "time": "19:22",
+      "account": "Boberman",
+      "community": "twuk",
+      "kind": "comment",
+      "quote": "[user]: Неа, вас так просто пупучить. одним словом распердоливается фонтан: #путинхуйло\n\nи ж*******е потекло:",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/761390/#14379258",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-18",
+      "time": "23:40",
+      "account": "Boberman",
+      "community": "twuk",
+      "kind": "comment",
+      "quote": "[user]: да нах ты мне не упал, чёта ещё тебе объяснять, я тебя просто попинываю, ты срёшься ж******о. Вот опять пну, давай серани:",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/761390/#14382255",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-18",
+      "time": "23:55",
+      "account": "Boberman",
+      "community": "twuk",
+      "kind": "comment",
+      "quote": "[user]: не, любовь к этому у тебя с первого твоего коммента в теме. Ты ни одного коммента без этого не написал. Говорю–же — обосрался ты ж******о опять:",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/761390/#14382415",
+      "archive": ""
+    }
+  ]
+}

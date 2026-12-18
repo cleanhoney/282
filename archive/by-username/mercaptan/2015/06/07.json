@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-06-07",
+      "time": "01:36",
+      "account": "mercaptan",
+      "community": "trollitota",
+      "kind": "comment",
+      "quote": "[user]: заробитчанки же ж с голоду помрут тогда. Даже легализоваться не успеют. Прощайте  тогда, полновесные российские рубли, прощайте, дополнительные к*******е калории в скудный рацион украинок...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/748285/#14269728",
+      "archive": ""
+    },
+    {
+      "date": "2015-06-07",
+      "time": "16:25",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: масичка, я знаю слово \"е***й\", а ты не знаешь, чем е*******о отличается от ж*******а. На переэкзаменовку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/754572/#14273530",
+      "archive": ""
+    }
+  ]
+}

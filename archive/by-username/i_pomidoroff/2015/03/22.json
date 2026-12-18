@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-22",
+      "time": "00:05",
+      "account": "i_pomidoroff",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: В твоей Маскваюрте, к*******к, у тебя теперь другие братья",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/693725/#13511012",
+      "archive": ""
+    },
+    {
+      "date": "2015-03-22",
+      "time": "01:07",
+      "account": "i_pomidoroff",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: У к******ы дворники благороднее хозяина! Пидорашка!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/693725/#13511457",
+      "archive": ""
+    }
+  ]
+}

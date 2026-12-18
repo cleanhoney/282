@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-03-13",
+      "time": "16:13",
+      "account": "Shirpotreb",
+      "community": "kitchen",
+      "kind": "comment",
+      "quote": "[user]: Нет, не навязывает. Все остальные, как видите, обсуждают чего бы они съели перед казнью. Только я тут с вами как дурак переписываюсь. Тем не менее, я понимаю, что вам трудно сдерживаться — ведь на подходе очередной комментарий о \"х*********и\", ещё не думали что бы вы съели перед его написанием?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/687695/#13425574",
+      "archive": ""
+    }
+  ]
+}

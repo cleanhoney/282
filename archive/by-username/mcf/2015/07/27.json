@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-07-27",
+      "time": "00:03",
+      "account": "mcf",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В Украине нет негатива против России и русских\n\"М******й на ножи\" это что по твоему?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/793137/#14761387",
+      "archive": ""
+    },
+    {
+      "date": "2015-07-27",
+      "time": "11:58",
+      "account": "mcf",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вся страна не такая, власть такая, данные националисты пользуются полной поддержкой власти. Их даже милиция не трогает в многочисленных дебошах.\nИ не надо мне говорить, что к \"м******м\" нет ненависти. Она была давно еще до майдана у половины населения. Во всех грехах своей власти винили русских.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/793137/#14764191",
+      "archive": ""
+    }
+  ]
+}

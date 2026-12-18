@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-02-14",
+      "time": "08:32",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Х******а–трансформер\nДевочка–х******а заняла первое место на соревнованиях по художественной гимнастике, стоит на пьедестале почёта, сзади поднимаются флаги и выше всех украинский, как тут... начинает играть гимн России. Девочка на автомате пропела первые строчки (\"Россия священная наша держава\"), после чего спохватилась. Ой, гав, то есть мяу. Оказывается, в решающий момент вся украинскость сама собой спадает — и под слоем бандеровской штукатурки обнаруживаются нормальные русские люди. Вот ведь как.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/669899/",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-14",
+      "time": "09:36",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Что плохого в слове \"х******а\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/669899/#13173431",
+      "archive": ""
+    },
+    {
+      "date": "2015-02-14",
+      "time": "09:40",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х******а! Х******а! Х******а! Мммм... Х******а!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/669899/#13173451",
+      "archive": ""
+    }
+  ]
+}

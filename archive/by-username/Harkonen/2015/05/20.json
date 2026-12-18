@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2015-05-20",
+      "time": "15:13",
+      "account": "Harkonen",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Тащите сюда уже всё — речёвки футбольных хулиганов, мантры кришнаитов, риторику Жириновского, молитвы староверов, идеологию радикальных исламистов, складывайте в кучу, и кричите, что всё это — официальная идеология государства в отличие от. Не забудьте поплакать над жертвой кровавого режима Максимом Марцинкевичем (ака Тесак).\nНо вы же тащите сюда это — \"Кто не скаче, той м*****ь!; М******в на ножи!; Коммуняку на гиляку!\" Причем без малейших усилий привязать к официальной идеологии государства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/739987/#14095080",
+      "archive": ""
+    }
+  ]
+}
