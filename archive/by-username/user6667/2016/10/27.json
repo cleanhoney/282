@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-27",
+      "time": "01:01",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Я полностью его поддерживаю и для меня как раз такие как ты предатели. Не желаете уехать к хуям в Европу уже наконец? Там хорошо, никакой р***и, кисельные реки, в спину не стреляют....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1213834/#18939584",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-27",
+      "time": "16:41",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Нет, долго терпели : и нацистов в чечне и сбитый ТУ над ч****м морем и поставки оружия грузии, а потом чего на этих к*****в нашло?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1216387/#18945535",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-27",
+      "time": "16:49",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: В 1991 году сраные сепаратисты в Киеве решили отделиться от России. Спустя 25 лет Москва еачала АТО.\nДавай еще влажно фантазировать, а то ведь придется еще рашистам из нашего кармана выплачивать за то, что х***ы хрущев и брежнев натворили. Грузинам тоже придется раскошелиться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1213834/#18945628",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-27",
+      "time": "17:04",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: может и месть, ты должен понять, что х****м не стоило туда лезть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1213834/#18945829",
+      "archive": ""
+    }
+  ]
+}

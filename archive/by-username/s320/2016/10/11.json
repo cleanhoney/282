@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-11",
+      "time": "14:02",
+      "account": "s320",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]:\n хорошо, что наш Гагарин\nне таджик и не татарин\nне е***й и не  узбек,\nа советский человек\nСлава КПСС!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1201687/#18792715",
+      "archive": ""
+    }
+  ]
+}

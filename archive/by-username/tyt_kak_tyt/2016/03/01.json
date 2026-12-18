@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-01",
+      "time": "02:14",
+      "account": "tyt_kak_tyt",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "мне казалось, что только украинки такие тупые... но вот же облом.. и в Российском Красноярске  тоже живут украинки... пара закрывать границы для х******к, чтобы нация не вымерла! )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1017402/#16789206",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-01",
+      "time": "04:00",
+      "account": "tyt_kak_tyt",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "х***ы ехали в гейропу но перепутали направление",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1015507/#16789449",
+      "archive": ""
+    }
+  ]
+}

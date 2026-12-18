@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-02",
+      "time": "16:31",
+      "account": "sigurdur",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: В том, что Гитлер тут вообще ни при чём. Аналогом было бы, например, такое сообщение:\n\nПутин напомнил е****м о Гитлере.\n\nЧистая правда ведь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/966781/#16237904",
+      "archive": ""
+    }
+  ]
+}

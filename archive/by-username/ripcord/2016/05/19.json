@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-19",
+      "time": "03:03",
+      "account": "ripcord",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "Дывись, Мыкола, глупые к****ы свои лiтаки из картона делают, вона как их ветром сдувает!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1085393/#17502892",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-19",
+      "time": "21:04",
+      "account": "ripcord",
+      "community": "geopolitika",
+      "kind": "comment",
+      "quote": "Ну а зачем евроукраинцам этот пережиток советского прошлого — метро имени В. И. Ленина? Не пора ли декоммунизировать уже?\nПусть как и раньше на телегах ездят, это экологично и безопасно, плюс — кизяк можно для отопления использовать, меньше м******м за газ платить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1086094/#17510413",
+      "archive": ""
+    }
+  ]
+}

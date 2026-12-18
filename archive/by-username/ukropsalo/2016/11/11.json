@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-11",
+      "time": "00:31",
+      "account": "ukropsalo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Больше похоже на каких–то местных майданутых. Которые путешествуя по всяким свиномым интернетикам, и может даже политотам, были замечены и \"взяты на службу\" представителями новой х*********и.\n\nТакие и фетишем к вилке и желтоблакитным тряпкам вполне могли страдать. И какие–то другие дурацкие атрибуты хранить. Явно же что не профессионалы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1228921/#19083585",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-11",
+      "time": "11:31",
+      "account": "ukropsalo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "\"Если власть тотально предаст национальные интересы\"\n\nТо есть пока все нормально? Да, Дмитро? Смешные х*******е танцы на граблях",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1229296/#19085930",
+      "archive": ""
+    }
+  ]
+}

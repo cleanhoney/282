@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-05",
+      "time": "19:12",
+      "account": "rongo",
+      "community": "relationship",
+      "kind": "comment",
+      "quote": "— Лежанием на диване в выходные занимаются все мужчины после 40лет.\nНет.\n— В магазины за продуктами мужчины не ходят.\nНет.\n— Хозяйственный.\nСкряга–е***й. Профессия указывает как бы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1021563/#16833490",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-05",
+      "time": "22:03",
+      "account": "rongo",
+      "community": "relationship",
+      "kind": "comment",
+      "quote": "[user]: петро обиделся чтоле? :) Да ладно, скряг хватает везде, но среди е****в — это ж библейское.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1021563/#16834791",
+      "archive": ""
+    }
+  ]
+}

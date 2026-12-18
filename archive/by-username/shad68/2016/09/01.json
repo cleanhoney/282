@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-01",
+      "time": "15:47",
+      "account": "shad68",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user]: Естественно. Знаете, сколько сюда во времена яныка м******й понаехало... Я уже молчу о тех временах, когда ураинцев голодом выморили и их дома мокша заселила.\nЭт хорошо. А то достали уже такие как вы — мало того, что приехали и пользуются тут всеми благами, так еще и ворчат, что им тут не подносят все на блюдечке с голубой каемочкой. Как правило — за вашими земляками такое наблюдается.\nНе к неукраинцам, а к вполне конкретному народцу, обитающему на северовостоке. Как мы их называем — тут воспроизводить не буду. Модератор обижается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1167758/#18421214",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-01",
+      "time": "16:32",
+      "account": "shad68",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user]: Мы их не держим. Это они к нам приперлись. Ну, по мере возможностей тут их превращают в хороший украинский ч******м...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1167758/#18421603",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-01",
+      "time": "16:59",
+      "account": "shad68",
+      "community": "mapporn",
+      "kind": "comment",
+      "quote": "[user]: Существует украинский народ и российский сброд.\nК стати, Крым после того как от туда выселили татар и е****в — заселила мокша.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1167758/#18421877",
+      "archive": ""
+    }
+  ]
+}

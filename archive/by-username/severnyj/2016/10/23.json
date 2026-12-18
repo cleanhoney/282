@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-23",
+      "time": "15:37",
+      "account": "severnyj",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Х***ы прекрассно знают, что все разговоры пишуться, но все равно тупо отпираются до последнего, что истребителями угрожали.\nАдова страна стала под руководством и засильем рагулья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1211916/#18906361",
+      "archive": ""
+    }
+  ]
+}

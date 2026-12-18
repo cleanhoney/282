@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-23",
+      "time": "01:08",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: ты дату мог отформатировать как это делают некурящие люди? Или чОрные ч*****а берёг?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1114903/#17830035",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-23",
+      "time": "02:00",
+      "account": "rongo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "всем: Кстати, вот яркий пример типичного х********а: золотые тупак–посты и надроченная ими же карма. Боевая диванная единица, готовая к действиям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115101/#17830263",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-23",
+      "time": "12:07",
+      "account": "rongo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: нет, ты не угадал ни одной буквы в этом слове. Самоварное золото и карма — это инструмент диванных войск, о чём я написал внизу.\nПомню как приснопамятный х***л в изгнании Форгор вопил на весь интернет, что Миркатов выпилил его из animals с миллионом золотых постов про смишных зверушок. Тогда мы ещё не очень понимали почему, потом выяснилось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1115101/#17833025",
+      "archive": ""
+    }
+  ]
+}

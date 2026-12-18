@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-29",
+      "time": "20:45",
+      "account": "s320",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "т.е. подтверждается один из постулатов ватников — х***ы мудаки?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1017171/#16786589",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-29",
+      "time": "22:06",
+      "account": "s320",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Есть, есть. 4 постулата, они существуют  независимо от борща:\n — х***ы мудаки\n — Крым наш\n — Путин великй\n — Обама чмо",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1017171/#16787435",
+      "archive": ""
+    }
+  ]
+}

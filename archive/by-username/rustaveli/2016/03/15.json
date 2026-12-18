@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-15",
+      "time": "00:45",
+      "account": "rustaveli",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Отчего же нету. Ваша, х********я",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1028910/#16913837",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-15",
+      "time": "01:22",
+      "account": "rustaveli",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да уж не у ваших х*********х. Вы еще свою знаменитую первую в мире конституцию вспомните, отчегото на к*******м языке написанную.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1028910/#16914113",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-31",
+      "time": "12:18",
+      "account": "ПернатыйНегодяй",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "[user]:\nЕ***й и чеченец слушают радио, объявляют, что война началась.\nЕ***й хватается за голову:\n\n— Это ж такие проблемы, такие проблемы. Надо семью вывезти куда–то, упаковать вещи, потом самому туда ехать, как–то устраиваться. Такие проблемы на мою голову.\n\nЧеченец отвечает:\n\n— Да, и не говори, война — это большие проблемы.\n\n— Ой, не смеши меня, какие у тебя проблемы — винтовку в руки и на фронт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1166922/#18409064",
+      "archive": ""
+    }
+  ]
+}

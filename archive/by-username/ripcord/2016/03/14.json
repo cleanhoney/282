@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-14",
+      "time": "12:53",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Глупые к****ы, рабы Путина, ракету на Марс запустили. А могли бы как настоящие европейцы сейчас ходить по улицам факельными шествиями и Власова славить!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1028504/#16906674",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-14",
+      "time": "20:13",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Своему ч*****у господину лижет, верно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1028820/#16910720",
+      "archive": ""
+    }
+  ]
+}

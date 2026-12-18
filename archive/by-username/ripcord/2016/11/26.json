@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-26",
+      "time": "02:02",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Он ест гомосексуалистов, х****в и либерастов, он ест таких как ты есть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1242605/#19225985",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-26",
+      "time": "06:58",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "А мне х****в жалко, вот правда!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1242823/#19226714",
+      "archive": ""
+    }
+  ]
+}

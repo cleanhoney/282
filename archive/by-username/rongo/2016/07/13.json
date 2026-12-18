@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-13",
+      "time": "16:35",
+      "account": "rongo",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: ох, влажные мечты свидомых х****в. Чёта ржу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1129488/#18006057",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-13",
+      "time": "18:18",
+      "account": "rongo",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: о, ещё один свидомит в изгнании. Скажи, почему вы все такие тупые, как на подбор? Это ценз какой–то при получении визы? А если ты е***й, так не просто тупой, а конченый мудак, коли Бандеру помянул.\n\n[image: https://cdn.jpg.wtf/futurico/31/15/1443597164-3115a75661dffbed548e0b7ed91c8e04.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1129488/#18007036",
+      "archive": ""
+    }
+  ]
+}

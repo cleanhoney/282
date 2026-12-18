@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-27",
+      "time": "02:03",
+      "account": "wednesday_thursday_friday",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:\nГармонь, сарафан и берёза,\nа с ветки – поёт соловей;\nвсей роскоши этой угроза —\nнезримый повсюдный е***й.\n\n[image: https://cdn.jpg.wtf/futurico/5e/2d/1459115247-5e2dc0dd2a1e6c613764dc594c21afb2.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1067820/#17316065",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-27",
+      "time": "02:10",
+      "account": "wednesday_thursday_friday",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: текст — пожелание вам, на фото  сирийские врачи и учителя, которых вы так бесстрашно — грудью заслоняете от кровожадных е****в\nО _ о",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1067820/#17316101",
+      "archive": ""
+    }
+  ]
+}

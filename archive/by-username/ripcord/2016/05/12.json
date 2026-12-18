@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-12",
+      "time": "17:35",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот и свидомые уши вылезли из этого фуфла. Для них анонимки обычная практика, так и состряпали фэйк со своим хуторским разумением.\nЭта листовка гуглится только на х*********х с пояснением \"Пользователи разместили в сети фото листовки — такие распространяются в Симферополе.\", хотя это единственное фото, других нет. Рядом идут новости о массовой конфискации имущества у крымчан и о трехкратном урезании зарплат врачам и учителям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1079631/#17443146",
+      "archive": ""
+    }
+  ]
+}

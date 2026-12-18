@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-10",
+      "time": "17:04",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Еще раз для альтернативно–одаренных и тебя, в частности.\nПост о том, как ЕС кинул х****в с Евроассоциацией, а не о способах мухлежа недобросовестных производителей питания. Так понятно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1149560/#18229452",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-10",
+      "time": "17:57",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: И как это относится к тому, что х****м закрыли европейские рынки?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1149560/#18229990",
+      "archive": ""
+    }
+  ]
+}

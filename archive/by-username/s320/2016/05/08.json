@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-08",
+      "time": "12:44",
+      "account": "s320",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: если твой дедушка говорил на идиш, подозреваю, что ты е***й, а в народе бытует мнение, что е***и умные. Вот зачем ты подрываешь народную веру?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076685/#17406722",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-08",
+      "time": "13:08",
+      "account": "s320",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "Ч****й беспредел.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1076711/#17406866",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-05",
+      "time": "18:31",
+      "account": "rbbb",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Интересно. В устах русскоязычного человека слово \"ж*д\" имеет чёткое отрицательно–оскорбительное значение, для нейтрального обозначения есть слово \"е***й\" или \"иудей\". А вас устраивает, вы ещё и звезду готовы пришить... Очень такая психология нерабская.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/969260/#16260402",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-05",
+      "time": "19:44",
+      "account": "rbbb",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну это ведь конкретно вы не против пришить звезду и отзываетесь на ж**а, а не абстрактный Изя Рабинович? Потому и интерес к вашей личности, а не к личности абстрактного Изи Рабиновича",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/969260/#16260914",
+      "archive": ""
+    }
+  ]
+}

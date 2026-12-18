@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-15",
+      "time": "14:42",
+      "account": "shpakoff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "если бы эту олимпиаду проводила Россия, то весь бы х*******й интернет трещал\nот зеленых бассейнов и украденных вещей спортсменов.\nа так сидят себе тихо на 48 месте и язык в заднице.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1152828/#18270053",
+      "archive": ""
+    }
+  ]
+}

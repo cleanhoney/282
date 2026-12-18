@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-04",
+      "time": "01:10",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Такое может написать кто угодно, а ты спалился на том, чему учат со школы. Ты — х***л, дитя 90–х, где бы ты ни находился, тебя всегда видно, у тебя чуб торчит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1249490/#19298694",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-04",
+      "time": "01:55",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты смотри какой пассажир, х***л из Ульяновска поймал королеву за бороду и английский Хоум офис за хвост! Прямо икона Политоты! Напоешь гимн Великобритании? Или не требуют при получении паспорта?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1249490/#19298944",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-04",
+      "time": "01:58",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Так я и думал, очередной тарас из Ч*******в траллит вату.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1249490/#19298971",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-04",
+      "time": "04:35",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "Клятi м*****i",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1249741/",
+      "archive": ""
+    }
+  ]
+}

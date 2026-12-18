@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-11",
+      "time": "09:52",
+      "account": "separ",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Почаще бы так. Мочи козлов! Мочи х****в! Шевцову привет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078581/#17429409",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-11",
+      "time": "11:27",
+      "account": "separ",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Уроды х******и, давить таких!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078581/#17430175",
+      "archive": ""
+    }
+  ]
+}

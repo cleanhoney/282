@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-29",
+      "time": "14:06",
+      "account": "s320",
+      "community": "armenia",
+      "kind": "comment",
+      "quote": "М–1–11: ОК, как скажешь:\nПутин великий, х***ы мудаки!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1070005/#17339383",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-29",
+      "time": "14:13",
+      "account": "s320",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: а у вас глаза  подсоеденины к мозгам? Где я давал прямую речь??   мне эту хуйню поведал человек, который 2 раза в год носит цветы сталину.  И который на вопрос, знает ли он подробности первого керчинского десанта ответил, что это был отвлекающий маневр. И если вы покажете ему эту картинку, он отмахнется — ж**ы, фотомонтаж...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1070304/#17339442",
+      "archive": ""
+    }
+  ]
+}

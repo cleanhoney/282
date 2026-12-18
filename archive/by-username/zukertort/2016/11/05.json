@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-05",
+      "time": "17:39",
+      "account": "zukertort",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "В первом, например, анекдоте, вообще не понятно, при чём тут е***и. Может, так что угодно смешнее? Например:\n\n\"Е***и тёщу хоронили, два баяна разорвали\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1224392/#19032547",
+      "archive": ""
+    }
+  ]
+}

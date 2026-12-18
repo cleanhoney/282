@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-19",
+      "time": "10:30",
+      "account": "s320",
+      "community": "vorchuchelo",
+      "kind": "comment",
+      "quote": "[user]: ч****я головка намекает на межрассовый....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1111725/#17795991",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-19",
+      "time": "15:34",
+      "account": "s320",
+      "community": "patriot",
+      "kind": "comment",
+      "quote": "Как здорово! С утра х***ы испортили настроение своим ворчанием, а тут вы, со своей заметкой, и так стало радостно!\nРоссия вперёд!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1112146/#17797713",
+      "archive": ""
+    }
+  ]
+}

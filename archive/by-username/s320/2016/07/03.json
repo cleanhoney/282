@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-03",
+      "time": "12:13",
+      "account": "s320",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: тут речь скорее про русские традиции — вспомним тверской бунт, тюбетейку мономаха, Александра  Невского — нашу святыню.\n\nОтсюда и халяль на древнерусском.\n\nС е*****и тёрок таких не было, отсюда и шрифт простой\n[image: https://cdn.jpg.wtf/futurico/d8/03/1467537411-d803d1cbe90077f203bcecce3c2229b3.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1123032/#17918437",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-03",
+      "time": "12:54",
+      "account": "s320",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:\nе***ю нужна не просто квартира\nе***ю нужна для житья беспорочного\nквартира в которой есть два сортира\nодин для мясного, другой для молочного\n[image: https://cdn.jpg.wtf/futurico/1e/0e/1467539660-1e0e2812b2a933bccb378d867febf036.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1123032/#17918694",
+      "archive": ""
+    }
+  ]
+}

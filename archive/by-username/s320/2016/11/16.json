@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-16",
+      "time": "09:31",
+      "account": "s320",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: почему у вас и с точкой, вы х***л, чтоле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1233446/#19128811",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-16",
+      "time": "13:42",
+      "account": "s320",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  колорады это пиндосы\nа х***ы?\n\nА х–лы в баню пока второй государственный не выучат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1233446/#19131042",
+      "archive": ""
+    }
+  ]
+}

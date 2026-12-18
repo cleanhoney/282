@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-15",
+      "time": "19:32",
+      "account": "strega",
+      "community": "politota-report",
+      "kind": "comment",
+      "quote": "Привет, IvanDolgun!\nВаш пост \"Х***Ы! ВЕРНИТЕ ПЕНСИИ!\" в сообществе politota распубликован по решению администрации сообщества, а точнее, по решению [user].\n\nПричина:\nВ таком виде пост публиковать нельзя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1178170/#18561462",
+      "archive": ""
+    }
+  ]
+}

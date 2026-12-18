@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-11",
+      "time": "13:15",
+      "account": "rongo",
+      "community": "bestiarium",
+      "kind": "comment",
+      "quote": "Вот уж как в анекдоте: Один х***л — партизан. Два х***а — партизанский отряд. Три х***а –\nпартизанский отряд с предателем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1256664/#19363133",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-11",
+      "time": "20:04",
+      "account": "rongo",
+      "community": "bestiarium",
+      "kind": "comment",
+      "quote": "[user]: это уже даже не смешно. Так обосрать себя, как \"великую украинскую нацию\", могли только вы сами.\nЯ не просто уверен, а знаю, что на Украине есть нормальные здравомыслящие украинцы (а не х***ы), которые ждут не дождутся вожделенного вами безвиза, чтобы всех вас, вуйко, смыло в кружевных трусах куда–нить к ебеням в Европы–Штаты–Канады, где сало растёт на деревьях. И потом со вздохом взять метлу и убрать у себя дома то говно, что вы оставили. Включая отношения с соседями.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1256664/#19366323",
+      "archive": ""
+    }
+  ]
+}

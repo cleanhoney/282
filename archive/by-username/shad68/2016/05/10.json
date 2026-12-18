@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-10",
+      "time": "07:33",
+      "account": "shad68",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: Конечно же я ошибся. Конечно же к****ы. И ты — один из них.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1077646/#17419824",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-10",
+      "time": "17:57",
+      "account": "shad68",
+      "community": "rossiya-pozitiv",
+      "kind": "comment",
+      "quote": "[user]: Спасибо, что о моей трубе беспокоишься. только я уж как–то сам — без говнистой к*****и разберусь.\n\nТю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1078079/#17424421",
+      "archive": ""
+    }
+  ]
+}

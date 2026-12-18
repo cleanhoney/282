@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-01",
+      "time": "00:21",
+      "account": "webgate",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Тогда, справедливости ради, стоит вспомнить что творили христиане, которым не мешало то, что Иисус там говорил про «возлюби…» и прочее.\nНапомнило карикатуру (не могу найти):\nБог: возлюби ближнего, почитай родителей и т.п.\n1: ты понял что он сказал?\n2: вроде что то про бей ж***в и пидарасов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1016988/#16788610",
+      "archive": ""
+    }
+  ]
+}

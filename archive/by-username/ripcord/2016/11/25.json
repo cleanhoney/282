@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-25",
+      "time": "14:30",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Сейчас говорят, что в Киеве неизвестные активисты собрались у ворот СИЗО и не дают доставить в этод суд обвиняемых экс–бойцов \"Беркута\", х*******к!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1242172/#19219513",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-25",
+      "time": "15:21",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х***л, когда узнал, что в Европу пустят только лес–кругляк:\n\n[image: https://cdn.jpg.wtf/futurico/fa/bd/1480076466-fabd7c587f88a48800a1cb20776e69b8.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1242134/#19220128",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-25",
+      "time": "22:38",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вас надули на крайнем Майдане. Судя по данным ольгинской картотеки, ты х***л, тебе не должно быть дело до гражданина Российской Федерации Степана Чайкина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1242605/#19224340",
+      "archive": ""
+    }
+  ]
+}

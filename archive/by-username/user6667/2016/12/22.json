@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-22",
+      "time": "11:14",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: про кого хоть речь?\nесли про подсайт с цитатами, то как раз таки он весьма уместен, если про \"кахлов\" и т.д., то на той же polka и politota термин \"вата\" — это прямо признак хорошего тона, модераторы никакого шовинизма не видят, хоть в очках, хоть без них, но стоит упомянуть х****в — сразу бан.\n[image: https://cdn.jpg.wtf/futurico/c7/ce/1482394484-c7ce63312289332c5391dafc83a83dcf.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1266189/#19472277",
+      "archive": ""
+    }
+  ]
+}

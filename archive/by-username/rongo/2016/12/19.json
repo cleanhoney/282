@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-19",
+      "time": "23:38",
+      "account": "rongo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: да нет, конечно. Ты вообще видел хоть один рюкзак, сделанный руками е***я? Я вот — нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1264679/#19447604",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-19",
+      "time": "23:39",
+      "account": "rongo",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: не получишь рекомендацию значит. И в е*******е ватники тебя не примут, сионист Пидоров.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1264679/#19447624",
+      "archive": ""
+    }
+  ]
+}

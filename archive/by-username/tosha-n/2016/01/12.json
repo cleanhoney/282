@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-12",
+      "time": "12:13",
+      "account": "tosha-n",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Вместо эпиграфа:\nВстречаются два е***я.\n — Слушал я \"Битлз\", не понравилось. Картавят,\nфальшивят, что только в них находят?\n — А где же ты их слышал?\n — Мне Мойша напел по телефону.\n\nВертикальные и квадратные фотографии с кучей фильтров — это уёбищно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/974904/#16322103",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-20",
+      "time": "04:09",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Дык это же один из тех самых х**********в из Азова, которые на днях в Киеве пинали пенсионеров!\nВот это СУГС!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1033349/#16961910",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-20",
+      "time": "04:14",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Он и есть, \"Филимонов\" фамилие этого х*********а. Справжний питриот, нацист и футбольный хулиган.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1033349/#16961918",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-20",
+      "time": "05:01",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Как же славно, что Крым успел свалить из этой нацистской х***о–блевотины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1033349/#16961974",
+      "archive": ""
+    }
+  ]
+}

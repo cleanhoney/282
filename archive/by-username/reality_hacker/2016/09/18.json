@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-18",
+      "time": "22:08",
+      "account": "reality_hacker",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Что там у х****в не прокатило, переключаемся на что там у матрассников?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1182664/#18588468",
+      "archive": ""
+    },
+    {
+      "date": "2016-09-18",
+      "time": "22:14",
+      "account": "reality_hacker",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну Ок, США вообще в 20–ку попала в том рейтинге потому что выборы проводят прозрачно, если посмотреть на колонку оценки работы правительства, то там низкий рейтинг, с чего ты взял что в штатах самая демократическая полиция, и вообще какого ты ее сюда приплел, я так и непонял. Только потому что х***ы их боготворят в твоем воображении?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1182664/#18588526",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-21",
+      "time": "12:40",
+      "account": "экзорцист",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Петя не дурак, это ясно. Ну а х****м не привыкать.\n\nСУГС!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1211102/#18888254",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-21",
+      "time": "16:09",
+      "account": "экзорцист",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Х****м до Луны слетать — как два пальца в жовто–блакитный покрасить. Ведь их предки–протоукры прилетели сюда с Венеры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1211272/#18890648",
+      "archive": ""
+    }
+  ]
+}

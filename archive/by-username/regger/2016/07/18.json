@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-18",
+      "time": "15:45",
+      "account": "regger",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Расскажите это со–диртянам с... эммм, вроде бы как не разрешается... — ну тогда тем, с вышиванками, что нашего Путина божеством объявили.\n\"Ибо ничто в мире не делается без ведома Путина или с дозволения его\" , послание Димитрия Айфонского к х******м, главу и стих не упомню.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1133619/#18046419",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-18",
+      "time": "16:05",
+      "account": "regger",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это же просто! Что х***ы, что е***и, живут на не принадлежащих им территориях и жутко боятся выселения. Хорошо бы, без мордобоя. Такое количество национальных флагов как в ближневосточной Е*******й автономии я нигде и никогда не видел, за исключением кинохроники гитлеровской оккупации Европы.\nЗ.Ы. В Америке не был, может, у них тот же самый комплекс?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1133619/#18046596",
+      "archive": ""
+    }
+  ]
+}

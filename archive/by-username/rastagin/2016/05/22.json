@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-22",
+      "time": "00:57",
+      "account": "rastagin",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "[user]: во всём виноваты е***и и велосипедисты, это же очевидно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1088031/#17529840",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-22",
+      "time": "01:09",
+      "account": "rastagin",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "[user]:\n– Видите! – с горечью восклицает Генрих, обращаясь к Ризенфельду. – Поэтому мы и войну проиграли! Во всем виноваты наша расхлябанная интеллигенция и е***и.\n– И велосипедисты, – добавляет Ризенфельд.\n– При чем тут велосипедисты? – в свою очередь, удивляется Генрих.\n– А при чем тут е***и? – отвечает вопросом на вопрос Ризенфельд.\n\nЭМР",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1088031/#17529908",
+      "archive": ""
+    }
+  ]
+}

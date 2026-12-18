@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-29",
+      "time": "21:20",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Как я вас понимаю, пан Голованько, ведь главное чтоб не м*****ь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1070585/#17341949",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-29",
+      "time": "21:35",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Какой высокий слог, какой блеск интеллекта.\nКороче, вот и поговорили!\nЗато не м*****ь!\n[image: https://cdn.jpg.wtf/futurico/f8/ba/1461954924-f8bac5f4afaf6ddf1427b4901c1fe54e.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1070585/#17342064",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-28",
+      "time": "12:26",
+      "account": "uboot",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: ну так если х***ы фашисты, то как их могли фашисты оккупировать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1217149/#18953986",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-28",
+      "time": "12:32",
+      "account": "uboot",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: конечно же х***ы и тогда были фашистами. Они всегда были фашистами. Мой дед погиб на войне, именно за то, что бы мне рассказывали, что х***ы теперь фашисты.\nВам проще жить не станет, вы под санкциями, же. Как только америку в ядерный пепел сотрем, так сразу же (СРАЗУ ЖЕ!!!!!!) заживем лучше всех. Я правда слабо себе представляю, куда уже лучше то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1217149/#18954066",
+      "archive": ""
+    }
+  ]
+}

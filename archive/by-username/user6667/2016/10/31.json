@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-31",
+      "time": "14:03",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Отличная логика от товарища из Киева: чуть что — то война и агрессор, но когда президент страны держит выгодный бизнес в стране–агрессоре, то \"пусть жрет конфеты кровавая р***я\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1215628/#18978857",
+      "archive": ""
+    }
+  ]
+}

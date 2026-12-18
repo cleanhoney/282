@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-17",
+      "time": "13:46",
+      "account": "ripcord",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Столько же. А почему число должно отличаться? Россияне же не х***ы какие–нибудь, чтоб валить в Европу, мы ездим туда за покупками. За жареным сыром, за копченым угрем и семгой, за икрой, за кедами и смешными шапками, много зачем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1006442/#16670849",
+      "archive": ""
+    }
+  ]
+}

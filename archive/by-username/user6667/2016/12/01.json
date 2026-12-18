@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-01",
+      "time": "10:17",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: настоящий железный правосек уже воронеж освобождает от м*****я, а ты кухонная хуета, ждешь на кухне когда мама кашу сварит разве что....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1244671/#19273867",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-01",
+      "time": "12:06",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Конечно! Забыл написать \"что там у м******й?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1247311/#19274827",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-01",
+      "time": "21:21",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: не пизди, м*******а!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1247304/#19280325",
+      "archive": ""
+    }
+  ]
+}

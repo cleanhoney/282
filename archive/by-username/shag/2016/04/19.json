@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-19",
+      "time": "11:56",
+      "account": "shag",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: да ладно, пост–картинка на х*********е смешной и главное никакого хейтадаже минусов нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1060922/#17240301",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-19",
+      "time": "12:09",
+      "account": "shag",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: У тебя забрало упало..\nК слову,мой единственный пост полный ненависти на х*********е :\n[image: https://cdn.jpg.wtf/futurico/f7/ce/1457011036-f7ce9d37a1d9a3bcbab04f4abfe97894.jpeg]\nСтранно как я еще в добровольцы не записался от такой лютой ненависти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1060922/#17240443",
+      "archive": ""
+    }
+  ]
+}

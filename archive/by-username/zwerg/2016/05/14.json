@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-14",
+      "time": "00:35",
+      "account": "zwerg",
+      "community": "allquotes",
+      "kind": "comment",
+      "quote": "[user]: В том и проблема, меняешь в посте словоа \"колорады\", \"р***я\" на \"х***ы\", \"укропы\" — ничего, кроме направленности не меняется. Как пример, недавний пост о русофобии, автор сильно возмущался используя эпитеты \"каклы\", \"х**********а\" — оксморон.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1081009/#17457104",
+      "archive": ""
+    }
+  ]
+}

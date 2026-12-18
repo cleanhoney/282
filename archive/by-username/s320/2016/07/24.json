@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-24",
+      "time": "12:37",
+      "account": "s320",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: у х****в не заметно этого — там другое",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1137491/#18093877",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-24",
+      "time": "21:47",
+      "account": "s320",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Национальный характер это миф\n\nнет не миф. Вы или не работали с разными этносами или лукавите.\nОдного х***а я даже спросил — а не е***й ли он — настолько достал своим хитрожопым жлобством и жадностью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1137491/#18097268",
+      "archive": ""
+    }
+  ]
+}

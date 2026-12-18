@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-06",
+      "time": "14:27",
+      "account": "Незнакомов",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: А без ж*****о популизма есть что сказать? Мысль высказать и развить, обосновать ее доводами. А то получается как в анекдоте про дочь Рабиновича.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1125481/#17944338",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-06",
+      "time": "15:28",
+      "account": "Незнакомов",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: Наверное не так сразу, а то их мозги закипят. Они то по телевизору видели, что великая Россия снабжает бедных и несчастных х****в газом нахаляву или за бесценок. А злые и негодные х***ы еще и недовольны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1125481/#17945000",
+      "archive": ""
+    }
+  ]
+}

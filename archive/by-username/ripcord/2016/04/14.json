@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-14",
+      "time": "20:39",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "А кто тогда пановать будет? Опять м*****и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1057376/#17201375",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-14",
+      "time": "20:52",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Зато не м*****и купили!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1057293/#17201500",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-01",
+      "time": "20:09",
+      "account": "user6667",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Согласен! Что вата, что х*******а — одного поля ягодки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1071967/#17354887",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-01",
+      "time": "20:16",
+      "account": "user6667",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Совершенно не верно! Не все русские вата, не все украинцы — рагули и х*******а. Долбоебов у каждой нации хватает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1071967/#17354930",
+      "archive": ""
+    }
+  ]
+}

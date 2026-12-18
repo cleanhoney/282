@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-02-11",
+      "time": "03:54",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "post",
+      "quote": "\"–Убиваю р***ю и все\"\nКомменты хороши, патриот на патриоте, как на подбор.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1001234/",
+      "archive": ""
+    },
+    {
+      "date": "2016-02-11",
+      "time": "19:09",
+      "account": "ripcord",
+      "community": "vorchun",
+      "kind": "comment",
+      "quote": "[user]:...написал съебнувший в Венгрию чистить унитазы галимый х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1001590/#16614734",
+      "archive": ""
+    }
+  ]
+}

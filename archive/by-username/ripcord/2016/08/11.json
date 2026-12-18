@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-11",
+      "time": "10:18",
+      "account": "ripcord",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Х***********а крымская\nБратья меньшие перемогают м******в фотошопом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1150109/",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-11",
+      "time": "23:30",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Помню ебло этого ч*********о арийского правосека, он еще любил в бабу переодеваться и фотографироваться.\nЕго ополченцы задвухсотили? Да и хуй с ним! Туда ему, ублюдку, и дорога. Отбыл до своего Бандеры в ад.\nИ зигующую арийскую девочку туда же надо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1150706/#18242284",
+      "archive": ""
+    }
+  ]
+}

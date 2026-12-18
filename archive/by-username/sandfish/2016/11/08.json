@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-08",
+      "time": "11:54",
+      "account": "sandfish",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: А что там у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1225799/#19056048",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-08",
+      "time": "12:23",
+      "account": "sandfish",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: У вас какая–то фиксация на х****х? Сало в детстве отняли или что?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1225799/#19056301",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-08",
+      "time": "13:53",
+      "account": "sandfish",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Бывших х****в не бывает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1225799/#19057152",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-24",
+      "time": "13:56",
+      "account": "uboot",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: ой, да ты чо. Дно — это у х****в наверное, да? Давай, расскажи мне, где дно. В Северной Кореи?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1240944/#19209026",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-24",
+      "time": "19:32",
+      "account": "uboot",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "[user]: у тебя х***л перед домом прошел, беги скорее его искать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1240944/#19212535",
+      "archive": ""
+    }
+  ]
+}

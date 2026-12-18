@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-19",
+      "time": "10:47",
+      "account": "vitriform",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: У меня коллега ездил в Москву, останавливался в гостинице на Мясницкой (это на мунуточку центр Москвы), так там менеджером была такая кондовая свидомая х******а, так та как только поняла, что перед ней человек из свободной страны, тут же начала всех вокруг крыть ватниками и колорадами и насмехаться над русскими рабами…\nТак что вашей публике не привыкать к подобному лицемерию.\nДа чего там далеко ходить… вы и сами ходите на ресурс в зоне ru, на котором большинство публики русское, но кепчонку ломать не забываете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1036237/#18052353",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-19",
+      "time": "11:08",
+      "account": "vitriform",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "Кстати… недебилы, будете выёживаться, моё терпение может ведь и истощиться… Передавать мне этой \"кондовой свидомой х******е\" приветы от вас при случае?\n\nпредупреждение",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1036237/#18052501",
+      "archive": ""
+    }
+  ]
+}

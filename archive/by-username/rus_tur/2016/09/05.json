@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-09-05",
+      "time": "01:06",
+      "account": "rus_tur",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "ой, на главной подсайта что это за новость аккурат за вашей: –В Москве подожгли студию \"Эха Москвы\"? Вы там уже запостили что–то вроде: К****ы, слушайте мой совет! Держите всегда под боком, особенно, когда спите, огнетушитель и респиратор! И тогда только выживете, ибо очередная банда других хуйло–патриотов придет по вашу душу, а она придет, и никто из вас уже не спасется! Слава КПСС!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1170646/#18451976",
+      "archive": ""
+    }
+  ]
+}

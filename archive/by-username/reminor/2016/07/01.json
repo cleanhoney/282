@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-01",
+      "time": "01:58",
+      "account": "reminor",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nСкажи, галичанин, у тебя сегодня смена? — У меня нет смен — свободный график.\nПочем берут расововерные и генетически правильные европейцы в Лемберге за один псто — зависит от качества. Платят самогонкой и салом. Иногда, в виде премии, разрешают помучать м*****я, в львовском метро.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1121171/#17900227",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-01",
+      "time": "15:58",
+      "account": "reminor",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nАхаха. Вот это уровень познаний украинского языка.\nКумедний м******к з Донецька.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1121171/#17904870",
+      "archive": ""
+    }
+  ]
+}

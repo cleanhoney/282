@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-07",
+      "time": "08:23",
+      "account": "v3t3r",
+      "community": "bestiarium",
+      "kind": "comment",
+      "quote": "[user]: Я знаю его значение.\nХочешь подробнее? Давай попробую.\nС одной стороны, неприятно, когда некоторым человекам хочется погавкать на других.\nС другой стороны, потроллить ватное коммюнити, которое раз за разом ж***о обкакивается и обвиняет в подобных вещах других может быть довольно весело.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1197297/#18756242",
+      "archive": ""
+    }
+  ]
+}

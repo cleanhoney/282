@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-14",
+      "time": "01:08",
+      "account": "rongo",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: вот начиная с \"мой покойный дядя рассказал\" уже не история, а профанация, при которой любой единичный случай самоуправства или жестокости становится вдруг системным и по приказу свыше. Не спорю, что могли быть отдельные случаи расстрела бандеровцев, но это не имело массового характера, иначе не было бы их в лагерях.\n\nЯ про украинский избирательный голодомор. Организованный м*******и с единственной целью — изжить всех на свете х****в с белу свету.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1204778/#18818739",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-14",
+      "time": "03:05",
+      "account": "rongo",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: ещё раз — вы внимательно читаете? Я описываю украинскую байку, по которой м*****и–нквдшники расстреливали всех хероев сала. Вот как установили, так и расстреляли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1204778/#18819144",
+      "archive": ""
+    }
+  ]
+}

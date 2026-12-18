@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-26",
+      "time": "13:02",
+      "account": "wereman",
+      "community": "unussr",
+      "kind": "comment",
+      "quote": "[user]: И в страшные места привели эти ссылки. как и положено ссылкам, в ленинском понимании этого слова  Какой–то чувак, на которого напали и покусали \"ж**ы\", и статья некоего историка, который начинает со сладострастных слов про \"попки\". Пиздец, какой–то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1067050/#17307825",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-26",
+      "time": "14:37",
+      "account": "wereman",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А в маленьких концлагерях они держат крохотных е********в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1067515/#17308794",
+      "archive": ""
+    }
+  ]
+}

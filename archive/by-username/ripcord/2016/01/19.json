@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-19",
+      "time": "18:11",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "post",
+      "quote": "Веселые рождественские театрализованные представления\nдля украинских детей устраивают глава Львовского облсовета и ректор Львовской Полицейской Академии. В юмористической форме европэйци представляют школьникам пьяных м******й, желающих захватить неньку, злого Путина и его прислужника ж**а, который хочет поработить украинцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/981862/",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-19",
+      "time": "19:47",
+      "account": "ripcord",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "[user]: Давно же уже сформирована: \"Бей ж***в та м******в\"!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/981862/#16395357",
+      "archive": ""
+    }
+  ]
+}

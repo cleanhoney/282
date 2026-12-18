@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-24",
+      "time": "06:51",
+      "account": "экзорцист",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: как раз после того е***я цыгане перешли на вещества.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1065367/#17288337",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-24",
+      "time": "13:23",
+      "account": "экзорцист",
+      "community": "geopolitika",
+      "kind": "post",
+      "quote": "Так кто там у нас ест ежей?\nДа–да. Это х***л. Ловит ежей, разводит их и жрёт с голодухи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1065840/",
+      "archive": ""
+    }
+  ]
+}

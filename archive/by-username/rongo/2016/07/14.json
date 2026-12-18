@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-14",
+      "time": "01:26",
+      "account": "rongo",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: что–то ты не похож на европейца, и на е***я особенно. А похож ты на школоту–рагуля, коей ты скорее всего и являешься.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1129488/#18010330",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-14",
+      "time": "22:44",
+      "account": "rongo",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: тяжело небратьям сейчас, к****а воюют, можно понять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1129488/#18018094",
+      "archive": ""
+    }
+  ]
+}

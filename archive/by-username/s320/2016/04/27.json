@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-04-27",
+      "time": "09:27",
+      "account": "s320",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "hi–hi–hi: Да ему похй савик, славик, главное что х***ы мудаки, а путин великий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1068174/#17317159",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-27",
+      "time": "09:45",
+      "account": "s320",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: хихихи, что не так, разве х***ы не мудаки?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1068174/#17317318",
+      "archive": ""
+    },
+    {
+      "date": "2016-04-27",
+      "time": "22:33",
+      "account": "s320",
+      "community": "citatio",
+      "kind": "comment",
+      "quote": "Монгол, я хочу быть твоим другом. Давай сделаю тебе приятно:\n — Х***ы мудаки, Путин великий!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1068728/#17325012",
+      "archive": ""
+    }
+  ]
+}

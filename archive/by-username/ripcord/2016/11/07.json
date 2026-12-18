@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-07",
+      "time": "14:51",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ...и у вас все я спиздил и почти ушел?\n\nГде х***л прошел, там грузину делать нечего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1225872/#19048106",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-07",
+      "time": "17:31",
+      "account": "ripcord",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "Кляти м*****и!\n\n[image: https://cdn.jpg.wtf/futurico/52/2e/1478529066-522ee7141de38e1622ac1628d69879f2.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1225984/#19049655",
+      "archive": ""
+    }
+  ]
+}

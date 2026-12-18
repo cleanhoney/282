@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-20",
+      "time": "00:27",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Мне интересно, а когда у тебя на подсайте куча х****в рьяно обсуждает проблемы как раз твоей страны, твоей Москвы — чего же ты стыдливо голову в попу засовываешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1264679/#19448137",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-20",
+      "time": "00:45",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: ой да ладно!\nна польке можно называть оппонента ватой, а х****м нельзя\nа еще можно витиевато говнить, наподобие такого: негры ебали мать и сестру скрывающегося под ником [user]\nи тебе ничего за это не будет! модераторы одобрямс дают\n\nНа abuse! Ее увидит куча народу.\nвы льстите подсайту — 200 подписчиков — это не куча народу, поэтому и создаем темы можно сказать междусобойные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1264679/#19448263",
+      "archive": ""
+    }
+  ]
+}

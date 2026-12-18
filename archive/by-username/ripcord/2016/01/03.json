@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-03",
+      "time": "16:34",
+      "account": "ripcord",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Тут один европеец интересуется\nв посте про бигмачечную. Х***ы, у вас правда все настолько плохо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/967937/",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-03",
+      "time": "19:32",
+      "account": "ripcord",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Свинопас Андрій йшов, такой, йшов по своему засраному Тернопiлю, и вдруг о Донецке задумался\nХ***ы, а почему вы засрали свой Тирнопиль? Путин заставил так сделать, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/968036/",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-03",
+      "time": "22:20",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Клятi м*****i!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/968112/#16247286",
+      "archive": ""
+    }
+  ]
+}

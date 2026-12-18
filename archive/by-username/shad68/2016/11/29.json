@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-29",
+      "time": "08:54",
+      "account": "shad68",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Я тут стебался над тобой, придурком, целый вечер. А ты и не заметил. Ну, это еще раз доказывает твою к*******ю ущербность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1244671/#19252540",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-29",
+      "time": "11:41",
+      "account": "shad68",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: К стати, после закрытия для рашки порнохаба наблюдается всплеск порнушных сайтов в домене рф. Эбучие к*****и не удовлетворяют? Хочетсячего–то большего? А не подскажешь, какой рукой лучше? Правой или левой? А то я пока только теорию изучаю. Хотелось бы практикующего дрочера услышать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1244671/#19253861",
+      "archive": ""
+    }
+  ]
+}

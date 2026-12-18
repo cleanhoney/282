@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-20",
+      "time": "22:14",
+      "account": "ripcord",
+      "community": "xoxlosatira",
+      "kind": "post",
+      "quote": "Только и остается ставить \"футуристические\" оперы\nпро Крым, как бы было, если бы его не просрали, когда ты майдаун, спился, а м*****и перестали приглашать в российское кино.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1135359/",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-20",
+      "time": "23:02",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: там выпиливали по очереди и извиняются теперь по очереди... и у Украины с Польшей проблем в этом плане нет.\n\nНе верю.\nНедавно появилось видео, в котором украинские малолетние бандерки \"прощают и просят прощения\" у поляков. Посмотрите, пожалуйста, комменты поляков под этим роликом. Поляки х****в кроют там всеми словами, нет никакого \"поляки услышали\", в гробу они видали извинения чубатых попрошаек.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1135066/#18067078",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-21",
+      "time": "11:47",
+      "account": "ukrofob",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "...или 550000 м******й.\n[image: https://cdn.jpg.wtf/futurico/fb/b7/1482310066-fbb775963b88b0033a0e9e08de6d2257.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1265560/#19461701",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-21",
+      "time": "22:03",
+      "account": "ukrofob",
+      "community": "ukropetit",
+      "kind": "comment",
+      "quote": "Х***ы так довоюются, что техники нормальной не останется. Будут с шашкой на танк прыгать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1266159/#19468191",
+      "archive": ""
+    }
+  ]
+}

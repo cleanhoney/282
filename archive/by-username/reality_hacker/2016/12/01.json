@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-01",
+      "time": "09:27",
+      "account": "reality_hacker",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Мой посыл что украинцы и русские одинаковые распиздяи и маргиналы, у РФ тоже из конкурентоспособной продукции — нефть газ, и ВПК, накаченое нефтебаксами, больще гордиться нечем. У Украины просто нефтебакса нету, поэтому и живут ж***о.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1247041/#19273542",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-01",
+      "time": "09:42",
+      "account": "reality_hacker",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"А что там у х****в\", Ок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1247041/#19273616",
+      "archive": ""
+    }
+  ]
+}

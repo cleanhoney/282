@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-15",
+      "time": "01:54",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: ок, с велосипедистами вопрос решили. Но вот что делать с расхлябанной интеллигенцией и е*****и? Им в какую сторону решётку ставить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1107303/#17755947",
+      "archive": ""
+    },
+    {
+      "date": "2016-06-15",
+      "time": "20:53",
+      "account": "rongo",
+      "community": "kotohod",
+      "kind": "comment",
+      "quote": "[user]: он специально представился русским, чтобы ещё одного к****а за Крым отмудохали. Великая украинская самоотверженность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1108473/#17763481",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-26",
+      "time": "12:00",
+      "account": "sxp",
+      "community": "instagram",
+      "kind": "comment",
+      "quote": "[user]:\nС такой–то фамилией? Лучше уж тогда Чикатило.\nХотя, говорят, в /на Украине сейчас становится трендом считать Чикатило не маньяком, а украинским националистом, а дело — сфабрикованным клятыми м*******ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/987564/#16457595",
+      "archive": ""
+    },
+    {
+      "date": "2016-01-26",
+      "time": "21:40",
+      "account": "sxp",
+      "community": "cinema",
+      "kind": "comment",
+      "quote": "[user]: \"Увидеть в нём русофобию — нужно болеть патриотизмом головного мозга\" — Сказал украинец, после того как перестал скакать и орать: \"М*******у на гиляку\". У Вас–то как с патриотизмом головного мозга? Все еще подводных бронетанковых бурят в/на Донбассе ищете?\nНыне центр русофобии как раз в Киеве. Так что фильм для вас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/987545/#16462756",
+      "archive": ""
+    }
+  ]
+}

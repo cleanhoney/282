@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-10-21",
+      "time": "00:18",
+      "account": "ukrofob",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я же не х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1210608/#18884601",
+      "archive": ""
+    },
+    {
+      "date": "2016-10-21",
+      "time": "18:49",
+      "account": "ukrofob",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Не позорь е****в, е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1211272/#18892088",
+      "archive": ""
+    }
+  ]
+}

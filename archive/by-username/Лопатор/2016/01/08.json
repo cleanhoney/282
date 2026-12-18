@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-01-08",
+      "time": "16:49",
+      "account": "Лопатор",
+      "community": "wine",
+      "kind": "comment",
+      "quote": "[user]: О, чувак, я посмотрел твои комментарии: так ты у нас нацик оказывается... Ну тогда понятно, что немецкие машины тебе нравятся, а грузинские вина и е*******е носы не очень. Вот ведь какой парадокс и пичалька.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/971294/#16285654",
+      "archive": ""
+    }
+  ]
+}

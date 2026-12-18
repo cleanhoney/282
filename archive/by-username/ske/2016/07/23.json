@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-23",
+      "time": "13:00",
+      "account": "ske",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Сначала подумал, что это он вам так книгу подписал: \"НАТОвскому фашиствующему х***у в вышиванке с чубом с любовью от Головачева\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1136706/#18087786",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-03-12",
+      "time": "17:55",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "post",
+      "quote": "А как часто Вы смываете воду в унитазе?\nТут одна новая европейка учит украинских пенсов смывать за собой не сто раз в день, а хотя бы через раз и то если по большому, спать при 18 градусах как в Европе и принимать ванну два раза в месяц.\nНе пойму, в ту ли Европу, в которую хотели, пришли х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1027172/",
+      "archive": ""
+    },
+    {
+      "date": "2016-03-12",
+      "time": "20:29",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А что там у х****в? Они участвовали хотя бы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1027249/#16893310",
+      "archive": ""
+    }
+  ]
+}

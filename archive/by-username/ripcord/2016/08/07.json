@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-07",
+      "time": "00:00",
+      "account": "ripcord",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "[user]: Неплохая идея для стартапа на Украини! Х*********с!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1147182/#18203853",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-07",
+      "time": "01:05",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Вчера смотрел одного х***********а, говорил, что Украине промышленность не нужна, что хорошо сэкономила Украина, не вкладывая ничего за 24 года, что скоро все будут на тридэпринтерах печатать, а эти принтеры будут в каждом украинском дворе стоять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1147159/#18204218",
+      "archive": ""
+    }
+  ]
+}

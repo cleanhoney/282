@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-28",
+      "time": "12:41",
+      "account": "uboot",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: я спокоен, как слон ващет. Подмойся, Маня, хватит позорить русских людей. Или ты еще и х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1243817/#19245394",
+      "archive": ""
+    },
+    {
+      "date": "2016-11-28",
+      "time": "13:53",
+      "account": "uboot",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: чего полыхнуло–то, мудень? иди х****в лови",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1243817/#19245994",
+      "archive": ""
+    }
+  ]
+}

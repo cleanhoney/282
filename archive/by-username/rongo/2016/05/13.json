@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-13",
+      "time": "01:25",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: о, здоровеньки булы, х***********к. Что–то долго ты бухал или трактор сломался?\nНу–ка, давай спляши для разминки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1075804/#17447422",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-13",
+      "time": "16:42",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: прямое, придурок. Там, как и в Канаде, жило коренное население, пришедшее из России. Но это было задолго до того, как х***ы вырыли Ч****е море и понаехали в Канаду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1075804/#17453081",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-13",
+      "time": "23:17",
+      "account": "rongo",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: это–ж самые борцы за свободу с Поморином. Толко он стыдливо умалчивает, что число х****в–трактористов даже в Канаде ограниченно, и страна не готова принять такое количество распиздяев мужского пола.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1075804/#17456319",
+      "archive": ""
+    }
+  ]
+}

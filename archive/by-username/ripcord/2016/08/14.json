@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-08-14",
+      "time": "01:27",
+      "account": "ripcord",
+      "community": "rossiya-pozitiv",
+      "kind": "comment",
+      "quote": "Х******и в своем репертуаре:\n\n[image: https://cdn.jpg.wtf/futurico/6b/e3/1471127238-6be3a82543f6e97167226520ca426115.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1152129/#18259434",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-14",
+      "time": "01:54",
+      "account": "ripcord",
+      "community": "rossiya-pozitiv",
+      "kind": "comment",
+      "quote": "[user]: Вот ссылка на это х******о.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1152129/#18259548",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-14",
+      "time": "02:10",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Опять Путин всех купил. Кляти м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1152154/#18259619",
+      "archive": ""
+    },
+    {
+      "date": "2016-08-14",
+      "time": "05:02",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: При Украине татар в Крыму щемили все же. Это сейчас х***ы вдруг, якобы, озаботились их интересами, а еще недавно бульдозерами сносили их дома, такое:",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1152154/#18259965",
+      "archive": ""
+    }
+  ]
+}

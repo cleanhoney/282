@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-05-05",
+      "time": "23:06",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Смотрю шевцову пукан порвало, откомментирую за него: то была не зрада, а тактика! Хитрый план по обману м******к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1074202/#17387631",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-05",
+      "time": "23:15",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: А я тут кое над чем покумекал, почитал чеченские опусы — тех самых вакхабитов–сепаров, которые многие братюни ездили поддерживать...Чего ты, ущербный, после того от м******к хотел еще?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1074027/#17387730",
+      "archive": ""
+    },
+    {
+      "date": "2016-05-05",
+      "time": "23:17",
+      "account": "user6667",
+      "community": "abuse",
+      "kind": "comment",
+      "quote": "[user]: Ты ж не украинец — ты рагуляка, ж**********я нечисть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1072014/#17387756",
+      "archive": ""
+    }
+  ]
+}

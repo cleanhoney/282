@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-31",
+      "time": "01:27",
+      "account": "ripcord",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну да, сейчас армяне еще немного поднажмут, и точно заживут не хуже, чем х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1142220/#18150020",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-31",
+      "time": "16:03",
+      "account": "ripcord",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "Пусть в Европе попросит, там х****м все бесплатно давать должны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1142430/#18153119",
+      "archive": ""
+    }
+  ]
+}

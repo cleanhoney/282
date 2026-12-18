@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-11-23",
+      "time": "00:46",
+      "account": "rongo",
+      "community": "news",
+      "kind": "comment",
+      "quote": "[user]: ой, да я тя умоляю. В обоих случаях видно, чьи уши торчат. Так что, анекдот переделываем в новый (изначально он был про Ржевского):\n — Привет, Вуйко, а я клятим м******м за Крым на Красной площади насрал!!!\n — И шо, они тебе ничего не сделали?\n — Да я по–тихому, не снимая штанов!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1239174/#19193749",
+      "archive": ""
+    }
+  ]
+}

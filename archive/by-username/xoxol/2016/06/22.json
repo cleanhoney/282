@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-06-22",
+      "time": "00:02",
+      "account": "xoxol",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вы вот скажите, как так, вот хуярит ливень в Жуковском.\nВсе наши православные алкаши смотались давно. А вот ч****м похуй, сидит себе и орут, и ржут бля. Они что, непромокаемые?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1114101/#17819667",
+      "archive": ""
+    }
+  ]
+}

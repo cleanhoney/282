@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-07-28",
+      "time": "08:45",
+      "account": "tigrik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "У хорошего антисемита е***и везде. И скепки, и степлеры и комары, все е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1140191/#18126741",
+      "archive": ""
+    },
+    {
+      "date": "2016-07-28",
+      "time": "20:46",
+      "account": "tigrik",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Пастернак и сельдерей,\nА что ни овощ — то е***й...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1140191/#18132691",
+      "archive": ""
+    }
+  ]
+}

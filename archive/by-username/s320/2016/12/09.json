@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-09",
+      "time": "18:31",
+      "account": "s320",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: чего он там может объяснить?\nИм дают общую указивку — хвалить путина, ругать х****в и Обаму, и крутись как хочешь. А что бы что то объяснять, надо чтоб в голове хоть что то было, кроме ваты, кваса и ветра.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1254682/#19350456",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-09",
+      "time": "22:26",
+      "account": "s320",
+      "community": "sprosi_d3",
+      "kind": "comment",
+      "quote": "[user]: а что там у х****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1255221/#19352391",
+      "archive": ""
+    }
+  ]
+}

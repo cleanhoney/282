@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2016-12-20",
+      "time": "21:34",
+      "account": "ripcord",
+      "community": "xoxlosatira",
+      "kind": "comment",
+      "quote": "Жаль коллекцию, растащат ее х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1265309/#19457026",
+      "archive": ""
+    },
+    {
+      "date": "2016-12-20",
+      "time": "21:51",
+      "account": "ripcord",
+      "community": "rain_uk",
+      "kind": "comment",
+      "quote": "Где х***ы — там котлы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/1265394/#19457212",
+      "archive": ""
+    }
+  ]
+}
