@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-22",
+      "time": "05:01",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\nСомненья мне душу изранили\nИ печень до почек проели;\nКак славно жилось бы в Израиле,\nКогда б не жара и е***и.\n\n© Игорь Миронович Губерман",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/233236/#4476474",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-22",
+      "time": "12:44",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\nПо спирту родственность имея,\nКоньяк не красит вкус портвейну.\nЕ***й–дурак не стал умнее\nОт соплеменности Эйнштейну.\n\n© Игорь Миронович Губерман",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/233236/#4476842",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-22",
+      "time": "15:34",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\nПисьма грустные приходят\nОт уехавших мошенников:\nУ е****в на свободе\nМерзнут шеи без ошейников.\n\n© Игорь Миронович Губерман",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/233236/#4477159",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-22",
+      "time": "18:28",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот так всё у вас, е****в…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/233309/#4477387",
+      "archive": ""
+    }
+  ]
+}

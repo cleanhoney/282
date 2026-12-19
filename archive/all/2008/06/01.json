@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-06-01",
+      "time": "00:48",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Маяковский, может, и попытался кому–то накостылять — да только кто ж заставлял Лилю Брик позировать голой, а? Я не заставлял. Она сама так решила. Ну, и к кому вопрос? Почему мы не можем обсудить и выразить своё мнение по поводу того, что нам показывают? Мы эту картинку не украли. Почему ты затыкаешь нам, русским, рот, ты, е***й–эмигрантишко?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/233795/#4487316",
+      "archive": ""
+    },
+    {
+      "date": "2008-06-01",
+      "time": "04:18",
+      "account": "wolfkur",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: все е*****и делают это",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/233795/#4487376",
+      "archive": ""
+    }
+  ]
+}

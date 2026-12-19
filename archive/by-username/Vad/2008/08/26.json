@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-26",
+      "time": "21:49",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: если совок, то не Украина, а х*******я. Так правильно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238436/#4582396",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-26",
+      "time": "22:02",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "sky–in–life: угу. Не хуже, чем совок, пендостан, ж******к и т.п.\nТы и твои родители родились и жили в СССР. Страна так называлась.\nТы, десантник, ведешь себя как шакал, пинающий дохлого льва.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238436/#4582407",
+      "archive": ""
+    }
+  ]
+}

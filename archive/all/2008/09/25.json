@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-25",
+      "time": "11:29",
+      "account": "henselt",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user]: Помоему вы невнимательно прочитали все сообщения, потому что х*******ч уже был здесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240653/#4626701",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-25",
+      "time": "11:37",
+      "account": "Sap_ru",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х*******ч я видел, а у нас тут интеллигентая беседа с переходом на личности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240653/#4626713",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-25",
+      "time": "12:10",
+      "account": "FireCat",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Но тролли, резвящиеся в х********е и интеллигентной беседе легко набирают сто с лишним комментариев, и этот момент проходит незамеченным.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240653/#4626759",
+      "archive": ""
+    }
+  ]
+}

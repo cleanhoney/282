@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-06-08",
+      "time": "12:29",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Тоталитаризм толерантности. Радикализм терпимости. Ж***********м. [x]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234213/#4494854",
+      "archive": ""
+    },
+    {
+      "date": "2008-06-08",
+      "time": "13:00",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Любой честный бакинский азербайджанец, не меняя никакого своего качества, становится в Москве ч****й, ч****й, который режет баранов по университетам, если качество меняется (что происходит крайне редко, будет происходить еще реже, бо их тут засилье) – становится москвичом. Я не знаю, кем становится честный москвич в Баку, но видимо чем–то ужасным, если их всех оттуда выгнали — этаким чистым зверьком с бутербродами и томиком Пастернака подмышкой — ты только представь себе это.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234190/#4494868",
+      "archive": ""
+    }
+  ]
+}

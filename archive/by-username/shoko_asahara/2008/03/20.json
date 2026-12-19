@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-03-20",
+      "time": "22:00",
+      "account": "shoko_asahara",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Я не удивлюсь, если вдруг окажется, что это злой ч***а совершил диверсию загримировавшись, ну или девочка торговала наркотиками — российское общественное мнение склонно к измене и перемене, как ветер в мае.\n\nА вообще это очень порочная привычка, судить о уголовном деле, не имея материалов этого дела…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/229859/#4414626",
+      "archive": ""
+    }
+  ]
+}

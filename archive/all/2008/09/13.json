@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-13",
+      "time": "12:15",
+      "account": "yongi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Это заговор! Я на измене! А всё ж********ы!..\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/239892/#4611952",
+      "archive": ""
+    }
+  ]
+}

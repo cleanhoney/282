@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-10-24",
+      "time": "16:13",
+      "account": "joshi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"ВАС ТУТ НЕ СТОЯЛО\", ч***а нерусская.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/242211/#4657715",
+      "archive": ""
+    },
+    {
+      "date": "2008-10-24",
+      "time": "22:54",
+      "account": "henselt",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну картинки раньше жабили и порой зайдя на дерти можно было хохотать до упаду. А срач или х*******ч на 60 комментов читать неинтересно никому. И вообще система плюсов и минусов полностью себя дискредитировала. Поэтому и нет тех дискуссий, полемики о которых вы пишете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240732/#4658066",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-06-12",
+      "time": "06:42",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А кто такой \"уйкенд\"? Он е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234400/#4498349",
+      "archive": ""
+    },
+    {
+      "date": "2008-06-12",
+      "time": "11:39",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А чего вас бить–то, жестоковыйных? Сами, всё сами. Чтоб потом последнему ж**у не на кого было пальцем показать перед смертью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234365/#4498421",
+      "archive": ""
+    },
+    {
+      "date": "2008-06-12",
+      "time": "19:53",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Чем вспоминать про тот храм, нормальные люди давно б построили другой. А е***и тормоза.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234365/#4498858",
+      "archive": ""
+    }
+  ]
+}

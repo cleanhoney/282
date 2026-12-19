@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-06-21",
+      "time": "03:35",
+      "account": "indy",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Про искусственное образование под названием Е*******я Автономная Область не забудьте. Там знатных профессоров не было, в основном знатные картофелеводы и животноводы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234758/#4507424",
+      "archive": ""
+    }
+  ]
+}

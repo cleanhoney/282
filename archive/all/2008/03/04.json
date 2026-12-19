@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-03-04",
+      "time": "14:16",
+      "account": "PedroCamacho",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Вот извините меня, но кем надо быть, чтобы писанину и треп е*******й тетки, шесть лет живущей в Британии и имеющей их паспорт, выдавать за российский взгляд на Англию и англичан? Их журналюгам явно не хватает тем…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/229026/#4399509",
+      "archive": ""
+    },
+    {
+      "date": "2008-03-04",
+      "time": "17:50",
+      "account": "drkoshkin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Так я и знал! Есть ли у кого–нибудь хорошее четкое изображение хоть одного е***я?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/229051/#4399836",
+      "archive": ""
+    }
+  ]
+}

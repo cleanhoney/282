@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-25",
+      "time": "03:10",
+      "account": "SergKz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Чую х********е корни, только не могу сообразить из какой украинской фамилии транскрибировалось \"кенк\" :–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238333/#4579784",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-25",
+      "time": "03:32",
+      "account": "SergKz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Казалось бы при чём тут Грузия?\n(версия для антисемитов)\nКазалось бы при чём тут е***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238319/#4579793",
+      "archive": ""
+    }
+  ]
+}

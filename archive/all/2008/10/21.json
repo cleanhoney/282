@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-10-21",
+      "time": "14:18",
+      "account": "varnav",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***и с салом в холодильнике?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/241942/#4654266",
+      "archive": ""
+    },
+    {
+      "date": "2008-10-21",
+      "time": "15:46",
+      "account": "Jpeg",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Разгар кризиса:\nПриходит новый руский к старому е***ю.\n— Пап денег дай?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/242091/#4654388",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-04-29",
+      "time": "13:18",
+      "account": "racoonbear",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: х********й )\nДа уж. Зато так интересней. И шпион среди нас как белая ворона )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232099/#4455793",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-29",
+      "time": "13:29",
+      "account": "racoonbear",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ОБъявляю конкурс — бутылку горилки тому, кто первым насчитает 160 производных от слова \"х***л\" )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232099/#4455812",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-29",
+      "time": "16:44",
+      "account": "racoonbear",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Запросто. Начальник российской службы сельхозмашин, живущий в Москве (х***л) сформулировал её так: \"Украинцы живут на Украине, а х***ы там, где лучше\" ©\nфраза конца 90–х",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232099/#4456080",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-12-21",
+      "time": "04:48",
+      "account": "Goodwin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Usver, не серчай. Понимаю, ты старался поделиться интересным и важным. Но просто уже очточертели негатив и разоблачения.\nИ коммунисты у Солоухина плохие и е***и плохие. И все кругом отвратительно — деревья–пидеры, речка–сука…\nЧерт, мог же Константин Паустовский, повидав царизм, красных, белых, гражданскую войну, интервенцию, Одессу времен Мишки Япончика, беззаконие в Сухуми, опять красных — не разочароваться в жизни и людях. А обладая острыми взглядом и умом, написать о тех годах интереснейшую и светлую \"Книгу о жизни\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/245472/#4711202",
+      "archive": ""
+    },
+    {
+      "date": "2008-12-21",
+      "time": "17:37",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е****м — не понять! )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/245493/#4711494",
+      "archive": ""
+    }
+  ]
+}

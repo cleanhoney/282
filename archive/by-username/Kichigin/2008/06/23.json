@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-06-23",
+      "time": "21:12",
+      "account": "Kichigin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот бывают люди мудаки по жизни. Агруссивные мудаки. Гопиники. А бывают народы состоящие в большинстве своём из таких вот людей. Ну, не повезло малочисленной Палестинской интеллигенции.\nЭтнос это такое же живое существо как отдельная личность и судить этнос можно по тем же критериям, что и личность? Не далеко от фашизма? Расскажите это е****м о немцах и армянам о турках.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234925/#4509600",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-28",
+      "time": "13:02",
+      "account": "sky-in-life",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Какойто обещал предоставить доказательства того, что украинские военные учавствовали в конфликте. Наверное у грузин нашли сало, и зачислили в х***ы.\nБрехло он.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238617/#4585126",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-28",
+      "time": "21:17",
+      "account": "sky-in-life",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Коли нет, поэтому х*******члайт",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238645/#4586235",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-04-20",
+      "time": "15:16",
+      "account": "ACTPOHABT",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: кстати, для того, чтобы услышать в словах \"мы богоизбранны, не потому что мы лучше всех или умнее или выше всех, а потому что у нас есть этот инструмент (Учение/Закон)\" что–то вроде \"Ведь все кроеме е****в — животные\", действительно нужны сильные предрассудки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/231491/#4446132",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-20",
+      "time": "15:24",
+      "account": "ACTPOHABT",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Йо, благодаря балканизации дёрти можно переименовать на \"форум обсуждения е****в\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/231491/#4446144",
+      "archive": ""
+    }
+  ]
+}

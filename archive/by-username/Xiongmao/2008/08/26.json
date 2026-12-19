@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-26",
+      "time": "20:07",
+      "account": "Xiongmao",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\"Ч***а\", господин КарманныйСлон, — это состояние души, а не то, что Вы имели ввиду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238436/#4582260",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-26",
+      "time": "20:17",
+      "account": "Xiongmao",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nДумаю, мы понимаем друг друга. Мы ведь с Вами согласны, что по логике человеческого бытия и оценивающий и оцениваемый могут быть (по ментальной своей сути) ч*****и. Нет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238436/#4582267",
+      "archive": ""
+    }
+  ]
+}

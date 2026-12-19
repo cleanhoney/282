@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-12",
+      "time": "02:33",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Кое–что о е*******м расизме. Для меня, признаться, это стало новостью.\nВ арабских кварталах израильского Иерусалима улицы не убираются от мусора. Е*******е власти превратили святые места в помойку.  Тут проходят популярные туристические маршруты, много паломников. В оправдание устроенного свинарника говорят: они (арабы) так привыкли, мол это у  них культура такая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226793/#4357338",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-12",
+      "time": "03:16",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ясно, что эксперимент с е*******м государством не удался. Сталин был не прав. Е***и не заслуживают этой земли (Земли).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226793/#4357367",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-12",
+      "time": "23:19",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я к тому, е****м для раскрытия своих талантов нужно родиться и жить в среде неевреев. И по поводу Одессы я с тобой полностью согласен. Е***и согласятся чуть позже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226793/#4358055",
+      "archive": ""
+    }
+  ]
+}

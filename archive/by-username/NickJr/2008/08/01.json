@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-01",
+      "time": "14:02",
+      "account": "NickJr",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: увидел твой коментарий и рука зачесалась лениво написать что–то в стиле \"сам дурак, так нельзя\", но потом увидел подпись \"Написал [user]…\"  и наконец прозрел!\nИскренне восхищаюсь твоим воспитанием! Многие люди используют матерные слова–паразиты, такие как \"нах\", \"бля\" и т.д., а ты — \"х***ы\", \"е***и\". Это же в корне меняет дело! Приятно встретить культурного человека, который даже матерится без мата.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236843/#4548242",
+      "archive": ""
+    }
+  ]
+}

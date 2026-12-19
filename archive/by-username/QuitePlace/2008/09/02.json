@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-02",
+      "time": "16:51",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Люди как люди, значит. Грузины ломятся в Россию, е***и в Германию. Квартирный вопрос их испортил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238933/#4593649",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-02",
+      "time": "18:34",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Заметь, исторически е***и пережили патрициев. Недолго тебе осталось, значит. Но ты еще можешь изменить свою судьбу. Заплати $250 и я скажу как.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238933/#4593779",
+      "archive": ""
+    }
+  ]
+}

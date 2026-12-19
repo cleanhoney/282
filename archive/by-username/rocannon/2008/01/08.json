@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-08",
+      "time": "23:27",
+      "account": "rocannon",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мне вот, иногда кажеться, что Николай специально ругает \"х****в\", а потом веселиться с \"остроумных\" комментариев от опонентов. Может даже составляет словарик идиоматических выражений.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226646/#4354093",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-02-22",
+      "time": "08:02",
+      "account": "kottu",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: в грустных е*******х глазах Кейджа видны только счетчики долларов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/228490/#4390744",
+      "archive": ""
+    },
+    {
+      "date": "2008-02-22",
+      "time": "15:22",
+      "account": "Goodwin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: отмазка, да? Из уважения к воинской форме и государственным наградам я их оставил на картинке. Хотя Солженицына за предательство лишили наград. Или он по зоне рассекал с орденом? И его лицо не исказил. И выбрал самую достойную его фотографию, — для обьективности.\n* Как тупой узбекский ч***а скажу — у тебя интересный сайт :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/228484/#4391185",
+      "archive": ""
+    }
+  ]
+}

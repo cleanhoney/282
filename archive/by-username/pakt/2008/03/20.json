@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-03-20",
+      "time": "11:11",
+      "account": "pakt",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вот только я оформить её поленился.\nНадо было написать что–то вроде «самокритичный министр, швея–дауншифтер и е***й–товаровед раскрывают тайны ушедшей эпохи (совкам вход свободный)».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/229815/#4413907",
+      "archive": ""
+    }
+  ]
+}

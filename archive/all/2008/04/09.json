@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-04-09",
+      "time": "01:11",
+      "account": "pramax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Всю сеть е****м? До Коли!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230767/#4432628",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-09",
+      "time": "13:16",
+      "account": "vergili",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Термиты как тот х***л из анекдота про \"съели бы вы вагон зеленых яблок? — какие смог — съел бы, остальные поднакусывал\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230915/#4433252",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-09",
+      "time": "15:57",
+      "account": "Chapeau",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Задолбал этот х*****************р под названием [user].",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230920/#4433537",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-09",
+      "time": "16:11",
+      "account": "darkmike",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user] это зеркальной чистоты человек. Что видит, то и показывает. А, вот кто реально х***о…генератор, уточнять, думаю не надо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230920/#4433562",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-09",
+      "time": "16:12",
+      "account": "Shir_man",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х***ы, точно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230920/#4433564",
+      "archive": ""
+    }
+  ]
+}

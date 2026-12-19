@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-10-03",
+      "time": "17:10",
+      "account": "ZeroTheHero",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: дважды что ли е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/241180/#4638313",
+      "archive": ""
+    },
+    {
+      "date": "2008-10-03",
+      "time": "17:26",
+      "account": "Ditov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ходорковский в форме диалога с Акуниным–Чхартишвили напоминает мне грузинские танки с е*******м обвесом (извините, pdf не читал, устоял).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/241180/#4638343",
+      "archive": ""
+    },
+    {
+      "date": "2008-10-03",
+      "time": "17:28",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: грузинские солдаты с е********и обрезами :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/241180/#4638347",
+      "archive": ""
+    }
+  ]
+}

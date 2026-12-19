@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-24",
+      "time": "11:57",
+      "account": "andreyvo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user] поясняет свою мысль \"зачем\" —\nНадо закупить эти замечательные календари и разослать по посольствам европейских стран. Один экземпляр дать Рогозину, чтобы показывал НАТО, один Лаврову и еще один Ч*****у.\n\nон предлагает пропагандировать фашизм, однако за такое статья ломится, это, как его, о! \"Экстремизм и разжигание национальной розни\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240587/#4624826",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-24",
+      "time": "14:47",
+      "account": "MarvinHeemeyer",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Дочитал до середины. Основная мысль автора: \"Во всем виноваты е***и\" — утрированно :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240587/#4624950",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-24",
+      "time": "21:40",
+      "account": "henselt",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Здесь ктото напишет что это все х***ы виноваты и что они вообще все подонки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240653/#4625579",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-24",
+      "time": "21:43",
+      "account": "dunkan_macleod",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: потом начинается х*******ч на 60 комментов",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240653/#4625594",
+      "archive": ""
+    }
+  ]
+}

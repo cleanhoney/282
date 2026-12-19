@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-12-22",
+      "time": "21:00",
+      "account": "Baron_Myxa",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Хммм…я думал уже заминусовали. Не то нынче либерал пошёл, ж****й какой то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/245579/#4712898",
+      "archive": ""
+    },
+    {
+      "date": "2008-12-22",
+      "time": "23:54",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Так невежливо будет. Вопросом на вопрос может только е***й е***ю ответить, а вовсе не гою–монголу. Разве я могу простодушного монгола подозревать в подвохе?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/245586/#4713083",
+      "archive": ""
+    },
+    {
+      "date": "2008-12-22",
+      "time": "23:57",
+      "account": "13dead",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ладно, не мне вас учить, как е***ю отвечать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/245586/#4713092",
+      "archive": ""
+    }
+  ]
+}

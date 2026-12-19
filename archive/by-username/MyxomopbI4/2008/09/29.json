@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-29",
+      "time": "18:29",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "dEN–44X: *озарённый догадкой* и тут е***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240904/#4631981",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-29",
+      "time": "23:53",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: после водочки просыпается в Вас чтото сермяжное, нутряное. Может, ну её, эту е*******ю мистику, и махнёте на волю, в амурскую тайгу? Ваши 54 га ждут хозяйской руки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240887/#4632461",
+      "archive": ""
+    }
+  ]
+}

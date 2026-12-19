@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-01",
+      "time": "13:24",
+      "account": "tako",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: «На Титане обнаружен отпечаток ноги титана, а е***и уже пьют нефтяную кровь титанских младенцев.»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236846/#4548183",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-01",
+      "time": "23:27",
+      "account": "tako",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ну хоть убилито е***и? Ведь правда е***и, [user]?..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236893/#4549086",
+      "archive": ""
+    }
+  ]
+}

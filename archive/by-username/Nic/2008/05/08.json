@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-08",
+      "time": "14:08",
+      "account": "Nic",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не пойму, а куда приписаны 6 млн. охолокощенных е****в? Или это тоже таки миф?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232586/#4463780",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-08",
+      "time": "17:09",
+      "account": "Nic",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну да, 6 млн. боевых специально обученных е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232586/#4463956",
+      "archive": ""
+    }
+  ]
+}

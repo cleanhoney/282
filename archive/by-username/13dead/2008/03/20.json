@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-03-20",
+      "time": "13:45",
+      "account": "13dead",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Совершенно согласен! Зачем нам что–то производить? Надо было по старинке пахать лошадях и продавать хлеб как сейчас нефть. В 41м мы бы этим хлебом–солью и деревянными вилами встретили Гитлера, и миллионов десять оставшихся в живых сейчас бы пили баварское! Отличный план. А главное — никаких жертв, никаких лагерей бы не было. Ну, для тех, кто согласился бы расстреливать е****в и работать на Гитлера.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/229852/#4414099",
+      "archive": ""
+    }
+  ]
+}

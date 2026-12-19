@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-04-24",
+      "time": "11:03",
+      "account": "Krax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: старый детский анекдот:\nПреподаватель–грузин объясняет теорию Дарвина.\n— Грузин произошел от большой красивий обизьян — Шимпанидзе называется;\n— Армяне от маленький обизьянка — Макакян называется;\n— Е***й от обезьяна Абрам Гутан;\n— Русский от большой обизян по имени Гаврилла…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/231777/#4450731",
+      "archive": ""
+    }
+  ]
+}

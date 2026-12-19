@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-01",
+      "time": "15:54",
+      "account": "ToponbILLIkuH",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: все нормально, наслушался ксендзов парень, такое с х*****и бывает периодически.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238895/#4591892",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-01",
+      "time": "16:34",
+      "account": "ToponbILLIkuH",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: меня всегда поражала эволюция украинского языка. В–на Вкрай%^^&^*$$%Украи.. ай мля не помню как правильно, в Х*******и вобщем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238895/#4591988",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-01",
+      "time": "22:48",
+      "account": "ToponbILLIkuH",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: мой банан тебе в рот не влезет, х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238915/#4592489",
+      "archive": ""
+    }
+  ]
+}

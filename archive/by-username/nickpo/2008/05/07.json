@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-07",
+      "time": "17:43",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: То есть при сходе с трапа следует либо быть е****м, либо держать живого е***я за причинное место, крепко.\n\nОдин хрен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232523/#4462989",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-07",
+      "time": "22:26",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А что–нибудь кроме как нагадить окружающим у е****в получается? Воевать они не умеют, это мы уже поняли…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232523/#4463232",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-01",
+      "time": "14:57",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да, чёрт возьми! Причём, чтоб е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238891/#4591727",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-01",
+      "time": "15:56",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Как я могу от самого себя отделяться? Это только х****м удалось — и то временно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238895/#4591902",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-01",
+      "time": "16:28",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Потому что Россия–то как раз государство полноценное — вот и вопросов ни у кого не возникает. А вовсе не из–за \"благородства\" х*******х лыцарей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238895/#4591977",
+      "archive": ""
+    }
+  ]
+}

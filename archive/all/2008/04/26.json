@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-04-26",
+      "time": "00:05",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: кстати, если обратить внимание  всё ж*******е рожи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/231875/#4452974",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-26",
+      "time": "00:22",
+      "account": "dikOObraz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вы не е***й, вы ж*д вонючий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/231491/#4452981",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-26",
+      "time": "20:33",
+      "account": "ogion",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да вот пиздеть не надо про идолов. Икон натыкали в каждом углу и успоукоились, ж******ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/231918/#4453550",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-13",
+      "time": "12:17",
+      "account": "Nic",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "dEN44X: х******р опасносте[x]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232776/#4467466",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-13",
+      "time": "12:29",
+      "account": "Nic",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Судя по минусам, х******р в меньшей опасносте, чем гладомор.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232776/#4467487",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-13",
+      "time": "13:45",
+      "account": "Nic",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ж**ы опасносте!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232782/#4467577",
+      "archive": ""
+    }
+  ]
+}

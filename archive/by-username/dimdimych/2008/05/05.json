@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-05",
+      "time": "18:16",
+      "account": "dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Нееее, пусть лучше все будет как обычно, а то диссонанс какой–то… Эй, украинцы или е***и, ну–ка наедьте на наши советско–имперские марки!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232393/#4460840",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-05",
+      "time": "19:22",
+      "account": "dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да ваши русские марки все как одна убогие как и все у вас, клятых м******й! не то, что у нас, в Украине!\n[image: http://img.dirty.ru/d3/post-icon.gif] Написал Олександр Кац, 05.05.2008 в 20.00 | ответить\n(все самому делать приходится)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232393/#4460896",
+      "archive": ""
+    }
+  ]
+}

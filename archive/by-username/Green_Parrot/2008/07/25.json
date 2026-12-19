@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-07-25",
+      "time": "00:46",
+      "account": "Green_Parrot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Сейчас тебя рафинированные участники диспута назовут хамлом. НАзвать мудака — мудаком? Фи…\nТо ли дело \"тупые х***ы\" и \"вонючие эмигранты\"…\nЭлита",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236466/#4541280",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-25",
+      "time": "10:36",
+      "account": "Green_Parrot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"от е***я я ожидал большей оригинальности\"\n\n\"Нет–нет, что Вы. Я такое же быдло, как и Вы\" ©",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236466/#4541583",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-25",
+      "time": "14:10",
+      "account": "Green_Parrot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тушкой или чучелом? Бабушку–е*****у они тебе не простят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236466/#4541958",
+      "archive": ""
+    }
+  ]
+}

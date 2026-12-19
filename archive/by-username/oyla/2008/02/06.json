@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-02-06",
+      "time": "17:42",
+      "account": "oyla",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это такое интересное понятие о мести.\nтипа, замучить до смерти всех детей врага, чтоб ему отомстить.\nкак в анекдоте:\nк нам на село пришли немцы и всех наших ж***в перевешали!\nПредлагаю теперь пойти в Германию и всех их ж***в перевешать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227803/#4375352",
+      "archive": ""
+    }
+  ]
+}

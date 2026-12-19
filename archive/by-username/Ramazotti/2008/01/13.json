@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-13",
+      "time": "11:31",
+      "account": "Ramazotti",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Никпо не расист, а сетевой клоун. Кроме тем про е****в его почему–то в этом блоге ничего не интересует. Поскольку он сам себя называет е****м видно, что он страдает одним из самых страшных недугов — ненавистью к соплеменникам.  Почему — это его тайна. Да и х.. с ним.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226793/#4358350",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-13",
+      "time": "22:32",
+      "account": "Ramazotti",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Он не может жить спокойно, когда другим хорошо. Типичный советский мещанин, который стесняется е*******й капли в своей кровиннушке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226793/#4358694",
+      "archive": ""
+    }
+  ]
+}

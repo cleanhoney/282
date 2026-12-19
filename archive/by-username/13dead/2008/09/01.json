@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-01",
+      "time": "09:10",
+      "account": "13dead",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Функционально русский™ — отличная формулировка, а Ельцин тогда, надо полагать, функционально е***й? А горбачёв — немец? Ну, если судить по тому, какому народу они более всего пользы своей деятельностью принесли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238867/#4591146",
+      "archive": ""
+    }
+  ]
+}

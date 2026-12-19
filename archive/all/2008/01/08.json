@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-08",
+      "time": "04:55",
+      "account": "cyka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user]: [user]: Нифига себе, вы тоже ч***и живущие за пределами России, но при этом являетесь руssкими патриотами? Бу–га–га",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226607/#4353499",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-08",
+      "time": "08:19",
+      "account": "haragan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Канадец\", \"британец\" и \"японец\" — самые хрестоматийные ч***и, конечно же :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226607/#4353515",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-08",
+      "time": "16:38",
+      "account": "vince_vega",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот он верх минимализма! Теперь вcё, что надо делать Коле — это повторять мантру е**********************ы, а мы сами будем проводить параллели и мысленно дополнять недосказанное им. [user] — мастер диалога!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226635/#4353740",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-08",
+      "time": "20:16",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Чего, х***ы, плохие я вопросы вам задаю? Привыкайте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226646/#4353925",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-08",
+      "time": "23:27",
+      "account": "rocannon",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мне вот, иногда кажеться, что Николай специально ругает \"х****в\", а потом веселиться с \"остроумных\" комментариев от опонентов. Может даже составляет словарик идиоматических выражений.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226646/#4354093",
+      "archive": ""
+    }
+  ]
+}

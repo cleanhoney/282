@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-02-08",
+      "time": "01:25",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В такой подаче новости (другой ссылки сразу не подвернулось) совсем затерялся имевший место быть резкий тон министра Турции, который жестко потребовал немецкие власти доказать что это был поджог, а в поджоге доказать нацистский след. И я думаю его обязательно найдут. Мне жалко видеть немцев на коленях перед арабами и е*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227871/#4377070",
+      "archive": ""
+    }
+  ]
+}

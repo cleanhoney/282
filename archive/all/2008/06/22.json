@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-06-22",
+      "time": "00:12",
+      "account": "oldTV",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а был е*******й чат? х*******ч был, тут монголо. Я по чатам сужу…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234822/#4507950",
+      "archive": ""
+    },
+    {
+      "date": "2008-06-22",
+      "time": "19:43",
+      "account": "biggieboy",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: АЙАЙАЙ, буржуйские происки польских е****в не даю игорю акинфееву(ссылка на вики) подняться выше второго места!!!1 Только, мы, люди из элитного интернета, можешь этому помешать! Ударим флешмобом, юзернейм! и обязательно картинке.\nв следующий раз примерно так и оформлю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234866/#4508521",
+      "archive": ""
+    }
+  ]
+}

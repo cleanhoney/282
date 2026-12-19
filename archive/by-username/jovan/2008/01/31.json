@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-31",
+      "time": "16:01",
+      "account": "jovan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А вот и х***ы с советами подтянулись! ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227534/#4370446",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-31",
+      "time": "16:37",
+      "account": "jovan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Джазуит, мне стыдно за тебя и за всех твоих братьевх****в, редактировать комментарии Коляна, который не может ответить тебе тем же самым  реально низко, хоть и довольно смешно :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227534/#4370504",
+      "archive": ""
+    }
+  ]
+}

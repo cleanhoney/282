@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-06",
+      "time": "09:19",
+      "account": "Antardhan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: упячка! Знаете, я вот за то, чтобы люди группировались вокруг, например, спорта. Так сказать, болели за \"наших\". А если возникает политика — они начинают болеть против \"других\". Две качественные разницы. Конечно, я понимаю, что спецслужбам легче второе — \"х*******ч\" на порядки проще Кубка Мира по футболу. Ну а вслед за закинутыми удочками косяками прут караси, разводя эту политику всё больше во всех доступных себе местах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237082/#4553307",
+      "archive": ""
+    }
+  ]
+}

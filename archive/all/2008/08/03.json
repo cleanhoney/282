@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-03",
+      "time": "00:19",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ОРТ и РТР — нет, не смогут. Они уже история.\n\nА е***и — они одухотворяют тупую электронику священной Торой. После этого она обычно ломается, по крайней мере у американцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236913/#4549706",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-03",
+      "time": "01:39",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Выпустим Дерти на бумаге на государственном языке! И весь тираж распространим  с пометкой \"Тут х****в бьют\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236899/#4549757",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-03",
+      "time": "15:11",
+      "account": "zaza",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да? Обалдеть… Главное, что формат этого ресурса тебя, ж**а, позволяет назвать ссаным ж***м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236905/#4549992",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-03",
+      "time": "16:38",
+      "account": "report",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: O, е*******й мальчик Коля все еще обижен на свое происхождение? :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236865/#4550026",
+      "archive": ""
+    }
+  ]
+}

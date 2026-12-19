@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-04",
+      "time": "15:42",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Поганые псы, правильно вы поджали свои облезлые хвосты. Как хорошо и ловко русский талант вскрывает вашу ж*******ю сущность.. Слышите поступь бляди, чуете собачьим нюхом как загорается под вами земля..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/239152/#4597194",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-04",
+      "time": "17:19",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: если есть чем, то подумай, что мне твое зубоскальство, псина щербатая? Интересна ли мне твоя мышиная возня, ж*д? Мне, рязанскому исполину..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/239152/#4597441",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-12-23",
+      "time": "01:07",
+      "account": "Brigada_Zabvenje",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это фольклёрный персонаж.\nЯ слышал частушку:\nЖ**ы не ведают стыда\nИх покарает Джигурда!\n(эта цитата приведена как иллюстрация народного отношения к актёру и, ни в коей мере, не имеет цели никого оскорбить )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/245593/#4713169",
+      "archive": ""
+    }
+  ]
+}

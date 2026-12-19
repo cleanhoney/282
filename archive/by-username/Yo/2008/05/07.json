@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-07",
+      "time": "16:24",
+      "account": "Yo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я осознал свою ошибку — когда у коли есть выбор, писать про е****в или про украинцев, то у украинцев просто нет шансов, потому что  сердцем Николая безраздельно владеют е***и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232523/#4462904",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-07",
+      "time": "18:22",
+      "account": "Yo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: более того, е***и давно должны платить Коле за рекламу своей страны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232523/#4463028",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-07-15",
+      "time": "12:49",
+      "account": "Lears",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user]: что, е***и, страшно вам?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/235941/#4530062",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-15",
+      "time": "13:05",
+      "account": "Lears",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: на самом деле это была шутка про е****в. Но всё равно интересно происхождение [user]'a и прочих",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/235941/#4530088",
+      "archive": ""
+    }
+  ]
+}

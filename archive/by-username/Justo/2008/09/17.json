@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-17",
+      "time": "15:36",
+      "account": "Justo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Как они будут решать: Эй ч***а, ти што здесь делиешь? Сам ч***а! От ч***и и слишу!\n\nТак обычно две кавказских народности решают возникшую проблему.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240194/#4616892",
+      "archive": ""
+    }
+  ]
+}

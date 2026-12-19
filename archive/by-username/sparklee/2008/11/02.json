@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-11-02",
+      "time": "00:14",
+      "account": "sparklee",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Я говорю, что не ослепла видеть, как за две недели слили рейтинг скриптом у меня и еще у десяти (как минимум) человек. Чтобы вам не скучно было минусовать — ходят слухи, что Прамакс тренирует с сегодняшнего дня свое стадо свиней нырять с аквалангом. Также по слухам, АУ пообещал прислать ему особую беспилотную свинью–убийцу — отстреливать алчных м******й на подступах к золотой галере.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/242752/#4664114",
+      "archive": ""
+    },
+    {
+      "date": "2008-11-02",
+      "time": "09:46",
+      "account": "sparklee",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Сдавай пост, чувак — х************а пришла со сменной обувью. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/242752/#4664241",
+      "archive": ""
+    }
+  ]
+}

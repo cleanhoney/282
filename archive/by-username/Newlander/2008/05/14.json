@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-14",
+      "time": "09:12",
+      "account": "Newlander",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ясно, что они там подкрутят\nуже накручивают:\n«Великие украинцы» пахнут большими подтасовками\nиз комментариев:\nСамый ВЕЛИКИЙ украинец — Савик Шустрый! Этот маленький, плюгавенький е******к сумел облапошить всю Украину, а до этого облапошивал Россию. Работает он только с лохами, значит лохи мы и есть, коль скоро это плюгавинькое создание сумело протолкнуть свой очередной провокационный \"проэкт\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232814/#4468441",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-14",
+      "time": "18:37",
+      "account": "Newlander",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А Ющенко и Юля тут ни при чем…\nнеужели снова клятые м*****и виноваты?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232814/#4469118",
+      "archive": ""
+    }
+  ]
+}

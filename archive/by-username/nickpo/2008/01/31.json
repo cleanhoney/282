@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-31",
+      "time": "16:36",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Вы слыхали про ненависть имитаторов крабового мяса к х****м? О, я мог бы многое рассказать об этом, если бы не эта тесная упаковка компании VICI.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227534/#4370502",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-31",
+      "time": "16:54",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "О, заокеанские е***и подтягиваются",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227531/#4370539",
+      "archive": ""
+    }
+  ]
+}

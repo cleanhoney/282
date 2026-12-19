@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-02-26",
+      "time": "15:15",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да хоть меня возьми. Я предложу проверенный историей политический курс. Главным моим лозунгом станет «Бей ж***в». Правозащитники ахнут, какую поддержку найдет столь оригинальная политическая программа среди русского населения. Правда, много времени у них на аханья не будет, столь ожидаемая ими демократия, увы не оставит им шансов. Возьми меня и увидишь, чего хочет демос. ))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/228696/#4394125",
+      "archive": ""
+    }
+  ]
+}

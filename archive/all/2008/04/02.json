@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-04-02",
+      "time": "17:38",
+      "account": "Knell",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не пора ли завести на Dirty тематические уголки: \"Жизнь при Советской власти\", \"Эти коварные е***и\", \"Украина и все такое\", \"Враг у ворот\"? Зачем ждать информационного повода в виде поста? Предлагаю организовать перманентный круглосуточный срач по интересам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230563/#4426253",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-02",
+      "time": "20:35",
+      "account": "borit",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Толе е***и, толе негры — хоть озьвучте свои якобы имена, точнее национальности, а точнее направлености психологические.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230566/#4426343",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-02",
+      "time": "23:01",
+      "account": "dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Так ведь найдется кто–то, кто будет писАть: \"25 декабря: 2008 лет назад, эти коварные е***и породили нашего Христа!\", и (примерно) \"15 апреля: 1975 лет назад эти коварные е***и распяли нашего Христа\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230563/#4426429",
+      "archive": ""
+    }
+  ]
+}

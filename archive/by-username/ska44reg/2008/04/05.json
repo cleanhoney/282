@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-04-05",
+      "time": "19:54",
+      "account": "ska44reg",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Х***ы!\nоткройте сайт\nwww.dirty.ua, www.***.ua и тп\nи сритесь там!\nтема украины заебала\nнормальные люди относятся к вам как к гренландии,например,\nте никак\nзасрали темой украины весь рунет\nкак спамеры",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230711/#4428886",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-05",
+      "time": "20:23",
+      "account": "ska44reg",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nх***л?\nиди нахуй!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230711/#4428899",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-05",
+      "time": "20:24",
+      "account": "ska44reg",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nStrange Dan\nВолшебная страна, СССР\nточно х***л",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230711/#4428901",
+      "archive": ""
+    }
+  ]
+}

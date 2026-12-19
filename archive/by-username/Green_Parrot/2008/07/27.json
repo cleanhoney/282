@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-07-27",
+      "time": "23:46",
+      "account": "Green_Parrot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Дорогая, видимо оскорбляли Вас только е***и, русские же предпочитали сразу бить в рыло. Я прав, милая?\n\nДа, мягкие мы люди, мягкие… С кащенитками вежливо, на Вы… За то и страдаем…\nА у нашего брата много еще чего есть в арсенале, кроме того мы совсем не уроды, многие русские женщины очень любят е****в. По себе знаю.\n\nНо — нормальные, разумеется, женщины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236466/#4543493",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-27",
+      "time": "13:21",
+      "account": "ToponbILLIkuH",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: заметь — что я не оперирую такими терминами как \"быдло\" и \"х***к\". Мне неудивительно слышать это от прибалтийского шовиниста и мудака.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238436/#4583230",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-27",
+      "time": "13:31",
+      "account": "ToponbILLIkuH",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: конечно человеку которого наебывала жена, который поебывал домработницу, и у которого дочка болеет странными болезнями, проще мыслить понятиями \"х***к\" и \"быдло\". Соответствует уровню желчи в организме.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238436/#4583246",
+      "archive": ""
+    }
+  ]
+}

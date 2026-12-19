@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-28",
+      "time": "21:56",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Заглянул в себя. Русского человека не увидел, зато увидел е***я–русофила. Ужаснулся, но сделать ничего не смог.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238658/#4586326",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-28",
+      "time": "23:08",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Перечитайте Ваш пост еще раз. Я только надеюсь что это результат Вашей личной [нужное вставить], а не анти–грузинской пропаганды. Вам не стыдно?\n\nЭй, русские! Есть тут кто–нибудь! Почему е***й должен рассказывать православному про древний христианский грузинский народ? Я отказываюсь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238658/#4586514",
+      "archive": ""
+    }
+  ]
+}

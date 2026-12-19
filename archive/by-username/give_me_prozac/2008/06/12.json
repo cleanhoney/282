@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-06-12",
+      "time": "10:09",
+      "account": "give_me_prozac",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"прошу не переходить на личности. Это не отличительная черта этого блога.\" — Ха это новость для меня. каждый раз когда кому–то че–то в моем комментарии не нравится (обычно задевает критика российского пути, власти и.т.п), какой–нибудь уебан старательно стебет мой ник–нейм. куда уж больше личностной дискриминации чем на дёти. и, знаете, я проникся. даже нравится. Ты не ч***а случаем, а, юзер?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234190/#4498388",
+      "archive": ""
+    },
+    {
+      "date": "2008-06-12",
+      "time": "10:38",
+      "account": "give_me_prozac",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: согласен. надо пиздовать. предков этих русских монголы с татарами два века ебали, чистокровок вообще нет, я почти  уверен. а теперь их ч***и ебут. генофонд тот еще скоро будет. надо пиздовать  от греха подальше",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234190/#4498398",
+      "archive": ""
+    }
+  ]
+}

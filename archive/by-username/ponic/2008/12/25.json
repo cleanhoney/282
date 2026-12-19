@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-12-25",
+      "time": "22:00",
+      "account": "ponic",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Анекдот с чата трейдеров ММВБ: Встречаются два е***я. Один другого спрашивает: \"Ты где сейчас работаешь?\" — \"В ансабле русской народной песни пою и играю на балалайке\" — \"И много у вас русских?\" — \"Да. Есть один. Ну ты их знаешь. Эти везде пролезут.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/245802/#4716382",
+      "archive": ""
+    }
+  ]
+}

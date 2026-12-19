@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-20",
+      "time": "12:23",
+      "account": "Mark_Patriciy",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это из цикла: \"Русские, зачем вам воевать за ж***в и коммунистов, разверните оружие и освободите вашу родину вместе с частями непобедимой Германии!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238042/#4574403",
+      "archive": ""
+    }
+  ]
+}

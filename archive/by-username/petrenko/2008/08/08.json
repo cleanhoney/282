@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-08",
+      "time": "01:04",
+      "account": "petrenko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да. Меня вычеркиваем. Я тут чисто полюбительски, не на профессиональной основе, и всенощный х*******ч устраивать не планирую. Предлагаю слив считать засчитанным.\n\nУхожу спать на благо своего отечества.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237215/#4556253",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-03",
+      "time": "12:29",
+      "account": "tacostand",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это нормальная реакция на попытку приписать мне тупорылые сентенции типа \"Бей ж***в — спасай Россию\".\n\nЭто, кстати, очень симптоматично, что ты не замечаешь, что моя реакция вызвана твоим поведением, а не сваливается с неба.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232248/#4458791",
+      "archive": ""
+    }
+  ]
+}

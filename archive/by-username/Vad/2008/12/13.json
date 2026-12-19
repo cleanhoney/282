@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-12-13",
+      "time": "15:09",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: можно посмотреть на ваш мандат, дающий право говорить от имени большинства Наших сограждан?\n\nЗа это мы Вас и ценим.\nВы — это кто? Е***и?\n\nНо только не стоит считать своих соотечественников идиотами. Они хорошо понимают КАКИЕ поправки ЗАЧЕМ вносят.\nДорогой незнакомый друг! Какое тебе дело до того, кто и как понимает? У тебя там свой Кнессет, вот там и митингуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/244971/#4703760",
+      "archive": ""
+    },
+    {
+      "date": "2008-12-13",
+      "time": "23:13",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: прочитал как \"Ёбурге скорее е****в местных  в магазине повесят, ибо традиция…\". Задумался о традициях",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/245024/#4704084",
+      "archive": ""
+    }
+  ]
+}

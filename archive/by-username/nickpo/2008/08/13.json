@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-13",
+      "time": "02:50",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Предвижу, что сейчас сюда придут е***и–эмигрантишки из Амерички — агитировать нас ебануть по Тегерану.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237515/#4563975",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-13",
+      "time": "19:11",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Я всегда подозревал, что е***и — несчастные шаманисты, которым в нагрузку дали Тору.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237559/#4565047",
+      "archive": ""
+    }
+  ]
+}

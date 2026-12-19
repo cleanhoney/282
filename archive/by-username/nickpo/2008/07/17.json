@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-07-17",
+      "time": "12:24",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Если бы не было Израиля, никто бы не взрывал израильтян. Так на кой е****м такое государство, которое питается е*******й кровью?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236078/#4532708",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-17",
+      "time": "13:55",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В результате остались только околоафриканские е***и. С соответствующим развитием.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236078/#4532821",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-17",
+      "time": "21:43",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Сейчас этот грязный америкашка–е***й тебя просветит насчёт Израиля, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236078/#4533442",
+      "archive": ""
+    }
+  ]
+}

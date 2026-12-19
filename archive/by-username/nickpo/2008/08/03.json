@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-03",
+      "time": "00:19",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ОРТ и РТР — нет, не смогут. Они уже история.\n\nА е***и — они одухотворяют тупую электронику священной Торой. После этого она обычно ломается, по крайней мере у американцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236913/#4549706",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-03",
+      "time": "01:39",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Выпустим Дерти на бумаге на государственном языке! И весь тираж распространим  с пометкой \"Тут х****в бьют\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236899/#4549757",
+      "archive": ""
+    }
+  ]
+}

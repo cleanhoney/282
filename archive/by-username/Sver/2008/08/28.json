@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-28",
+      "time": "18:44",
+      "account": "Sver",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Что за бред :) 85% посетителей Краївки имено м*****и :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238645/#4585994",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-28",
+      "time": "18:52",
+      "account": "Sver",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну так надо же подыграть :) А еще на входа, когда особого загруза посетителями нету дают самогонку, со словами что для м******в це отрута :) И не пароль, а гасло :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238645/#4586005",
+      "archive": ""
+    }
+  ]
+}

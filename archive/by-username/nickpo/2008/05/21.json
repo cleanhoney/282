@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-21",
+      "time": "15:43",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Немудрено. Назови хотя бы одну вещь на Земле, в которой е***и бы не были виноваты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/233236/#4475726",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-21",
+      "time": "16:15",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\nПо многим ездил я местам\nИ понял я, не без печали:\nЕ****в любят только там,\nГде их ни разу не встречали.\n\n© Игорь Миронович Губерман",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/233236/#4475775",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-21",
+      "time": "16:59",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***и — это несерьёзно, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/233236/#4475859",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-21",
+      "time": "17:05",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А чего там изобретать, собственно. Е***и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/233236/#4475876",
+      "archive": ""
+    }
+  ]
+}

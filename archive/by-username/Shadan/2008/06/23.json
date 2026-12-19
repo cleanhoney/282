@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-06-23",
+      "time": "21:27",
+      "account": "Shadan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: не знаю, я с Вами лично не знаком.\n\nА что Ваш отец делал, чтобы не допустить не–е****в на свой факультет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234758/#4509621",
+      "archive": ""
+    },
+    {
+      "date": "2008-06-23",
+      "time": "23:43",
+      "account": "Shadan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: 49:44, а ролик наверху — 49:23.\n\nТвой ролик длиннее на 21 секунду!\nВот что значат деньги американских е****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234925/#4509773",
+      "archive": ""
+    }
+  ]
+}

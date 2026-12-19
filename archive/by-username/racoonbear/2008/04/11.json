@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-04-11",
+      "time": "12:37",
+      "account": "racoonbear",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это типично е******и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230995/#4436133",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-11",
+      "time": "12:38",
+      "account": "racoonbear",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это типично е*******й пиар, который вы тоже позаимствовали у голландцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230995/#4436135",
+      "archive": ""
+    }
+  ]
+}

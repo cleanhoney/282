@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-03",
+      "time": "08:44",
+      "account": "North",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е*******я ОПГ, все как обычно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226454/#4350550",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-03",
+      "time": "12:24",
+      "account": "self",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:а кстати, про укров и типичного х***а Иисуса Христа я не так давно пост делал. заминусовали..(",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226459/#4350605",
+      "archive": ""
+    }
+  ]
+}

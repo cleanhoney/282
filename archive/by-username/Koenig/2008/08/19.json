@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-19",
+      "time": "15:48",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я не говорю, что после этого нужно напрячься и ждать войны. Но мне кажется комментов триста к посту о том, что \"Черновецкий — мудак, и х***ы вконец оборзели\", мы бы на БД после такого выступления имели. Согласен?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237918/#4573027",
+      "archive": ""
+    }
+  ]
+}

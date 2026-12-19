@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-07-12",
+      "time": "11:35",
+      "account": "Twar",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: и прошу отметить отягчающее обстоятельство. БСЭ сообщает: Констатация (франц. constatation, от лат. constat — известно), установление несомненности существования, наличия чего–либо; сообщение о точно установленном, непреложном факте или явлении. В этом контексте сообщение Генпрокуратуры (что выражается в констатации неполноценности и примитивности славян и е****в) звучит, мягко говоря… эээ…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/235806/#4527595",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-12",
+      "time": "13:45",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: дедушка Гитлер был очень толковым. Поднял Германию, подмял под себя пол–Европы, долгое время успешно воевал на два фронта… Он ненавидел славян, цыган, е****в, но толковым был — этого не отнимешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/235806/#4527679",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-12",
+      "time": "20:05",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Булочкин, не стоит казаться бОльшим е****м, чем в которые тебя условно записали с испытательным сроком. Тебе всё равно отвесят пендаля и направят в родную Жмеринку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/235791/#4527871",
+      "archive": ""
+    }
+  ]
+}

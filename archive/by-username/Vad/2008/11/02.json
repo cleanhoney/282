@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-11-02",
+      "time": "16:08",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: у юзера есессно. Впрочем, у вас свои статсы есть. Вы круглыми числами сливаете.\nСюда еще –20 хуйни, ж***к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/242774/#4664414",
+      "archive": ""
+    },
+    {
+      "date": "2008-11-02",
+      "time": "19:33",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: где ты увидел \"ж**ы\"? Употреблялось в единственном числе. Потому как [user] — самый что ни на есть жыд и есть. Мерзкий и вноючий, как клоп.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/242774/#4664513",
+      "archive": ""
+    }
+  ]
+}

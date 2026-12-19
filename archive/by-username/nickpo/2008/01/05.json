@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-05",
+      "time": "03:22",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "До чего изобретательны е***и по части отмазок! И что самое интересное: припёртые к стенке х***ы бросились на личность оппонента, припёртые к стенке е***и решили сделать вид, что это не совсем стенка.\n\nВообще, да: самые честные народы в мире. Интересно, что бы сделали чехи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226497/#4351654",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-05",
+      "time": "16:28",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Типичная песнь е********о алкоголика с детства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226497/#4351878",
+      "archive": ""
+    }
+  ]
+}

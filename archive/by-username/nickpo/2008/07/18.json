@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-07-18",
+      "time": "11:26",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А по сути вопроса есть что сказать, е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236078/#4533902",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-18",
+      "time": "16:09",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А какое отношение к этому имеют понаехавшие в ХХ веке так называемые \"е***и\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236078/#4534413",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-18",
+      "time": "16:52",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Экспресс–советы от е***я–бандита. Угу, учту, если соберусь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236078/#4534487",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-18",
+      "time": "17:11",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Когда кому–то хреново и этот кто–то не е***й, у е****в оно называется \"доброе\"…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236154/#4534537",
+      "archive": ""
+    }
+  ]
+}

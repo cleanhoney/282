@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-26",
+      "time": "16:31",
+      "account": "ToponbILLIkuH",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: тем осетинам что хоронили своих расстрелянных в Цхинвали детей, х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238436/#4581963",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-26",
+      "time": "20:31",
+      "account": "ToponbILLIkuH",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: эдак слонег, ты и сам можешь в ч****х оказаться",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238436/#4582286",
+      "archive": ""
+    }
+  ]
+}

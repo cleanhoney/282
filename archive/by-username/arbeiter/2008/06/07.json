@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-06-07",
+      "time": "14:58",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Какие студенты? В МГУ давно одни чехи учатся. Да ты сам походу ч***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234190/#4494157",
+      "archive": ""
+    },
+    {
+      "date": "2008-06-07",
+      "time": "16:12",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: кремлевские ж**ы, ж**ы–журналисты, ж***в–правозащитики потирают руки. Конечно–конечно, во всем виноваты — таджики. Это они — звери — превратили русских в баранов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234190/#4494286",
+      "archive": ""
+    },
+    {
+      "date": "2008-06-07",
+      "time": "17:57",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Сейчас ч***к в Москве больше, чем в Баку. Смотри, чтобы не прочли твои сопли здесь, разнесут ваш МГУ махом. А кого из русских не добьют, того ж**ы посадят за фашизм, за то что сами не убились об стенку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/234190/#4494394",
+      "archive": ""
+    }
+  ]
+}

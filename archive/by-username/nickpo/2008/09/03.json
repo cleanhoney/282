@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-03",
+      "time": "12:19",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Нет никакого переворота в Украине, релакс. Разве что кто–то вскопал грядку — вот там у него вукраинский переворот небольшой.\n\nХ***ы, почему вы такие малограмотные, но упрямые?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/239049/#4594689",
+      "archive": ""
+    }
+  ]
+}

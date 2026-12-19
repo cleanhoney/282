@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-28",
+      "time": "02:01",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\nНу так что ж Вы нервничаете? Пидорас, негр и ж*д всю жизнь в ответ будут называть Вас м.даком. И на мой взгляд за дело — нехера обзываться, правдоносец вы наш.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227351/#4367238",
+      "archive": ""
+    }
+  ]
+}

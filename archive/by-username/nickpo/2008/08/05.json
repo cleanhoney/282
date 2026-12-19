@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-05",
+      "time": "08:02",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "По–моему, первостатейная какашечка. Подумать только: х***ы обещают бабки отдать! Хехе, уже анекдот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237005/#4551998",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-05",
+      "time": "11:12",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А х******и готовят хорошо. Все поголовно. Да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236994/#4552131",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-05",
+      "time": "15:46",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот и вьетнамки носят шляпки как х******и готовят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236994/#4552491",
+      "archive": ""
+    }
+  ]
+}

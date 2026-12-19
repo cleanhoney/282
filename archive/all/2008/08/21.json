@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-21",
+      "time": "10:43",
+      "account": "sunduck",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты где здесь тег \"х*******ч\" разглядел?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237956/#4576059",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-21",
+      "time": "15:22",
+      "account": "alex394053",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это хитрая е*******я подъебка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238130/#4576531",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-21",
+      "time": "17:46",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: У меня в одном из бизнесочков партнер иранец (бизнесочек хреновый, но тем не менее).  Я про иранцев все знаю, практически как ты про е****в. Именно поэтому надо срочно ебнуть по Тегерану. Он, партнер т.е, меня окончательно достал. И миру будет хорошо, и мне. Хотел написать наоборот, но ты ж и так все понимаешь…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238087/#4576868",
+      "archive": ""
+    }
+  ]
+}

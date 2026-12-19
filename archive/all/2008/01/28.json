@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-28",
+      "time": "02:01",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\nНу так что ж Вы нервничаете? Пидорас, негр и ж*д всю жизнь в ответ будут называть Вас м.даком. И на мой взгляд за дело — нехера обзываться, правдоносец вы наш.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227351/#4367238",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-28",
+      "time": "11:50",
+      "account": "samat",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да, то что выросли такие молодые люди — пиздец.\nПиздец — это вседозволенность, отсутствие образования, воспитания, нравственных норм которые прививаются обществом и семьей.\nПоявления всякой жути — логичный результат прошлых 10–15 лет, а не что–то–что–вдруг–появилось–в–нашей–прекрасной–стране.\nИ выражения совсем ч***и охуели такое творить на нашей Родине отвлекают от настоящей проблемы. Они на руку всему–плохому–что–творится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227351/#4367487",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-28",
+      "time": "19:34",
+      "account": "Ramazotti",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Оппа! Кхе…кхе… Соглашусь с сарказмом никпо. Хоть он и пишет не про е*******х улиток. Хотя тут слово \"улитки\" как раз применимо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227395/#4367783",
+      "archive": ""
+    }
+  ]
+}

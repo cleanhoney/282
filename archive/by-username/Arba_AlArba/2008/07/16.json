@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-07-16",
+      "time": "15:29",
+      "account": "Arba_AlArba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "а кто точно е***й? это важно!..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236020/#4531666",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-16",
+      "time": "15:46",
+      "account": "Arba_AlArba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: *х***ы с улыбкой хранили молчание\nниколай метался в поисках более прозрачных намёков",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236020/#4531694",
+      "archive": ""
+    }
+  ]
+}

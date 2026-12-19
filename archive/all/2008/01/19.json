@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-19",
+      "time": "23:24",
+      "account": "Antardhan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я, если честно, немного устал от мата на БД. Ну валите его там яростно на лепре, почему здесь нельзя спокойно опустить крышку один раз? Мат — это сброс агрессивных эмоций через приемлемый для общества вентиль, это я понимаю. Но у общества существует много мест, где можно в одном делать одно, а в другом — другое. Было бы интересно видеть БД как место спокойного юмора, нежели \"х********а\" или наци–разборок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227165/#4364637",
+      "archive": ""
+    }
+  ]
+}

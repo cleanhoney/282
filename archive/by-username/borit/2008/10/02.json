@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-10-02",
+      "time": "18:59",
+      "account": "borit",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "х*******ч [user] supported [х]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/241108/#4637207",
+      "archive": ""
+    },
+    {
+      "date": "2008-10-02",
+      "time": "19:30",
+      "account": "borit",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Офис–то хоть твой? Чего так брызжешь–то. Ну х***л(это нормальное название таких), ну либераст(это нормальное описание ваших действий), но что так за хлеб–то прогнал, кому, самое главное!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/241108/#4637245",
+      "archive": ""
+    }
+  ]
+}

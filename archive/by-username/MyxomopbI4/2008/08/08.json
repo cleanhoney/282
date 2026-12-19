@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-08",
+      "time": "21:25",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вместо Тбилиси по Тегерану.\n\nвечно вы со своими е********и подходцами Или это оговорка?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237215/#4557958",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-08",
+      "time": "23:14",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Винамп придумали украинцы и е***и? О, нет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237269/#4558066",
+      "archive": ""
+    }
+  ]
+}

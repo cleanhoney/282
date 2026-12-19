@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-07-13",
+      "time": "00:25",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Знавал я чувака, который на полном серьёзе принимался перечислять своих предков на 78 поколений. Ваши е*******е игрушки в песочнице иногда достают. Клуб племенного овцеводства: когда больше гордиться нечем, начинаются изыскания правильных предков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/235791/#4528026",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-13",
+      "time": "14:09",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ещё и е***й! О, нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/235806/#4528211",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-13",
+      "time": "19:15",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мы вам нашего санскритского иврита пожалели. Е***и – извращенцы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/235791/#4528331",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-13",
+      "time": "23:23",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А в русские мы тебя, е***й, тоже ведь не запишем…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/235791/#4528453",
+      "archive": ""
+    }
+  ]
+}

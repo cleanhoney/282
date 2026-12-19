@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-02",
+      "time": "14:51",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Что, х***ы, правда не нужен вам журнал на \"праматери\" всех языков?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236899/#4549407",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-02",
+      "time": "21:05",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е****м — всё самое лучшее! Еври–руси – пхай–пхай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236913/#4549569",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-02",
+      "time": "21:54",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мы–то прорвёмся. А вот е****м в космосе обычно не везёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236913/#4549592",
+      "archive": ""
+    }
+  ]
+}

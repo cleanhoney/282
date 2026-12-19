@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-29",
+      "time": "18:27",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: чисто для справки: у меня по линии жены вся родня — татары и башкиры. Мусульмане.\nТак что засунь свое мнение куда подальше, е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240904/#4631973",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-29",
+      "time": "18:45",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Без елки — профанация, а не Новый год. Нихера вы, е***и не смыслите в праздниках.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240904/#4632025",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-29",
+      "time": "19:06",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: cоответственно мнение е***я вас не интересует.\nСие из чего следует? :)\nУчебник логики\n\nВы, е***и, дофига о себе думаете. Будьте проще. Глядишь и попустит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/240904/#4632079",
+      "archive": ""
+    }
+  ]
+}

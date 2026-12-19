@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-14",
+      "time": "05:27",
+      "account": "cyka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ч***а, каким образом тебя могло задеть про русских мужчин?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226607/#4358938",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-14",
+      "time": "05:30",
+      "account": "cyka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Хватит с ними спорить, дети, один студент в Англии, второй нам. рабочий на Мальте, третий просто идиот, любит медведей, четвертый нам. рабочий — ч***а в Канаде.\n\nВ России заг. паспорта имеют 10% населения, статистика. Это 14 млн. граждан. Всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226607/#4358939",
+      "archive": ""
+    }
+  ]
+}

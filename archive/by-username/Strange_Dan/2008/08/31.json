@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-31",
+      "time": "00:27",
+      "account": "Strange_Dan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Они всё никак не привыкнут, что по нормам русского языка надо писать \"на Украине\" (да, исключение, но так пишется во всех официальных российских документах). А поскольку сайт русскоязычный, то стоило бы придерживаться правил и не навязывать свои.\n\nПредставляю, если русскоязычные е***и согласно правилам иврита будут писать справа налево.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238805/#4589969",
+      "archive": ""
+    }
+  ]
+}

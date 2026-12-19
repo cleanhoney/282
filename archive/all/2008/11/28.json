@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-11-28",
+      "time": "02:10",
+      "account": "MrPitkin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: х*******ч?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/244130/#4688423",
+      "archive": ""
+    },
+    {
+      "date": "2008-11-28",
+      "time": "16:08",
+      "account": "S_Semenenko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: М******м даже на Украине хорошо?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/244165/#4689170",
+      "archive": ""
+    },
+    {
+      "date": "2008-11-28",
+      "time": "16:50",
+      "account": "Antardhan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: до неё был Вечный Ж*д , его тоже не встречали. Был расстрелян петлюровцами, несмотря на протесты о том, что вечный. Вот теперь АльКайда",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/244178/#4689262",
+      "archive": ""
+    }
+  ]
+}

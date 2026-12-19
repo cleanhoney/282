@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-16",
+      "time": "12:06",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Классные комменты там:\n\n\"Случившееся в Южной Осетии это же не внезапное стихийное бедствие!!!!\nА по всей информации складывается впечатление,что России при нонешней власти всегда и во всём только обосраться по полной и суждено!!! До полного развала!!!\nА на риторику Кремля серьёзно обращать внимание не стоит!!! Уже кое–кого в сортире мочили, а теперь с русских!!! контрибуции выплачивают чичам!! Много миллиардные!!!!! И сейчас Россия конечно же проиграет!! Пока в Кремле сидят ж**ы и их прихвостни это абсолютно неизбежно!!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237774/#4569392",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-16",
+      "time": "23:02",
+      "account": "Rwanda11",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Зато они не х***ы :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237795/#4569874",
+      "archive": ""
+    }
+  ]
+}

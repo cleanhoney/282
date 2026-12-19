@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-07-30",
+      "time": "17:34",
+      "account": "Skie",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А вид у них такой, как будто их сейчас расстреливать будут.\n\nМожет это не жители, а к****ы — виновники потопа?\nА с велосипедом — местный староста который их вывел на чистую воду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236742/#4546323",
+      "archive": ""
+    }
+  ]
+}

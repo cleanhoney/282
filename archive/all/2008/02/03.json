@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-02-03",
+      "time": "14:36",
+      "account": "Beguin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В будующем все споры относительно тех или иных деятелей будут вертеться вокруг того чьим е****м он был.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227597/#4372808",
+      "archive": ""
+    },
+    {
+      "date": "2008-02-03",
+      "time": "19:03",
+      "account": "spacewalkman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: потому что это ж*******й заговор кровавая гебня опять запустила своих спутников из зога это все е*******я революция",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227633/#4372924",
+      "archive": ""
+    }
+  ]
+}

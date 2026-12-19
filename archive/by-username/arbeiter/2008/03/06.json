@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-03-06",
+      "time": "21:00",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Человек рисует у себя в воображении какойто мой образ, который в большей или меньшей степени расходится с тем, что я из себя представляю. И потом, когда я поступаю в очередной раз так, как я считаю нужным поступить, это у человека вызывает шок.\n\nНепредсказуемый ж***к…  В одно утро он готовил оливье, в другое яичницу, в третье шокировал всех нас гороховым супом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/229171/#4402120",
+      "archive": ""
+    },
+    {
+      "date": "2008-03-06",
+      "time": "23:03",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ж*******й заговор.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/229171/#4402185",
+      "archive": ""
+    }
+  ]
+}

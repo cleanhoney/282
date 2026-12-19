@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-10-07",
+      "time": "00:30",
+      "account": "mailer052278",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "И что  это… Е*******я тоска по бывшему прошлому.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/241315/#4641178",
+      "archive": ""
+    },
+    {
+      "date": "2008-10-07",
+      "time": "19:46",
+      "account": "racoonbear",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я так и знал, что оба этих нехороших человека были е*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/241381/#4642230",
+      "archive": ""
+    },
+    {
+      "date": "2008-10-07",
+      "time": "20:17",
+      "account": "sin-ak",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "да это один и тот же человек,точно вам говорю.\nили,что е***и все на одно лицо?!)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/241360/#4642263",
+      "archive": ""
+    }
+  ]
+}

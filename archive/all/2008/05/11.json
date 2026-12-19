@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-11",
+      "time": "02:08",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это сказ про то как е***и замучали несчастный самолет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232679/#4465763",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-11",
+      "time": "14:55",
+      "account": "dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Позвольте уточнить: х*******ч. Русские идиоты срутся с украинскими идиотами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232693/#4465914",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-11",
+      "time": "19:21",
+      "account": "dikOObraz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: на Dirty украинцы, е***и и великий советский российский народ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232647/#4466031",
+      "archive": ""
+    }
+  ]
+}

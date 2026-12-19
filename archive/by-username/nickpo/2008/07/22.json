@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-07-22",
+      "time": "21:27",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Х***ы, фигли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236345/#4538422",
+      "archive": ""
+    },
+    {
+      "date": "2008-07-22",
+      "time": "22:49",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Отсюда вывод: \"е***й\" не национальность, а дурь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236346/#4538580",
+      "archive": ""
+    }
+  ]
+}

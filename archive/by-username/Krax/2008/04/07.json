@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-04-07",
+      "time": "23:26",
+      "account": "Krax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:   Другое дело, что никто ведь не знает как там все это произошло. Может милиционер крикнул что–то типа \"эй, ч***и, бегом отсюда, а то ща будете сломанными руками выбитые зубы собирать!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/230758/#4431220",
+      "archive": ""
+    }
+  ]
+}

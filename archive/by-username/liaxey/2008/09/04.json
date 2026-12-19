@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-04",
+      "time": "17:25",
+      "account": "liaxey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да, идиоты вроде никпо, волей–неволей сделают тебя русофобом, даже не сопротивляйся. У таких Колянов все козлы вокруг: украинцы — они плохие, у них язык на русский не похож, грузины отравляют своей хванчкарой и кинзмараули; латыши – хуёвое масло в шпроты льют; эстонцы – нацисты, да нет чего уж там, фашики, не меньше, в конфеты, подонки, сахару не досыпают; е***и–обрезанцы, так те вообще, как известно, всю воду выпили. В общем, «Слава России!» и давай ещё по 150.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/239146/#4597453",
+      "archive": ""
+    }
+  ]
+}

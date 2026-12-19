@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-07-10",
+      "time": "06:35",
+      "account": "Stan07",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: хм, а как же все тысячи х******к, которые работают в борделях в Москве и Питере? Да еще и с удовольствием, и конкурс преизрядный…вот кому бы мамзель [user] могла бы предики читать, какие они все нехорошие…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/235691/#4525445",
+      "archive": ""
+    }
+  ]
+}

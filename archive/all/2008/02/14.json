@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-02-14",
+      "time": "11:42",
+      "account": "self",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:Тоц–тоц–первертоц бабушка здорова… Карлсон… е***й?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/228151/#4383276",
+      "archive": ""
+    },
+    {
+      "date": "2008-02-14",
+      "time": "15:36",
+      "account": "M0JIT0",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х***л х***а крабовой палочкой не назовет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/228187/#4383548",
+      "archive": ""
+    },
+    {
+      "date": "2008-02-14",
+      "time": "15:40",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Джаззи  не х***л. Он примазывается к нам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/228187/#4383551",
+      "archive": ""
+    },
+    {
+      "date": "2008-02-14",
+      "time": "16:09",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это наш х*******й сайт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/228187/#4383583",
+      "archive": ""
+    },
+    {
+      "date": "2008-02-14",
+      "time": "23:28",
+      "account": "borona",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ещё один ж*д… Как тараканы…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/228203/#4384027",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-05",
+      "time": "13:10",
+      "account": "pramax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты говорил, что ты — татарин. Мы знаем, что ты — е***й–метис. Так что ты, Коля in da mix?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/239146/#4599298",
+      "archive": ""
+    }
+  ]
+}

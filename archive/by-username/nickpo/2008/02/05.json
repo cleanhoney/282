@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-02-05",
+      "time": "19:24",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "О чём можно разговаривать с воришками нашего газа, обтекаемыми х*****и? Вот, к примеру, мрачный парень Прамакс из Мариинского парка. У него ж на лбу написано: \"Ворую газ!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227727/#4374490",
+      "archive": ""
+    },
+    {
+      "date": "2008-02-05",
+      "time": "20:23",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user] старательно отмазывает х****в. Правда, по методике воришки: это я не у вас ворую кошелёк, это мировой капитализм меня застравляет, вы разве не читали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227727/#4374522",
+      "archive": ""
+    }
+  ]
+}

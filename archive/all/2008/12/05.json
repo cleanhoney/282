@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-12-05",
+      "time": "17:58",
+      "account": "dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я, всетаки, не понял, в вашем понимании \"ж***********е\" тождествнны принадлежности иудаизму или нет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/244556/#4696056",
+      "archive": ""
+    },
+    {
+      "date": "2008-12-05",
+      "time": "19:18",
+      "account": "rattenfanger",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: даже и не думаю, просто отвечаю в соответствующем стиле.\n[user] подозревает, что те, кто ёрничает по отношению к православному горю — иудеосочувствующие и прочие ж********ы,\nбез какихлибо объективных на то причин (или она всем ёрничавшим в штаны посмотреть успела?).\nЧто уже либо передёргивание, либо бред, либо самый обыкновенный нацизм.\nНу а за проявление последнего стоит вешать на берёзах, не правда ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/244556/#4696191",
+      "archive": ""
+    }
+  ]
+}

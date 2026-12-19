@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-04-29",
+      "time": "13:10",
+      "account": "NatSS",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: или пример образования прилагательных из созвучных слов:\nпосол — посольский\nтосол — тосольный\nх***л — х********й\nзасол – засолочный",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232099/#4455778",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-29",
+      "time": "13:25",
+      "account": "NatSS",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: не правы мы оба (грамотеи, блин)!!! Правильно — х*******й ;))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232099/#4455805",
+      "archive": ""
+    }
+  ]
+}

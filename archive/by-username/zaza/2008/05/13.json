@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-13",
+      "time": "13:39",
+      "account": "zaza",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: раввин — это обрезанный никпо. Что один, что другой постоянно о е****х гойворят и пейсшут. Всюду их суют, на флаг их подняли. Больше тем нет — поговорить о е****х.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232782/#4467571",
+      "archive": ""
+    },
+    {
+      "date": "2008-05-13",
+      "time": "16:25",
+      "account": "zaza",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Коля — тайный е*******й наци. Из откуда–нибудь типа \"Беад Арцейну\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/232782/#4467743",
+      "archive": ""
+    }
+  ]
+}

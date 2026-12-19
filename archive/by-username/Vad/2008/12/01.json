@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-12-01",
+      "time": "17:39",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Они выбили денег для ж**о–большевиков?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/244270/#4691718",
+      "archive": ""
+    },
+    {
+      "date": "2008-12-01",
+      "time": "21:38",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Кстати! Надо подсказать е****м тему. Ленинград то не только немцы блокировали, а еще и финны на перешейке и Свири. С ними то как? Упущеньице. Надо бы получить пару–тройку шекелей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/244270/#4691937",
+      "archive": ""
+    }
+  ]
+}

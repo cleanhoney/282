@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-02-11",
+      "time": "01:50",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user]: ж***и на месте. Умиляет ваше постоянство ). Прелесть, какая. Как там палестинцы витаминов хватает в организьме?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227962/#4379433",
+      "archive": ""
+    },
+    {
+      "date": "2008-02-11",
+      "time": "02:04",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да что ты ж***к, порадоваться уж нельзя за вас, смотри какую потеху вам славяне устроили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227962/#4379439",
+      "archive": ""
+    },
+    {
+      "date": "2008-02-11",
+      "time": "02:11",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: конечно СССР был обречен, как только пятую колонну из ж****в вырезали, так сразу стали догоняющими. Куда нам до США стало. Но ничего, кажется нагнали, довели популяцию до уровня 37–ого?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227962/#4379441",
+      "archive": ""
+    }
+  ]
+}

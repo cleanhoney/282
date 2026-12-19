@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-04-15",
+      "time": "16:43",
+      "account": "self",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: раньше меня грузины минусовали, теперь еще е***и. Украинцы заняты Николаем. Как дальше жить? :–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/231216/#4440381",
+      "archive": ""
+    },
+    {
+      "date": "2008-04-15",
+      "time": "18:14",
+      "account": "self",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:предлагаю \"ж***********й заговор\" переименовать в \"хазарский\", ну а ж*********в, соответственно — в хазаромасонов :–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/231216/#4440560",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-11-30",
+      "time": "17:49",
+      "account": "Kalvado",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Люди, ну что вы..\nАмерика с добровольной армией испытывает недостаток солдат. А две войны на шее.\nВот и будут бравые эстонские парни будут драться против проклятых м******й в Ираке и Афганистане.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/244251/#4690790",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-14",
+      "time": "02:50",
+      "account": "Lears",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это не мои слова, а иранского премьер–министра. Хитрый гад, уважает израиль без е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237579/#4565631",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-14",
+      "time": "16:50",
+      "account": "Lears",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ага, русский такой е***й, наполовину гой. Что скажешь, русский мой человек? Или опять на Израиль с Кавказа потянуло?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237636/#4566374",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-14",
+      "time": "17:09",
+      "account": "Lears",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: тупые е*******е разборки — ты ж тут как–то писал, что е****в типа осталось 600 человек. И чего? Неужто они все эти разборки в интернете и устраивают?!\nЭх, Коля Коля, писал бы лучше криминальные хроники. С таким талантом сам бы нобелевку отхватил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237636/#4566395",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-03-20",
+      "time": "22:28",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ой, ну вот только не надо говорить мне за перерождение. Я — вечный ж*д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/229881/#4414661",
+      "archive": ""
+    },
+    {
+      "date": "2008-03-20",
+      "time": "22:39",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вообще–то это Агасфер. Но для меня лично Вечный Ж*д всегда ассоциируется с \"Золотым Теленком\". Помните рассказ Бендера в вагоне о том где и как окончил вечные скитания этот знаменитый персонаж?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/229881/#4414681",
+      "archive": ""
+    }
+  ]
+}

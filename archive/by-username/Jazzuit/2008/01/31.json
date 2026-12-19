@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-31",
+      "time": "16:42",
+      "account": "Jazzuit",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Низко, не то слово. Просто я долго пытался понять, почему каждое второе сообщение от Коли содержит слова \"х***л\" и \"чмо\" одновременно, но так и не понял. Во всяком случае, так хотя бы смешнее 8)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227534/#4370519",
+      "archive": ""
+    }
+  ]
+}

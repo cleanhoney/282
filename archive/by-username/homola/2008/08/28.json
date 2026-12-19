@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-28",
+      "time": "18:08",
+      "account": "homola",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Наконец, есть место, где я могу задать столь мучавший меня вопрос: а на украинских форумах такая же адская прорва россиянских м******й, спорящих за правоту своей Великой И Ужасной России?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238645/#4585939",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-28",
+      "time": "20:25",
+      "account": "homola",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: На новостных сайтах? Вот это да! М*****и подменяют хорошие новости на плохие?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/238645/#4586160",
+      "archive": ""
+    }
+  ]
+}

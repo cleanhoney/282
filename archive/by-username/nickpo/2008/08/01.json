@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-01",
+      "time": "13:46",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Х***ы…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236843/#4548213",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-01",
+      "time": "15:42",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ты русский е***й, если не в состоянии написать грамотно даже несколько строк обычного текста — и искренне убеждён, что есть, например, такое слово \"эммигрант\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236865/#4548446",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-01",
+      "time": "15:53",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***и тупые. Что они там в своей Эфиопии видели–то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/236865/#4548475",
+      "archive": ""
+    }
+  ]
+}

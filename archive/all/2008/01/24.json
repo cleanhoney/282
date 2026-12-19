@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-24",
+      "time": "15:13",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "На Израиль напали гигантские улитки из Африки, разносящие по е****м болезнетворные вирусы и бактерии, в частности, менингит. В длину гигантская африканская улитка достигает 12 см, за год она откладывает до 1200 яиц — и нет от неё спасения. Улитки–юдофобы невероятно прожорливы. Попав в жилое помещение, эти мясистые мокрые склизкие палестинские выродки мгновенно отыскивают холодильник, проникают внутрь и уничтожают все, что способны съесть, невзирая на шаббат. И всё, е***ю кушать нечего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227259/",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-24",
+      "time": "15:42",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: На е***я непохож. Необрезан. Оторван.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/227259/#4365943",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-19",
+      "time": "16:00",
+      "account": "Yo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "теперь за его хостинг платят Йован с Витенькой.\nа еще е****в обвиняет в чем–то, вот артист",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237982/#4573074",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-19",
+      "time": "23:34",
+      "account": "Yo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: таки чтоби я завидовал этому шлемазлу?\nе***и, ви это слышали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237982/#4573799",
+      "archive": ""
+    }
+  ]
+}

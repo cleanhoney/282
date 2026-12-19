@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-09-04",
+      "time": "19:40",
+      "account": "Brigada_Zabvenje",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nДвое пьяных в баре: –Как бы думаешь, — Бельмондо е***й?\n— Конечно, разве русский может носить такую фамилию?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/239185/#4597668",
+      "archive": ""
+    },
+    {
+      "date": "2008-09-04",
+      "time": "22:05",
+      "account": "Brigada_Zabvenje",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А е****м–то можно? Не попортят дитяток? А, Чьлюы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/239200/#4597932",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-05-24",
+      "time": "08:17",
+      "account": "Goodwin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Боярыня же Новодворская со своей челядью соберет вече, где и поведает м******м, что совершается сие Его римско–кесарским величеством только от неустанной заботы о свободе, достатке и процветании проклятых русичей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/233388/#4479072",
+      "archive": ""
+    }
+  ]
+}

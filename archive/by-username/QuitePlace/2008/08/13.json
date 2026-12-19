@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-08-13",
+      "time": "16:42",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну сами подумайте, что Вы как маленький прямо. Чтобы избавится от гоя особого профессионализма не надо, любой рав это за 5 минут сделает. Для проклятия е***я требуется элитный рав. Ну или как в случае с Ученым Котом, если надо гоя, но быстро и наверняка, то в отдельных случаях можно и элитного попросить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237559/#4564865",
+      "archive": ""
+    },
+    {
+      "date": "2008-08-13",
+      "time": "21:17",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну да, сначала счастье, потом погром с криком \"Ж**ы все подстроили!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/237579/#4565260",
+      "archive": ""
+    }
+  ]
+}

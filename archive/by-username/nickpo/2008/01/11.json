@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2008-01-11",
+      "time": "20:32",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты прав, е***и такие жмоты…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226755/#4356949",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-11",
+      "time": "23:13",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Именно так. Иначе е*****и неминуемо будут зачинать маленьких е********в как минимум от своих дядей, а как максимум от Ольмерта, что вообще ни в какие ворота.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226793/#4357102",
+      "archive": ""
+    },
+    {
+      "date": "2008-01-11",
+      "time": "23:16",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Твоей застенчивой е*******й яйцеклетке ничто не угрожает, точно говорю. И — я за.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/226793/#4357104",
+      "archive": ""
+    }
+  ]
+}
