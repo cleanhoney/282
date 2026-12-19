@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-05",
+      "time": "12:24",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Не удивительно, расплодились ч***и которые жрут овец...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/473635/#9459028",
+      "archive": ""
+    },
+    {
+      "date": "2013-09-05",
+      "time": "12:38",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: послушай нашист, у Навального 65% и если это не признает Ч***в будут погромы... Ты меня понял?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/473656/#9459159",
+      "archive": ""
+    }
+  ]
+}

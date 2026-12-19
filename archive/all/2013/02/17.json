@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-02-17",
+      "time": "10:35",
+      "account": "NightWitch",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Что я могу тебе сказать, Роман? Ты связался не с теми людьми. Уверен, что некоторые личности из твоих же френдов ненавидят тебя за твоё е*******е происхождение и могли сами слить тебе карму, подставив тем самым кремлеботов. Вполне возможно, что и почту онлукера \"взломал\" он сам, чтобы спровоцировать весь этот срач по поводу \"произвола властей\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/417057/#8491795",
+      "archive": ""
+    },
+    {
+      "date": "2013-02-17",
+      "time": "17:44",
+      "account": "Darcash",
+      "community": "movies",
+      "kind": "comment",
+      "quote": "[user]: народная настольная игра: \"Догадайтесь кто е***й\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/417226/#8492607",
+      "archive": ""
+    },
+    {
+      "date": "2013-02-17",
+      "time": "20:41",
+      "account": "EOnegin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Всё просто, у него просто в детстве не было такой хуёвины и из–за этого у него комплекс неполноценности, который он срочно заливает на берегу ночного Гудзона, мечтая об свержении Кровавого Режима. Мы, х***ы, поддерживаем, если чо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/417057/#8492992",
+      "archive": ""
+    }
+  ]
+}

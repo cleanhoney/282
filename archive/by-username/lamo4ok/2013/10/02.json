@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-02",
+      "time": "12:57",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Если судить по комментариям х****в, убеждающих нас как все заебись в этом посте — сдается мне, у Украины свершилась очередная мечта просто–таки — наконец–то заведутся свои официальные черножопые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/480651/#9606928",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-02",
+      "time": "15:35",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Отличных маленьких ч*****х вырастил себе Навальный — готовы доказывать что угодно и как угодно, лишь бы не разувериться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/480609/#9608200",
+      "archive": ""
+    }
+  ]
+}

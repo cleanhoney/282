@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-02",
+      "time": "18:42",
+      "account": "JoeHarper",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: Вы знаете, я человек простой, неполиткорректный, мыслю просто. Поэтому, наверное, ничего плохого в составлении списков не вижу. И составляю. Всяки мизулины–яровые, \"судьи\" м********о и боровковы, следователи и рядовые — все они у меня там. С фактурой, с цитатами, ссылками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/488466/#9781696",
+      "archive": ""
+    }
+  ]
+}

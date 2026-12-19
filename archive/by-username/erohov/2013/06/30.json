@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-06-30",
+      "time": "06:13",
+      "account": "erohov",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: Е***и совсем не интересовались образованием женщин. Хедер — для мальчиков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/455120/#9102056",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-30",
+      "time": "17:11",
+      "account": "erohov",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: Для е****в были исключительно тормоза и барьеры. Черта оседлости. Процентная норма в учебных заведениях. Запрет на госслужбу. Запрет на множество других профессий. Запрет на землевладение. Запрет на участие в управлении акционерными обществами (не всеми), часто даже запрет на владение акциями. Запрет на нерелигиозное образование на своем языке. Открытый хамский антисемитизм всей проправительственной прессы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/455120/#9103476",
+      "archive": ""
+    }
+  ]
+}

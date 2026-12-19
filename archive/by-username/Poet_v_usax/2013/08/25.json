@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-25",
+      "time": "15:25",
+      "account": "Poet_v_usax",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Из крана течёт вода.\nХоть вроде бы всё в порядке,\nЯ вновь матерю ж**а,\nНо в качестве физзарядки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470708/#9396338",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-25",
+      "time": "18:18",
+      "account": "Poet_v_usax",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Минусуют е***и гоя,\nНе по злобе, от сердца зова,\nВедь не знает оно покоя,\nМинусуй, кричит, снова, снова!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470708/#9397080",
+      "archive": ""
+    }
+  ]
+}

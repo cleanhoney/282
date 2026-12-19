@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-20",
+      "time": "10:50",
+      "account": "lamo4ok",
+      "community": "solaris",
+      "kind": "comment",
+      "quote": "[user]: скорее это ж*******я привычка — есть такой тип людей, на мой взгляд, не национальность. Давай таки не оскорблять по национальному признаку ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/494005/#9877879",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-20",
+      "time": "19:40",
+      "account": "lamo4ok",
+      "community": "solaris",
+      "kind": "comment",
+      "quote": "[user]: оп, закон Годвина таки нагнал тебя, ж*****к!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/494005/#9881469",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-20",
+      "time": "19:45",
+      "account": "lamo4ok",
+      "community": "solaris",
+      "kind": "comment",
+      "quote": "[user]: ты обиделся на ж*****а что ли опять? Ну извини, я же сказал уже, что это не по нац. признаку деление.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/494005/#9881504",
+      "archive": ""
+    }
+  ]
+}

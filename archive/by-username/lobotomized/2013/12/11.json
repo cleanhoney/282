@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-11",
+      "time": "10:32",
+      "account": "lobotomized",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Кстати, если х***ы из нашего мордора таки сбегут, обязуюсь всегда писать \"в Украине\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/502273/#10014433",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-11",
+      "time": "17:47",
+      "account": "lobotomized",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ну нет, не встречал ни одного украинца в жизни, зато х****в до сраки видел",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/502273/#10017400",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-05",
+      "time": "08:40",
+      "account": "blackbox",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Про м******й неприятньій лозунг. А где националистические?\nМоска́ль (укр. м*****ь, белор. маскаль, польск. moskal) в украинском, польском, белорусском языках — прозвище, употребляемое по отношению к русским[1]. Обычно употребляется с оттенком презрительности[2](пренебрежительности[3][1]), также в ироническом, шуточном смысле.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/500374/#9973160",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-05",
+      "time": "15:29",
+      "account": "blackbox",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: то к***п не подумавши написав",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/500374/#9975781",
+      "archive": ""
+    }
+  ]
+}

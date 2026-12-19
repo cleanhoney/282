@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-06",
+      "time": "18:02",
+      "account": "mongol",
+      "community": "kotiki",
+      "kind": "comment",
+      "quote": "Когда я пришел на БД, Коля мне в этот же день процитировал Турбина.\nТак! Українці більше гідні називатися росіянами, ніж м*****і.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/500907/#9983898",
+      "archive": ""
+    }
+  ]
+}

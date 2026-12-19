@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-06",
+      "time": "00:42",
+      "account": "vlasenko",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Разумеется, отражают, к***п. Не находишь, что это нормально, когда правила отражают мнение тех, кем они выработаны?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/500374/#9979347",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-06",
+      "time": "01:30",
+      "account": "vlasenko",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х***л, я обратил внимание, что ближе к полуночи твои комментарии становятся короче и злее. Ты тяжело работаешь днём и сильно устаёшь, или выпиваешь вечерами?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/500374/#9979489",
+      "archive": ""
+    }
+  ]
+}

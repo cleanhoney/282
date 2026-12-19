@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-04-29",
+      "time": "18:49",
+      "account": "mongol",
+      "community": "religion",
+      "kind": "comment",
+      "quote": "[user]: Метко! Существует выражение \"е*******я логика\" и это целая беда для населения земного шара.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/438083/#8812047",
+      "archive": ""
+    },
+    {
+      "date": "2013-04-29",
+      "time": "20:03",
+      "account": "mongol",
+      "community": "religion",
+      "kind": "comment",
+      "quote": "[user]: Неправильно! Напоминаю о существовании \"е*******й логики\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/438083/#8812434",
+      "archive": ""
+    }
+  ]
+}

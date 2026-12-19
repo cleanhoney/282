@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-12",
+      "time": "23:41",
+      "account": "Fedulyator",
+      "community": "pravda",
+      "kind": "comment",
+      "quote": "[user]: Скажем так... Толстой верно понимал пагубность церкви. Но исключительно в тот момент времени. И был абсолютно прав, как оказалось совсем скоро. Ведь это не *ж**ы проклятые * вешали попов и взрывали церкви, а именно тот самый русский народ, морально износилованый чужеродным культом смерти, накрепко завязавшемся с той властью.\nНо, Лев Николаевич не понял сути религий... Или просто не успел это передать в письменном виде.\n\nКак то так.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/441120/#8860941",
+      "archive": ""
+    }
+  ]
+}

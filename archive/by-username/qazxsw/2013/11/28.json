@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-28",
+      "time": "19:36",
+      "account": "qazxsw",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Тут недавно пост, некоего Николая был, про х****в, как им всё не так.\n\nТак вот: дорогая водка — правительство травит народ, так как будут пить что попало, дешевая — правительство спаивает народ.\n\nВы часом не из Украины?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496718/#9931909",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-28",
+      "time": "19:39",
+      "account": "qazxsw",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: он х***л, ему за державу свою обидно. Вот и мстит м******м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496718/#9931941",
+      "archive": ""
+    }
+  ]
+}

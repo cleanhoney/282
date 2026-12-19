@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-04-29",
+      "time": "18:52",
+      "account": "Worontzoff",
+      "community": "religion",
+      "kind": "comment",
+      "quote": "[user]: О е*******й хитрости слышал, а вот о логике как то нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/438083/#8812063",
+      "archive": ""
+    },
+    {
+      "date": "2013-04-29",
+      "time": "18:57",
+      "account": "Worontzoff",
+      "community": "religion",
+      "kind": "comment",
+      "quote": "[user]: В этом есть е*******я хитрость :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/438083/#8812082",
+      "archive": ""
+    }
+  ]
+}

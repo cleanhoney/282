@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-25",
+      "time": "23:05",
+      "account": "xenon",
+      "community": "porebrik",
+      "kind": "comment",
+      "quote": "[user]: судя по профилям\n Культурные люди, не намекают собеседнику, что он — ж*******я морда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/426547/#8639197",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-25",
+      "time": "23:33",
+      "account": "xenon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот ведь хитрый е***й! И тут типа не виноват он!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/426579/#8639318",
+      "archive": ""
+    }
+  ]
+}

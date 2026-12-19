@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-14",
+      "time": "21:55",
+      "account": "4ely",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Бороду сбрей, ч***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/483846/#9677979",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-14",
+      "time": "21:57",
+      "account": "4ely",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Bart_: Ч***и — генетический мусор. Даже в нашем пропитом алкаше здоровья больше, чем в вонючей айзерской или чученской обезъяне.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/483846/#9677993",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-25",
+      "time": "21:34",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Чтобы понять использованный мной термин \"у него есть яйца\", необходимо эти яйца иметь. На остальные Ваши замечания позволю себе ответить принятой на данном сайте фразой: \"...тоже мне е***й нашелся.\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470747/#9398186",
+      "archive": ""
+    }
+  ]
+}

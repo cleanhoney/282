@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-07-22",
+      "time": "16:19",
+      "account": "mrakobesina",
+      "community": "religion",
+      "kind": "comment",
+      "quote": "[user]: У тебя сегодня день общения с твоим е*******м божеством, что ли? Что–то прет тебя повсеместно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/458184/#9215867",
+      "archive": ""
+    },
+    {
+      "date": "2013-07-22",
+      "time": "16:31",
+      "account": "mrakobesina",
+      "community": "religion",
+      "kind": "comment",
+      "quote": "[user]: Не делай вид, что ты сегодня в инбоксе мне не передавал приказы от какого–то е********о божества. Лицемеришь помаленьку?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/458184/#9215941",
+      "archive": ""
+    }
+  ]
+}

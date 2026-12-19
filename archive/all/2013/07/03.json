@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-07-03",
+      "time": "01:16",
+      "account": "Alexandras",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Еще и е***й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/455738/#9119402",
+      "archive": ""
+    },
+    {
+      "date": "2013-07-03",
+      "time": "10:01",
+      "account": "ammoteen",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: это х*****д.. такое только в сериалах про героев в масках бывает..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/455985/#9120408",
+      "archive": ""
+    },
+    {
+      "date": "2013-07-03",
+      "time": "14:31",
+      "account": "Qumnica",
+      "community": "yellow",
+      "kind": "comment",
+      "quote": "Может попробовать и просто посмотреть, у меня нет ни малейшего представления, как это будет выглядеть. Я же ж ч***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/456152/#9122257",
+      "archive": ""
+    },
+    {
+      "date": "2013-07-03",
+      "time": "22:38",
+      "account": "PaFinder",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Например он называл е****в свиньями и обезьянами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/456228/#9124694",
+      "archive": ""
+    }
+  ]
+}

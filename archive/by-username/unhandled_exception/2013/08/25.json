@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-25",
+      "time": "20:18",
+      "account": "unhandled_exception",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: \"Я не вижу ничего обидного\" — это шикарный аргумент. Вот я назову кого–то говном, но это же ничего, не вижу ничего обидного в этом слове. А если писать \"в х********е и России\", \"руссие и х***ы\" — так ничего обидного вдвойне.\n\n\"И что после этого мне мешает спорить с русскими о Путине и нефти, особенно если они так же охотно спорят о Яныке и газе с украинцами?\" — да ничего, разумеется. В разговоре про Эстонию указать на х*******н и бындеровцев — это самый сильный, самый правильный ход. Я же только за.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470393/#9397718",
+      "archive": ""
+    }
+  ]
+}

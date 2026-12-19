@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-12",
+      "time": "10:57",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Что–то у е****в глаза недобрые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/421165/#8552888",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-12",
+      "time": "17:27",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "slavka123: Чтоб х***л немчуру ебал, что ли? Гы. Не по статусу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/421211/#8553900",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-12",
+      "time": "19:00",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "slavka123: Х***л — по жизни подлежащее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/421211/#8554169",
+      "archive": ""
+    }
+  ]
+}

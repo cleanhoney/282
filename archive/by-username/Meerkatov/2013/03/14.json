@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-14",
+      "time": "22:22",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну конечно. Ведь основной контент рунета генерируют Москва и Питер, где русские в меньшинстве, да е***и с Брайтона и Израиля, пышущие злобой в сторону бывшего отечества. А ещё картинки–демки (коих по ссылке большинство) рисуют сопливые школьники, для которых национальное самосознание — это езда на БТР на зачистку, ч***к резать, да негры–братья, негниды черножопые с калашами. Остальное им не важно, был бы айфон последней модели и кедики от Гнусси.\nВ этом причины гуглоперекоса.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/421139/#8560852",
+      "archive": ""
+    }
+  ]
+}

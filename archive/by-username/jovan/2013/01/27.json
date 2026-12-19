@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-01-27",
+      "time": "06:22",
+      "account": "jovan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: мы просто группа дилетантов, это общеизвестно — единственное, что мы умеем по–настоящему, это быть терпеливыми к хамам и обвиняющим без аргументов х****м, на этом скилле все держится ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/412739/#8428264",
+      "archive": ""
+    }
+  ]
+}

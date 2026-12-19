@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-02",
+      "time": "18:48",
+      "account": "presidente",
+      "community": "science",
+      "kind": "comment",
+      "quote": "[user]: Вы не иудей, и даже не е***й, скорее всего. Так что не разрешайте за чужое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419498/#8528986",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-02",
+      "time": "19:03",
+      "account": "presidente",
+      "community": "science",
+      "kind": "comment",
+      "quote": "[user]: ДАВНО ПОРА ОРОСИТЬ НАШУ ЗЕМЛЮ КРОВЬЮ НЕВЕРНЫХ!! Предлагаю начать с е****в и атеистов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419498/#8529017",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-02",
+      "time": "19:09",
+      "account": "presidente",
+      "community": "science",
+      "kind": "comment",
+      "quote": "[user]:\n>>Недоразвитый народ.\nНапомните мне, кто там кроме е****в определяет национальность по матери? Пара отсталых африканских племён из каменного века? Развитость народа уровня израиля.\n\nГде пруф на запрет контрацепции в РПЦ с подписью патриарха? Где он? Неужели вы мне наврали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419498/#8529031",
+      "archive": ""
+    }
+  ]
+}

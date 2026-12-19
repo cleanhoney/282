@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-06",
+      "time": "10:55",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Stalin–Ist: вполне может быть, что это и случалось постоянно :) Е***и же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/473729/#9464541",
+      "archive": ""
+    },
+    {
+      "date": "2013-09-06",
+      "time": "13:23",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: сразу видно, что ты е***й. Я вот за людей переживаю, которым мы помогаем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/473810/#9465503",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-04",
+      "time": "00:55",
+      "account": "Alexandras",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В теме, в теме. Литовцев не зря в то время называли ж*********й — е*********ы дословно.\nТолько ставить в вину это теперешнему поколению, это сродни тому, как бухому в Турции немецким туристам \"гитлер капут\" кричать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/497978/#9965493",
+      "archive": ""
+    }
+  ]
+}

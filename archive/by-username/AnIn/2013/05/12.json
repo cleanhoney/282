@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-12",
+      "time": "02:33",
+      "account": "AnIn",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Рискну предположить, что когда закончатся геи и е***и, то наступит мир и благодать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/441017/#8857815",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-12",
+      "time": "14:57",
+      "account": "AnIn",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Армяне нормальные в большинстве своем. Знаю много порядочных армян, но ни одного гея или ж**а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/441017/#8859384",
+      "archive": ""
+    }
+  ]
+}

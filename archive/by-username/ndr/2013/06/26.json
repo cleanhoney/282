@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-06-26",
+      "time": "00:10",
+      "account": "ndr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я вас умоляю — мутин искренне верит, что его выбрало большинство; чародей ч***в на голубом глазу рассказывает, что нарушений кот наплакал и всё это видно на видео, спасибомутину за камеры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/454051/#9081847",
+      "archive": ""
+    }
+  ]
+}

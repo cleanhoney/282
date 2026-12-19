@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-11",
+      "time": "16:58",
+      "account": "presidente",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Знатоки е****в, глаза бы мои вас не видели с такими знаниями.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/420953/#8551131",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-11",
+      "time": "19:05",
+      "account": "presidente",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Опять голодные х***ы в Россию понаедут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/421073/#8551474",
+      "archive": ""
+    }
+  ]
+}

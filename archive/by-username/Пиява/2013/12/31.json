@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-31",
+      "time": "18:45",
+      "account": "Пиява",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: Одна из отличительных черт мудака — это орать дурным голососм там, где его мнения никто не спрашивал, что все мудаки, один он весь в белом и на коне.\nИ кстати, если ты, мудак, так ж***в не любишь, чего ж ж********и ругательствами пользуешься?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/509220/#10142317",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-31",
+      "time": "18:49",
+      "account": "Пиява",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "menzi–muck: Ты хуже :) ты ж*****б.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/509220/#10142325",
+      "archive": ""
+    }
+  ]
+}

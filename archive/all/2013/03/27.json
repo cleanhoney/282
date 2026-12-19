@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-27",
+      "time": "09:58",
+      "account": "Anatoly_v01",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user]: Правильно ли я понял, что таким образом х***ы выгоняют из Украины русских?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/427236/#8644497",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-27",
+      "time": "11:13",
+      "account": "42na",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Сейчас появится апологет рынка и будет доказывать что рынок диктует заоблачные зарплаты топменеджерам, а их уникальность среди особей номосапиенс является причиной миллионных зарплат. Я посмотрел на его внешность, ну да лоб большой, а в общем е***й  каких много.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/427255/#8644790",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-27",
+      "time": "20:02",
+      "account": "vladimirad",
+      "community": "math",
+      "kind": "comment",
+      "quote": "Не ч***в, однако.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/427448/#8647726",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-17",
+      "time": "19:36",
+      "account": "Dee256",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: На Украине это явление называется \"х*******и\". Снять каким образом будешь недавать? Из ружья постреливать?\nВ тюрьме плохо кормят и товарищи ненадежные, камрад.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/468764/#9352826",
+      "archive": ""
+    }
+  ]
+}

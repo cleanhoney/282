@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-18",
+      "time": "14:12",
+      "account": "Korg",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Чего доставляет? Пиццу? Говна грузовик? \"Неочем\" или \"ни о чем\"?\n\nЧ***и по–русски лучше пишут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/442456/#8889789",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-18",
+      "time": "15:11",
+      "account": "vanillaice",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Слово \"ч***и\" это и есть он самый.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/442456/#8890029",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-18",
+      "time": "21:58",
+      "account": "city-rat",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user]: Чтобы в следующий раз они подбили не ч*****а на поршике, а коляску с ребенком на переходе?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/442757/#8891343",
+      "archive": ""
+    }
+  ]
+}

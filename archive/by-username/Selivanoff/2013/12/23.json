@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-23",
+      "time": "12:27",
+      "account": "Selivanoff",
+      "community": "kucha",
+      "kind": "comment",
+      "quote": "[user]: может положить ноги на возвышение\n\nв автобусе за этим замечаю исключительно ч***к и прочих х***й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/506033/#10090986",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-23",
+      "time": "20:59",
+      "account": "Selivanoff",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: а в австралии–то сплошь х***ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/506089/#10094932",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-23",
+      "time": "21:05",
+      "account": "Selivanoff",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Я считаю, надо поставить эксперимент. Сколько е****в вы готовы предоставить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/506089/#10094978",
+      "archive": ""
+    }
+  ]
+}

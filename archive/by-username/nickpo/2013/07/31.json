@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-07-31",
+      "time": "06:58",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нет такого слова, гурвинек. И даже если ты обнаружил в недрах Рунета второго х***а, который по тупости решил писать на суржике, это не повод упираться как осёл.\n\nПиши по–русски, хлебороб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/464170/#9260799",
+      "archive": ""
+    }
+  ]
+}

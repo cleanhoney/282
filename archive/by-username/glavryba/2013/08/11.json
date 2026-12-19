@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-11",
+      "time": "13:12",
+      "account": "glavryba",
+      "community": "youtube",
+      "kind": "comment",
+      "quote": "[user]: Ж*************я русофобская масонская мировая закулиса.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/467052/#9318975",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-11",
+      "time": "20:52",
+      "account": "glavryba",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну а без ленинских лозунгов: когда вы планируете окончательно уничтожить всех ч***к, пидорасов, психов, убогих? В каком году ориентировочно? Как планируете оформлять это уничтожение юридически?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/467076/#9320243",
+      "archive": ""
+    }
+  ]
+}

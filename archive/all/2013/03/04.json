@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-04",
+      "time": "13:19",
+      "account": "presidente",
+      "community": "science",
+      "kind": "comment",
+      "quote": "[user]:\n>>Ты продемонстрировал шкалу своих ценностей.\nНе проецируй своё подсознательное на мои слова же.\n\n>>Я, кстати, гражданин России.\nВот это лол же!\n\n>>А православие пока ещё не является государственной религией РФ.\nДавно пора сделать православие государственной религией. Как в самых передовых цивилизованных странах западной европки. Ну и для троллинга самых узколобых из числа атеистов же.\n\n>>Впрочем, ставя православие вровень с куском колбасы.\nОх лол опять ты домысливаешь за меня, у е****в научился что ли же?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419498/#8533097",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-04",
+      "time": "22:05",
+      "account": "Evgverh",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Главное — х****м наш Севастополь не сдавать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419975/#8535025",
+      "archive": ""
+    }
+  ]
+}

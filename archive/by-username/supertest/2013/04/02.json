@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-04-02",
+      "time": "23:08",
+      "account": "supertest",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Дык, грязные и вонючие е*******е гетто это где, в Аугсбурге, Варшаве или Антверпене? Таки, самые аккуратные райончики были.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/429187/#8674190",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-01-05",
+      "time": "08:20",
+      "account": "Kolbasevich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а по поводу ч***к — так от того, что они бухают в своих нищих деревнях, общий кпд только падает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/401647/#8367818",
+      "archive": ""
+    },
+    {
+      "date": "2013-01-05",
+      "time": "08:23",
+      "account": "Kolbasevich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а вообще ты ошибаешься. В армии, например, русских звали не ч*****и, а чушками. Самый низкий кпд.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/401647/#8367820",
+      "archive": ""
+    }
+  ]
+}

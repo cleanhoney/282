@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-13",
+      "time": "23:49",
+      "account": "bymer",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Stalin–Ist: партизанить, там настоящих буйных мало осталось, да и они привыкли к удобствам, а не шарится по лесам.\nнавсегда, они б ушли, так они ж х***ы.\nзнаешь чем украинцы от х****в отличаются?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/467841/#9331511",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-13",
+      "time": "23:57",
+      "account": "bymer",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: почти.\nукраинцы живут на украине, а х***ы, там, где им хорошо.(в канаде, много)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/467841/#9331542",
+      "archive": ""
+    }
+  ]
+}

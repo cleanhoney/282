@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-07-20",
+      "time": "23:28",
+      "account": "Пиява",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "а вообще, мне не совсем понятно, что вам до этой новости? Вы е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/461640/#9208237",
+      "archive": ""
+    },
+    {
+      "date": "2013-07-20",
+      "time": "23:44",
+      "account": "Ilya_Shap",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В своём сообщении автор тонко подчеркивает, что ужасы мирового е*******а — это   страхи подростка, напуганного страшилкой в пионерлагере.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/461640/#9208317",
+      "archive": ""
+    }
+  ]
+}

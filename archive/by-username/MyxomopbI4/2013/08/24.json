@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-24",
+      "time": "00:09",
+      "account": "MyxomopbI4",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а я ответил.\n\nЛадно, хватит на сегодня. Приятно было посраться. Это был не полноценный х*******ч, конечно, но мне понравилось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470227/#9389465",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-24",
+      "time": "01:03",
+      "account": "MyxomopbI4",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user]: конечно нет, х***й сразу прижмут пока не поставят своих\n\n надеюсь, поставят геев в хорошем смысле слова?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470432/#9389727",
+      "archive": ""
+    }
+  ]
+}

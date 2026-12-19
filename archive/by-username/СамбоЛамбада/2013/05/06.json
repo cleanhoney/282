@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-06",
+      "time": "14:25",
+      "account": "СамбоЛамбада",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: это обычная ж********я любовь — записывать в е***и  всех значимых людей. Искренний баттхерт наблюдается, когда поясняешь, что у Гитлера тоже была благословенная е*******я кровь.\n\nПредупреждение за использование термина \"ж********я\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/439382/#8835197",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-06",
+      "time": "15:18",
+      "account": "СамбоЛамбада",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Только е***и прослеживают этнос по матери, чихая на достижения науки.\n\nВоспитание вне иудаизма. Как я уже говорил, Иисус вырос в среде арамеев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/439382/#8835466",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-29",
+      "time": "13:42",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а речь и не о публичном предложении делать это за деньги, речь о том, что это сам Павел предложил оплатить его труд, на что Гинзбург ему ответил в лучшем духе е****в «да–да, мы вас услышали, не беспокойтесь».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/471826/#9421736",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-29",
+      "time": "15:48",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: о, ч********й запахло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/471826/#9422545",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-07-17",
+      "time": "16:19",
+      "account": "bazker",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Что совсем не взрываются? Можно поискать в принципе.\nА в России давно взрывались? А не потому ли, что с террористами начали работать не через ввод пары дивизий, а другими, более действенными методами?\n\nКстати, Израиль не ссыт заселять е*****и этот свой Сектор Газа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/459860/#9189678",
+      "archive": ""
+    },
+    {
+      "date": "2013-07-17",
+      "time": "19:25",
+      "account": "bazker",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Е***и делают и не плачут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/459860/#9190583",
+      "archive": ""
+    }
+  ]
+}

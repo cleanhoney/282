@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-25",
+      "time": "10:12",
+      "account": "vanik",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Я вот не понимаю, откуда у нас, у либералов такое хамское отношение, да не то что друг к другу, а вообще ко всем окружающим. Вот просто взять и назвать незнакомого человека параноиком — это же тьху, раз плюнуть. Если быть объективным, то количество ж***в, ч***к и х***й на официальных СМИ сведено к минимуму.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/444769/#8922650",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-25",
+      "time": "13:45",
+      "account": "vanik",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да уж... Вы хоть поняли, что я писал о тех кто работает в медиа, а не о тех кого медиа раскачивает?\nPS И ещё раз говорю для особо одаренных с развитым логическим аппаратом, что про х***й, ч***к и ж***в написал автор поста",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/444769/#8923246",
+      "archive": ""
+    }
+  ]
+}

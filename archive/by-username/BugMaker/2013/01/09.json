@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-01-09",
+      "time": "05:12",
+      "account": "BugMaker",
+      "community": "kitchen",
+      "kind": "comment",
+      "quote": "[user]: Где купить этот самый говяжий хвост? Везде вырезка только, куда остальное девают, не понятно. На рынках, что ли искать где–то? Говяжьи ноги и то не купишь!\nПроблемы сраных м******й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/403464/#8377306",
+      "archive": ""
+    }
+  ]
+}

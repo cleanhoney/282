@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-21",
+      "time": "23:55",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"...когда е***и турков повязали...\" — тогда и были похоронки:\n\n\"... В 2010 году израильский спецназ штурмовал так называемую \"Флотилию свободы\", тогда были убиты девять активистов, сопровождавших гуманитарный груз, 30 ранены. Инцидент осложнил ситуацию в регионе, вызвал протесты во всем мире и резкую критику в адрес Израиля\n(http://vpk–news.ru/news/12834).\n\nНет необходимости уходить с темы Израиля на Азовское море — \"... тоже мне е***й нашелся...\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/477826/#9544043",
+      "archive": ""
+    }
+  ]
+}

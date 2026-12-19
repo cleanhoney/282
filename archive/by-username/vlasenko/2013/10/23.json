@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-23",
+      "time": "12:10",
+      "account": "vlasenko",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Мне эти игры вообще не особо интересны. Ни х********и ни кармадрочерство в любую сторону. А вы соврамши, и я это запомнил ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486049/#9725003",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-23",
+      "time": "18:14",
+      "account": "vlasenko",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ничего, что х***ы не оценили? С французами получится?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486049/#9727204",
+      "archive": ""
+    }
+  ]
+}

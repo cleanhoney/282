@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-22",
+      "time": "13:03",
+      "account": "dip_1965",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: обломитесь, я его знаю.\nу него и правда родня х***ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/494436/#9892871",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-22",
+      "time": "13:16",
+      "account": "dip_1965",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: там половина боты, по одному посту и одному комменту... типичная какляцка изподтишковая тактика. Причем если к ним применять ее же, на подсайте ихнем сразу — бан, со словами не ходите к нам сюда мы суверенны, отстаньте и нелезте м*****и.\nМелочная, маразотная нация.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/494436/#9892957",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-02-02",
+      "time": "22:09",
+      "account": "Fingo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: мне так называемый \"х*******ч\" неинтересен. Я этого вообще не понимаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/414133/#8450587",
+      "archive": ""
+    }
+  ]
+}

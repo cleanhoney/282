@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-27",
+      "time": "16:05",
+      "account": "bazker",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"Лучше наш вор, чем ихняя блядь с косой\". И Всё. Не нужно никаких приписок.\n\nДобавляем по вкусу \"Донбасс закатать в бетон\", \"Хто не стрибає той м*****ь\", \"Спасибо жителям Донбаса...\" и любую другую хуйню, что выблевала какая–нибудь мразь. И блюдо ненависти готово.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496097/#9923804",
+      "archive": ""
+    }
+  ]
+}

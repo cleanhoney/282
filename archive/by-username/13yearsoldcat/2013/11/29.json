@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-29",
+      "time": "22:00",
+      "account": "13yearsoldcat",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Т.е. по вашему это нормально говорить спасибо деду за то что хотя бы на четвертинку не х***л? Ну в таком случае у нас разные понятия о нормах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496459/#9939582",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-29",
+      "time": "22:39",
+      "account": "13yearsoldcat",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: И это говорит человек который спасибо деду за то что он не х***л. Вы бы себя лучше пожалели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496459/#9939821",
+      "archive": ""
+    }
+  ]
+}

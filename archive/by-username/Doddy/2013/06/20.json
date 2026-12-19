@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-06-20",
+      "time": "06:41",
+      "account": "Doddy",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user]: Буратино был ч****й, а это — ребенок...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/452466/#9054498",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-20",
+      "time": "09:54",
+      "account": "Doddy",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user]: крайняя слева вырастет — красавицей будет, но ты, ущербный, этого не поймешь. Для тебя она так и останется ч****й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/452466/#9055025",
+      "archive": ""
+    }
+  ]
+}

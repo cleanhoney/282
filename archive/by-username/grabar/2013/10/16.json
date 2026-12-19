@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-16",
+      "time": "18:14",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:... так они же не Вам  :)  ну, а как это звучит на русском для меня, ч***и не русской?  что не скажешь в шутейном разговоре",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/484511/#9689964",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-16",
+      "time": "19:56",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"... узнаю русского ваньку!...\" – не узнаёте.... х***а без вышиванки...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/484611/#9690482",
+      "archive": ""
+    }
+  ]
+}

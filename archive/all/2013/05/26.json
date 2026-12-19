@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-26",
+      "time": "00:24",
+      "account": "Virtuoso",
+      "community": "science",
+      "kind": "comment",
+      "quote": "[user]: да, в ж****м состоянии )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/444948/#8925414",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-26",
+      "time": "12:09",
+      "account": "vanik",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Круто. Вот то есть я могу собрать инициативную группу и ходить по ютубу удалять видео? А быкует кто, мифические х***ы или мифические м*****и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/444769/#8926351",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-26",
+      "time": "22:05",
+      "account": "homk",
+      "community": "science",
+      "kind": "comment",
+      "quote": "Кстати, о сабже.\nПочему со всех фотографиях гадалок на меня смотрит сквозь ж*********е свечи тян шлюхообразного вида?\nНу, если это загадочно, то… Всё равно не понимаю.\n~разочарованно машет рукой~",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/445144/#8928617",
+      "archive": ""
+    }
+  ]
+}

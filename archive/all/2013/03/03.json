@@ -1,0 +1,82 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-03",
+      "time": "02:25",
+      "account": "oliks",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: минусую за \"х******у\". Ё–моё, сто раз же обсасывали уже эту тему.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419736/#8529754",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-03",
+      "time": "02:42",
+      "account": "DJGlooM",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: обсасывали х******к? о_О",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419736/#8529774",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-03",
+      "time": "06:46",
+      "account": "presidente",
+      "community": "science",
+      "kind": "comment",
+      "quote": "[user]:\n>>Идея сионизма — восстановление е********о государства.\n>>Идея нацизма — создание государства на основе этнической исключительности.\nСионисты это как нацисты, только сионисты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419498/#8529892",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-03",
+      "time": "10:20",
+      "account": "n3yron",
+      "community": "science",
+      "kind": "comment",
+      "quote": "[user]: слушай а эта приставка жи, это от того что ты х*ч?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419498/#8530112",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-03",
+      "time": "10:52",
+      "account": "presidente",
+      "community": "science",
+      "kind": "comment",
+      "quote": "[user]: Это типа плохо? Не любишь х***й что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419498/#8530195",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-03",
+      "time": "21:20",
+      "account": "Mawgli",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Он хамит как бабка в поликлинике. Я мол, е***й, мне можно быть антисемитом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419768/#8531758",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-03",
+      "time": "21:32",
+      "account": "Mawgli",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да не сумел он. Нормальный политик разве начнет со слов \"что вы так нервничайте\". Типично бытовая разводка. Дальше что идет \"Все остальных (в ком нет е*******й крови) в принципе можно заподозрить в антисемитизме.\" Аут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419768/#8531792",
+      "archive": ""
+    }
+  ]
+}

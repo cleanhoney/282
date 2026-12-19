@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-06-05",
+      "time": "10:04",
+      "account": "foxbat",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: может быть ты и негров тоже е*****и считаешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/447714/#8978030",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-05",
+      "time": "12:26",
+      "account": "foxbat",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: ага, с вытатуированым крестом на лбу, естественно, когда есть перспектива свалить из Африки/рашки/другого ада в тот же Израиль, хотя он недалеко ушел от Африки, негры, многие русские и прочие ВНЕЗАПНО становятся е*****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/447714/#8979023",
+      "archive": ""
+    }
+  ]
+}

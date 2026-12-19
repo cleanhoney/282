@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-30",
+      "time": "10:16",
+      "account": "Selivanoff",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ставлю на х****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/509120/#10134037",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-30",
+      "time": "17:54",
+      "account": "Selivanoff",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/6c/eb/1378412314-6cebb15cf6623da523e3287c7ff623b7.jpeg]\n[user]: против ч***к",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/509109/#10136650",
+      "archive": ""
+    }
+  ]
+}

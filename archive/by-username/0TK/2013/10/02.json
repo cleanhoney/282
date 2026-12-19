@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-02",
+      "time": "12:01",
+      "account": "0TK",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "Почему итальянцам, которые Иисуса непосредственно прибивали к кресту, никто претензии не предъявляет? Е****м давно пора вчинить городу Риму иск о моральной компенсации. Распинали одни — виноватят других.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/480661/#9606415",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-02",
+      "time": "12:10",
+      "account": "0TK",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "[user]: Ну да. А е***и — всё те же, как ни крути.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/480661/#9606506",
+      "archive": ""
+    }
+  ]
+}

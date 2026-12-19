@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-14",
+      "time": "21:42",
+      "account": "Innuedo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Можешь считать себя ж***м, а девушку свою — ж******й. Или можешь считать себя ниггером. Или кем угодно. Это твои личные проблемы. Слово \"х***л\" — аналогично слову \"к***п\". Разница только в том, что ФСБ РФ за слово \"к***п\" привлекает к уголовной ответственности. Но Украина — не Россия. И в этом аспекте тоже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/468073/#9337166",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-14",
+      "time": "22:27",
+      "account": "Innuedo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Он — ж**********ц.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/468073/#9337495",
+      "archive": ""
+    }
+  ]
+}

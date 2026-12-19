@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-28",
+      "time": "10:27",
+      "account": "mku",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Если бы вы содержали свой банковский счет, скажем, в банке Швейцарии, вы бы пытались выглядеть, как минимум, не м******м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/427616/#8649666",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-28",
+      "time": "16:18",
+      "account": "Kalmakari",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ж****я мама тоже для этого?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/427112/#8651278",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-28",
+      "time": "19:57",
+      "account": "Kalmakari",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну там же по ссылке, уже в самом начале романа есть всё это: и про хлебушек, и про ж****ю маму — и про это вот наше всё!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/427112/#8652235",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-28",
+      "time": "20:02",
+      "account": "Santiki",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: да да, а так же Навальный — проект Путина. И миром правят ж*********ы. Мы в курсе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/427766/#8652252",
+      "archive": ""
+    }
+  ]
+}

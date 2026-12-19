@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-07",
+      "time": "08:39",
+      "account": "Fedulyator",
+      "community": "pravda",
+      "kind": "comment",
+      "quote": "[user]:\nпоследнюю опору у русского человека\nСгноить растворить русский народ\nЕсли ты не ч***а и не ж*д\n\nТоварищ, вы библию хотя бы бегло читали или у вас свой особенный символ \"веры\" есть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/439563/#8838061",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-07",
+      "time": "13:06",
+      "account": "Fedulyator",
+      "community": "pravda",
+      "kind": "comment",
+      "quote": "Ваша ж***********я власть\n\nЕбать мой лысый череп... А ведь было время, когда и я подобную шизофрению пописывал. Правда, очень быстро вылечился.\nТебе того же желаю, будешь ещё хохотать сам над собой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/439563/#8839412",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-07",
+      "time": "23:06",
+      "account": "Fedulyator",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/09/9a/1367957196-099a3d3bdb11bf23b765b5ff1562fd7f.jpg]\nivilai:\nКартина маслом:\n\"Ж************ы насильно спаивают русский народ\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/440060/#8842566",
+      "archive": ""
+    }
+  ]
+}

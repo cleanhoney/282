@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-10",
+      "time": "08:38",
+      "account": "sudoandy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: >в этом посте ты вообще называешь их \"ебанутыми\"\nкак минимум по отношению к некоторым х****м название \"ебанутые\" очень точное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/474894/#9483327",
+      "archive": ""
+    },
+    {
+      "date": "2013-09-10",
+      "time": "08:51",
+      "account": "sudoandy",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я думал, тот анекдот\n — Куме, ходімо м******в бити!\n — Пішли! Але, зачекай, а що як вони нас поб'ють?\n — Тю, а нас за що?\nон просто анекдот, а оно вон оно как..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/474894/#9483375",
+      "archive": ""
+    }
+  ]
+}

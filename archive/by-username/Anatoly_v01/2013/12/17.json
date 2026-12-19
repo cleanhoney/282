@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-17",
+      "time": "08:31",
+      "account": "Anatoly_v01",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\n> Если е***й может надурить русского, то х***л может надурить и е***я и русского.\n\nЕ***и и русские не согласны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/504170/#10053978",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-17",
+      "time": "10:27",
+      "account": "Anatoly_v01",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Значит вам рассказал е***й, который ходил с сетью за х****м с удочкой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/504170/#10054489",
+      "archive": ""
+    }
+  ]
+}

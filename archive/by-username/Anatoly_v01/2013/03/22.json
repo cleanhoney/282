@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-22",
+      "time": "13:23",
+      "account": "Anatoly_v01",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну мне вот не нравится, например, как они его решают, я бы не хотел такого пути для России, кроме того, у нас бы с ним вышло сложнее, гораздо сложнее.\nА против \"миллиона ч***к\", как вы их ксенофобски называете, я как раз ничего против не имею. Пусть едут все. Я не москвич.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/425067/#8621078",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-27",
+      "time": "11:08",
+      "account": "gazgolder",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: А если бы он попробовал побежать, то за 2 с половиной минуты оказался уже на территории Швейцарии. Е***и не умеют бегать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/445215/#8930442",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-27",
+      "time": "14:09",
+      "account": "gazgolder",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: У е***я был Швейцарский паспорт? Если он не показал никакого документа, то логично, что часовой задержал бы его до выяснения личности.\nВощим, городская легенда, фэйк, 146%. А е***и — большие молодцы насчет историй, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/445215/#8931605",
+      "archive": ""
+    }
+  ]
+}

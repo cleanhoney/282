@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-23",
+      "time": "17:03",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: типичное поведение х****в — на словах мы друзья, на деле — ничего кроме слов о друзьях делать не хотят, но цены им пониже сделай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/478266/#9551744",
+      "archive": ""
+    },
+    {
+      "date": "2013-09-23",
+      "time": "18:33",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: так то русские не скрываясь воровали, а то е***и — скрываясь. Разница!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/478027/#9552360",
+      "archive": ""
+    }
+  ]
+}

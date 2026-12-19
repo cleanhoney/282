@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-18",
+      "time": "09:15",
+      "account": "commeilfaut",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ха! Я–то думал, что вы дагов не любите из–за некоторых\n\"культурных особенностей\": стрельба на улицах, ебля овец,\nвот это всё... А оказывается вас раздражает их способность\nпостоять друг за друга. Ну да, в этом смысле е***и не лучше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/493371/#9865255",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-04-19",
+      "time": "11:39",
+      "account": "ddos",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ахахха, не смеши. кого волнует смерть ч***к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/434461/#8761883",
+      "archive": ""
+    },
+    {
+      "date": "2013-04-19",
+      "time": "11:39",
+      "account": "ddos",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: сосни лучше хуйца, ч*****с.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/434461/#8761884",
+      "archive": ""
+    }
+  ]
+}

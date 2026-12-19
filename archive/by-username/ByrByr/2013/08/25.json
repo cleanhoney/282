@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-25",
+      "time": "15:00",
+      "account": "ByrByr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "\"— Я слышал, у вас Пушкина на мову переводят?..\n\n— Точно, переводят.\n\n— А зачем?\n\n— Так не понимает же ж никто! Слышали, что, вроде, хороший поэт у м******й завелся, а охота же почитать, а начинаешь читать — ничего не понятно, какое–то “очей очарованье”, какие–то “буремглои”, какой–то “дядя честных правил”. А ведь кроме Леси Украинки тоже хочется чего–то почитать нашему народу…\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470674/#9396230",
+      "archive": ""
+    }
+  ]
+}

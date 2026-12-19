@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-11",
+      "time": "23:45",
+      "account": "2picca",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Кто голосовал — видно были е***и! Передайте им — голосование перенесли на второй тур, а е****в пока приютит взлётная полоса города Биробиджана. Велком. Фигли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/467212/#9320855",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-11",
+      "time": "23:47",
+      "account": "2picca",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: не, ну чужую арабскую землю скупили и ещё борзеют, ну точно е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/467212/#9320859",
+      "archive": ""
+    }
+  ]
+}

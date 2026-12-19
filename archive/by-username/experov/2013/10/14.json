@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-14",
+      "time": "14:12",
+      "account": "experov",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Bart_: Людям не нравится поведение ч***к, вот и всё.\n\nВедь с какими–нибудь гастарбайтерами с Украины таких проблем нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/483846/#9674999",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-14",
+      "time": "15:06",
+      "account": "experov",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Bart_: Да. А потом мы имеем то что случилось в Бирюлёво — дикий плохо воспитанный мамой и папой ч***а приставал к девушке, а когда она смогла от него сбежать, выместил свою злобу на случайных прохожих. Причём выместил путём убийства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/483846/#9675324",
+      "archive": ""
+    }
+  ]
+}

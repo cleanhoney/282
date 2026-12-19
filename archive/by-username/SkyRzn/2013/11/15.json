@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-15",
+      "time": "10:23",
+      "account": "SkyRzn",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Все правильно. Люди чувствуют, что вокруг творится какой–то пиздец, но не могут понять, откуда исходит это ощущение. А по телевизору им объясняют: ж**ы, рептилоиды, геи, Америка, норвежские педофилы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/492486/#9851113",
+      "archive": ""
+    }
+  ]
+}

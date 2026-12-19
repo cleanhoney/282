@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-08",
+      "time": "12:48",
+      "account": "Malgrim",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "[user]: Мне за последнюю неделю украинцы столько же накидали. За мои сомнения в честности евромайдана. Я вообще за то, чтобы удалить все украинские подсайты с дёти. Зачем создавать филиалы чужих стран? Пусть делают дёти.уа или что еще и живут там, вдали от нормальных людей, варясь в своей ненависти к м******м. А здесь все должно быть интернациональным, без национального срача.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/501328/#9991976",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-08",
+      "time": "14:27",
+      "account": "Malgrim",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "[user]: Вот именно так выглядят украинцы на русских сайтах. И зачем они нам нужны? Зачем делать специально отведенный под них подсайт? Кто им мешает создать свои форумы в зоне \"уа\" и там обсуждать, какие м*****и клятые? Мы же не лезем к ним!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/501328/#9992568",
+      "archive": ""
+    }
+  ]
+}

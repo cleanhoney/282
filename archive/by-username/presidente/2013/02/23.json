@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-02-23",
+      "time": "16:59",
+      "account": "presidente",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Потому что китайцы не такое мягкое и бесхарактерное говно как х***ы или р***я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/415638/#8509540",
+      "archive": ""
+    },
+    {
+      "date": "2013-02-23",
+      "time": "17:10",
+      "account": "presidente",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Тащемта грамматику русского языка вывели не е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/418203/#8509559",
+      "archive": ""
+    },
+    {
+      "date": "2013-02-23",
+      "time": "17:14",
+      "account": "presidente",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х***ы язвительнее и хитрее русских. Русские добрее и умнее х****в. Идеальная нация получилась бы при условии смешанных семей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/418203/#8509567",
+      "archive": ""
+    },
+    {
+      "date": "2013-02-23",
+      "time": "17:29",
+      "account": "presidente",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Даже гуки знают украинский язык лучше х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/418203/#8509598",
+      "archive": ""
+    }
+  ]
+}

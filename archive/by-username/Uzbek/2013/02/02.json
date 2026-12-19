@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-02-02",
+      "time": "22:21",
+      "account": "Uzbek",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: е***и как контент — процентов 6. Е***и как генераторы — процентов 15.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/414133/#8450617",
+      "archive": ""
+    },
+    {
+      "date": "2013-02-02",
+      "time": "22:55",
+      "account": "Uzbek",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: необходима корректировка.\nЕ***и как генераторы совершенно определенного контента (лулзов) — доходит до 100 процентов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/414133/#8450676",
+      "archive": ""
+    }
+  ]
+}

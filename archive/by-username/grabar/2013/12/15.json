@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-15",
+      "time": "22:56",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В древние времена мне с Украины привозили \"Перцовку\", но не киевскую (с одним перчиком), а львовскую (с двумя перчиками). А сало было своё, домашнее..., но м******м оно не пойдёт: горькое, не вкусное, нет–нет, киевское лучше, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/503787/#10045565",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-15",
+      "time": "23:33",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:... так ведь там какой–то х***л говорит слова..., неужели х***л врет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/503787/#10045868",
+      "archive": ""
+    }
+  ]
+}

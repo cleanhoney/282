@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-01-23",
+      "time": "07:21",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да мы уже давно поняли, что твои смайлики, так, на всякий случай. Ты е***й предусмотрительный, мол, шутю я тут братцы, а пена на губах, дык это тоже — от безобидного веселья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/411107/#8415074",
+      "archive": ""
+    }
+  ]
+}

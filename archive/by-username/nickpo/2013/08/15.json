@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-15",
+      "time": "10:15",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Е***и\nосквернили тело Христово своими погаными закорючками. Я так и знал, что сведения про выпивание крови младенцев горькая правда. Эти — могут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/468250/",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-15",
+      "time": "12:28",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Особенно е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/468250/#9340510",
+      "archive": ""
+    }
+  ]
+}

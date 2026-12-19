@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-23",
+      "time": "11:27",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А если вывесить флаг УПА — всё станет раз в десять вкуснее. Ну, а если повесить м*******а — то в сто.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470227/#9385054",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-23",
+      "time": "19:21",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Про Тамбов особенно понравилось. Глюки х*******х заробитчан такие глюки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470227/#9388057",
+      "archive": ""
+    }
+  ]
+}

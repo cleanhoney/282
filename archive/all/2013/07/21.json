@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-07-21",
+      "time": "00:02",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А пиписьки делает е********и, прикинь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/461640/#9208417",
+      "archive": ""
+    },
+    {
+      "date": "2013-07-21",
+      "time": "02:02",
+      "account": "Ipat_Off",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "Midnight–i: армия СССР? рота курсантов мф училища. а на тему не адеквата — одни орут не пойми что по узбекски или там не знаю народностей... а эхо конкретное... и рядом х***ы — несе галя воду. когда складывается — да, неадекват полный.\n\nтут строили (в новороссийске) новый микрорайон, по карте померять — 4 км и слышно джамшутов как рядом, акустика...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/461457/#9208824",
+      "archive": ""
+    }
+  ]
+}

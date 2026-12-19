@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-07",
+      "time": "10:34",
+      "account": "Одуван",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Хто не скаче–той м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/501045/#9986947",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-07",
+      "time": "12:09",
+      "account": "MilesVorkosigan",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "А меня какой–то клоун (по забавному стечению обстоятельств, являющийся модератором) забанил на ukraine.d3. Отныне я не люблю х****в. Никакой свободы слова, и они еще смеют кукарекать в адрес России про недемократичность. Лицемеры (",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/501062/#9987304",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-07",
+      "time": "12:20",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"кто не прыгает тот м*****ь\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/501119/#9987350",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-07",
+      "time": "15:15",
+      "account": "Putnik-ost",
+      "community": "avia",
+      "kind": "comment",
+      "quote": "[user]: и всё же это впечатляет намного меньше, чем массированный и короткий натиск х********в на дэтри. :)))))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/501033/#9988062",
+      "archive": ""
+    }
+  ]
+}

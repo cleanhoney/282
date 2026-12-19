@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-21",
+      "time": "15:29",
+      "account": "TurboDIMA",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ой, да бросьте, чего там серьезного в этой теме? Все уже многократно разжевано в многочисленых х*********х.\nТо, что вы начинаете передергивать на пустом месте уже позволяет представить как дисскуссия продолжиться.\n\nИ от каких это стран, кроме Украины, мы \"десятилетиями\" ждем платежи за газ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/494436/#9886836",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-21",
+      "time": "16:55",
+      "account": "TurboDIMA",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:\n\nЧто реально все квитанции за газ хранишь? Ну покажи, раз можешь.\nА кто говорил, что ТЫ что–то украл?\nКто ТЕБЯ называл х****м?\nГде кто–то выражал потребность в твоем уважении?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/494436/#9887536",
+      "archive": ""
+    }
+  ]
+}

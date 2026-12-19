@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-23",
+      "time": "18:14",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Там над той статьёй человек сорок терзалось. Тридцать из них — больные на голову х***ы–свидомиты. У них, по–видимому, в этом псевдопараде что–то важное в идеологический фундамент закатано, иначе не могут тупые нацики.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486049/#9727203",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-23",
+      "time": "18:32",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Эксперт по ж*******м именам наказан\n«За поведение, несовместимое с саном священнослужителя, и грубость в обращении с прихожанами» священник кафедрального собора Сошествия Святого Духа г. Саратов Андрей Евстигнеев запрещён в священнослужении. Во время крещения священник назвал имя девочки «ж*******м».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486491/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-27",
+      "time": "16:43",
+      "account": "svoa",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: на том, что \"ч***и совсем ахуели\". вот на чём. просто закомплексованные малолетние трусы мечтают в глубине души побыть таким вот \"героями\". пострелять из пистолетиков в безоружного гражданина. вдвоём на одного ещё впридачу. им кажется, что это круто.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496011/#9924095",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-27",
+      "time": "17:05",
+      "account": "svoa",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: ты просто трусливый малолетний дебил. при виде ч***к, пропускающий в трусы и бесконечно фантазирующий \"ну вот был бы у меня пистолет! от я бы им ужо!\". смелости даже посмотреть им в глаза без пистолетика у тебя нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496011/#9924261",
+      "archive": ""
+    }
+  ]
+}

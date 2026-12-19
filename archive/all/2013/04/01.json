@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-04-01",
+      "time": "17:09",
+      "account": "mark_knight",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Жалкий е***й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/428892/#8666560",
+      "archive": ""
+    },
+    {
+      "date": "2013-04-01",
+      "time": "19:57",
+      "account": "Midnight-i",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: В общем старый, больной,одинокий без денег е***й, оплеванный сам себе в душе, с не меньшей манией величия чем у Пу (после письма на которое не получил ответ) решил что пора...уйти самому. Пока еще есть деньги на похороны.\n\nЭто откуда такой вывод? Из фантазий журналистов после его смерти? В интервью по ссылке ничего этого нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/428892/#8667325",
+      "archive": ""
+    }
+  ]
+}

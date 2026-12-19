@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-03",
+      "time": "21:07",
+      "account": "Алиса",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: так еще русский путин фактически развязал руки другим менее образованным х***м, которые рассекают по Москве на заниженых приорах и стреляют в прохожих, впустил в русскую Россию армию мигрантов ближнего зарубежья, которые режут во дворах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/465474/#9282032",
+      "archive": ""
+    }
+  ]
+}

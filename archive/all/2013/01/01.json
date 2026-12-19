@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-01-01",
+      "time": "20:50",
+      "account": "Paang",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да ладно, все е***и сбегли, когда имели возможность. Их даже в Питере (!) не осталось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/400878/#8361891",
+      "archive": ""
+    },
+    {
+      "date": "2013-01-01",
+      "time": "22:06",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Танцы? Ну музыка Гаврилина еще куда ни шло. Но балет. Это за гранью добра и зла. Если бы хоть  чуточку самоиронии. Но тут перстарелые е***и в кепочках бытаются изобразить русский деревенский соцреалистический лубок. Может лет через триста мы это оценим и даже этому жанру подберем какое –то название. Но почему сегодня необходимо опошливать наш святой новый год этой безвкусицей? Столько достойных танцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/400928/#8361947",
+      "archive": ""
+    }
+  ]
+}

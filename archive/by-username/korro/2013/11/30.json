@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-30",
+      "time": "12:37",
+      "account": "korro",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: так вот откуда Ваш фетишизм на минуса — опять е***и виноваты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/497049/#9941847",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-30",
+      "time": "17:01",
+      "account": "korro",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Stalin–Ist: И только в России все хорошо. Спасибо интернационалисту Stalin–Istу нелюбящему только х****в и прочую нерусь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/497049/#9942918",
+      "archive": ""
+    }
+  ]
+}

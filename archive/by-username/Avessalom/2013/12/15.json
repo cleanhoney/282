@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-15",
+      "time": "23:27",
+      "account": "Avessalom",
+      "community": "0chan",
+      "kind": "comment",
+      "quote": "[user]: Н–да. Самым редким предметом в интернетах сейчас являются лулзы. А если я здесь буду х*********й тгавить, меня могут зобанить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/503800/#10045825",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-15",
+      "time": "23:57",
+      "account": "Avessalom",
+      "community": "0chan",
+      "kind": "comment",
+      "quote": "[user]:\n>Кого вытаскивать? Жабы?\nБатхернутых х*********й.\n\n>Думаешь там таки педальная бригада рулит?\nНет, местный админ педалю косплеит. Но кодит лучше Педали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/503800/#10046051",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-23",
+      "time": "23:01",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Послушайте, [user], нахрена Вы \"минусуете\". Я что, задал политически не корректный вопрос? А если не знаете ответ, так и скажите, что не в курсе, я ведь спросил без злого умысла. Какие–то Вы, х***ы, сегодня взволнованные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/495155/#9901089",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-23",
+      "time": "23:04",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Хамство — это спросить откуда взялись укры. Анатомически я представляю... Я Вас не об этом спросил. Остыньте на Майдане и приходите — расскажете про укров. Какие наши обиды: бульбаш да х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/495155/#9901113",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-02-28",
+      "time": "15:04",
+      "account": "d1gga",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вот! А говорите что наша власть ничего не делает! В Сочи теперь как в Москве — пробки, грязь, ломовые цены и ч***к всех мастей больше чем местных!\nКто еще жаловался что у них не как в Москве?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419250/#8522573",
+      "archive": ""
+    }
+  ]
+}

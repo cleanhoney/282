@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-17",
+      "time": "19:57",
+      "account": "NightWitch",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Это всё неправда. На самом деле, Навальный — е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/422804/#8579328",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-17",
+      "time": "20:08",
+      "account": "NightWitch",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Я как только его увидел, тут же понял: хитрая улыбка, блуждающие глаза — сразу видно, ж***к",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/422804/#8579444",
+      "archive": ""
+    }
+  ]
+}

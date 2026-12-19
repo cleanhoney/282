@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-26",
+      "time": "20:11",
+      "account": "grivois",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: я уже сталкивался с такими людьми не в интернете. обычно, это обиженные на маму с папой ж*****и, которым не нравится, что иудеев считают плохими, потому что иудеи знатные ученые. и таким образом, атеизм снимает с них этические обязательства.\n\nХамство и пропаганда межнациональной ненависти. Отдохни еще 7 дней.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470694/#9403665",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-26",
+      "time": "23:25",
+      "account": "grivois",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: а вы попробуйте переехать в Германию, Израиль или США и вы быстренько разберётесь какие у вас шансы если вы не ж***к.\nПросьба воздерживаться от оскорблений на национальной почве.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470694/#9404887",
+      "archive": ""
+    }
+  ]
+}

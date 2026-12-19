@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-03",
+      "time": "10:59",
+      "account": "mr_Dukakis",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Ещё как!!\nПока не встал на светлый е*******й шлях..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/497901/#9960233",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-03",
+      "time": "12:52",
+      "account": "mr_Dukakis",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Может быть НАТО так и прицеливается — помочь крымским татарам оттяпать Крым, а потом выдавить Россию из Севастополя.\nХ***ы что, смогут этому противостоять?? Ха–ха–ха..\nДа они ж чистое гойское быдло, что мы теперь на майдане и наблюдаем — без нас их ждёт возвращение в дороссийское небытие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/497995/#9960968",
+      "archive": ""
+    }
+  ]
+}

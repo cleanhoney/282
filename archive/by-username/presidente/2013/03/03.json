@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-03",
+      "time": "06:46",
+      "account": "presidente",
+      "community": "science",
+      "kind": "comment",
+      "quote": "[user]:\n>>Идея сионизма — восстановление е********о государства.\n>>Идея нацизма — создание государства на основе этнической исключительности.\nСионисты это как нацисты, только сионисты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419498/#8529892",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-03",
+      "time": "10:52",
+      "account": "presidente",
+      "community": "science",
+      "kind": "comment",
+      "quote": "[user]: Это типа плохо? Не любишь х***й что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419498/#8530195",
+      "archive": ""
+    }
+  ]
+}

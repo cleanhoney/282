@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-02-24",
+      "time": "22:32",
+      "account": "Wulfgar",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Заборонити м******м під страхом бути повішеним на гіляці заходити на підсайт Ukraine.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/418418/#8511993",
+      "archive": ""
+    },
+    {
+      "date": "2013-02-24",
+      "time": "23:08",
+      "account": "Wulfgar",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: d3 оголошується окупованим визвольними військами України. Всім м******м та к*****м наказуємо здати зброю і радіти, та вводимо для них комендантський час. М*******и та к******и визнається будь–який анонім, що не знає гімн України та \"Заповіт\" Шевченка, а також, псевдонім якого не реагує на проводжання біля нього шматком сала. Помічені за грою на балалайці чи то питті так званої \"во–о–одкі\", або спробі втечі на їздовому ведмедеві будуть розстріляні реактивним мінусометом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/418418/#8512073",
+      "archive": ""
+    }
+  ]
+}

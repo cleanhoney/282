@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-07-25",
+      "time": "16:06",
+      "account": "murkycat",
+      "community": "religion",
+      "kind": "comment",
+      "quote": "[user]:\n[user]:\n\nА ведь я уже и забыл, что такое \"х*******ч\". Сто лет так не развлекался. Спасибо, но хорошего понемногу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/462511/#9233196",
+      "archive": ""
+    },
+    {
+      "date": "2013-07-25",
+      "time": "16:12",
+      "account": "murkycat",
+      "community": "religion",
+      "kind": "comment",
+      "quote": "[user]: Ваше выражение \"ж***********х\" считаете недостаточно окрашено?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/462511/#9233231",
+      "archive": ""
+    }
+  ]
+}

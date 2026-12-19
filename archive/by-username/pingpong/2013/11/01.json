@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-01",
+      "time": "06:34",
+      "account": "pingpong",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вот именно _это_ и было интересно, спасибо. Россияне это ч***и, но очень вежливо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/488657/#9774141",
+      "archive": ""
+    }
+  ]
+}

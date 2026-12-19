@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-25",
+      "time": "12:22",
+      "account": "sim30000",
+      "community": "story",
+      "kind": "comment",
+      "quote": "[user]: Не могу удержаться:\nБрежневу приснился кошмар — е***и стали воевать, как немцы, а немцы торговать, как е***и.\nАнекдот анекдотом, но после 2–й мировой как–то так и есть. В книге Лазарчука и Успенского \"Посмотри в глаза чудовищ\" это изящно и с юмором обыгрывается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/426036/#8635729",
+      "archive": ""
+    }
+  ]
+}

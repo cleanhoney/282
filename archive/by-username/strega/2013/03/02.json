@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-02",
+      "time": "15:30",
+      "account": "strega",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А еще у них ж**ы всю воду из крана выпили",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419652/#8528526",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-02",
+      "time": "17:41",
+      "account": "strega",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: Браво! Вы почти такой же умный, как простые е*******е рыбаки. Смогли–таки понять. Осилили. Мои поздравления.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/418979/#8528849",
+      "archive": ""
+    }
+  ]
+}

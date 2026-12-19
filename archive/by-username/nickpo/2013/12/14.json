@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-14",
+      "time": "00:53",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "post",
+      "quote": "В Румынии праздник\nПо такому случаю на местном Общественном ТВ шёл праздничный концерт и исполнялись новогодние колядки. Например, такие: \"Родился красивый сын / По имени Иисус Христос / Весь мир поклонился ему / Лишь ж**ы кривляются / Проклятый ж*д / Не будет терпеть его святой Господь / Ни на небе, ни на земле / Разве что дымом в трубе / Вот там хорош ж*д / Пусть выходит дым\".\n\nПравда, это обошлось телевещателю в 50 тыс. румынских леев (около 500 тыс. рублей).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/503288/",
+      "archive": ""
+    }
+  ]
+}

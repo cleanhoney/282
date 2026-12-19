@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-30",
+      "time": "00:10",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: не украинцев, а х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496683/#9940299",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-30",
+      "time": "00:15",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: потому украинцы живут на Украине, а х***ы — там, где лучше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496683/#9940319",
+      "archive": ""
+    }
+  ]
+}

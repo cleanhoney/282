@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-14",
+      "time": "10:09",
+      "account": "Neman",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: \"Боевики Левичева\" Я прямо представляю себе этих сутулых тощих и боевиков за 50, протирающих треснутые очки платком. Одним смущенно шевелят усами, пытаясь отряхнуть рукав от мела, пока другие безуспешно пытаются написать на планшете шариковой ручкой слово \"ж*д\". Почти все картавят либо шепелявят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/467850/#9332727",
+      "archive": ""
+    }
+  ]
+}

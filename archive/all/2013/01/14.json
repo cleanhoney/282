@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-01-14",
+      "time": "09:53",
+      "account": "pcworld",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Столь разумный человек, а, ты ж поди, в ж**************о подалась. Зачем?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/406329/#8392938",
+      "archive": ""
+    },
+    {
+      "date": "2013-01-14",
+      "time": "17:07",
+      "account": "weltbewegung",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "bro: すし, ага, американцы, у них много риса и рыбы осталось после бомбардировки японцев, они вертели–вертели в руках это все, пока не получились суси, но так как они не могли произносить суси, они стали говорить суши. Вообще все, кроме воды, придумали американцы, потому что воду придумали гораздо раньше е***и, когда бродили по пустыне.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/406483/#8394011",
+      "archive": ""
+    },
+    {
+      "date": "2013-01-14",
+      "time": "18:42",
+      "account": "Skornyak",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А я джидаист. Шо с нами — ж*****и будет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/406507/#8394316",
+      "archive": ""
+    }
+  ]
+}

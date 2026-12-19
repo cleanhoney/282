@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-15",
+      "time": "11:41",
+      "account": "Genki",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: муахахаха у м*****я, плюсик в карме от НикВика. Паренька уже тащат в инбокс, отборочный перед секретным.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/421675/#8562382",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-15",
+      "time": "11:47",
+      "account": "Genki",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: как видишь, для профита оказалось нужно сделать обратное тому, что у м*****я в схеме.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/421675/#8562420",
+      "archive": ""
+    }
+  ]
+}

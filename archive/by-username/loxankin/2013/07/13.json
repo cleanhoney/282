@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-07-13",
+      "time": "22:09",
+      "account": "loxankin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я вот заметил, что в России чуть ли не каждый второй готов с авторитетным видом объяснить, почему в США плохая экономика. И каждый раз с намёком на то, что они процветают лишь благодаря обману. А весь остальной мир такой дурак и не понимает, что его обводят вокруг пальца хитрые е*******е банкиры, окопавшиеся на Уолл Стрит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/459352/#9174522",
+      "archive": ""
+    }
+  ]
+}

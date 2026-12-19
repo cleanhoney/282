@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-07-18",
+      "time": "10:50",
+      "account": "bymer",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Где вы видели е***я с лопатой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/460614/#9192946",
+      "archive": ""
+    },
+    {
+      "date": "2013-07-18",
+      "time": "21:17",
+      "account": "bymer",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: у меня есть план урегулирования всех проблем ближнего востока.\nзакатать их всех в каменный век ковровыми бомбардировками, а е****в расселить в африке, там тоже песок и жарко.\nкак?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/460614/#9197047",
+      "archive": ""
+    }
+  ]
+}

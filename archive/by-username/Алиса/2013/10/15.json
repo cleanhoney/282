@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-15",
+      "time": "19:17",
+      "account": "Алиса",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: да, ума палата.\nвот например погромы в Бирюлево можно понять — есть ч*******ы,с ярковыраженным девиантным поведением. люди просто устали от них.\nа есть мирные мусульмане по всей стране, в Казани, на Урале, коренные жители страны, уважаемые порядочные люди. конечно, после такой выходки они не возьмутся за оружие, не пойдут громить.\nно чего ж хорошего то?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/484209/#9683419",
+      "archive": ""
+    }
+  ]
+}

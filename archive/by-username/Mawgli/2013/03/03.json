@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-03",
+      "time": "21:20",
+      "account": "Mawgli",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Он хамит как бабка в поликлинике. Я мол, е***й, мне можно быть антисемитом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419768/#8531758",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-03",
+      "time": "21:32",
+      "account": "Mawgli",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да не сумел он. Нормальный политик разве начнет со слов \"что вы так нервничайте\". Типично бытовая разводка. Дальше что идет \"Все остальных (в ком нет е*******й крови) в принципе можно заподозрить в антисемитизме.\" Аут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419768/#8531792",
+      "archive": ""
+    }
+  ]
+}

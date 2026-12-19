@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-25",
+      "time": "15:17",
+      "account": "hp50",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: у этого е***я нет было целевой аудитории до этого заявления",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470634/#9396299",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-25",
+      "time": "20:41",
+      "account": "hp50",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: У е***я пригорело?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470634/#9397867",
+      "archive": ""
+    }
+  ]
+}

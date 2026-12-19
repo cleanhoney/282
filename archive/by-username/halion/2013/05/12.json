@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-12",
+      "time": "10:02",
+      "account": "halion",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Вечером 8–го мая развлекал себя чтением каментов на рамблере ру  к какой–то статье. В связи с наступлением дня Победы, во многих каментах упоминалась победа над фашизмом в позитивном ключе, одновременно с этим (иногда в одном и том же посте) провозглашались нацистские  и антисемитские лозунги. Когда я указал на нелогичность и внутреннюю противоречивость такого подхода, меня обозвали \"е*******й фашистской свиньей\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/441017/#8858284",
+      "archive": ""
+    }
+  ]
+}

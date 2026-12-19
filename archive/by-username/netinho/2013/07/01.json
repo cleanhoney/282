@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-07-01",
+      "time": "01:06",
+      "account": "netinho",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: Это так у е****в вообще–то всю историю. У русских совсем все наоборот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/455326/#9105825",
+      "archive": ""
+    },
+    {
+      "date": "2013-07-01",
+      "time": "01:27",
+      "account": "netinho",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Мда, ж******о выглядит штаб у Навального.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/455095/#9105923",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-04-02",
+      "time": "13:03",
+      "account": "userfriendly",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: притом что ты, новгородское уёбище, ненавидишь е****в и х****в. Хуёвое воспитание — таких в нашем сраном говне больше и больше теперь будет Спасибо путену за это — охуенно вкладывается в соответствующее развитие страны. Прикован к обязанностям гаранта. Чем больше батрачит, тем больше его ненавидят. И верить никому нельзя. Не таким же долбоебам, как ты.\nОхуенная перспектива для стареющего человека, у которого всё есть, а вот воспользоваться всем этим нельзя — тупо публично убьют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/428892/#8670380",
+      "archive": ""
+    },
+    {
+      "date": "2013-04-02",
+      "time": "13:10",
+      "account": "userfriendly",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: всё как я и говорил — ты нацик, т.к. арабы люто бешено не терпят, когда их равняют с е*****и. Даже когда факты говорят о то что и те, и другие — одного поля ягода.\n\ncensored, я ж говорил, ты, censored, генетик.\nПризнайся, censored.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/428892/#8670418",
+      "archive": ""
+    },
+    {
+      "date": "2013-04-02",
+      "time": "13:21",
+      "account": "userfriendly",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "> х***ы — русские со своим говором\n\n[user]: censored из тебя генетик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/428892/#8670481",
+      "archive": ""
+    }
+  ]
+}

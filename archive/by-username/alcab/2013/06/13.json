@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-06-13",
+      "time": "20:16",
+      "account": "alcab",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Все тайное становится явным\nВладимир Путин делает шокирующее заявление — Россией правят е***и. Хасиды танцуют. Они наконец получили свои заветные книжки.\n— Библиотеку Шнеерсона национализировало первое советское правительство, в котором до 80% были е***и. Они всех гребли под одну гребенку и устраивали репрессии и против православных, и против иудеев, и против мусульман. Но ложные установки рухнули, и теперь мы действительно отдаем эту библиотеку с улыбкой, — ответил Владимир Путин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/450714/",
+      "archive": ""
+    }
+  ]
+}

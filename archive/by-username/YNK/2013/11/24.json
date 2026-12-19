@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-24",
+      "time": "14:17",
+      "account": "YNK",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: тітка йдіть в баню цицьками трясти х***а свого дражнити, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/495155/#9903073",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-24",
+      "time": "14:47",
+      "account": "YNK",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: немає у мене проблеми крім однієї, як твої цицьки побачити. Показовий уже!\nАбо ти м*******а жадібна?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/495155/#9903203",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-24",
+      "time": "15:06",
+      "account": "YNK",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ось ти тітка заметалася, як стрілка осцилографа :) Кажи цицьки, або всім розповім що ти жадібна м*******а з Марьино :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/495155/#9903294",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-24",
+      "time": "15:14",
+      "account": "YNK",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: на юкрейн для х****в буде відвертою відкриттям століття, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/495155/#9903333",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-01",
+      "time": "22:44",
+      "account": "illirian",
+      "community": "europa",
+      "kind": "comment",
+      "quote": "[user]: это ты — тупое ж*******е быдло с тремя аккаунтами для плюсования)\nА предки при том, что это одна память, одна традиция, одна кровь. Твоя же кровь, память и традиция — это торговать старьем и каркать на других)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/505059/#10146211",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-01",
+      "time": "22:45",
+      "account": "illirian",
+      "community": "europa",
+      "kind": "comment",
+      "quote": "Stalin–Ist: Хуже х***й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/505059/#10146214",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-01",
+      "time": "22:55",
+      "account": "illirian",
+      "community": "europa",
+      "kind": "comment",
+      "quote": "[user]: а вот и второй аккаунт writera — идентичный тупак потерявшегося в своей злобе ж***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/505059/#10146266",
+      "archive": ""
+    }
+  ]
+}

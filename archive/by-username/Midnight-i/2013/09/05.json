@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-05",
+      "time": "21:02",
+      "account": "Midnight-i",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Сволочи е***и — стёрли все статьи о Хатыни.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/473729/#9462124",
+      "archive": ""
+    },
+    {
+      "date": "2013-09-05",
+      "time": "22:12",
+      "account": "Midnight-i",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В том, что ты ничего не делаешь, загадочным образом виноваты сионисты. Прелестно! И ответь уже наконец на вопрос — почему такая разница в количестве статей. Е***и стёрли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/473729/#9462479",
+      "archive": ""
+    },
+    {
+      "date": "2013-09-05",
+      "time": "22:19",
+      "account": "Midnight-i",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я смотрю ж***********ц пытается с темы соскочить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/473729/#9462519",
+      "archive": ""
+    }
+  ]
+}

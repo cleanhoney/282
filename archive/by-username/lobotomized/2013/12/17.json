@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-17",
+      "time": "09:07",
+      "account": "lobotomized",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а кто их таки спрашивал?\nГде х***л с удочкой прошел — е***ю с сетью делать нечего.\n/подтверждено личным опытом. многократно/",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/504170/#10054143",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-17",
+      "time": "10:29",
+      "account": "lobotomized",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: анекдот рассказал бурят\nЖизнь сводила и с х*****и и иудеями. С х*****и лучше бы не сводила.\nэти наебывают из спортивных побуждений",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/504170/#10054513",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-17",
+      "time": "11:51",
+      "account": "lobotomized",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ну таки наебывать надо в меру.\nЕ***и это знают, х****м предстоит узнать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/504170/#10055092",
+      "archive": ""
+    }
+  ]
+}

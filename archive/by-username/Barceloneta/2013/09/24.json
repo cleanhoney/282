@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-24",
+      "time": "14:43",
+      "account": "Barceloneta",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Мда.. обмельчал нынче либерал. Хил пошел, духом нищ, бородою ж***к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/476634/#9558523",
+      "archive": ""
+    },
+    {
+      "date": "2013-09-24",
+      "time": "22:49",
+      "account": "Barceloneta",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Срач пишется без мягкого знака, если речь не идет о субстанции, заменившей вам мозги. Вести дискуссию с ж********й протоплазмой смешно, но всегда можно над ней поглумиться :) Кстати, почему вы сидите на русскоязычном форуме, живя в США? плохо социализировались, не берут в местное общество?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/476634/#9562542",
+      "archive": ""
+    }
+  ]
+}

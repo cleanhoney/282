@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-06-15",
+      "time": "02:01",
+      "account": "Primat",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Страна мечты, без х***й и пидорасов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/451053/#9029314",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-15",
+      "time": "02:15",
+      "account": "Primat",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Интересно, х**и или пидоры эту фразу минусуют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/451053/#9029350",
+      "archive": ""
+    }
+  ]
+}

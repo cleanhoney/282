@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-21",
+      "time": "16:53",
+      "account": "Uri",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Анекдот, конечно, смешной. Но вот моих друзей со словами \"Ну шо, м*******и, заблукалы?\" местный аксакал отправил в сторону украино–польской границы. Где они приятно, но долго общались с отловившими их пограничниками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/485849/#9714412",
+      "archive": ""
+    }
+  ]
+}

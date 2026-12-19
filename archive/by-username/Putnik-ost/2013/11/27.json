@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-27",
+      "time": "03:35",
+      "account": "Putnik-ost",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Из документальных — Ленин в октябре. Ленин в разливе. Ленин и печник. Ленин в детстве. Ж*********ы — кто они. Международный империализм — угроза миру. Свободу Леонарду Пелтиеру. Транснациональные корпорации — кормушка ястребов с Капитолийского холма. Международная панорама(сериал). Звериный оскал империализма. Маоистский ревизионизм — угроза миру.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496066/#9920603",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-27",
+      "time": "18:07",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "х*******ы против кремлеботов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496097/#9924697",
+      "archive": ""
+    }
+  ]
+}

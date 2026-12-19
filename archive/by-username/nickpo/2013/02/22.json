@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-02-22",
+      "time": "13:26",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Как в Москве, так ч***и понаехали, гыгы. Как на Украине — так интернационализм и нет преград для интеллекта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/418203/#8507055",
+      "archive": ""
+    },
+    {
+      "date": "2013-02-22",
+      "time": "13:29",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Так это ваш менталитет. \"Не будем воссоединяться, у вас ч***и понаехали\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/418203/#8507066",
+      "archive": ""
+    },
+    {
+      "date": "2013-02-22",
+      "time": "13:59",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А ты что, ещё и х******а? У тебя череп соответствует?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/418203/#8507201",
+      "archive": ""
+    },
+    {
+      "date": "2013-02-22",
+      "time": "17:27",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Неграмотные х***ы хуйню написали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/418223/#8507951",
+      "archive": ""
+    }
+  ]
+}

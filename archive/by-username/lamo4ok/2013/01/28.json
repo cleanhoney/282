@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-01-28",
+      "time": "15:47",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ну да, неточно выразился. Однако, все прекрасно поняли, о чем я. И этот пост отличное тому подтверждение — х***ы, житель США, чуваки без указания места жительства — как в том анекдоте, три года на одном корабле собирались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/413111/#8432128",
+      "archive": ""
+    },
+    {
+      "date": "2013-01-28",
+      "time": "15:59",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: читай внимательнее, чувак:\n\nх***ы, житель США, чуваки без указания места жительства\n\nдавайдосвидания.GIF",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/413111/#8432191",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-06",
+      "time": "08:55",
+      "account": "Sturm88",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Во всем виноваты е***и\nВсе впечатление испортили отвратительным шоурилом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/465778/#9292898",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-06",
+      "time": "09:59",
+      "account": "Sturm88",
+      "community": "story",
+      "kind": "comment",
+      "quote": "[user]: Дерево у летунов? Хе, да это мелочи. Вот ж******ь у них брали, спирт для протирки фонарей. Да и водка всегда в наличие у них. Кабул п.п. 61800 родня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/465758/#9293109",
+      "archive": ""
+    }
+  ]
+}

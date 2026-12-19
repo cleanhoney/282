@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-06-14",
+      "time": "01:05",
+      "account": "andrey42",
+      "community": "zdorov",
+      "kind": "comment",
+      "quote": "Е*******е трололо спамят так неумело, что нам даже смешно уже :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/450760/#9023111",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-14",
+      "time": "03:58",
+      "account": "andrey42",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Для иудиных троллей навроде [user] — подходит. Вон как уже ж***о делают от себя от страха. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/450714/#9023303",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-14",
+      "time": "09:31",
+      "account": "andrey42",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Наглядная демонстрация того, как е***и–ортодоксы бесятся в бессильной злобе, попутно распространяя ложь о том, что \"русских не существует\"\n\nОтличная картинка. Спасибо вам.\nВозьмем на вооружение.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/450757/#9023920",
+      "archive": ""
+    }
+  ]
+}

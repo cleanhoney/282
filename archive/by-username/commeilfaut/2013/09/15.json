@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-15",
+      "time": "11:36",
+      "account": "commeilfaut",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А–а. Просто вы написали \"имею дело с иранцами\",\nи я, грешным делом, подумал, что с иранцами.\nНо все равно как–то странно получается: вы им даете\nденьги, они их вам не возвращают, но вы продолжаете\nих давать. Будь я иранским е****м, написал бы в\nсвоем бложике: имею дело с русскими торговцами.\nОни такие лохи, я у них прошу денег, они приносят,\nи я им никогда не возвращаю. Так и торгуем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/476050/#9511068",
+      "archive": ""
+    }
+  ]
+}

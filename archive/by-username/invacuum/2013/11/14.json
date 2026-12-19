@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-14",
+      "time": "08:01",
+      "account": "invacuum",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Успокойтесь, Аделаида Сигида — вторая Новодворская. Её почитать, так все вокруг козлы и уроды, если только они не чеченцы. Чеченцы вот хорошие, да, миролюбивые. А русские — злые бандиты поголовно. Надо этой ж*****е подарить билет до Израиля, может там эта сука заткнётся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/492258/#9844143",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-14",
+      "time": "23:04",
+      "account": "invacuum",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Angel–B: в прессе не принято ч***к ч*****и называть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/492258/#9849273",
+      "archive": ""
+    }
+  ]
+}

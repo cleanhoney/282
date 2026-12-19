@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-06",
+      "time": "13:14",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: х***ы очень крепкие, хорошие будут рабы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/481673/#9631755",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-06",
+      "time": "13:48",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: русских нельзя сделать рабами, у них ядерное оружие, черноморский флот, псковский десант... у х****в лишь два кличко и те гомосеки...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/481673/#9631860",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-06",
+      "time": "13:50",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: это х***л провокатор.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/481673/#9631869",
+      "archive": ""
+    }
+  ]
+}

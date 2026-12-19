@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-24",
+      "time": "17:48",
+      "account": "Kalinin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ага, весь ваш балаган на юкрейн, юаньюс, хвыля и прочих х************х всё прогрессивное человечество воспринимает всерьёз, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/506423/#10101492",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-24",
+      "time": "18:23",
+      "account": "Kalinin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Помня тебя по феерическим х*********м, где ты метал обвинения, пестрящие терминами \"голодомор\" и \"м*****и\", мы понимаем, что другого образа оппонента у тебя сформироваться и не могло.\nКак там, на площади? Перемога уже настпила?\nИли всё по–прежнему: костры, ряженые казаки и раскрашенные одухотворённые лица?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/506423/#10101822",
+      "archive": ""
+    }
+  ]
+}

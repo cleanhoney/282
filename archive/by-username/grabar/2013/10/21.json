@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-21",
+      "time": "19:10",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ленивый, да...? Тогда найду пример, который будет близок Вам и родней: \"... Украина и ЕС поделили рынки сбыта товаров. Так, после подписания Соглашения об ассоциации Украина не сможет массово завозить в Евросоюз отечественный чеснок, сигареты, зерно, масло и другие продукты, которых в Украине много, а цена на них низкая. Всего таких европейских квот – 36...\".\n\n... а х***ы в курсе?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/485858/#9715203",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-21",
+      "time": "19:33",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:... специально для [user]: по вопросу квотирования продукции Украины для ЕС х***ы в курсе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/485858/#9715328",
+      "archive": ""
+    }
+  ]
+}

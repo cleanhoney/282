@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-12",
+      "time": "09:36",
+      "account": "Bart",
+      "community": "cinema",
+      "kind": "comment",
+      "quote": "[user]: эта сцена феерична просто. Тупые е***и устроили песнопения и были сожраны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/475543/#9495407",
+      "archive": ""
+    },
+    {
+      "date": "2013-09-12",
+      "time": "11:24",
+      "account": "Bart",
+      "community": "cinema",
+      "kind": "comment",
+      "quote": "[user]: 1. Е***и. Хуйли. Раздолбаи :–) Я думаю, как–то подъебнуть их создатели фильма хотели.\n2. Ага. Неожиданно. Согласен.\n3. Они уже на посадку шли... ну да, натянуто.\n\nОн же тебе сказал, борьба продолжается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/475543/#9496084",
+      "archive": ""
+    }
+  ]
+}

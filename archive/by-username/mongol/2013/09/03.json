@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-03",
+      "time": "09:04",
+      "account": "mongol",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "Бля! Второй плюс от Коли за семь лет!\nКоля, мне осталось немного, я хочу увидеть и третий плюс!\nМне про что написать: про х****в, е****в или пидоров?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/473020/#9445936",
+      "archive": ""
+    },
+    {
+      "date": "2013-09-03",
+      "time": "09:11",
+      "account": "mongol",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "slavka123: Е***и лучше пидоров, но хуже х****в.\nТак пойдет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/473020/#9445974",
+      "archive": ""
+    }
+  ]
+}

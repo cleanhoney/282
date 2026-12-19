@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-07-30",
+      "time": "16:40",
+      "account": "grivois",
+      "community": "atheism",
+      "kind": "comment",
+      "quote": "[user]: не прибили бы е********о невиновного парня к кресту, пил бы ты сейчас кумыс и игрался бы с лошадиным навозом, как привелегированый сын 150–й по счету мамы своего доблестного кочевника папы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/463766/#9257016",
+      "archive": ""
+    },
+    {
+      "date": "2013-07-30",
+      "time": "20:13",
+      "account": "grivois",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: если муслимы послали самолёт, значит все муслимы террористы. если Гитлер был немцем ж***м и фашистом, значит все немцы ж**ы и фашисты и т.д. а теперь танцы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/464112/#9258681",
+      "archive": ""
+    }
+  ]
+}

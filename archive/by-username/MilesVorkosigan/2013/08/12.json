@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-12",
+      "time": "08:31",
+      "account": "MilesVorkosigan",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Слоган: дирти–юзер — лучше е***я!\nАльтернативный: Дирти–юзер — хуже е***я!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/467076/#9321659",
+      "archive": ""
+    }
+  ]
+}

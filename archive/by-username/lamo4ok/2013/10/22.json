@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-22",
+      "time": "13:44",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А х***ы–то уже отметили...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486096/#9719432",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-22",
+      "time": "18:23",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "В итоге болеть мы стали меньше, жить дольше, пить меньше. Х***ы при этом все те же со все теми же повадками пьяниц–завистников–соседей, выглядывают из–за дырявого плетеня и сквозь гнилые зубы бормочут очередной бред агонизирующего сознания и тела.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486067/#9721167",
+      "archive": ""
+    }
+  ]
+}

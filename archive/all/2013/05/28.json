@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-28",
+      "time": "20:50",
+      "account": "rastagin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не понимаю, а что вы так на эту тему возбуждаетесь? Без иронии. Что вас заставляет употреблять такие недобрые истеричные формулировки? Не встречал ветеранов Отечественной, что так свирепо х****в не любят, хотя это они воевали со всеми возможными врагами и предателями, а не вы? Что вас заставляет так из штанов выпрыгивать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/445719/#8938585",
+      "archive": ""
+    }
+  ]
+}

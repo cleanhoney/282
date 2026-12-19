@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-25",
+      "time": "14:23",
+      "account": "sunahara",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: М*****и — это прозвище русских было и есть. А все русские, что были тогда на Украине, — и были все служивыми.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486896/#9738689",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-25",
+      "time": "17:26",
+      "account": "sunahara",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: но салдафоны то все русские были... вот за этих м********в и говорим.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486896/#9739828",
+      "archive": ""
+    }
+  ]
+}

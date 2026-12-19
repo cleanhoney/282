@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-23",
+      "time": "11:32",
+      "account": "MyxomopbI4",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: кого я называл х****м? Цитату?\n\nЯ называл одну часть населения Украины малороссами, другую — галичанами. Что не так?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486049/#9724771",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-23",
+      "time": "18:21",
+      "account": "MyxomopbI4",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: это кого ты сейчас х*****и обозвал, морда к*******я?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486049/#9727236",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-23",
+      "time": "18:44",
+      "account": "MyxomopbI4",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ты первый \"х*****и\" в украинцев швыряться начал. Почему ты нас не любишь и оскорбляешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486049/#9727350",
+      "archive": ""
+    }
+  ]
+}

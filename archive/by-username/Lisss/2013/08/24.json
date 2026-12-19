@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-24",
+      "time": "01:00",
+      "account": "Lisss",
+      "community": "fognews",
+      "kind": "comment",
+      "quote": "[user]: простите что не конкретизирую, у меня сралка сразу на нескольких страничках, да и в кемерском баре \"он клюзив\" уже поднабрался\nконечно нет, х***й сразу прижмут пока не поставят своих",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470432/#9389718",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-24",
+      "time": "02:05",
+      "account": "Lisss",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: не бывал, но у нашей конторы там представительство есть — от них и черпаю информацию\nто что им построят такую инфраструктуру–рады\nно не рады то что строят м*****и проклятые\nи подозревают, что много не успеют достроить",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/470442/#9389920",
+      "archive": ""
+    }
+  ]
+}

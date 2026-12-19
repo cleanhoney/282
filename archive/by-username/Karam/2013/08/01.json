@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-08-01",
+      "time": "09:31",
+      "account": "Karam",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: а ты считаешь, что он вышел к нескольким ч****м сол словами \"ну чё расселись, бляди черножопые\"? Сильно сомневаюсь. Скорее всего, попытался аккуратно их согнать, но был послан в ответ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/464641/#9268365",
+      "archive": ""
+    },
+    {
+      "date": "2013-08-01",
+      "time": "10:55",
+      "account": "Karam",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: в мире два зла: ч***и и отсутствие пробела после запятой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/464641/#9268940",
+      "archive": ""
+    }
+  ]
+}

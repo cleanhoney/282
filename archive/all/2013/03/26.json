@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-26",
+      "time": "01:23",
+      "account": "paroxizm",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: *голосом Ливанова.\n — Ватсон, я не рассказывал вам как в детстве с родителями однажды посетил Россию?\nВ моём сознании навсегда остались образы лохматых шапок, недобрых взглядов и витающее в воздухе этакое ощущение азиатского коварства.\n+ Холмс, вы считаете, что русские, затаив на двенадцать лет злобу, всё–таки добрались до почти разорённого и всеми брошенного е***я?\n — Мориарти, Ватсон! Абсолютно никчёмное зло в эту субботу в Лондоне мог свершить только профессор Мориарти!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/426559/#8639641",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-26",
+      "time": "11:41",
+      "account": "Pavol",
+      "community": "hahahahah",
+      "kind": "comment",
+      "quote": "[user]: опять е***и выпили Гольфстрим?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/426780/#8640780",
+      "archive": ""
+    }
+  ]
+}

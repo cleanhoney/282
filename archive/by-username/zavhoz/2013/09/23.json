@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-23",
+      "time": "20:42",
+      "account": "zavhoz",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Мы с другом в Кондопоге выскочили из вагона, как раз 2008–й был, запрещено было выходить, платформы не открывали. Народ сильно волновался.\n\nС российским флагом танцевали на платформе. Весь поезд смотрел, хлопал. Россия — для русских, бей х***й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/477624/#9553037",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-02",
+      "time": "10:16",
+      "account": "rongo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "А что, горячую воду тоже мы перекрыли? От мы кляты м*****и, сволочи какие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/472703/#9440677",
+      "archive": ""
+    },
+    {
+      "date": "2013-09-02",
+      "time": "10:59",
+      "account": "rongo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Если в душе нет воды — виноваты м*****и! )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/472703/#9440890",
+      "archive": ""
+    }
+  ]
+}

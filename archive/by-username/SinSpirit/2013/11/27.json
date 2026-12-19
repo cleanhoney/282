@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-27",
+      "time": "14:42",
+      "account": "SinSpirit",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Они стреляли в ч***к, но мне было все равно, ведь я не был ч****й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496011/#9923214",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-27",
+      "time": "17:17",
+      "account": "SinSpirit",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Только я бы не делал акцент на ч****х. Может быть его ребята в школе обижают, а тут посмотрите какой супермен в метро, тоже хочет быть крутым.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/496011/#9924353",
+      "archive": ""
+    }
+  ]
+}

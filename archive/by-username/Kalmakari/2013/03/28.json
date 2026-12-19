@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-28",
+      "time": "16:18",
+      "account": "Kalmakari",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ж****я мама тоже для этого?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/427112/#8651278",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-28",
+      "time": "19:57",
+      "account": "Kalmakari",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну там же по ссылке, уже в самом начале романа есть всё это: и про хлебушек, и про ж****ю маму — и про это вот наше всё!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/427112/#8652235",
+      "archive": ""
+    }
+  ]
+}

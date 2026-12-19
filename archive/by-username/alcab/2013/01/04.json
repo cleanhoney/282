@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-01-04",
+      "time": "18:59",
+      "account": "alcab",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Странно слышать такое от постоянно бухающего х***а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/401449/#8366753",
+      "archive": ""
+    },
+    {
+      "date": "2013-01-04",
+      "time": "18:59",
+      "account": "alcab",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Странно слышать такое от постоянно бухающего х***а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/401449/#8366754",
+      "archive": ""
+    }
+  ]
+}

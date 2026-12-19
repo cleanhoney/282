@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-16",
+      "time": "09:25",
+      "account": "ModusVivendi",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: х***ы и европейцы будут рады.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/484457/#9686396",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-16",
+      "time": "18:42",
+      "account": "ModusVivendi",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: а если бы был е***й она бы и за поворотом догнала бы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/484569/#9690094",
+      "archive": ""
+    }
+  ]
+}

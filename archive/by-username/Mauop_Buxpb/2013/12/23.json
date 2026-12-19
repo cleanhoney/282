@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-23",
+      "time": "18:26",
+      "account": "Mauop_Buxpb",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Какой интересный, свежезарегистрированный аккаунт. И с ходу в бой, да с обвинениями. Поневоле задумаешься об е*******м интернет–файтинге.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/506089/#10093729",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-23",
+      "time": "18:42",
+      "account": "Mauop_Buxpb",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Так вы ещё и диагнозы по интернету ставите на полставки? Вот ведь хитрозадые е***и, и здесь вигоду взяли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/506089/#10093838",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-04-21",
+      "time": "08:39",
+      "account": "Vainakh",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: О том какой ад устроили на палестинской земле е***и — тема для отдельного поста.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/435578/#8770195",
+      "archive": ""
+    },
+    {
+      "date": "2013-04-21",
+      "time": "09:13",
+      "account": "Vainakh",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\n1. Доказывать нужно виновность, а не виновность.\n2. У нас тоже все в порядке, мы выиграл последнюю войну.\n3. Убивать русских по твоей ссылке — это е*******я традиция.\n5. Ответить нечего, поэтому на личности перешел? Ты не мужчина, ты мальчик.\n6. Предъяви свои доказательства.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/435578/#8770247",
+      "archive": ""
+    }
+  ]
+}

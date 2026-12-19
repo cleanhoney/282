@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-06-28",
+      "time": "21:20",
+      "account": "starick",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user]: На ж*****а еще можно обидеться, а на е*******а–то чего. Или это как у негров — друг–друга они нигерами называют, но жутко обижаются, когда их нигерами называют белые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/454938/#9097493",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-28",
+      "time": "21:25",
+      "account": "starick",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user]: Не пиши — ж*д, пейсатый или иудей. Пиши — лицо носатой национальности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/454938/#9097511",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-28",
+      "time": "21:34",
+      "account": "starick",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user]: А вот пускай они с е*****и подерутся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/454938/#9097542",
+      "archive": ""
+    }
+  ]
+}

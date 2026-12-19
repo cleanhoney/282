@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-06-14",
+      "time": "22:20",
+      "account": "Villius_Corvus",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Гитлер  \"Бей ж***в!\" никогда не скрывал — и вообще все там можно было предотвратить да только время было суровое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/451056/#9028329",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-14",
+      "time": "22:35",
+      "account": "Villius_Corvus",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну как же — одный из выборочных статей молодого художника была\nразгром богатых е*******х лавок в Мюнхене. В то время как Германия стояла на коленях после первой мировой войны это все естественно пошло на ура.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/451056/#9028407",
+      "archive": ""
+    }
+  ]
+}

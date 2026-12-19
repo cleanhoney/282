@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-01-17",
+      "time": "13:40",
+      "account": "kanskdm",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вообще–то 5 млн. ответов, но это ссылки на d3 вставляются безобразно. Нужно искать фальсификация +\"выборы в США\". А еще лучше задать это на английском и опровергать все ссылки.\n\n3 человека? Можешь посмотреть состав КС оппозиции — сплошь е***и. Шабес–гоев процентов 20. На фото оккупай аббай — добрые характерные лица. Кабанов (с такой фамилией!) как жену убил, вдруг тоже е****м оказался. Ржи дальше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/405978/#8402075",
+      "archive": ""
+    },
+    {
+      "date": "2013-01-17",
+      "time": "14:01",
+      "account": "Barceloneta",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: М*****и воруют посты у Украины!  Шок!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/408149/#8402126",
+      "archive": ""
+    },
+    {
+      "date": "2013-01-17",
+      "time": "21:22",
+      "account": "asis",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"Газпром ищет еще места для подобных закупок. Зачем, если своего \"завались\"?\"\n\nТы точно е***й? Перепродавать то выгоднее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/408374/#8403403",
+      "archive": ""
+    }
+  ]
+}

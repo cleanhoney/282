@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-18",
+      "time": "14:55",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Доренко ёрничает, если хотите — тролит, гипертрофирует и не более. Нормально относятся русские к украинцам, по–большому счёту, тем же русским. Все мы любим украинцев, особенно х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/504541/#10062764",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-18",
+      "time": "21:34",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:... ну, земляк, мне говорили, что порой бывают неблагодарные е***и, но чтобы так... В таком случае скажи спасибо хотя бы немцам за то, что удалось немного сэкономить на закупках противогазов (извини, парень, но ты сам напросился на грубость).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/504226/#10065268",
+      "archive": ""
+    }
+  ]
+}

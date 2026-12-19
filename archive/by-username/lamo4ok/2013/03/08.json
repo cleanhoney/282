@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-08",
+      "time": "07:33",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ха–ха, два х***а будут в инбоксе обсуждать исследование КСП на тему экономии тепла в Москве. Чуваки, вы хоть понимаете как это выглядит? :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419768/#8544985",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-08",
+      "time": "10:45",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ты можешь сколько угодно нам эпитетов придумывать, тут главнее факты: 1. Х***ы. 2. На русском сайте. 3. Обсуждают на русском. 4. Русские проблемы. 5. Их столицы. 6. С таким видом, как будто это очень секретно и очень важно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/419768/#8545157",
+      "archive": ""
+    }
+  ]
+}

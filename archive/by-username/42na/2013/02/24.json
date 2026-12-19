@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-02-24",
+      "time": "11:15",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Была такая хорошая девочка, коворила на русском литературном без акцента. Ак только всё кончилось, то сразу превратилась в участницу Дома–2 с х*******м акцентом. Тяжело нам коренным москвичам слышать такой прононс.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/418427/#8510871",
+      "archive": ""
+    }
+  ]
+}

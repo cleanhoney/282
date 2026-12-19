@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-10",
+      "time": "13:32",
+      "account": "экзорцист",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Так е***й же и писал пост) Давайте его денацифицируем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/440601/#8852027",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-10",
+      "time": "13:33",
+      "account": "экзорцист",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Да, как только открыли — так е***и сюда и, значить, того...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/440601/#8852032",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-02-20",
+      "time": "08:47",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а прикинь, у Летова ещё и песня со строчкой \"Вешай ж***в и Рассею спасай\" есть. В Хайфе пел живьём, всем очень понравилось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/417761/#8500390",
+      "archive": ""
+    }
+  ]
+}

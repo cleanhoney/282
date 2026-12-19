@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-28",
+      "time": "00:08",
+      "account": "TeleGin",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: чем быстрее произносить, тем отчетливее слышится: \"... потому что он е***й\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/507177/#10123239",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-28",
+      "time": "01:04",
+      "account": "dubintek",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: то не космонавты, то х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/506947/#10123482",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-28",
+      "time": "13:16",
+      "account": "Putnik-ost",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Слился аспид. Сибирь — Х*******я. 1:O",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/507127/#10124942",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-28",
+      "time": "22:50",
+      "account": "inso",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Что е***и, что армяни — у обеих больная тема. Все везде самые первые — они.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/508790/#10127361",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-28",
+      "time": "23:34",
+      "account": "Texas_507",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Как бы не состоялся очередной \"позор е********о народа\" от Новодворский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/508806/#10127580",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-06-11",
+      "time": "08:33",
+      "account": "ModusVivendi",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: реально для меня важны интересы моей страны. Сейчас они заключаются в стабильности в Сирии. Некоторым она не нужна. Например, е****м. Под шумок можно продолжать гнобить палестинцев, к примеру, продолжать захватывать и застраивать чужую территорию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/449595/#9007136",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-11",
+      "time": "12:16",
+      "account": "ModusVivendi",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Лямочок еще тот е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/449595/#9008235",
+      "archive": ""
+    }
+  ]
+}

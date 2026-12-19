@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-25",
+      "time": "11:32",
+      "account": "BbIBuX",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Вот и Евгений Петросян —\nОтец армян и мать армян.\nЕ***и, е***и, кругом одни е***и... (Ц) Народное",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/495521/#9908290",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-25",
+      "time": "18:15",
+      "account": "BbIBuX",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вы таки знаете, почему в Израиле по ночам горит свет?\n — Это ж**ы не спят, думают как России поднасрать!\n(Было сказано мне с самым серьёзным тоном агитаторами, на каком–то националистическом митинге в Москве в конце 90 — начале 2000, точнее не помню)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/495494/#9910754",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-04-30",
+      "time": "13:25",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nПо многим ездил я местам\nИ понял я, не без печали:\nЕ****в любят только там,\nГде их ни разу не встречали.\n\n(с) один е***й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/438282/#8815842",
+      "archive": ""
+    },
+    {
+      "date": "2013-04-30",
+      "time": "14:25",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Этот гурвинек предпочитает не различать е****в и иудеев. Хитрожопый.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/438282/#8816112",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-06-28",
+      "time": "21:02",
+      "account": "VadimoV",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user]: Так \"заскользил е******к\" всё таки относится к разряду личных обвинений, или как?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/454938/#9097433",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-28",
+      "time": "21:16",
+      "account": "VadimoV",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user]: Уже раздул предыдущим комментарием, и да, для кого к примеру ч***а, это кусок дерева, а для кого обида смертная, тут уже на национальности переходить лишним будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/454938/#9097478",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-28",
+      "time": "21:25",
+      "account": "VadimoV",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user]: Питон на \"х***а\" не обижается, не пизди.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/454938/#9097510",
+      "archive": ""
+    },
+    {
+      "date": "2013-06-28",
+      "time": "23:04",
+      "account": "VadimoV",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user]: Так говорят армяне, это те же е***й, но на много умней и хитрей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/454938/#9097836",
+      "archive": ""
+    }
+  ]
+}

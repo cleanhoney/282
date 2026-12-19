@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-11",
+      "time": "07:08",
+      "account": "fors5",
+      "community": "science",
+      "kind": "comment",
+      "quote": "[user]: А чем это отличается от ж*****о воздуха? Смысл тогда в фразе:–\"...При этом такая установка вырабатывает ж****й азот, который может использоваться в качестве автомобильного топлива (специальный двигатель уже прошел испытания, на которых позволил развивать скорость до 50 км/ч.)...\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/491159/#9826238",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-11",
+      "time": "12:18",
+      "account": "poruchik_Kize",
+      "community": "gif",
+      "kind": "comment",
+      "quote": "[user]: Война миров Z — хитрые е***и не догадались построить стену под углом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/491410/#9827393",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-11",
+      "time": "21:17",
+      "account": "Marcus_Octavius",
+      "community": "story",
+      "kind": "comment",
+      "quote": "[user]: Ну, Эйнштейн е***й был. Е***ю–то не нужно было быть Эйнштейном, чтоб понять, что ничего хорошего ждать не приходится. А с точки зрения немца, да еще военного, это все совсем по–другому виделось. Германия встает с колен, вот это вот все.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/491593/#9830117",
+      "archive": ""
+    }
+  ]
+}

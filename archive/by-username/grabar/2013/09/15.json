@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-15",
+      "time": "02:11",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Меня, как бульбаша, интересует вопрос двуязычия (но не беспокоит). Попробуте прокомментировать вот это выступление х***а из Львова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/476162/#9510412",
+      "archive": ""
+    }
+  ]
+}

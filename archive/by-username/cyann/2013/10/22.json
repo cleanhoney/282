@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-22",
+      "time": "16:17",
+      "account": "cyann",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Онищенко, кстати, патентованный х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486096/#9720433",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-22",
+      "time": "16:46",
+      "account": "cyann",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "ОУН несет Тебе, украинская молодежь, освобождение, свободу и светлую национально–естественную жизнь на Твоей земле, где не будет ни к****а, ни ж**а, ни ляха",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/486049/#9720638",
+      "archive": ""
+    }
+  ]
+}

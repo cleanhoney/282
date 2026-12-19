@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-18",
+      "time": "20:05",
+      "account": "blbl",
+      "community": "2ch",
+      "kind": "comment",
+      "quote": "Ж*****и охуенны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/423353/#8589402",
+      "archive": ""
+    },
+    {
+      "date": "2013-03-18",
+      "time": "22:46",
+      "account": "blbl",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: вас, значит, не любят, а виноват мой профиль. может и вашу страну е***и развалили, а ваш алкоголизм это и не алкоголизм вовсе, а результат психотропного воздействия на остатки вашего мозга.\nнет, определенно, тут не хватает напалма и чего–то еще",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/423493/#8590683",
+      "archive": ""
+    }
+  ]
+}

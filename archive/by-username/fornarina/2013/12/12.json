@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-12-12",
+      "time": "04:26",
+      "account": "fornarina",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Нацизм не редок.\nк****ы site:d3.ru Приблизна кількість результатів: 188\nк****и site:d3.ru Приблизна кількість результатів: 32\nх***ы site:d3.ru Приблизна кількість результатів: 2 040",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/502519/#10020474",
+      "archive": ""
+    },
+    {
+      "date": "2013-12-12",
+      "time": "20:47",
+      "account": "fornarina",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Это больше не к вам, а к [user], который умудрился во вполне дружелюбном видео обнаружить нацизм в стиле киселева и Co. Кстати м*****и — это жители Московии. У нас замминистр внутренних дел бывший — М*****ь Геннадий Геннадиевич, проще смотрите на вещи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/502519/#10026202",
+      "archive": ""
+    }
+  ]
+}

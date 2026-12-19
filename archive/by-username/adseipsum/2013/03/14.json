@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-03-14",
+      "time": "23:46",
+      "account": "adseipsum",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Знаете, ну во–первых, в Москве и Питере всё же больше русских, а е***и с Брайтона и Израиля давно забыли о таком государстве как Россия. Школьники эти демотиваторы написать не могли, слишком грамотно, да и с айфона демотиватор слепить тяжелее.\nА во–вторых, у меня закончились аргументы и силы, гори оно всё синим пламенем",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/421139/#8561065",
+      "archive": ""
+    }
+  ]
+}

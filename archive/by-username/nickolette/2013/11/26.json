@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-11-26",
+      "time": "16:06",
+      "account": "nickolette",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Николай Попов, заслуженный фекалометатель\nИз–за таких, как это существо россиян и называют к******и.\nВот убогий...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/495908/#9917048",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-26",
+      "time": "16:11",
+      "account": "nickolette",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Перевод любого дискурса в плоскость секса — либо школота, либо кавказ. Либо к***п...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/495908/#9917077",
+      "archive": ""
+    },
+    {
+      "date": "2013-11-26",
+      "time": "16:41",
+      "account": "nickolette",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "N.B. Разумеется, лично я не называю к******и всех без исключения россиян. Только украинофобов, кремлеботов и прочих \"великодержавно\" озабоченных. \"По делам их узнаете их\"\nА так у меня достаточно много хороших знакомых из РФ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/495908/#9917317",
+      "archive": ""
+    }
+  ]
+}

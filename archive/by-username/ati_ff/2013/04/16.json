@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-04-16",
+      "time": "21:22",
+      "account": "ati_ff",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Я очень уважаю е****в, они придумали десять тысяч способов наебать остальные нации. А ты только позоришь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/434027/#8747199",
+      "archive": ""
+    },
+    {
+      "date": "2013-04-16",
+      "time": "21:28",
+      "account": "ati_ff",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вот и я говорю, позоришь ты е*******ю нацию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/434027/#8747246",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-10-15",
+      "time": "08:54",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да ты чо. Он тупой, гораздо тупее украинцев. Потому что на марш УПА не ходит и е****в резать не призывает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/483506/#9679570",
+      "archive": ""
+    },
+    {
+      "date": "2013-10-15",
+      "time": "09:34",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты кто, литва? Забыл, как у вас режут е****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/483506/#9679773",
+      "archive": ""
+    }
+  ]
+}

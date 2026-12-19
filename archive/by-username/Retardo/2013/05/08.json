@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-05-08",
+      "time": "07:25",
+      "account": "Retardo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Х***ы опять всё просрали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/440049/#8843420",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-08",
+      "time": "11:43",
+      "account": "Retardo",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ты вообще х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/439845/#8844588",
+      "archive": ""
+    },
+    {
+      "date": "2013-05-08",
+      "time": "11:45",
+      "account": "Retardo",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ну ты и плохой человек людей обзывать, как тебе не стыдно только, х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/439845/#8844603",
+      "archive": ""
+    }
+  ]
+}

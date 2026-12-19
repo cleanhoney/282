@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2013-09-05",
+      "time": "19:10",
+      "account": "Daf",
+      "community": "kunst",
+      "kind": "comment",
+      "quote": "[user]: вы гуманитарий! Я вот инженер и вижу красоту как в ракете, так и в самолете Т–50.\nСправедливости ради стоит отметить, что это не мешает мне отмечать красоту слога Бальзака или Пруста с Джойсом..\nа х*****а — русская народная пошлятина, извините..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/473691/#9461600",
+      "archive": ""
+    }
+  ]
+}
