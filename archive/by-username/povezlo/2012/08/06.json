@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-06",
+      "time": "16:37",
+      "account": "povezlo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А я как–то приехала к подруге в Калугув гости. И тут возвращается со двора ее трехлетний сын и спрашивает: \"Мама, а что такое ж*****к?\" На вопрос, где он услышал это слово, он ответил, что соседка проходила и сказала: \"Ой, какой мальчик хороший, жаль что ж*****к!\"\nЯ после этого уже никогда не говорила, что в России нет юдофобии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356170/#7892274",
+      "archive": ""
+    }
+  ]
+}

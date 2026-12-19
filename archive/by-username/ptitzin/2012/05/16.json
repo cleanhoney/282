@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-05-16",
+      "time": "11:16",
+      "account": "ptitzin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ага, как в трм анекдоте — на советско–немецкую границу выходят два оборванных е***я с узелками. И один другому:\n— Я таки не понял, а где Польша?\n\nЕсть еще вариант с советским танком. И его командиром\n\nА фоточка больше похожа на агитплакат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/348067/#7606105",
+      "archive": ""
+    }
+  ]
+}

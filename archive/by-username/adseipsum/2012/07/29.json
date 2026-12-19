@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-29",
+      "time": "13:24",
+      "account": "adseipsum",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е*******о  очень странный организм,\nпитающийся духом ядовитым,\nе***ю даже антисемитизм\nнужнее, чем е***й  антисемитам.\n\nИгорь Губерман",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355468/#7865023",
+      "archive": ""
+    }
+  ]
+}

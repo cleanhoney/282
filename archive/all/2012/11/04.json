@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-04",
+      "time": "11:54",
+      "account": "Artemka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"Я всего два дня как е***й, а как всех вас русских ненавижу\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/364762/#8203343",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-04",
+      "time": "16:27",
+      "account": "Mibl",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\n\"Во всем виноваты е***и. Это их бог нас всех сотворил.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/364738/#8203786",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-04",
+      "time": "20:26",
+      "account": "den_g",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "рубрика \"е***и шутят\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/364817/#8204187",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-04",
+      "time": "22:35",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Расовые Ж**ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/364818/#8204525",
+      "archive": ""
+    }
+  ]
+}

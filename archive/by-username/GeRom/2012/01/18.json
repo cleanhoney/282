@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-18",
+      "time": "13:02",
+      "account": "GeRom",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Более того, где гарантии, что правила ч*******й арифметики не распространяются и на государственную экономическую статистику?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/334142/#7121253",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-18",
+      "time": "21:58",
+      "account": "GeRom",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "slavka123: Да и грузины вероятно помогут собрать нам 2 миллиона подписей в его поддержку  лишь бы свалил нах. Правда, я не знаю точно, ч*******я магия распространяется на грузинские подписи?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/334200/#7123765",
+      "archive": ""
+    }
+  ]
+}

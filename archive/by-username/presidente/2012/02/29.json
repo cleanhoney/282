@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-29",
+      "time": "17:40",
+      "account": "presidente",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ткачук прям как настоящий е***й, ой вей! :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340037/#7331871",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-29",
+      "time": "18:32",
+      "account": "presidente",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не, ну все актёры, кроме парня в роли Тора, Ткачука и этой е*******й няши, выглядели не ок, как по мне. Ткачук охуенный, да. Но он всегда охуенный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340037/#7332235",
+      "archive": ""
+    }
+  ]
+}

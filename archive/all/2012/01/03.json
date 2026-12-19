@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-03",
+      "time": "15:56",
+      "account": "vex",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ты забыл еще рузких пишущих из–за границы упомянуть ) Ну и понял не правильно — скорее пытаются убедить что гордиться чудопечкой из 2009го года сделанной с применением технологий из конца 19го века и делать ее победителем конкурса технгологий года 2011го немного стыдно для граждан великой страны. Так ты сможешь понять мою точку зрения? Или все кто не гордится великой Россией и ее чудо–печкой украинцы и е***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/332252/#7065511",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-03",
+      "time": "17:23",
+      "account": "lusores",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Слухай, сержанте Чорножопенко, яка смішна хвамілія у цього м*****я — Иванов!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/332334/#7065746",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-03",
+      "time": "21:23",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это не вяжется с теорией балаболистого е***я в трусах о богатстве выбора на западе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/332327/#7066175",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-23",
+      "time": "12:36",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Согласен, я если что–то не пойму в твоих постах, то скорее заминусую. Но это от того что ты сам настолько извертелся в своей е*******й хитрости, что аж противно. Общество сейчас жаждет русской прямоты, оно устало от е*******й изворотливости.  Долой эхо москвы 91.2, переходим на р********и 107.0.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/357815/#7955228",
+      "archive": ""
+    },
+    {
+      "date": "2012-08-23",
+      "time": "16:31",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот опять е*******е подходцы. По–русски можешь разговаривать по–простому?  Выдохни, досчитай до десяти и скажи по–человечески, чтобы было понятно. (Слова то какие отыскал: снисходит, глумится… ты бы еще сказал алкает и взыскует. Парикмахера зачем–то приплёл).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/357815/#7956445",
+      "archive": ""
+    }
+  ]
+}

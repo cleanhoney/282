@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-22",
+      "time": "09:27",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: мне доставляет удовольствие наблюдать, как дёрти–х***ы срут на родную Украину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/338904/#7287147",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-22",
+      "time": "16:49",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я вижу результат. Погляди: на абсолютно нейтральный пост — куча яростных х****в–минусаторов. Что заставило тебя поставить минус? Какая \"генная память\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/338904/#7289515",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-22",
+      "time": "17:19",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну, а если яростные х***ы минусуют любой пост про Украину, поскольку чувствуют, что он не может быть о хорошем, только о плохом, — это к кому?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/338904/#7289692",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-22",
+      "time": "21:24",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты что. Остальные х***ы тщательно скрываются. Тебе ли не знать, спроси у генетической памяти.\n\nК примеру, я х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/338904/#7291507",
+      "archive": ""
+    }
+  ]
+}

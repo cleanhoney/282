@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-09",
+      "time": "00:33",
+      "account": "glavryba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: кавказ — хрен с ним, пусть остаётся. А вот мою родную Калининградскую облась отделить от м******й было бы не дурно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/337084/#7223958",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-09",
+      "time": "13:02",
+      "account": "satone",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "По первому ж***о обделались когда репортаж показывали — назвали принтер — \"сканером\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/337079/#7226251",
+      "archive": ""
+    }
+  ]
+}

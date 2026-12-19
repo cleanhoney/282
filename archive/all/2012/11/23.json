@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-23",
+      "time": "07:28",
+      "account": "freefly",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: то нафига нам политота и х********и с футболом на глагне, то нафига нам подсайты с политотой, х**********и и футболом, не выводящиеся на главную. Дай говна, дай ложку, короче.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/378446/#8253143",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-23",
+      "time": "09:15",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Без коммунизма во всём мире не может быть счастья на земле, но я не коммунист. Ненавижу, блядь, е****в, но я не антисемит. Считаю, что дважды два восемь, это не значит, что я не знаю арифметику. Я украл сорок тысяч фунтов стерлингов, нет я не вор. Ну и классика — я не трус, но я боюсь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/376431/#8253317",
+      "archive": ""
+    }
+  ]
+}

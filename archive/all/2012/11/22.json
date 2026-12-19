@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-22",
+      "time": "00:04",
+      "account": "moi-moi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это арабы полицейских–е****в рванули?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/376929/#8248491",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-22",
+      "time": "12:41",
+      "account": "Armbrust",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Как–то ж******о что ли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/377771/#8250024",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-22",
+      "time": "15:06",
+      "account": "halcyon",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: )) Если бы это никпо был, то тут было бы либо видео про марки, либо про ж************й заговор, либо про какие–нибудь отправления человеческого организма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/377888/#8250653",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-22",
+      "time": "17:46",
+      "account": "Kozivara",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Нет на Dirty новостей\nКроме тех, где есть е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/377897/#8251341",
+      "archive": ""
+    }
+  ]
+}

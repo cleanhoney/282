@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-15",
+      "time": "13:13",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вы не улавливаете сути анекдота. Не \"сруля\", а \"Сруль\" (е*******е имя \"Израиль\"). Так вот, речь героя в анекдоте должна быть такой: \"Я не Сруль, я Чебурашка!\"\n\nи все засмеялись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351373/#7721470",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-15",
+      "time": "16:27",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Эй, это весёлый пост! Х**********й не разводить. Не стой под стрелой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351385/#7722387",
+      "archive": ""
+    }
+  ]
+}

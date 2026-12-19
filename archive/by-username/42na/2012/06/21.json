@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-21",
+      "time": "08:48",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Кроме того, Аршавин адресовал своё послание не народу, а депутату в почти приватной беседе, не подозревая, что его пишут. Тут х***ы хвастались, как они в отличие от русских, они  любят своих болельщиков. Посмотрел бы я, что они говорят на кухне, если бы им повесили диктофоны и скрытые камеры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351939/#7741710",
+      "archive": ""
+    }
+  ]
+}

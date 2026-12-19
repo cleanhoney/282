@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-05-06",
+      "time": "01:08",
+      "account": "AndecKey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Давайте перестанем трындеть и послушаем авторитетное мнение. Эта ваша сраная Московия к СанктПетербургу имеет весьма посредственное отношение, испокон веков земля Ленинградской области была Карельской, Новгород Великий заключил с Карелией вечный союз и мочил шведа за тыщу лет до этого вашего Петра первого, человека Московской области.\nЕщё Новгород Великий мы может и согласны взять в своё государство, а всё остальное  ч***и азиатские. ирония",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/347160/#7573833",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-06",
+      "time": "04:19",
+      "account": "ptitzin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Да вы задолбали с этими наградами носиться. Ч***в и сурков друг друга наградили. Успокойся уже",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/347166/#7573992",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-06",
+      "time": "20:01",
+      "account": "GeRom",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Этот вопрос решается на выборах. На честных, а не на ч*******х.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/347185/#7575075",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-06",
+      "time": "22:11",
+      "account": "GeRom",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А вы разве не слышали о е*******х врачах, ворующих мозги у христианских младенцев?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/347190/#7575511",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-06",
+      "time": "22:57",
+      "account": "svb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я как–то не занимался поеданием младенцев, не берут: \"Извини, говорят, но только для е****в!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/347190/#7575710",
+      "archive": ""
+    }
+  ]
+}

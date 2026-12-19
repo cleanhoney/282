@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-26",
+      "time": "09:49",
+      "account": "chingizkham",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Он какгбе намекает, что только Украина подняла шум о преступлениях советских властей, приведших к гибели от голода миллионов людей.\nА вот Россия тоже пострадала. Северный Кавказ, Поволжье, Западная Сибирь. И молчат себе в тряпочку. И х****м типа тоже неплохо бы молчать и сидеть тихо.\n \nМне вообще забавно наблюдать, что спор сводится к диалогу:\n — продовольствие изымали?\n — да\n — люди с голоду от этого умирали?\n — да\n — ну значит был голодомор!\n — нет. специально ведь никто людей не убивал. и вообще это вопли украинских националистов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/379460/#8260960",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-26",
+      "time": "13:18",
+      "account": "NightWitch",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну а е****в давайте тогда уж ж****и называть, раз в православии так принято.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/380932/#8261488",
+      "archive": ""
+    }
+  ]
+}

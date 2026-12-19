@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-28",
+      "time": "00:14",
+      "account": "kykyky",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это не хорошо и не плохо, это вообще никак, ибо этого нет в природе.\nДумаю, он это написал, что бы х*******е пилоты лопнули от зависти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/346526/#7553872",
+      "archive": ""
+    }
+  ]
+}

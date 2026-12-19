@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-12-25",
+      "time": "14:34",
+      "account": "presidente",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: То есть с этими странами можно поступать как хочешь? Можешь всех убить, можешь правительство свергнуть, можешь устроить экономическую блокаду, так получается? А кому–то до одного места Россия, её тоже можно уничтожить?\nЕ***и ближе, чем мусульмане с шариатом? Хахаха, ты досов ещё не видела.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/398295/#8343633",
+      "archive": ""
+    }
+  ]
+}

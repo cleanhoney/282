@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-12",
+      "time": "17:24",
+      "account": "leaveomsk",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "My kitten is soooo jewish. Потому что он ест борщ!\nСовсем погрязли североамериканские Соединённые Штаты в бездуховности и мракобесии. Сиськи, коты, е***и, загнивающее США и борщ как исключительно русское национальное блюдо. А борщ котэ любит, потому что он е***й. Теперь я знаю как выяснить в столовой, какой национальности человек за соседним столиком.\n\nP.S. Извините, об Украине в тексте не встретилось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/344994/",
+      "archive": ""
+    },
+    {
+      "date": "2012-04-12",
+      "time": "18:41",
+      "account": "leaveomsk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х***ы? [image: https://cdn.jpg.wtf/futurico/D4/7F/32209-d66c34f1cb7fd7e953ad1178614b9b8e.gif]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/344994/#7507604",
+      "archive": ""
+    }
+  ]
+}

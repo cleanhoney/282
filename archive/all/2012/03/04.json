@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-04",
+      "time": "04:04",
+      "account": "shchavel",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Та м*******у, страшная правда у вас, как и у нас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340581/#7350626",
+      "archive": ""
+    },
+    {
+      "date": "2012-03-04",
+      "time": "05:48",
+      "account": "st_yourself",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Семён Палыч явно не из тех. Артура в 60е родителиинтеллигенты так назвали, он не виноват. Неовца из х****в, просто фамилию решила поменять  прежняя смешная была. Енотик, конечно, подозрительный, хотя уверяет, что \"из немцев\"  ну, так ему, дураку, говорили, что надо было подставного найти, а самому в председатели Совета безопасности подаваться. Национальность Олениной вообще пофиг  ей просто губер обещал, что на ТВ продвинет, а тут такой случай, на круг еще и дешевле вышло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340592/#7350759",
+      "archive": ""
+    }
+  ]
+}

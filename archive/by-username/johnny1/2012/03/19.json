@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-19",
+      "time": "21:05",
+      "account": "johnny1",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А мне один раз сделали хорошее. От ч***и какого–то защитили. Правда вчетвером еле с ним справились.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/342389/#7419634",
+      "archive": ""
+    }
+  ]
+}

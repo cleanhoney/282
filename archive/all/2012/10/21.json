@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-10-21",
+      "time": "10:59",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: у е****в всё общее!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/363400/#8152032",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-21",
+      "time": "17:45",
+      "account": "pomorin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: расстояния, бля?ь, ч***а нерусская!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/363382/#8152821",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-21",
+      "time": "18:04",
+      "account": "xmpi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user], а что, у тебя есть сомнения по поводу этого? [user] один из тех, кто винит во всем е****в, и вряд ли вообще хорошо относится к иностранцам. Или в этом посте сарказм по отношению к е****м, например, не улавливается?\n\nПримитивная, брутальная модель мышления — во всем винить других и считать, что всё понимаешь, сидя с пивом за компом в семейных трусах.\n\n[user] — самый заурядный гопник, вот и всё.\n\n[image: https://cdn.jpg.wtf/futurico/pit/dirty/1/2012/10/21/35889-190447-55e29d221b950a91f965e092607eef7f.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/363400/#8152855",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-21",
+      "time": "18:11",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: сейчас ты узнаешь, что все так потому, что \"глупые х***ы\" от России матушки ушли",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/363400/#8152876",
+      "archive": ""
+    }
+  ]
+}

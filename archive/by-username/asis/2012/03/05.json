@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-05",
+      "time": "19:50",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Продам инвайт. Е****м: цену не сбивать!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340768/#7358166",
+      "archive": ""
+    },
+    {
+      "date": "2012-03-05",
+      "time": "19:52",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Куплю инвайт. Е****м: не демпинговать!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340768/#7358177",
+      "archive": ""
+    },
+    {
+      "date": "2012-03-05",
+      "time": "19:58",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Подарю инвайт. Е****м  отдыхать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340768/#7358206",
+      "archive": ""
+    }
+  ]
+}

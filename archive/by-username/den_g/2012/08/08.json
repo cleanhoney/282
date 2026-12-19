@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-08",
+      "time": "16:36",
+      "account": "den_g",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: в идеале  да. Но на практике.\nКасаемо сабжа, мне, почемуто, изначально казалось, что он прав, еще когда большинство писало гневные комменты типа \"ч***у ебаного на кол, заебали, понаехали!!!1111один\". Так что я рад, что в его случае есть шанс, что все пройдет в рамках закона.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356386/#7899944",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-05-10",
+      "time": "21:15",
+      "account": "pakast",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Даёшь белых врачей в больницах для белых!.\nЧё за шовинизм, рассказывать про засилье татар и казахов  в Астрахани, то же самое, что про е****в в Одессе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/347487/#7587028",
+      "archive": ""
+    }
+  ]
+}

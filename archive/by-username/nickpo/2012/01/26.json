@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-26",
+      "time": "23:27",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Было б гораздо хуже, если б там орёл американский горел. Знаешь, почему? Кремлёвская звезда — родная.\n\nА вот у литовского е***я за окном не сразу определяется, что за страна–то такая. Потому что чужая она ему.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/335248/#7159528",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-18",
+      "time": "12:16",
+      "account": "PaFinder",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***й хочет Бога за бороду схватить, русский всю жизнь ноет, что это плохо потому, что самому это делать лень. Какого хрена в самой богатой природой стране на деревьях кульки и гандоны висят, а в проклятом ж**о–Израиле размером с Нью–Джерси на каменном дне выхаживают красивые сады? Точно заговор. И проклятый Даллес заливает ягу в подростков, и Киссинджер жгет кнопки в лифтах, и агенты моссада ссут в подъездах и блоггеры писателей наших украли. \"А я чо? А чо я?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/371841/#8235467",
+      "archive": ""
+    }
+  ]
+}

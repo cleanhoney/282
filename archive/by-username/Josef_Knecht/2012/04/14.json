@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-14",
+      "time": "12:01",
+      "account": "Josef_Knecht",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я же говорю — нет с нами больше [user].\nНастоящий бы ответил примерно так:\n\"Е***й, не пиши на русском\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/345169/#7512589",
+      "archive": ""
+    }
+  ]
+}

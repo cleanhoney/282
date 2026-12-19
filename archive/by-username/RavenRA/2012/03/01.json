@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-01",
+      "time": "23:23",
+      "account": "RavenRA",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Старый е*******й анекдот про бабушку, внучка, Богдана Хмельницкого и \"баба Сима, а кто это? Когда–то здесь жил такой народ — укгаинцы. Так вот это их национальный гегой\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340197/#7340127",
+      "archive": ""
+    }
+  ]
+}

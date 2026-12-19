@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-04",
+      "time": "09:13",
+      "account": "Gessador",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В Фольскваген помещаются ещё четыре е***я  два спереди и два сзади. Почему сзади только два? У них чемоданы с деньгами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/349923/#7674158",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-04",
+      "time": "10:31",
+      "account": "teonoman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: За Русь в толпе х***й взорвусь, за Будду ничего не буду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/349964/#7674335",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-04",
+      "time": "17:13",
+      "account": "Moroder",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: и ж****й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/350112/#7676380",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-04",
+      "time": "19:09",
+      "account": "Alaska_dance",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "на 35 лет? 30к? Ч***в что ли считал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/350120/#7676768",
+      "archive": ""
+    }
+  ]
+}

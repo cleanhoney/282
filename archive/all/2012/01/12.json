@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-12",
+      "time": "10:51",
+      "account": "tsin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты не прав, газ проиграл не я, а Тимошенко, и то относительно Украины.\n\nА разве ж****й азот тоже газ? (у меня 3 по физике пару десятков лет назад).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/333166/#7095329",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-12",
+      "time": "15:35",
+      "account": "Josef_Knecht",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Школа юного Ч*****а\nПокажем гну Ч****у разницу между его жалкими 146% и возможностями диртиэффекта?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/333218/",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-12",
+      "time": "18:49",
+      "account": "jovan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а я со всем соглашаюсь, и говорю тебе  не готов я контролировать институт модераторов, чувак, это реально беспонтовое занятие. Значит, мне нужен институт модераторовмодераторов, чтоб я уже его контролировал, с четвертого этажа. И модераторымодераторов очень быстро окажутся тоже х*****и или црушникамирасистами, надо будет с ними разбираться, и все это кажется мне таким наивным и нецелесообразным, что грех хотя бы не попытаться сделать чтоб мы все друг друга контролировали. Вдруг будет клево?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/333123/#7097846",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-12",
+      "time": "20:54",
+      "account": "ModusVivendi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: если бы спорт был полезен, на каждом турнике висело бы по три е***я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/333355/#7098338",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-12",
+      "time": "22:43",
+      "account": "arkhangelsk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "а почему на х********м крякозябры?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/333382/#7098828",
+      "archive": ""
+    }
+  ]
+}

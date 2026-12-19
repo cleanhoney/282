@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-16",
+      "time": "11:04",
+      "account": "Skornyak",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Буран сделали как двойной проект космический челнок — ресторан. Он не в убыток. А Чернобыль был устроен для геноцида украинцев проклятыми м*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/333780/#7111376",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-16",
+      "time": "13:31",
+      "account": "Skornyak",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "До чего е***и Израиль довели! путина на них нету!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/333806/#7112080",
+      "archive": ""
+    }
+  ]
+}

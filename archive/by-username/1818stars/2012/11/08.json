@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-08",
+      "time": "23:21",
+      "account": "1818stars",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Как эта, е*******я, про семьсорок?\n\nКто пришел ко мне в семь сорок утра,\nКто сломал мою дверь в семь сорок утра,\nКто пел и плясал в семь сорок утра,\nКто выл и стонал в семь сорок утра\n\nЯ кричу ему: — Ты кто?\nКто же ты, такой противный,\nКто, ну кто?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/365261/#8221922",
+      "archive": ""
+    }
+  ]
+}

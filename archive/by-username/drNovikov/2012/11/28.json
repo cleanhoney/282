@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-28",
+      "time": "23:14",
+      "account": "drNovikov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: при чем тут \"честность президента и неподкупность постовых\"?\n\n — Аааа! Ж********ы травят наших детей ГМО.\n — Нет, ж********ы не травят наших детей ГМО.\n — Да, я буду верить в единорогов и эльфов.\n\nДа, есть недобросовестные производители, но в глобальный заговор я не верю, особенно с учетом того, что почему–то не испытываю проблем с поиском вкусных продуктов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/383468/#8269083",
+      "archive": ""
+    }
+  ]
+}

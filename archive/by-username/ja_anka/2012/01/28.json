@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-28",
+      "time": "00:02",
+      "account": "ja_anka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: У ТП выработан инстинкт, что, типа, девушек бить нельзя, вот они своим телом и прикрывают всяких уебанов, ну как фашисты детями прикрывались, это из области: обозвать \"грязным х***м\", например, мужика в магазине, а потом выложить на ютьюб ролик \"кавказцы обижают русских девушек\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/335385/#7164820",
+      "archive": ""
+    }
+  ]
+}

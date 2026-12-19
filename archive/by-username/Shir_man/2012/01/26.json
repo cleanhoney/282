@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-26",
+      "time": "15:10",
+      "account": "Shir_man",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну а что может быть обидного в к****е? То есть анекдоты про смерть м*****я это весело, а х***л, это обидно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/335182/#7157011",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-26",
+      "time": "15:23",
+      "account": "Shir_man",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: нафиг на них обижаться  ведь мне \"к***п\" ухо режет меньше чем населению Украины \"х***л\", то есть я не могу позволить себе друзьям украинцам х***л  потому, что это не красиво и они могут обидеться. Но многие друзья оттуда используют слово к***п, и вы знаете  я еще ни одного русского не видел кого бы это задело или обидело.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/335182/#7157104",
+      "archive": ""
+    }
+  ]
+}

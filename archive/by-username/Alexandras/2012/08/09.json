@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-09",
+      "time": "13:27",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Николай Попов — не помолившийся и живой е***й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356457/#7903510",
+      "archive": ""
+    },
+    {
+      "date": "2012-08-09",
+      "time": "21:08",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\nУчись. Коротко, про тебя и правда.\n\nПугал Гаврила мордобоем\nГаврила стрелки забивал\nКогда противник согласился\nГаврила ж*******м насрал",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356481/#7905211",
+      "archive": ""
+    }
+  ]
+}

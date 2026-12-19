@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-10-16",
+      "time": "15:25",
+      "account": "Fury",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: поэтому какойто сопляк чуть не ударил моего отца в кафе? Ой, как им стыдно Не врубилась только, что немца смутило, русский язык или е*******я   внешность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/362848/#8133670",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-16",
+      "time": "15:34",
+      "account": "Fury",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: моя мать немного знает немецкий, смысл был понятен.\nА у вас какой комплекс, подозревать е****в в мании преследования?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/362848/#8133724",
+      "archive": ""
+    }
+  ]
+}

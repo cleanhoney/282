@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-29",
+      "time": "14:46",
+      "account": "Malabar",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Молдавия например живет сейчас без Москвы припеваючи. Литва, Грузия, Таджикистан тож.\n\nЭх помню в Перестройку х***ы говорили — \"Отделимся от м******й, мы их кормим\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339962/#7330422",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-05-22",
+      "time": "16:50",
+      "account": "eugentius",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: сей комментарий должен был быть размещен в посте, где ч*******ы устроили драку у ТЦ Европейского например.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/348740/#7628665",
+      "archive": ""
+    }
+  ]
+}

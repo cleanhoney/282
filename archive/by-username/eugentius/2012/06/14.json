@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-14",
+      "time": "08:16",
+      "account": "eugentius",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Если диск случайно раскололся, то ч******с может несколько раз случайно упасть печенью на перышко.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351233/#7716055",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-14",
+      "time": "11:27",
+      "account": "eugentius",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: для меня выходцы с гор, убивающие других людей из–за мелкого конфликта, были и будут ч*********и. Это мое мнение и убеждать меня в том, что они нормальные адекватные люди, и что Рафик просто оступился и вообще он хороший, меня не надо. Он — ч******с и точка, плевал я на толерантность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351233/#7716715",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-14",
+      "time": "12:52",
+      "account": "eugentius",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: когда я говорю \"ч******с\", я думаю о быдловатом звере с гор, коим и является мразь, убившая Ивана Агафонова. Я думал, что это понятно сразу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351233/#7717007",
+      "archive": ""
+    }
+  ]
+}

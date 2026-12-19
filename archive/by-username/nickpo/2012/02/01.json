@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-01",
+      "time": "13:21",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты гонишь феерическую хуйню. У тебя реально что–то с головой, проверься, не откладывая. Ты можешь внезапно стать опасным для прохожих — а ведь это ж родные е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/335449/#7184120",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-01",
+      "time": "15:08",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тебе, е***ю, сложно понять, что в деревне можно заниматься и производительным трудом. Как мои предки, к примеру.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/335449/#7184752",
+      "archive": ""
+    }
+  ]
+}

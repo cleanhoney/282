@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-12-28",
+      "time": "11:08",
+      "account": "NikVic",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Как обычно, понимать дух рождества нас учит е***й, нагулявшийся на \"рождественских распродажах\" протестантских штатов и решивший написать про это статью для русских. Спасибо, посмеялся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/399394/#8353013",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-28",
+      "time": "17:37",
+      "account": "NikVic",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "ivilai: Вот и расскажите это е****м. Только лучше дистанционно, чтобы не побили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/399394/#8353971",
+      "archive": ""
+    }
+  ]
+}

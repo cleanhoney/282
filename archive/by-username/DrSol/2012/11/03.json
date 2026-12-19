@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-03",
+      "time": "13:29",
+      "account": "DrSol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Какието ч******ы полезли в трансформатор на даче, в результате в дом пошло 380. Ч******ы со словами \"щас все исправим\" свалили по быстрому. В обесточенном доме больше суток ждали нормального электрика.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/364725/#8201249",
+      "archive": ""
+    }
+  ]
+}

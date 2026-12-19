@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-30",
+      "time": "01:05",
+      "account": "Coder_ak",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "http://www.youtube.com/watch?v=l02m6cePH а вот с этим Ветлу и победили.\nЯ б сказал, что ч*******а это какаято. Наталья приятнее внешне и мелодичнее на слух.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/346661/#7558143",
+      "archive": ""
+    },
+    {
+      "date": "2012-04-30",
+      "time": "12:29",
+      "account": "Skornyak",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну так дань м******м платим, а не наоборот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/346687/#7558646",
+      "archive": ""
+    },
+    {
+      "date": "2012-04-30",
+      "time": "19:29",
+      "account": "Armand_Inessa",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Талесман, ты опять обиделся на меня за чтото? Носишься весь день со своими минусиками как умалишенный, смешно ведь. Напиши уже инбокс и расскажи мне, какая я тупая овца и мерзкая ж*******я русофобкагрантососка, мне не привыкать подобные послания от местных патриотов получать.\n\nНу или добавь снова в социализм, как ты любишь, а то не все еще комментарии отминусованы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/346720/#7559347",
+      "archive": ""
+    },
+    {
+      "date": "2012-04-30",
+      "time": "22:51",
+      "account": "omant",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а напрасно. х***ы, конечно, многое продать горазды, но и воевать, если что, способны. думаешь, просто так от ядерного оружия отказались, без дули в кармане?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/346599/#7559634",
+      "archive": ""
+    }
+  ]
+}

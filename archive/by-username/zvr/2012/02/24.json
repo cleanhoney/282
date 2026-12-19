@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-24",
+      "time": "13:33",
+      "account": "zvr",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Блин, ребята. Как вы надоели. Стенания по поводу угнетений, похоже, в крови е********о народа и вообщемто понятно что забывать не стоит: история какникак. Однако зачем так часто нам напоминать об этом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339284/#7300329",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-24",
+      "time": "13:41",
+      "account": "zvr",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я не спрашивал \"зачем напоминать\", я спрашивал \"зачем так часто\". И да, вам не кажется, что е***и самые жуткие национолисты, если их \"минусуют\", то все тут же вокруг объявляются антисемитами?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339284/#7300396",
+      "archive": ""
+    }
+  ]
+}

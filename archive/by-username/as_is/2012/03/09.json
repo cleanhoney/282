@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-09",
+      "time": "00:59",
+      "account": "as_is",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: значит поехали по пунктам:\n1. трубу в блог притащили вы, вернее её отрезок  хоть и другом посте, и этим вы травмировали мне душу.\n2. какое отношение имеет израильское правосудие применительно к расистским высказываниям если вы приводили в пример  неких шахматистов и \"черножопых х**и\". вы, кстати кого имели ввиду?\n3. и если их признают невиновными то вашей в этом заслуги нет совсем  судя по комментариям",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/341106/#7372619",
+      "archive": ""
+    }
+  ]
+}

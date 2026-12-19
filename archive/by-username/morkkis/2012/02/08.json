@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-08",
+      "time": "10:07",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А не понятно? Он за космополитизм и не делит ученых на русских, американских, британских, грузинских.\nСмысла нет, все–равно 80% е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/336989/#7218671",
+      "archive": ""
+    }
+  ]
+}

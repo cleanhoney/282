@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-25",
+      "time": "16:02",
+      "account": "Kolbasevich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Зря тратились. Скоро е***и отожмут новые территории у семитов — и будет всё по–настоящему.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355135/#7853329",
+      "archive": ""
+    },
+    {
+      "date": "2012-07-25",
+      "time": "16:16",
+      "account": "Kolbasevich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "картинку удалил какой семит. Наверняка палестинец/ Вот маленькая, со ссылкой. И не говорите мне, что на dirty е*******е лобби:\n[image: http://img.leprosorium.com/1518659]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355135/#7853385",
+      "archive": ""
+    },
+    {
+      "date": "2012-07-25",
+      "time": "16:27",
+      "account": "Kolbasevich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: там написано — жили там вовсе не люди, а некие палестинопитеки. Но е*******и туда пинесли прогресс и мир!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355135/#7853428",
+      "archive": ""
+    }
+  ]
+}

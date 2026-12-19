@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-10-20",
+      "time": "03:37",
+      "account": "Rommor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Если только без агрессивных х*****в, тупых молдаван, жадных х****в, зажравшихся москвичей, донецкого быдла, фашиствующих галичан, омских наркоманов, праворульных приморцев, ну и белорусов, конечно. irony",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/363222/#8149137",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-20",
+      "time": "14:55",
+      "account": "StanPetrik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Обожаю таких е******к! Сама по себе — произведение современного искусства. Ну, да, и фотограф — молодец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/363330/#8150055",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-20",
+      "time": "20:31",
+      "account": "drNovikov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Чем это на \"Дёрти\" так шмонит, да еще и со звуком \"чпокчпок\"?\n\nКоля Геббельс опять ж***о обделался.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/363361/#8150830",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-20",
+      "time": "23:40",
+      "account": "bad_santa",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да понятно, но так ж***о срать после всего этого! Это или уровень просветления, недоступный для понимания, или старая добрая стезя \"жилжил, да ебанулся\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/363361/#8151296",
+      "archive": ""
+    }
+  ]
+}

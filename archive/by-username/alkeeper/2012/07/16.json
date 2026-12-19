@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-16",
+      "time": "12:00",
+      "account": "alkeeper",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "— Видите! — с горечью восклицает Генрих, обращаясь к Ризенфельду. — Поэтому мы и войну проиграли! Во всём виновата наша расхлябанная интеллигенция и е***и.\n— И велосипедисты, — добавляет Ризенфельд.\n— При чём тут велосипедисты? — в свою очередь удивляется Генрих.\n— А при чём тут е***и?\nЭрих Мария Ремарк. Черный Обелиск",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/354101/#7821952",
+      "archive": ""
+    }
+  ]
+}

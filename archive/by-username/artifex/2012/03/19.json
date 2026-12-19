@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-19",
+      "time": "10:45",
+      "account": "artifex",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: меня всегда поражала и вгоняла в священный трепет способность некоторых людей извлекать из простого набора символов новые сущности. Сядет такой человек за письменный стол, очинит перо — и понесутся в холодной степи орды азиатобольшевистской конницы, ж********ы плетут свои ядовитые сети, а хищные капитолийские ястребы терзают колыбель европейской цивилизации.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/342315/#7417129",
+      "archive": ""
+    }
+  ]
+}

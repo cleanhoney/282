@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-15",
+      "time": "12:31",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: По движениям четко видно. На (или \"в\", вечный х*******ч) Главной же!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/333669/#7108158",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-15",
+      "time": "16:17",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А, т.е. та ч*******я арифметика не была частью вашей жизни?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/333706/#7108847",
+      "archive": ""
+    }
+  ]
+}

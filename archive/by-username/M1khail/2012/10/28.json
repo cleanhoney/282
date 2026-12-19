@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-10-28",
+      "time": "16:11",
+      "account": "M1khail",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Он как бы говорит, что коли автоматов у нас нет, то можно попробовать затролить неугодное правительство.\nСтарый е*******й способ.\n\nP. S. Это не ирония.\nP. S. S. А вообще все это грустно конечно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/364062/#8177626",
+      "archive": ""
+    }
+  ]
+}

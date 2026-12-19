@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-11",
+      "time": "23:16",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А знаете да. Я тут на лепре получил по полной за то, что встал на защиту водителей в Люблино. Я оправдывал их утреннее движение задом тяжёлыми дорожными условиями. (Утром изза гигантской пробки на Люблинской улице по встречной полосе идет непрерывный поток машин задним ходом). Так лепра на меня накинулась с тумаками, что проблема не в условиях, а в том, что там живут одни х****и беспредельные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/350960/#7707049",
+      "archive": ""
+    }
+  ]
+}

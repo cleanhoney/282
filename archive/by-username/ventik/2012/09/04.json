@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-09-04",
+      "time": "09:00",
+      "account": "ventik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***и это из совсем другой оперы. Тут смеются не над конкретным человеком, а над собирательным образом. И опять же, у е****в (не каждого в отдельности, а всего этого образа) есть выбор  или пытаться нажиться на каждом, или не делать этого. Так же, как и у х****в есть возможность не есть сало. Или у русских не пить водку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/358966/#7995340",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-09",
+      "time": "21:52",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да ну. В постах Николая сплошные выкрутасы. Непонятно, говорит ли он когда–либо серьезно, или врождённый е*******й сарказм берет вверх. Вот и теперь не поймёшь, за кого он. Вроде против Галустяна, но Галустян  же за Путина. Тогда Коля выходит против Путина. Но не может кремлебот быть против Путина. Прям крышу сносит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/341225/#7375447",
+      "archive": ""
+    }
+  ]
+}

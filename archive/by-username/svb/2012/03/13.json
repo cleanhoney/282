@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-13",
+      "time": "15:45",
+      "account": "svb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: так он, значит, издевается, ж*******я морда! Пишет, что решать проблемы не будет, а сам, сука, решает!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/341676/#7392204",
+      "archive": ""
+    },
+    {
+      "date": "2012-03-13",
+      "time": "20:25",
+      "account": "svb",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Взглянул Первый Замсекретаря Генсовета на подпендосников и улыбнулся:\n— Что, подпендосники, ж*****е?\n— Ж****м помаленьку, бютюшка–свет Андрей Константиныч! — со вздохом молвят подпендосники.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/341714/",
+      "archive": ""
+    }
+  ]
+}

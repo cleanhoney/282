@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-06",
+      "time": "15:33",
+      "account": "bober_maniac",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Алтай не одобряет.\n\nНу и в Москве, очевидно, были вбросы за Прохорова — у него «хвост ч****а» торчит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340900/#7362252",
+      "archive": ""
+    },
+    {
+      "date": "2012-03-06",
+      "time": "15:44",
+      "account": "bober_maniac",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а если сделать шаг 0,1%, то график станет еще более ломаным, и появятся «пики ч****а» на 50%, 25%, 12,5% и кратных.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340900/#7362329",
+      "archive": ""
+    }
+  ]
+}

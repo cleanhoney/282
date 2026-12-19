@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-02",
+      "time": "02:34",
+      "account": "volk-kuraga",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Он потом своим так и скажет — \"Ну а что его слушать — он же е***й, ему насрать на нашу религию!\". И совершенно наплевать, сколько у него е*******х родственников и в каком колене. Достаточно хотя бы одного.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355728/#7878800",
+      "archive": ""
+    }
+  ]
+}

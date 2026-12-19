@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-19",
+      "time": "12:45",
+      "account": "Dedushka_shubin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Sher–Khan: Это ваш ответ, ваша точка зрения. Существует множество людей, которые скажут, что \"х**и, ч***и и узкоглазые\" нам не нужны ни в каком виде, а других мигрантов просто не бывает. Есть еще много разных точек зрения. Но государственной точки зрения, выраженной в законах, постановлениях, правилах, по этому вопросу нет. Есть частные мнения, претворяемые в жизнь полицейскими и хулиганами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351734/#7733736",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-19",
+      "time": "14:26",
+      "account": "kooklook",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ч***и в Бирюлево настолько деревянны",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351762/#7734370",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-19",
+      "time": "14:42",
+      "account": "AndecKey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ч****м можно позвонить: \"Отдел по борьбе с правонарушениями в области окружающей среды 392–9272\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351762/#7734461",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-19",
+      "time": "19:28",
+      "account": "Paang",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Каменская — тощая е*****а?!!?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351790/#7735828",
+      "archive": ""
+    }
+  ]
+}

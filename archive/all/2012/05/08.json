@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-05-08",
+      "time": "10:08",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да нет у Коли никаких взглядов. Он работает разрушителем всего маломальски конструктивного со стороны противников власти. Помогает ему в этом е*******й провокационный юмор.  Взгляды это другое, что–то серьезное и основательное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/347294/#7579111",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-08",
+      "time": "15:14",
+      "account": "Tehgnarr",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ж**ы съели, вестимо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/347316/#7579726",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-08",
+      "time": "20:33",
+      "account": "aXXel",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: пусть это будет мое мнения, но получилась ж*******е невыразительное говнишечко. Как будто они и сами не знали чего хотели на выходе получить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/347331/#7580372",
+      "archive": ""
+    }
+  ]
+}

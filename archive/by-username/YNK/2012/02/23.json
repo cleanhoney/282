@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-23",
+      "time": "18:53",
+      "account": "YNK",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nИдут Ленин и Троцкий по улице, видят: три большие буквы — МОС.\n— Что это? — спрашивает Ленин у Троцкого.\n— Не знаю.\n— И я не знаю. Спросим того евгея. Эй, товагищ, что это за вывеска?\nЕ***й перебегает на другую сторону и кричит в ответ:\n— Можете Оба Сдохнуть!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339183/#7296226",
+      "archive": ""
+    }
+  ]
+}

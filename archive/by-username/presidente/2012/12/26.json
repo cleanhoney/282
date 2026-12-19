@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-12-26",
+      "time": "05:30",
+      "account": "presidente",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Господи, страна унтерменшей. Вас даже завоёвывать не надо, вы сами все разъедетесь и всё оставите. Позорники. Е***й — молодец, уважаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/398295/#8345599",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-26",
+      "time": "14:24",
+      "account": "presidente",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Негры–е***и, охуеть... Если я расскажу об этом бабушке, она подумает, что я поехавший.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/398295/#8346935",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-26",
+      "time": "14:34",
+      "account": "presidente",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Бедная моя бабушка, что с ней только будет, когда она узнает, какие сейчас е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/398295/#8347002",
+      "archive": ""
+    }
+  ]
+}

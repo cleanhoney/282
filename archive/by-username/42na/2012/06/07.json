@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-07",
+      "time": "19:25",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Из поста мы узнаём, что Людмила Нарусова назвала Матвиенко тупой х*******й и обвинила Путина в смерти отца.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/350541/#7690662",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-07",
+      "time": "19:54",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Расходимся. Матвиенко не тупая х******а. А Путин Собчаку не помог.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/350541/#7690822",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-28",
+      "time": "01:59",
+      "account": "Туманный Еж",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: но может это было правильной политикой? Вот потом сказали что украинский  отдельный язык, и бац, мы с х*****и уже яростно пиздим друг друга по поводу газопровода и вообще просто так. Оно тебе надо? Или мне?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339228/#7321203",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-28",
+      "time": "05:25",
+      "account": "Туманный Еж",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ок, все твои (и мои) налоги разворовала партия жуликов и воров и вообще все пидорасы сверху донизу. Ок, не спорю. Всем пиздец, воду выпили е***и, социальные службы не работают. А тут, прикинь, в доме престарелых люди кушать хотят. Твои действия?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339708/#7321544",
+      "archive": ""
+    }
+  ]
+}

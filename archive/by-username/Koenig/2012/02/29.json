@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-29",
+      "time": "14:40",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я слышал там полно х***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340002/#7330384",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-29",
+      "time": "14:42",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну вот, свёл всё к деньгам. Ты что, е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340002/#7330392",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-29",
+      "time": "14:51",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Если вы встретили в Москве неядовитого х**а — так и знайте, он с Марса. Или просто Сталин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340002/#7330467",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-29",
+      "time": "15:47",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ура, опять х************я! Все, кто молится за то, чтобы ч***и и менты наконец попереубивали друг друга, смотрите и не говорите, что не видели — есть–таки Боженька на свете!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340002/#7330846",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-29",
+      "time": "16:16",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Если кто–то согласится качественно разжигать рознь между ментами и ч*****и, я готов платить ему в месяц рублей пятьсот и, думаю, окажусь не единственным инвестором. будешь на нас работать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/340002/#7331148",
+      "archive": ""
+    }
+  ]
+}

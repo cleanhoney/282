@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-07",
+      "time": "08:38",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Наверное\nХ******а, наверное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/353352/",
+      "archive": ""
+    },
+    {
+      "date": "2012-07-07",
+      "time": "10:52",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Кому ты рассказываешь про патриарха, ветеранов и спорт? Литовскому е***ю? У них отродясь не было ни того, ни другого, ни третьего. Была Игналинская АЭС — и ту просрали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/353244/#7796170",
+      "archive": ""
+    },
+    {
+      "date": "2012-07-07",
+      "time": "15:54",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Похоже, на Украине беда по–настоящему. Вуйко, это был просто юмор. Просто юмор, не наезд, не наброс, не ещё что–то. В слове \"х******а\" — только любовь, это очень нежное \"домашнее\" слово.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/353352/#7796691",
+      "archive": ""
+    }
+  ]
+}

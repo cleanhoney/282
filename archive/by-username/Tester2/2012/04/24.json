@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-24",
+      "time": "15:40",
+      "account": "Tester2",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: надо просто возмутиться!\nНахуй плитка! Нахуй деньги! Ты — оппозиционер! 228 — статья для разжигателей говна! Если не посадят, то соскочишь в великобританию — место, где е***й исаак спиздил тему всемирного тяготения у своего неудачливого коллеги. Рассадник демократии, мля.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/346166/#7543020",
+      "archive": ""
+    }
+  ]
+}

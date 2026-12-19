@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-06",
+      "time": "22:02",
+      "account": "krykov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:  Как великодержавный м*****ь, я, вроде бы, могу себе это позволить.\nЗавтра же уволю своего помощника–украинца.\nТы очень хороший человек! Мудак я, а не ты! Да, это я принадлежу к людям второго сорта, большинство из которых проживает в т. н. \"Украине\". Боже, только не делай этого! Не увольняй своего воображаемого помощника!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/364984/#8211280",
+      "archive": ""
+    }
+  ]
+}

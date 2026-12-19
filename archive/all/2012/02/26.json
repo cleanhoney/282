@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-26",
+      "time": "01:54",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это кусок грамманаци заклинания.\n Сколько время?\n Два е***я. Третий ж*д по веревочке бежит. Порусски будет \"который час\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339480/#7309634",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-26",
+      "time": "02:15",
+      "account": "Yaroste",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Невежественным людям промывают мозги? Подождите, вы хотите сказать что е***и так не делают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339479/#7309719",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-26",
+      "time": "03:36",
+      "account": "iangel",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Когда х***л родился  е***й заплакал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339480/#7309872",
+      "archive": ""
+    }
+  ]
+}

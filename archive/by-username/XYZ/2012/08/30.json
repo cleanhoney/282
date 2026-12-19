@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-30",
+      "time": "15:55",
+      "account": "XYZ",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Если деревенщина арабская, то и военщина должна быть е*******й, а не израильской. Тем более, что оба народа — семитские. Это я к тому, что пост немного странно написан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/358636/#7981722",
+      "archive": ""
+    }
+  ]
+}

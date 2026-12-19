@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-09-10",
+      "time": "22:12",
+      "account": "Naps2",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В Германии как и у нас \"Церковь отделена от государства. \"\nПоэтому это е***и сейчас лезут в светский \"монастырь\" со своими устоями.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/359539/#8015176",
+      "archive": ""
+    }
+  ]
+}

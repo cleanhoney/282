@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-12-19",
+      "time": "10:22",
+      "account": "Barceloneta",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Осталось ввести в официальный обиход \"м******й\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/395846/#8325978",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-19",
+      "time": "10:37",
+      "account": "Barceloneta",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Та я тех м********в на завтрак съем!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/395846/#8326031",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-19",
+      "time": "10:38",
+      "account": "Barceloneta",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Расстрелять м*****я!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/395846/#8326034",
+      "archive": ""
+    }
+  ]
+}

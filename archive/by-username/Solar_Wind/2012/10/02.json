@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-10-02",
+      "time": "15:56",
+      "account": "Solar_Wind",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Блин, знакомая песня. Хороший знакомый, вроде не глупый человек, от коллеги заразился, что весь мир захватили е***и и в Кремле тоже е***и сидят (даже Сам!), ну а далее все по стандарту",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/361569/#8083657",
+      "archive": ""
+    }
+  ]
+}

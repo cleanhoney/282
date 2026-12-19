@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-25",
+      "time": "01:09",
+      "account": "gosdep",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Мне кажется или Зорге выёбывается? Я к тому, что пост целиком состоит из ссылок на английском языке, это при том, что здесь все говорят порусски. Хотя тут есть и украинцы, белорусы, молдаване, казахи и другие ч***и.\n\nКороче, совесть нужно иметь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/342982/#7441485",
+      "archive": ""
+    },
+    {
+      "date": "2012-03-25",
+      "time": "13:59",
+      "account": "gosdep",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ч***и. Все люди ч***и в какойто мере.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/342982/#7442605",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-26",
+      "time": "10:44",
+      "account": "Indy_J",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Как отличить е*******х пиратов от прочих?\nДа тем, что на корабле е*******х пиратов рядом с черным флагом висит и белый — на всякий случай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/352328/#7759069",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-26",
+      "time": "10:53",
+      "account": "Indy_J",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да ладно, ну смешно же\nну вот смотрите, идут навстречу друг другу 2 е***я.\nНу все уже, дальше не надо ничего говорить — это смешно само по себе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/352328/#7759091",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-26",
+      "time": "12:52",
+      "account": "Indy_J",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это еще что, а е***и  е***и засланые в Россию! Вот где ужас!\n[image: https://cdn.jpg.wtf/futurico/d7/05/1369398050-d705737d978ea54a0ce15ae86b723cd2.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/352328/#7759637",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-22",
+      "time": "13:30",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: За каждое его предложение, я, конечно, не подпишусь. Пусть его бухтит своё.\nА время покажет, где он ж***о пукнул.\n* я, вообщето, обобщил сегодняшнюю тенденцию на БД, не более.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/338973/#7288353",
+      "archive": ""
+    }
+  ]
+}

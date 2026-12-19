@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-01",
+      "time": "12:36",
+      "account": "me",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а убийства по всему миру финансирует Фридман. Кражи и грабежи  Гусинский, е****в  Сорос, а просроченное мороженное  Алькайда.\nГлупости ты говоришь, цин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/352809/#7776315",
+      "archive": ""
+    }
+  ]
+}

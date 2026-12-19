@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-12-03",
+      "time": "18:26",
+      "account": "tako",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user], на самом деле там всё ещё хуже, наш ж**************й антипиндос самое главное упустил: у этого бездомного есть дом. Вернее, есть дом у его брата, и этот брат говорит, что мол мы его любим и наши двери всегда для него открыты, но этот стиль жизни он сам выбрал.\nПравда, и с ботинками [user] тоже пропустил важную нотку: там не только \"они больших денег стоят\", там \"меня за такие могут и убить\". Что, скорее всего, возможно: как мы знаем, в пиндостане и за меньшее бездомных негров линчуют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/386828/#8280469",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-03",
+      "time": "20:14",
+      "account": "Alex_Goodwin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ж**ы испокон веков торговле мешали!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/386555/#8280723",
+      "archive": ""
+    }
+  ]
+}

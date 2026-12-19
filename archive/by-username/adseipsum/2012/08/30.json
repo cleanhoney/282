@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-30",
+      "time": "11:29",
+      "account": "adseipsum",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Согласен, кроме КПДВ, остальное ж******о. Вот если бы на Украине устроили автосалон, особенно в Харькове, Кривом Рогу и Николаеве.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/358605/#7980478",
+      "archive": ""
+    }
+  ]
+}

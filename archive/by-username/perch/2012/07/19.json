@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-19",
+      "time": "20:16",
+      "account": "perch",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: бред какой то — Септуагинты — это древнейший перевод Ветхого завета на древнегреческий, который принят православной церковью почти в качестве канонического.\nТам нет ни слова о троичности Б–га.\nПод термин \"ж***********х\" можно ныне отнести мусульман и остальных псевдохристианских сект, типа Иеговистов и тому подобное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/354401/#7834059",
+      "archive": ""
+    }
+  ]
+}

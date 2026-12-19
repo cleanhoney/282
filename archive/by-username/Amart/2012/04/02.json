@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-02",
+      "time": "08:06",
+      "account": "Amart",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nТелефонный звонок.  Общество \"Память\" слушает.\n С вами говорит Рабинович. Скажите пожалуйста, действительно е***и\nпродали Россию?\n Да, да, продали, е*******я морда! Что тебе еще нужно?\n Я хотел узнать, где я могу получить свою долю?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/343818/#7471319",
+      "archive": ""
+    }
+  ]
+}

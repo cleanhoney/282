@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-21",
+      "time": "14:27",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Найдена причина агрессивности е****в. Мы всё голову ломали, 6 тыс. лет ломали. Им.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/354778/",
+      "archive": ""
+    },
+    {
+      "date": "2012-07-21",
+      "time": "14:53",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Он бы стал е****м. Гм. Он и так…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/354778/#7839300",
+      "archive": ""
+    },
+    {
+      "date": "2012-07-21",
+      "time": "16:52",
+      "account": "pomorin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: 2 е***я — 3 партии, 3 е***я — партизанский отряд.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/354778/#7839440",
+      "archive": ""
+    },
+    {
+      "date": "2012-07-21",
+      "time": "17:46",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Нечестно писать такие посты в субботу, Коля. Е***и даже побить тебя за него сегодня не смогут :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/354778/#7839521",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-02",
+      "time": "08:06",
+      "account": "Amart",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nТелефонный звонок.  Общество \"Память\" слушает.\n С вами говорит Рабинович. Скажите пожалуйста, действительно е***и\nпродали Россию?\n Да, да, продали, е*******я морда! Что тебе еще нужно?\n Я хотел узнать, где я могу получить свою долю?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/343818/#7471319",
+      "archive": ""
+    },
+    {
+      "date": "2012-04-02",
+      "time": "12:17",
+      "account": "Bremaver",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Наконец–то новую ж******ь привезли, от другой марки. Эх, заживем!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/343961/#7471994",
+      "archive": ""
+    },
+    {
+      "date": "2012-04-02",
+      "time": "16:43",
+      "account": "johnny1",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Нет бы подарить! Вот она исконно е*******я душа!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/343994/#7473094",
+      "archive": ""
+    }
+  ]
+}

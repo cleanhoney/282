@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-10-16",
+      "time": "08:27",
+      "account": "moi-moi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну что вы, а как же любимый е*****и спорт альпинизм?\n\"Группа израильских альпинистов в очередной экспедиции обошла гору Эверест\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/362828/#8131975",
+      "archive": ""
+    }
+  ]
+}

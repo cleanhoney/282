@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-10",
+      "time": "20:10",
+      "account": "harlam",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:Бля, полез в профайл, \"позырыть, скока набежало\" хоч и х***л (ну, в смысле, гражданин Украины)\nП.С эт, 6 есть. я согласен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/344780/#7500228",
+      "archive": ""
+    }
+  ]
+}

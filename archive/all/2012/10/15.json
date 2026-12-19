@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-10-15",
+      "time": "07:35",
+      "account": "gazgolder",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Давайте я отвечу за ч****а.\nКомиссия ведь тоже голосует на этом участке. Лена опускала в урну бюллетени членов комиссии.\nВ общем, есть нарушение, но фальсификации нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/362733/#8127863",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-15",
+      "time": "10:14",
+      "account": "volavolko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Да все нормально, просто у Ч****а своя система исчисления. Не кипишуйте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/362736/#8128259",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-15",
+      "time": "13:02",
+      "account": "komm",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Интересно, каким способом он предлагает высказывать населению свое недовольство властью? Может ч*******м голосованием? )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/362751/#8128868",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-15",
+      "time": "15:43",
+      "account": "boriskb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Если бы спорт был полезен, на каждом турнике по три е***я висели бы\n© Не помню",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/362750/#8129675",
+      "archive": ""
+    }
+  ]
+}

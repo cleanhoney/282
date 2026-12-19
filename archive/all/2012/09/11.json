@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-09-11",
+      "time": "00:27",
+      "account": "den_g",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну должны ж они как–то в ответ обзываться. С м*******и штука спорная ибо Восточная Украины — это все–таки совсем не Россия, а вот хуесос нквдешный — это универсальная формулировка. Так можно даже Черчилля назвать при желании.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/359538/#8015659",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-11",
+      "time": "14:15",
+      "account": "oxigen",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Мда.\nСсылка без поста по которой заезженый ч*******й боян.\nЗаплюсована по самое немогу.\n\nпиздец",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/359606/#8017167",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-11",
+      "time": "14:27",
+      "account": "viggen",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***й — дворник\nТеща — целка\nЧ***в не врет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/359606/#8017223",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-11",
+      "time": "14:50",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты неправильный е***й. Так и запишу тебе в профиле. И запятых тебе полведра.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/359603/#8017307",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-11",
+      "time": "17:23",
+      "account": "svb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А Эксперов поморщился и подумал: \"Проклятый ч******с!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/359620/#8017838",
+      "archive": ""
+    }
+  ]
+}

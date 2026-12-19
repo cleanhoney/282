@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-12",
+      "time": "02:41",
+      "account": "svb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ты что за ж******о? Давай, до свиданья!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/350985/#7707655",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-12",
+      "time": "03:29",
+      "account": "svb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: нет, антисемит, не станешь. Както так получается, что ж*****ы плохо кончают. Всегда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/350989/#7707750",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-12",
+      "time": "04:03",
+      "account": "svb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а, мусор и ж****д в одном флаконе. Какая гармония.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/350989/#7707770",
+      "archive": ""
+    }
+  ]
+}

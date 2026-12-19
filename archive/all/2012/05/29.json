@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-05-29",
+      "time": "10:52",
+      "account": "Queee",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Думаете, что ч***и адекватно отнесутся к апелляционному троллингу? Сомневаюсь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/349438/#7652649",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-29",
+      "time": "11:42",
+      "account": "Pavol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это дело рук ч********в, а вот какой религией они прикрываются, мне лично до п***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/349438/#7652876",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-29",
+      "time": "15:08",
+      "account": "Bodhidharma",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Х***к спустившийся с горы создал СМИ [x]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/349461/#7653974",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-29",
+      "time": "18:18",
+      "account": "marabou",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Шо эта за Эрнест Йонг? Е***й штоле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/349498/#7654992",
+      "archive": ""
+    }
+  ]
+}

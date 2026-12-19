@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-27",
+      "time": "15:37",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\nKoшка бросила котят? Из за е****в, говорят!\nЗайку бросила хозяйка? Эмигрировала в Хайфу!\nВот кончается вода. — рифмы не надо и так все ясно.\nНаша Таня громко плачет. Абрам украл у нее мячик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/335333/#7162353",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-27",
+      "time": "16:00",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Коленька, а чем же тебе мой трехстопный хорей, через белый стих третьей строки, превращающийся в четырехстопный хорей последней стоки–апофеоза  не мил?\nЯ думаю, что тебе, как е***ю, просто недоступно наслаждение красотой русского слова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/335333/#7162513",
+      "archive": ""
+    }
+  ]
+}

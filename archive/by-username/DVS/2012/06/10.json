@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-10",
+      "time": "13:50",
+      "account": "DVS",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n— Еще через пaру поколений aмерикaнцы будут думaть, что индейцев истребили в резервaциях русские…\n— Скорее негры и лaтиносы будут думaть, что белых aмерикaнцев в резервaциях истребили русские е***и.\n\nБеседует индеец с коренным жителем Нью–Йорка. Горожанин:\n— Ну, как вам наш город?\n— Просто прекрасно! А как вам наша страна?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/350839/#7701973",
+      "archive": ""
+    }
+  ]
+}

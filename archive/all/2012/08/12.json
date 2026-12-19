@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-12",
+      "time": "00:36",
+      "account": "Joe_Hurma",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А еще он ест детей, ух ж*******я рожа! Проходу нет от этих масонов! Ишь фамилия — Фарбер, сразу видно, что ж*д. Сталина на них нет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356677/#7912040",
+      "archive": ""
+    },
+    {
+      "date": "2012-08-12",
+      "time": "01:03",
+      "account": "dobrWobr",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ч***в тебя побери",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356684/#7912126",
+      "archive": ""
+    },
+    {
+      "date": "2012-08-12",
+      "time": "06:18",
+      "account": "Alexzonder",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Если бы спорт был действительно полезен, на каждом турнике висело бы по пять е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356686/#7912449",
+      "archive": ""
+    },
+    {
+      "date": "2012-08-12",
+      "time": "20:37",
+      "account": "kurish",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Сидит х***л в лифте, гадит. Заходит втоpой, с дымящейся сигаpетой в зyбах.\n1 (кpяхтя): — А вы навеpное..ы–ы–ы..из Москвы?..\n2: –Да, из Москвы. А как вы yзнали?\n1: –А y нас в лифтах..ы–ы..не кypят..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356740/#7914180",
+      "archive": ""
+    }
+  ]
+}

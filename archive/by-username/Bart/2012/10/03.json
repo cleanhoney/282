@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-10-03",
+      "time": "10:44",
+      "account": "Bart",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: проблема в том, что в этом случае вопрос веры.\n\nТы веришь или Шевченко или Медведеву. Мне не нравится Шевченко, я не верю Медведеву. Поэтому я говрою, что хуй его знает что там было.\n\nВы же говорите, что стреляли, потому что они ч***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/361638/#8086624",
+      "archive": ""
+    }
+  ]
+}

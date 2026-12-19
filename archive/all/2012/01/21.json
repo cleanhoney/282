@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-21",
+      "time": "11:40",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: мыто как раз всегда подкрепляем, не пизди, умный е***й :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/333822/#7134985",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-21",
+      "time": "14:27",
+      "account": "dimasya",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Да ну, хрень. Действительно, проще на \"х**е за сотку\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/334548/#7135325",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-21",
+      "time": "18:11",
+      "account": "cinema",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Welcome to the club, Barak!\nЕ***и приговорили Барака Обаму к смерти",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/334615/",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-21",
+      "time": "19:36",
+      "account": "pocketkarma",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Вот вроде русский протоиерей,\nа смотришь по повадкам — так е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/334621/#7136246",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-21",
+      "time": "20:54",
+      "account": "maikl_never",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну, выто, старый е***й и эмигрант  объясните, чем Maikl плохой? Я спрашиваю на дерти  мне не отвечают. Просто хамят. Чем Майкл плохой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/334601/#7136480",
+      "archive": ""
+    }
+  ]
+}

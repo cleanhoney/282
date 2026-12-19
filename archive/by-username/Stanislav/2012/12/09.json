@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-12-09",
+      "time": "02:32",
+      "account": "Stanislav",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Этот рейтинг — он объективный (то есть основан на числах, точных расчётах). Да, там есть некоторые пункты, которые основываются на \"экспертном мнении\", но их меньшинство. Почитайте как этот рейтинг создаётся. Никто не говорит, что он не ангажирован совсем, однако отвечать на цифры фразой \"а у вас негров линчуют\" — это как отвечать на акт Магнитского запретом американским сенаторам въезжать в Саратовскую область — нелепо и смешно. Так что ж******о.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/390195/#8295772",
+      "archive": ""
+    }
+  ]
+}

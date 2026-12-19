@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-31",
+      "time": "14:45",
+      "account": "OldDimon",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Простая \"е*******я\" операция — и теперь приходится читать справа налево.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/358617/#7984971",
+      "archive": ""
+    },
+    {
+      "date": "2012-08-31",
+      "time": "19:24",
+      "account": "PentagramPro",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Коварный Сталин на деньги, украденные у великих украинцев, построил мрачную студию \"Союзмультфильм\", где хитрые е***и отсняли этот мерзкий \"Ну, погоди!\". Все для того, чтобы развалить древнюю и духовную российскую цивилизацию. Я очень рад, что у госдумы, олицетворяющей добро в нашем жестоком мире разума, наконецто дошли руки до его запрета.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/358705/#7985916",
+      "archive": ""
+    }
+  ]
+}

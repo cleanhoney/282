@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-08",
+      "time": "06:16",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я не понял юмора. Нет, не то что не понял юмора, а вообще ничего не понял. Что ты имел ввиду? Девушка–зомби кушает яблоко. Почему х******а? Это как–то связано с украинской поговоркой: не съем, а понадкусываю? Но она явно съест.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/353352/#7798076",
+      "archive": ""
+    }
+  ]
+}

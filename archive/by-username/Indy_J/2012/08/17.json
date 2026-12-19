@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-17",
+      "time": "15:23",
+      "account": "Indy_J",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: не общайся с е*****и! так там написано",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/357326/#7934995",
+      "archive": ""
+    },
+    {
+      "date": "2012-08-17",
+      "time": "21:19",
+      "account": "Indy_J",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я это к тому, что есть ситуации более печальные чем у вас. Вот например еще одна, ваши родители Гитлер, а вы е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/357326/#7937293",
+      "archive": ""
+    }
+  ]
+}

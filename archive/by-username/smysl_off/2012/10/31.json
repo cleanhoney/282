@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-10-31",
+      "time": "13:03",
+      "account": "smysl_off",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В смысле не любит, воров, насильников, х***й, нациков, РПЦ. Да и половина постов в стиле \"сраная рашка катиться в сраное говно\". Один в один как у нее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/364355/#8188430",
+      "archive": ""
+    }
+  ]
+}

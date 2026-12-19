@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-24",
+      "time": "12:35",
+      "account": "fedyamsu",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nРжевский, скучающим офицерам:\n— Господа, а давайте меряться пиписьками. У меня, например, 35 сантиметров!\n— А у меня 146…\n — Идите на хуй, Ч***в, вы не из этого анекдота!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339269/#7300020",
+      "archive": ""
+    }
+  ]
+}

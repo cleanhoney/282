@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-05-22",
+      "time": "00:05",
+      "account": "UncleKUSH",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: два первых ваших тезиса безусловно верны, а вот в третьем вы как–то ж***о обкакались… Ложь (по определению) — это сознательное введение человека в заблуждение. А используется для этого враньё, фрагменты правды (\"полуправда\", \"четвертьправда\") или другие демагогические приемы — уже не важно. И если в кинохронике показать блюющих вмазавшихся хиппи, то как человек не знающий правды поймет что такое Вудсток на самом деле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/348558/#7625458",
+      "archive": ""
+    }
+  ]
+}

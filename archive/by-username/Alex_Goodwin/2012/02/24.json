@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-24",
+      "time": "17:08",
+      "account": "Alex_Goodwin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вычислять я их буду по нац. признаку. убить всех черножопых!  будет приказ. а то, что они бандиты  мотивация, не более. мотивации в истории были разные. е***и рейху тоже мешали  не тем, что они е***и. они там чо, народ же немецкий по миру пустили, жировали и вообще  гады и сволочи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339284/#7302083",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-24",
+      "time": "17:21",
+      "account": "Alex_Goodwin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ведущая роль в культивировании антисемитизма принадлежит е****м)\nих положение было таково, что их было нужно и удобно ненавидеть.\n\nцерковь нельзя оправдать. эти пидарасы правили именем Бога, чьи слова они толковали и правили чуть не ежегодно. церковь, попимо всего прочего  мощнейшая движущая сила атеизма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/339284/#7302146",
+      "archive": ""
+    }
+  ]
+}

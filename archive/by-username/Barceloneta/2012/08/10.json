@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-10",
+      "time": "14:55",
+      "account": "Barceloneta",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А, да, он е***й из Москвы. За решеткой ему и место.\n\nГлас народа — страшная штука!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356573/#7908089",
+      "archive": ""
+    },
+    {
+      "date": "2012-08-10",
+      "time": "17:50",
+      "account": "Barceloneta",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:  Как е***и, выведенные Моисеем из рабства Египетского, вымрут полудикие, глупые, тяжелые люди русских сел и деревень\n\nВообще, жалко что эту тему поднимают только в сети, ее нужно озвучивать на общенациональном уровне. Иначе страна никогда не выйдет из порочного круга революция — мудаки у власти — надоело — революция.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356573/#7909004",
+      "archive": ""
+    }
+  ]
+}

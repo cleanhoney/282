@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-07",
+      "time": "15:07",
+      "account": "IMA",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Пасха — для меня и для значительного числа граждан РФ — вообще не праздник.\nНи один здравомыслящий человек не станет отмечать Песах (\"миновал\", по древне–е******и) — день, когда злобный иудейский божок уничтожил всех первенцев Египта. Да, христиане переделали праздник, но его кровавые корни торчат наружу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/341010/#7366856",
+      "archive": ""
+    }
+  ]
+}

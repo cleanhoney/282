@@ -1,0 +1,71 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-16",
+      "time": "05:07",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ставлю рупь, что этот комментарий написал е***й: \"и вашим и нашим\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/367941/#8230575",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-16",
+      "time": "05:29",
+      "account": "iAsylum",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это е***и так решили?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/368843/#8230581",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-16",
+      "time": "10:52",
+      "account": "Misha_Che",
+      "community": "foto",
+      "kind": "comment",
+      "quote": "а где х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/365806/#8230934",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-16",
+      "time": "20:40",
+      "account": "Rara_avis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Нео–Сеул из Облачного Атласа.\nА вообще у корейцев сумасшедший потенциал, это е***и Азии, если еще объединятся — то весь мир захватят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/370763/#8232472",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-16",
+      "time": "21:20",
+      "account": "Kylesh",
+      "community": "nickpo",
+      "kind": "comment",
+      "quote": "Уголок nickpo?! Так вот что будет, когда от нас отстанут все е***и, поляки и проклятые янки..  Ойб я, кажется, не  туда пишу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/370823/#8232572",
+      "archive": ""
+    },
+    {
+      "date": "2012-11-16",
+      "time": "21:38",
+      "account": "Paang",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: этожеочевидно. Х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/370831/#8232616",
+      "archive": ""
+    }
+  ]
+}

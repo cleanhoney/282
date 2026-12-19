@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-22",
+      "time": "13:39",
+      "account": "rongo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nРозмова в Верховній Раді. Хоче виступити одиз депутатів:\n— А можна я про м******в скажу?\n— Ні, не можна, бо це націоналізм.\n— А тоді можна про ж***в?\n— Ні, теж не можна, бо це теж націоналізм.\n— А я тоді про екологію скажу.\n— Ну кажи.\n— Люди, що ж це з нашою країною поробилося: Ліси повирубували, річки повисихали, нема де ні м*****я повісити, ні ж**а втопити.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/354818/#7841363",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-10-16",
+      "time": "15:49",
+      "account": "Bodhidharma",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"судить о всех людях одной национальности оптом, глупо\"\n\nОй, как им стыдно… Не врубилась только, что немца смутило, русский язык или е*******я внешность.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/362848/#8133783",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-16",
+      "time": "15:51",
+      "account": "Bodhidharma",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Не врубилась только, что немца смутило, русский язык или е*******я внешность\"\n\"моя мать немного знает немецкий, смысл был понятен\"\n\nРазберись со своим потоком сознания  ведёшь себя как ТП.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/362848/#8133789",
+      "archive": ""
+    },
+    {
+      "date": "2012-10-16",
+      "time": "16:25",
+      "account": "Bodhidharma",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В историю, пожалуй, \"углубляться\"  вечно вы ж**ы коверкаете русский язык, наверное за это немец вас и пытался ударить:))) ))))))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/362848/#8134004",
+      "archive": ""
+    }
+  ]
+}

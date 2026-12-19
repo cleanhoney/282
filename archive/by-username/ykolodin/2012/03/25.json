@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-25",
+      "time": "21:55",
+      "account": "ykolodin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да. Так тоже можно сказать. Короче говоря, дело в любом случае дойдёт до суда, украинская сторона просто хочет, чтобы в суд подавал Газпром. Или суд — или новогоднее шоу с отключением Европе газа, рассказами по путиновизору, что \"проклятые х***ы опять воруют газ\", и потом все равно суд. Тут без вариантов. Иначе этот вопрос с \"братской\" Россией решить невозможно.\n\nПонятно, что и платить за три сковородки при желании получить одну здесь тоже никто не будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/343084/#7444324",
+      "archive": ""
+    }
+  ]
+}

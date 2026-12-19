@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-29",
+      "time": "20:07",
+      "account": "TalesMan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nСидят у обочины людной пешеходной улицы двое нищих. Возле одного табличка «е***й», возле другого — «русский». «Е***ю» никто ничего не подает, мордой ж*******й обзывают, «русскому» деньги так и летят. Наконец, жалостливый прохожий обращается к «е***ю»:\n— Ты бы хоть табличку сменил, что ли. Никто же тебе ничего не даст.\n«Е***й» обращается к «русскому»:\n— Хайм, ты глянь на этого поца! Он еще будет нас учить, как делать коммерцию!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/384230/#8271592",
+      "archive": ""
+    }
+  ]
+}

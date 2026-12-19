@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-22",
+      "time": "01:05",
+      "account": "gosdep",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Согласен с обеими пунктами. А ещё хочу отметить превосходный дубляж — е*******й акцент удался, а сцены с арабскими \"террористами\" так вообще улёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/345864/#7535891",
+      "archive": ""
+    }
+  ]
+}

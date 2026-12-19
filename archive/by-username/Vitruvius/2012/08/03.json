@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-03",
+      "time": "22:23",
+      "account": "Vitruvius",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Собрал Директор Восточноукраинского центра, опубликовала газета «2000», не сомневаюсь, что у директора Заподноукраинского центра статья напечатана в газете «Клятый К***п» давала зеркально противоположную и не менее искаженную картину.\n\n–Мальчики, у меня длинее! –Дура! У  тебя, вообще письки нет! –У меня по модулю длиннее!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355999/#7885725",
+      "archive": ""
+    }
+  ]
+}

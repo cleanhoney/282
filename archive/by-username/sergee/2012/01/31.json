@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-31",
+      "time": "00:23",
+      "account": "sergee",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну здравствуйте, приехали. То, что Лукашенко с кошкой сравнил  это ещё ладно, но Беларусь с лотком кошачьим Вы ещё удивляетесь, почему м*******и называют и русских не любят? Разговор окончен, доброй ночи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/335262/#7176643",
+      "archive": ""
+    }
+  ]
+}

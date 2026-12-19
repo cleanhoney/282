@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-12-12",
+      "time": "00:40",
+      "account": "volavolko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ему за братьев–х****в обидно.\nИ этот человек предлагает мне проанализировать мою \"эмоциональную бессодержательную речь\" после это после его фразы \"Господи опять совкодрочеры с любимым Сталином\"\nУровень адеквата зашкаливает, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/390796/#8303602",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-12",
+      "time": "12:49",
+      "account": "Fury",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: мы перешли на \"ты\"?\nДаже в Википедии: политическое движение, целью которого является объединение и возрождение е********о народа на его исторической родине — в Израиле.\nВсе остальные варианты — бред антисемитов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/391310/#8304815",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-12",
+      "time": "15:50",
+      "account": "IMA",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну верь, с кем не бывает. У меня только один вопрос:\n — Ты веришь в невидимого розового единорога или в древне–е********о божка?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/392051/#8305520",
+      "archive": ""
+    }
+  ]
+}

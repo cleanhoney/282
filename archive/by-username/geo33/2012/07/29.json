@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-29",
+      "time": "22:41",
+      "account": "geo33",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Владимир — был такой е******к. И не не князь он, а приемный сын.\nПочему е******к? В летописях есть фраза одной из княжен, которую сватали за него — \"А зачем мне реббич?\"\nВот этот козел, сын реббе и стал началом избиения Руси христианами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355417/#7865984",
+      "archive": ""
+    }
+  ]
+}

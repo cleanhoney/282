@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-13",
+      "time": "01:17",
+      "account": "Gorshkoff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я не совсем понимаю, причем здесь её перфоманс с говном?\nА если б она взяла и ж*******м на карту СССР плеснула?\nНу, не здоровится ей, в психическом плане. Можно только пожалеть, чего ж на больных злиться?\n\nА эта картинка, если это её, очень здоровская и остроумная.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/349820/#7710371",
+      "archive": ""
+    },
+    {
+      "date": "2012-06-13",
+      "time": "19:08",
+      "account": "Gorshkoff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: девушкойх*******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351063/#7714083",
+      "archive": ""
+    }
+  ]
+}

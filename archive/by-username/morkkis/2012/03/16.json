@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-16",
+      "time": "17:06",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Я рад желанию дерти.ру познать иудейскую культуру, ведь всем известно, что тут все е***и, кроме монгола, который не е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/342062/#7408399",
+      "archive": ""
+    },
+    {
+      "date": "2012-03-16",
+      "time": "17:26",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Для настоящего е***я разницы нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/342062/#7408496",
+      "archive": ""
+    },
+    {
+      "date": "2012-03-16",
+      "time": "22:41",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Все–равно е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/342062/#7409698",
+      "archive": ""
+    }
+  ]
+}

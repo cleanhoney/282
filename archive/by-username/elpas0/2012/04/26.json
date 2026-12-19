@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-26",
+      "time": "11:52",
+      "account": "elpas0",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну, ради справедливости, всё же ваш диалог выглядит скорее так:\n\n — Я торчу от Микки Мауса, он охуенен, няша и защитник Земли.\n\n — Микки Маус гондон, пидор, зек, наркоман и барыга, продал Россию ж***м.\n\n — Ты урод.\n\n — Нет, ты.\n\n — Нет, ты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/346240/#7548527",
+      "archive": ""
+    }
+  ]
+}

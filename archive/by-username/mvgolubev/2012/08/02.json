@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-02",
+      "time": "12:09",
+      "account": "mvgolubev",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: > быть ему каким–нибудь полпредом или начальником.\n\nАга, в Е*******м автономном округе.\n\"По недостоверным источникам, вы тут все е***и\" — начнёт он свою речь в новой должности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355728/#7879782",
+      "archive": ""
+    },
+    {
+      "date": "2012-08-02",
+      "time": "13:55",
+      "account": "mvgolubev",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "vklvikl: Уже сейчас есть объявления вида \"кавказцы в добрые руки\" или \"дрова, пиленные ч*****и\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355839/#7880197",
+      "archive": ""
+    }
+  ]
+}

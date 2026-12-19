@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-08",
+      "time": "21:00",
+      "account": "Neman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это вы по своим наивным представлениям считаете, что не стоит. Когда говорят \"черножопые х**и\"  тоже вроде, не опасно. А потом шахматистов начинают резать которые лицом не вышли. Вы считаете, что слово  это несерьезно? Вам ненависти мало? Мало крови?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/341106/#7371747",
+      "archive": ""
+    }
+  ]
+}

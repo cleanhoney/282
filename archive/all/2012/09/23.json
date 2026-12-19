@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-09-23",
+      "time": "13:26",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "В первый раз? А другой Илья, от которого ее отговаривал Путин, он наверняка тоже использовал ее деньги. Я бы посоветовал Ксюше записать список самых распространённых фамилий, которыми как правило  нарекают е*******х мальчиков, чтобы она внесла их в группу риска по жмотству: Илья, Михаил, Борис.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/360786/#8054206",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-23",
+      "time": "16:39",
+      "account": "aXXel",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну вот вы же не уезжаете из России пока ч***и и пьяные менты друг друга не передавят, так чего другим такого желаете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/360792/#8054518",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-23",
+      "time": "16:51",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Потому что е***и  богоизбранный народ, что тут неясного? А русские алкаши и деграданты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/360712/#8054539",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-23",
+      "time": "18:03",
+      "account": "6apcuK",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: блин, как же заставить е****в жертвовать бабло неевреям? это будет ответ на главный вопрос жизни, вселенной и всего такого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/360712/#8054667",
+      "archive": ""
+    }
+  ]
+}

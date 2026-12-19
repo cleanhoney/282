@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-12-25",
+      "time": "09:22",
+      "account": "Bart",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да–да, ч***и виноваты во всем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/397903/#8342836",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-25",
+      "time": "14:06",
+      "account": "Kallipiga",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не знаю, на мой взгляд арабы представляют бОльшую опасность чем е***и и США.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/398295/#8343547",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-25",
+      "time": "14:34",
+      "account": "presidente",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: То есть с этими странами можно поступать как хочешь? Можешь всех убить, можешь правительство свергнуть, можешь устроить экономическую блокаду, так получается? А кому–то до одного места Россия, её тоже можно уничтожить?\nЕ***и ближе, чем мусульмане с шариатом? Хахаха, ты досов ещё не видела.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/398295/#8343633",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-25",
+      "time": "14:47",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Удачи\n\nКлассическая слива! Наливная, сочная. Каноническая.\n\nДевушка, идите–ка вы лучше в одноклассники, \"классы\" видео в ленте ставить.\nСколько классов заслуживает видео про е****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/398295/#8343691",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-25",
+      "time": "17:23",
+      "account": "Barlog",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: после этого на кирпичных заводах ч********а будут работать не русские рабы, а усыновлённые детдомовцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/398244/#8344249",
+      "archive": ""
+    }
+  ]
+}

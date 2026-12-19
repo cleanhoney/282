@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-03",
+      "time": "11:38",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: с чего ты взял про оскорбления? М*****ь — очень себе приличное слово, ещё Шевченко его в Кобзарь вставлял периодически. Ж*д — старое славянское название е****в, или \"12 стульев\" теперь запретить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355930/#7883420",
+      "archive": ""
+    }
+  ]
+}

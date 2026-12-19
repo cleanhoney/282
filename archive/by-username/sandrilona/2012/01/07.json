@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-07",
+      "time": "21:01",
+      "account": "sandrilona",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: И впрямь фраза замечательная.\nОбкакают потому, что вновь упоминание о \"нациках\"? Мне было бы интересно узнать о е****х в Рейхе, это ж такое выпирающее несоответствие, как мимо пройти?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/332628/#7077214",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-06",
+      "time": "10:57",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Веник, конечно, еще тот кракозёбер и виложопый нечистоплотник. Но Ч***в просто достиг вершин полемического мастерства.\nКак можно с подобными собеседниками вообще спокойно дискутировать? Только в табло с ноги.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/332534/#7073143",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-06",
+      "time": "10:57",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "уголок Ч****а [х]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/332534/#7073144",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-06",
+      "time": "11:21",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "JoNTM:\nПризрачно все в этом цирке бушующем.\nЧ***в не врёт, за него и держись,\nЕсть только цик, бюллютени тасующий.\nИменно он нам не брешет\nкажись",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/332534/#7073167",
+      "archive": ""
+    }
+  ]
+}

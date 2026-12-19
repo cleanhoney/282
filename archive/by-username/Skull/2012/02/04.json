@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-04",
+      "time": "21:23",
+      "account": "Skull",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: У нас клюкву не считают ценной, брусника в ходу, ч******ы перекупы по осени ведро 12 литров продавали за 1200.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/336489/#7201840",
+      "archive": ""
+    }
+  ]
+}

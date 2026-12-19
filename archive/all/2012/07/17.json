@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-17",
+      "time": "12:02",
+      "account": "alexgv",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "случка е****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/354184/#7825166",
+      "archive": ""
+    },
+    {
+      "date": "2012-07-17",
+      "time": "16:57",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Судя по славянофильской прессе, е***и формируют и РФ в том числе. /Ты не слышал? Путин жыд, Медведев жыд, Лужков жыд./",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/354220/#7826230",
+      "archive": ""
+    },
+    {
+      "date": "2012-07-17",
+      "time": "17:43",
+      "account": "Gorshkoff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Погром Е****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/354198/#7826382",
+      "archive": ""
+    }
+  ]
+}

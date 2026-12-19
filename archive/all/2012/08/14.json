@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-14",
+      "time": "10:34",
+      "account": "tundra",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Сходил х***л в зоопарк. Встречает кума:\n Був у зоопарке, бачив яка\n  Ну и як як?\n Ну як як?! Як як як.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356864/#7919948",
+      "archive": ""
+    },
+    {
+      "date": "2012-08-14",
+      "time": "19:01",
+      "account": "RedRick",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Млин. Какая–то Экспресс–газета выходит из интервью:\n\n\"Ваенга сидела в отделении милиции 5 часов! А сотрудники называли её х*****м!\"\n\n\"У Ваенги три года в квартире жили бомжи. Ей их было просто жалко!\"\n\n\"Ваенга жила при Николае II. И считает, что было неплохо!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356881/#7921978",
+      "archive": ""
+    }
+  ]
+}

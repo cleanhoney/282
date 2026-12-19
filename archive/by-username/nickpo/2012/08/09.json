@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-09",
+      "time": "13:26",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Большей половине специалистов на Дёрти.ру известно, что госдеп США заботливая контора. Там считают, что лучше помолившийся мёртвый е***й, чем не помолившийся живой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356457/",
+      "archive": ""
+    },
+    {
+      "date": "2012-08-09",
+      "time": "15:24",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Хиллари, мамо, а что так ж******о?\n\n[image: http://a8.sphotos.ak.fbcdn.net/hphotos-ak-ash4/488187_436119956430874_1299396257_n.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/356457/#7904093",
+      "archive": ""
+    }
+  ]
+}

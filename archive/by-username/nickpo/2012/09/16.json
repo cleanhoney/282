@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-09-16",
+      "time": "17:27",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Х***ы почему–то искренне считают, что Малороссия — это прошлое. А это будущее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/360166/#8033047",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-16",
+      "time": "22:20",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Расскажи мне, х***у, какая ты украинка. :о)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/360166/#8033538",
+      "archive": ""
+    }
+  ]
+}

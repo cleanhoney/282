@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-12-23",
+      "time": "06:18",
+      "account": "presidente",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А вот ты разжигаешь хорошо, как настоящий украинец Давно заметил, что х***ы получают удовольствие, когда пишут о России и смакуют подробности и факты того, как кавказота режет р***ю..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/397239/#8337086",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-23",
+      "time": "13:06",
+      "account": "Fedulyator",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "ты лучше скажи — когда уже е****в бить начинать, а то ваша однака ходит вокруг да около, аки девица красная, скромничает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/397537/#8337697",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-23",
+      "time": "18:03",
+      "account": "presidente",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Нет, на западе за русский язык не режут. Ведь русские туристы там тратят свои деньги. Будут резать — останутся без денег. Так что за деньги ваши западенцы не только по–русски разговаривают, они ещё и песни русские поют.\nПривет Черновцам! Надеюсь, ещё не все е***и оттуда уехали, иначе совсем пропадут Черновцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/397239/#8338624",
+      "archive": ""
+    },
+    {
+      "date": "2012-12-23",
+      "time": "23:46",
+      "account": "mandrian",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ж****м калом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/397732/#8339544",
+      "archive": ""
+    }
+  ]
+}

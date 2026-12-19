@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-01",
+      "time": "10:22",
+      "account": "BlackJack",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Под шумок этого судилища никто не заметит, что Сибирь китайцам продали. Классический случай \"Надо убить два миллиона е****в и слесаря Васю\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355729/#7875665",
+      "archive": ""
+    }
+  ]
+}

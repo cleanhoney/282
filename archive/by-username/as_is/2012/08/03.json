@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-03",
+      "time": "12:11",
+      "account": "as_is",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: х***л —\nI м. …\nII м(ужское). прост(оречное). или пренебр(ежительное) — украинец.\nиз этого следует, что зависит от контекста использования слова \"х***л\".\n\nпри большом желании можно и слово русский прошипеть с неменьшей \"обидой\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/355930/#7883587",
+      "archive": ""
+    }
+  ]
+}

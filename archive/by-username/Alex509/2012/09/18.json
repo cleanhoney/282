@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-09-18",
+      "time": "21:47",
+      "account": "Alex509",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: По звонку эдика приехало 50 х***й. Паджеровец отзвонился своим, сказал что ситуация задовая. Х**и были очень агрессивные, даже на милицию прыгали. Потом брызнули балоном, начали потасовку.\nХрабрые друзья водителя митсубиси приняли бой. Русские не сдаются, даже 1 к пяти когда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/360393/#8039990",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-18",
+      "time": "21:56",
+      "account": "Alex509",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вы окружены 50 х****и, которые \"погоны ебал\". Благородно предложите оплатить ремонт, полагаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/360393/#8040028",
+      "archive": ""
+    }
+  ]
+}

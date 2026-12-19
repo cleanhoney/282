@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-01-26",
+      "time": "18:48",
+      "account": "Der-Fai_Ceron",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Какой отвратительный ж***к на фотке. Это его настоящее фото? Кошмар.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/335262/#7158314",
+      "archive": ""
+    },
+    {
+      "date": "2012-01-26",
+      "time": "19:22",
+      "account": "Der-Fai_Ceron",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А тебе? Я это делаю, потому что люблю свою страну и хочу, чтобы она жила хорошо? И мне жалко, что ты на такое не способен. А уж Джером и Диггер — продажные ж**ы, которые здесь вообще полный рабочий день пашут со сверхурочным. Ненавижу вас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/335269/#7158521",
+      "archive": ""
+    }
+  ]
+}

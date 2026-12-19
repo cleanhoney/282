@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-30",
+      "time": "16:09",
+      "account": "Mibl",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не менее интересны страны, проголосовавшие \"за\".\nВ некоторых из них, например, к женщине относятся, как к скотине.\nА игра \"закопай по плечи и разбей голову камнем\" у некоторых народов является национальной игрой.\nПричем, сами арабы, живущие на территории, стремятся продолжить\nначатое дело Адольфа и решить е*******й вопрос. Освободить палестину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/384506/#8273791",
+      "archive": ""
+    }
+  ]
+}

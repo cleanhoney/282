@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-05-19",
+      "time": "16:09",
+      "account": "zerlegmuur",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это смешно, друг, но, похоже, самыми реальными патриотами России в оконцове окажутся х********й Ник из Матери городов русских и чучмекский Афанасий из Арульки.\n\nБоюсь, что нам всем рано или поздно придётся рассматривать своих интернет–оппонентов в прицелы из окопов. Надеюсь, что мы с тобой смотреть будем так же, как и в прошлую войну — в одну сторону.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/348436/#7618760",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-19",
+      "time": "20:26",
+      "account": "zlo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Утомило меня это отношение к \"клятым м******м\". Да я бываю в нескольких регионах кроме москвы и да, у меня тоже есть товарищи из \"многих регионов\". Да я немного представляю кто где и как живет. Потому и написал \"по моему впечатлению\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/348445/#7619138",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-19",
+      "time": "22:05",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ай, опять эта конспирология, ты еще скажи, что это е*******е банковское лобби.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/348445/#7619250",
+      "archive": ""
+    }
+  ]
+}

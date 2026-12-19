@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-07-05",
+      "time": "22:09",
+      "account": "Solar_Wind",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "SherKhan: Кстати, вот тетя написала, на мой вопрос, что происходит:\n\n\"Я не знаю  что там в Киеве у нас, как всегда, все хорошо.  Мы на родном языке здесь говорим и местные х***ы тоже вместе с нами. Каждый год одно и тоже  как курортный сезон всегда эти националы начинают права качать. Голову поднимают, а в результате все боятся к нам ехать отдыхать.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/353052/#7791682",
+      "archive": ""
+    }
+  ]
+}

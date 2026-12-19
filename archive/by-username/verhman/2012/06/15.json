@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-15",
+      "time": "23:00",
+      "account": "verhman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я не пытаюсь тебя оскорбить, землянин. И вывод свой делаю на основании знакомства с твоим мировоззрением и, главное, с мироощущением — в котором коварные е***и захватили фундаментальную науку планеты, а СССР развалили борцуны с режимом — ты достаточно сказал, для того, чтобы мои умозаключения на твой счёт не выглядили поспешными. Не обижайся, вернее, не напрягайся. Я тоже не буду. В конце концов, и дурак может быть неплохим человеком.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/351275/#7723711",
+      "archive": ""
+    }
+  ]
+}

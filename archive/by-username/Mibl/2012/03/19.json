@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-03-19",
+      "time": "19:42",
+      "account": "Mibl",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Им надо специалистов с НТВ. Прекрасные репотажи могут получиться.\nВидео 1973 года, которого нет в интернете!\nГолосом НТВ: \"А вот это Израиль. Посмотрите на этих е****в.\nОни радуются победе. А какой победе?\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/342334/#7419377",
+      "archive": ""
+    }
+  ]
+}

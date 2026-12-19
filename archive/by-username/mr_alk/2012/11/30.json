@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-11-30",
+      "time": "12:00",
+      "account": "mr_alk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: все плюсуют, потому что церковь\nЭто ж, наверное, каждый день живешь, как на передовой, с такими мыслями. Заговор, масоны, зог, ж**ы, иллюминаты, кругом враги!\nВот тебе пример недавнего поста.  Там ржачный скандал, но без церкви и со стебным заголовком. И ведь тоже заплюсовали вдрызг! Чего же ты там не расшаркиваешься в благоговейном гневе, что народ необъективно насмехается над несчастной женщиной?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/384532/#8272961",
+      "archive": ""
+    }
+  ]
+}

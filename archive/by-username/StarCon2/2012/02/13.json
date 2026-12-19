@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-13",
+      "time": "17:36",
+      "account": "StarCon2",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ты только что говорил что наоборот, качки–грабители постоянно х***й валят и видео в сеть выкладывают. Ты за свои слова что, совсем не отвечаешь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/337754/#7245141",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-13",
+      "time": "17:42",
+      "account": "StarCon2",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: перечитай сначала ты минимум 2 раза говорил про видео в социалочке \"как мочат х***й\" — хоть бы линканул посмотреть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/337754/#7245179",
+      "archive": ""
+    }
+  ]
+}

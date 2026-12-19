@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-05",
+      "time": "08:55",
+      "account": "Malabar",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Общался и с сербами и с болгарями — обычные х***ы и турки.\nРусских любят, называют братушками.\n\nОбычных черных сербов и болгар обычный человек с виду не отличит от цыган или х***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/344241/#7481843",
+      "archive": ""
+    },
+    {
+      "date": "2012-04-05",
+      "time": "12:58",
+      "account": "lazdik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Конформизм, неграмотный х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/344280/#7482924",
+      "archive": ""
+    },
+    {
+      "date": "2012-04-05",
+      "time": "16:32",
+      "account": "Vegall",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Он из тех, кто прочитал парочку сомнительных книг по альтернативной истории и теперь считает себя ниибаца крутым учёным, а такие лошарыи е***и, как Познер, даже если и говорят правильные вещи, то исключительно по недоразумению. Это же очевидно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/344304/#7483770",
+      "archive": ""
+    },
+    {
+      "date": "2012-04-05",
+      "time": "20:27",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"… в е*******й семье …\", ну кто бы сомневался :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/344325/#7484660",
+      "archive": ""
+    },
+    {
+      "date": "2012-04-05",
+      "time": "22:20",
+      "account": "Rommor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Выбирайте и вы юного е***я — и будет всем счастье. Причем, юного — видимо, принципиально, т.к. старый е***й у нас уже был. Он хуже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/344318/#7485032",
+      "archive": ""
+    }
+  ]
+}

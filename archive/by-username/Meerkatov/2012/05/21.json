@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-05-21",
+      "time": "15:48",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Владивостокский е***й не одобряет некошерное бокэ и букаккэ, которое здесь пытаются развести е***и всех мастей и волостей.\nГоспода е***и, закусите ливреи!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/348602/#7623723",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-21",
+      "time": "16:03",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вы тоже е***й? Думаете у них там всё в порядке с нравственностью?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/348601/#7623780",
+      "archive": ""
+    },
+    {
+      "date": "2012-05-21",
+      "time": "18:46",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А я этого и не скрывал. Можно же е***ю быть немножечко антисемитом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/348624/#7624502",
+      "archive": ""
+    }
+  ]
+}

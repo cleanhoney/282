@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-02-12",
+      "time": "22:37",
+      "account": "glavryba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Как автор поста, всем приказываю немедленно прекратить х*******ч!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/337629/#7242118",
+      "archive": ""
+    },
+    {
+      "date": "2012-02-12",
+      "time": "23:56",
+      "account": "glavryba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "ПОСЛЕДНИЙ РАЗ ПРЕДУПРЕЖДАЮ, ЗАТКНИТЕ СВОЙ Х*******Ч!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/337629/#7242404",
+      "archive": ""
+    }
+  ]
+}

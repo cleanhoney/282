@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-23",
+      "time": "21:46",
+      "account": "grammar_nazi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: За это не ручаюсь. Как и раньше, наци могут, так сказать, то упустить каких–то е****в, то с е*****и сжечь и нормальных людей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/357895/#7957878",
+      "archive": ""
+    }
+  ]
+}

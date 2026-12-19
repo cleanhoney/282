@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-19",
+      "time": "01:03",
+      "account": "Lila",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Могу поспорить, что по камере наблюдения ты не отличишь поляка от русского, палестинского араба от иракского е***я, да и цыгана от араба тоже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/357430/#7940788",
+      "archive": ""
+    }
+  ]
+}

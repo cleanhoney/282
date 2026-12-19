@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-10-20",
+      "time": "23:40",
+      "account": "bad_santa",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да понятно, но так ж***о срать после всего этого! Это или уровень просветления, недоступный для понимания, или старая добрая стезя \"жилжил, да ебанулся\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/363361/#8151296",
+      "archive": ""
+    }
+  ]
+}

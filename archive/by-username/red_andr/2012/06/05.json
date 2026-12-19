@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-06-05",
+      "time": "20:38",
+      "account": "red_andr",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Фраза в оригинале \"…уже готовы ее убить, делать этого нельзя, так как павлин является редкой и красивой птицей\" трансформировалась у Николая в \"Но убивать нельзя, павлин е***й\", что даёт повод предположить, что Коля считает е****в редкими и красивыми.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/350226/#7681136",
+      "archive": ""
+    }
+  ]
+}

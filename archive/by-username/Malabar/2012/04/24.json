@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-04-24",
+      "time": "08:42",
+      "account": "Malabar",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: сравнили тоже — классово близкого ч*******а и какого–то мутного космополитичного бизнесмена.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/346105/#7541741",
+      "archive": ""
+    },
+    {
+      "date": "2012-04-24",
+      "time": "11:01",
+      "account": "Malabar",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а с чем вы не согласны? В строгом соответствии с Марксом, классы делятся на угнетателей, и угнетенных. Так как ч***и в большинстве своем относятся к классу угнетателей, то они являются классово близкими любым другим угнетателям, что и зафиксировали выше — одному за сожительство с несовершеннолетней ничего, другому (условно русскому) — статья и химическая кастрация.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/346105/#7542089",
+      "archive": ""
+    }
+  ]
+}

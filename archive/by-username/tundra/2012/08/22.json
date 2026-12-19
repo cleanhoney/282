@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-08-22",
+      "time": "11:29",
+      "account": "tundra",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В комнату к юному скинхеду, такому в прыщах и комплексах неполноценности, заглядывает отец и, пытаясь в очередной раз наладить диалог с сыном, осторожно спрашивает:\n— Что это у тебя, сынок, так громко играет?\nТот не оборачиваясь цедит сквозь зубы:\n— Рамштайн..\nОтец, сочувственно:\n— Да–а, суровую музыку твой е***й пишет…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/357728/#7951317",
+      "archive": ""
+    }
+  ]
+}

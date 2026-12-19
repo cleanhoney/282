@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2012-09-26",
+      "time": "06:55",
+      "account": "646angel",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Кавказец со мной работает водителем. А ещё один информатику преподавал. А эти в шапках, бородатые и палец вверх, то это х**и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/361039/#8063047",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-26",
+      "time": "09:26",
+      "account": "Xeni_Nephidei",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: и ж*д–масонский заговор, как говорит один мой учитель.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/361040/#8063363",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-26",
+      "time": "14:08",
+      "account": "Sap_ru",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Даже страшно представить, как ж****е, а тем более твёрдые, отходы попаду на стену, которая будет их утилизировать…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/361091/#8064358",
+      "archive": ""
+    },
+    {
+      "date": "2012-09-26",
+      "time": "16:11",
+      "account": "Nixon",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Капитан Ч***в?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/361107/#8064777",
+      "archive": ""
+    }
+  ]
+}
