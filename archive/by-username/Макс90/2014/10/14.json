@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-14",
+      "time": "20:13",
+      "account": "Макс90",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Зашел на цензор, посмотреть что там пишут по–поводу этой новости. Всё нормально,  это против м******й.\n\nнет, это интеграция ваты в действии... Накуй полякам надо сейчас получить рюський мир в виде лугандонских утирков, которые, как и все к****ы, прут из своей страны, но вовсю обгаживают страны, в которые сбежали.\n\n это чтобы русобыдло донбаское в \"гейропу\" срочно не поехало с флагами днр!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/608720/#12143296",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-14",
+      "time": "20:28",
+      "account": "Макс90",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: клятi м*****i.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/608720/#12143389",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-06",
+      "time": "11:22",
+      "account": "Psoy",
+      "community": "labs",
+      "kind": "comment",
+      "quote": "[user]: К****ы всё про всех знают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/582572/#11687109",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-06",
+      "time": "21:07",
+      "account": "Psoy",
+      "community": "labs",
+      "kind": "comment",
+      "quote": "[user]: Вы меня с вечным ж***м путаете, я так долго не живу на это белом свете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/582572/#11691925",
+      "archive": ""
+    }
+  ]
+}

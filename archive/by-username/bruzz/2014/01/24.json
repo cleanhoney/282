@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-24",
+      "time": "16:55",
+      "account": "bruzz",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ух ты, сколько оказывается знакомых — скрытые е***и. Да и сам–то. Чего только о себе нового по интернетам не узнаешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/516045/#10288227",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-24",
+      "time": "17:39",
+      "account": "bruzz",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да–да, одни е***и все в белом, а кто не е***й и в белом — тот все равно е***й.\nЯ вас понял, юноша, не засоряйте больше, пожалуйста, эфир.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/516045/#10288530",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-18",
+      "time": "00:22",
+      "account": "DUDENOFF",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Так все только начинается. За один день невозможно привести в порядок оставленную там х*****и помойку. Приберемся. Это уже теперь не твоя забота.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/537258/#10749367",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-18",
+      "time": "01:43",
+      "account": "DUDENOFF",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Украина вводит  секретный план защиты своих границ Я бы еще им рекомендовал насрать в эту яму, чтоб клятым м******м и к*****м совсем обидно стало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/537307/#10749785",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-18",
+      "time": "16:57",
+      "account": "DUDENOFF",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Смешно смотреть, как х***ы рефлексируют. Я даже минусы им ставить не буду. Жалко этих карликов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/537637/#10755848",
+      "archive": ""
+    }
+  ]
+}

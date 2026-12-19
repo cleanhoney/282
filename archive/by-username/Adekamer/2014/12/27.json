@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-27",
+      "time": "19:02",
+      "account": "Adekamer",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "это хорошо что х***ы больше ниногой в Крым, планируем летом поехать отдыхать туда семьей, вместо испании,",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/642329/#12719240",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-27",
+      "time": "19:34",
+      "account": "Adekamer",
+      "community": "u",
+      "kind": "comment",
+      "quote": "гоп–гоп — учимся прыгать!\nгоп–гоп! не замерзнет х*******я!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/642254/#12719522",
+      "archive": ""
+    }
+  ]
+}

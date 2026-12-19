@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-03",
+      "time": "12:02",
+      "account": "Ytkin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Надо признать, что если бы я был украинцем, мне бы наверное это тоже не понравилось. Печально для х****в только то, что все их сопротивление это сбор негатива о России, крики о помощи и рассказы о том какой плохой Путин. Т.е все на уровне покидать виртуальных какашек и все... больше они ничего не могут. И в этом основная проблема Украины. Начинаем считать количество минусов под этим сообщением. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529994/#10588699",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-03",
+      "time": "13:05",
+      "account": "Ytkin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Сообщения \"Ура–патриотичные\", появляются параллельно  с сообщениями \"Во всем виноваты поганы М*****и\"... это процессы взаимосвязанные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529994/#10589351",
+      "archive": ""
+    }
+  ]
+}

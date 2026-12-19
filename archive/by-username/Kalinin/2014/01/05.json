@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-05",
+      "time": "13:39",
+      "account": "Kalinin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: м*****и и ч***и — вечно Украину кто–то окружает...\nКстати, у вас эта смешная буква \"э наоборот\" уже на клавиатурах есть, или приходится её как–то программно допечатывать? И где смешная буква \"i c двумя точечками\"?\nНенастоящий ты, Псой, укр — не все буковки ещё переменил в кириллице.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/510376/#10162257",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-05",
+      "time": "23:36",
+      "account": "Kalinin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Тут в топике пасётся самый главный укронационалист, и люто, бешено минусует все мои посты (минусует действительно все — уже неделю трудится).\nОдиссей, ты — м*****ь.\n(Просто не знаю, как ещё сильнее его обозвать).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/510319/#10165372",
+      "archive": ""
+    }
+  ]
+}

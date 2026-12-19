@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-07",
+      "time": "16:04",
+      "account": "Siddhartha",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: На будущее. Нужно при общении с х*****и наряду с фактами прикреплять это.\n[image: https://cdn.jpg.wtf/futurico/71/37/1397735893-7137ff1466a5a93a3d525b113c95e8e3.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/583241/#11698448",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-07",
+      "time": "16:17",
+      "account": "Siddhartha",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Много чести для х****в будет. Для справки: есть х***ы, а есть украинцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/583241/#11698555",
+      "archive": ""
+    }
+  ]
+}

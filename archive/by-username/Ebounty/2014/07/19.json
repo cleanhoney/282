@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-19",
+      "time": "11:46",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Там еще есть коммент где укродолбоеб говорит что стране россия теперь пришел конец. И куча других укродолбоебов его плюсуют. Поражение головного мозга х****в достигло необратимой стадии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576662/#11551142",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-19",
+      "time": "15:40",
+      "account": "Ebounty",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не учитываешь менталитет х***а. Х***л может себе голову отрезать, если будет уверен что это заставит страдать м*****я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576837/#11552556",
+      "archive": ""
+    }
+  ]
+}

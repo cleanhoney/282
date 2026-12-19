@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-18",
+      "time": "17:59",
+      "account": "Mad_Max",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:\n\nВ ноябре, малиной бредя.\nДремлют русские медведи.\nК Рождеству они уснут,\nК Пасхе встанут и посрут.\nКто ж всю зиму воду мутит\nИ в берлоге не лежит,\nПравославных баламутит,\nТот шатун, подлец и ж*д!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/637882/#12645395",
+      "archive": ""
+    }
+  ]
+}

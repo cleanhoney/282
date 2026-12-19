@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-05",
+      "time": "20:10",
+      "account": "rongo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ни слова о ч****х! А то — розжиг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/510449/#10163927",
+      "archive": ""
+    }
+  ]
+}

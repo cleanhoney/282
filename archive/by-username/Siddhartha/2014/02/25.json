@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-25",
+      "time": "13:40",
+      "account": "Siddhartha",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Мы–то называли отдельных персонажей, дурачились. Вам самим напомнить погоняло бывшего мэра Киева, которое дали вы же? Зато русские давно все поголовно к****ы и маскали, которых желательно на нож.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527235/#10526611",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-25",
+      "time": "14:23",
+      "account": "Siddhartha",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да какие они нам братья, если то и дело на нож призывают м******й сажать.\nСмешно, но в России никогда на нож х****в сажать не призывали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527235/#10527019",
+      "archive": ""
+    }
+  ]
+}

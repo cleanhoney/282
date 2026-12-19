@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-14",
+      "time": "01:54",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Но, при этом, на кажом втором углу во время т.наз. Майдана висело (было повешено) чучело Яныка, да и сейчас все интернеты пестрят желанием его именно убить. А он ведь только воровал, не убил никого. А за экономическое, ты щетаешь, нельзя. Очередной х***********с?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/620500/#12360254",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-14",
+      "time": "12:25",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: тебя что, я не понимаю, поставили окормлять этот пост?\nвсем же понятно всё: х****м — что сбили м*****и, м******м — что сбили х***ы.\nНо м******й больше и за ними сила.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/620500/#12362384",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-25",
+      "time": "09:01",
+      "account": "CenapaTop",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это некий промежуточный вариант.\nКак раз сейчас комитет по развитию украинского языка решает, не слишком ли это слово напоминает м*********е \"аннулировано\". Может, лучше таки использовать расово верный польский вариант \"odwołany\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/570247/#11408266",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-25",
+      "time": "18:20",
+      "account": "CenapaTop",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Ну всё. Теперь попался, не отвертится.\nВот на этот раз украинцы точно уели к*****в.\nВсе прошлые разы были мимо, но в этот раз попадание в яблочко.\nТеперь путину кранты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/570450/#11411495",
+      "archive": ""
+    }
+  ]
+}

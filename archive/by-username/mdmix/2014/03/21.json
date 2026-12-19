@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-21",
+      "time": "04:18",
+      "account": "mdmix",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а чего обидного? мы же не будем русскую классическую литературу переписывать из–за того, что в ней есть и ж**ы, и х***ы, и м*****и, и неруси.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10782375",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-21",
+      "time": "04:41",
+      "account": "mdmix",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: синонимом \"х***у\" стало — \"бандеровец\".\n\nне порите чушь. есть знакомый, взрослый, солидный и уважаемый мужчина, прозвище Х***л (украинец, хоть и проживший половину жизни в России). так вот у него в кабинете флаг Украины висит на стене. но вряд ли он с Вами согласится и будет спокойно будет реагировать, если его бандеровцем назвать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10782405",
+      "archive": ""
+    }
+  ]
+}

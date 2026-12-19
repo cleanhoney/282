@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-18",
+      "time": "00:55",
+      "account": "dtravkin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Отвечаю: Крымчане сейчас поступают хуже чем Степан Бандера. Тот боролся за независимость своей отчизны, а эти продались, и родины кусок хотят подарить оккупантам. М*****ь — это не каждый русский. М*****ь — это гнилая, продажная шкура без Родины, без герба и без флага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/537410/#10749562",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-18",
+      "time": "11:34",
+      "account": "dtravkin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я с удовольствием минусую как за \"майдаунов\", \"х*******н\", так и за \"Рашку\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/537410/#10752141",
+      "archive": ""
+    }
+  ]
+}

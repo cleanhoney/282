@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-27",
+      "time": "17:14",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: не за деньги, а за что? ты вообще х***л?\n\nили из этих\n[image: https://cdn.jpg.wtf/futurico/44/1a/1390832075-441ab59946556ce6da2b96ec7f8c20db.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/517135/#10308962",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-27",
+      "time": "21:28",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: это тема про х****в. голодомор устроили х***ы и е***и, а виноваты комуняки и м*****и! феерично!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/517135/#10310523",
+      "archive": ""
+    }
+  ]
+}

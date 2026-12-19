@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-11",
+      "time": "08:35",
+      "account": "Laurence",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ты с соломенными мозгами родился по–ходу, х*****е? принес сюда какие–то гвноисточники",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/566525/#11337672",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-11",
+      "time": "11:23",
+      "account": "Laurence",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: как начнёт садить по Крыму градами\nвот как начнет, так сравняют его пол х*******и с землей вместе с ним, нашелся тоже мне ален делон",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/566610/#11338349",
+      "archive": ""
+    }
+  ]
+}

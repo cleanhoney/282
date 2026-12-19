@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-29",
+      "time": "17:20",
+      "account": "Kolai",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "Блядь как я рад, что свалил из этого е********о ада. Да конечно на ней парик, маленькая книжечка это тфилин (молитвенник), все сумасшедшие читают его с утра до вечера. Это страшнные люди.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/553383/#11085563",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-29",
+      "time": "19:27",
+      "account": "Kolai",
+      "community": "strangers",
+      "kind": "comment",
+      "quote": "[user]: У большинства е****в плохие зубы, так что скорее у неё вставные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/553383/#11086460",
+      "archive": ""
+    }
+  ]
+}

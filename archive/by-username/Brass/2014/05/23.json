@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-23",
+      "time": "00:42",
+      "account": "Brass",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: не имела отношения к иудеям? Да вы, батенька, жжоте...\nПочитайте это: Алексеев А.И. Религиозные движения на Руси последней трети XIV–начала XVI в.: стригольники и ж***********е.  М. Индрик 2012г. 560 с",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/560553/#11233901",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-23",
+      "time": "13:22",
+      "account": "Brass",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: за х***********у и без суда пизды дадут на 1/7 части суши.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/561471/#11236846",
+      "archive": ""
+    }
+  ]
+}

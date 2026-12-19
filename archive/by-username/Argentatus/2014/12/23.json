@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-23",
+      "time": "17:57",
+      "account": "Argentatus",
+      "community": "economics",
+      "kind": "comment",
+      "quote": "[user]: главное чтоб американцы не требовали у меня называть их столицу Уошынтэн, х***ы — Кыйыв, китайцы — Бейджин, ну и белорусы — называть их страну Беларусью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640031/#12684252",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-23",
+      "time": "19:30",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: х***л не брат мне. А украинцы из Х*******и давно уехали, почти все.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640218/#12685041",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-23",
+      "time": "22:05",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: этот ж******т для футбольной команды. Кризис–менеджер простой (и херовый, к тому же).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640361/#12686197",
+      "archive": ""
+    }
+  ]
+}

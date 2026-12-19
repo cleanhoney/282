@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-12",
+      "time": "21:31",
+      "account": "Zolin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: если бы украинцы читали нормальные книги, а не силились заучивать свою мову назло м******м, майдана бы не получилось. Но так как ни одной умной книги на мове не написано, и не будет написано, имеем что имеем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/619927/#12350007",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-12",
+      "time": "21:41",
+      "account": "Zolin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: м*****и та к****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/619957/#12350127",
+      "archive": ""
+    }
+  ]
+}

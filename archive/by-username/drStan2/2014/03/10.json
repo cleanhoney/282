@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-10",
+      "time": "01:34",
+      "account": "drStan2",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: не расстраивайтесь, вам же не платят за то, чтобы понимать.\nЯ пытаюсь втолковать, что вы обхезались, очень ж***о, и \"чей Крым\" это уже вопрос–то давно пройденный (уже, посчитай, неделю как).\nА измышления, точки в истории, — да, конечно, займитесь, это отвлекает, уменьшает попаболь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/533324/#10668511",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-10",
+      "time": "02:00",
+      "account": "drStan2",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:\nжалко конечно, что вы так быстро слились, вас было очень удобно использовать чтобы показать всем, что такое х*******е пропагандисты.\n\nЯ вижу, вы, уходя, мне в карму плюнули, ну я вам ответил тем же с моего предыдущего ника, баланс — прежде всего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/533324/#10668674",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-01",
+      "time": "02:37",
+      "account": "Zduba",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Я стал...аккуратнее. Просто не хочется вдруг опять обнаружить, что ты не можешь постить на китчен, например. А все это многотонные х********и не стоят одного толкового рецепта, скажем, солянки сборной мясной.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/571779/#11439221",
+      "archive": ""
+    }
+  ]
+}

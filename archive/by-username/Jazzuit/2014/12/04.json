@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-04",
+      "time": "18:44",
+      "account": "Jazzuit",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну зачем мне ломать тебе кайф? Написал 'х***л' — и словно с колен поднялся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/630686/#12524458",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-04",
+      "time": "20:25",
+      "account": "Jazzuit",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Так и есть. Сказал \"ватник\", и вроде попрыгал, и отлегло. Брякнул \"х***л\", и как будто не на коленях стоишь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/630686/#12525402",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-05",
+      "time": "06:35",
+      "account": "blob",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Мне кажется, ты лучше сможешь защитить нас от них. Расскажи вот этим двум про сраных х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530968/#10612000",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-05",
+      "time": "19:28",
+      "account": "blob",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Отличная логика уровня \"Кто не прыгает — тот м*****ь!\".\nКто не вышел на улицу с вами прыгать или в чём–то не согласен — тот плохой, злой и глупый.\nВас надо в палату мер и весов запереть, как уникальный образец хорошести, доброты и ума.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/531347/#10619920",
+      "archive": ""
+    }
+  ]
+}

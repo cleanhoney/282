@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-24",
+      "time": "20:35",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: старый анекдот:\n\nКиев. Наши дни. Стою в очереди у кассы в \"Сильпо\". Передо мной две рагулихи с львовским пивом. Первая говорит — а про це наше пиво вже ролики снимают. Вторая — да! его еще львовский пивовар создал в 19–веке, у него любовь была огромная с одной дивчиной! Им — Роберту и Зосе даже памятник во Львове поставили! Именно с них (!!!ВНИМАНИЕ!!!) Шекспир и списал Ромео и Джульетту. Я не выдерживаю и спрашиваю — А ничего, что Шекспир умер ЗА ПАРУ ВЕКОВ ДО НИХ? И эта барышня мне отвечает — Оце вично вы, м*****и, своею СОВЕТСЬКОЮ брэхнэю паскудете нам нашу украинську историю!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/588869/#11816473",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-24",
+      "time": "23:41",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "В центре Питера назвать публично русских ватниками и м*******и? Слабоумие и наркомания!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/589076/#11817622",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-24",
+      "time": "23:48",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: [image: https://cdn.jpg.wtf/futurico/2b/3a/1408913327-2b3a29e8889f5bff64c73a2927599793.jpeg]\nа чего это негр в костюме х***а топчет украинский флаг, да еще и мочится на него?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/589076/#11817671",
+      "archive": ""
+    }
+  ]
+}

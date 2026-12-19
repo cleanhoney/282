@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-14",
+      "time": "12:03",
+      "account": "Zaloginen",
+      "community": "newsdigest",
+      "kind": "comment",
+      "quote": "[user]: Злые е***и ни с того, ни с сего бомбят мирную Газу.\nЗаметьте, не я это написал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/575265/#11512265",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-14",
+      "time": "18:05",
+      "account": "Zaloginen",
+      "community": "newsdigest",
+      "kind": "comment",
+      "quote": "[user]: А теперь внимание, вопрос: Кто виноват в смерти этих мирных людей? Ответ: Ну ***, е***и конечно!\n\nИнтересная у вас манера вести дискуссию. И чей же это как бы ответ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/575265/#11514170",
+      "archive": ""
+    }
+  ]
+}

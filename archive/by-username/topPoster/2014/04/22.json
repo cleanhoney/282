@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-22",
+      "time": "09:06",
+      "account": "topPoster",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "proto–dyakon: я вообще не понимаю доколе сотрудники ФСБ будут обходить стороной сраную политоту и х*************и, где основная масса пишущих вещает из польши, бахрейна, литвы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/551112/#11029781",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-22",
+      "time": "09:58",
+      "account": "topPoster",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: он уже давно работает, не волнуйся, знает даже когда ты ж***о ходишь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/551112/#11030038",
+      "archive": ""
+    }
+  ]
+}

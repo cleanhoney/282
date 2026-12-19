@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-26",
+      "time": "23:29",
+      "account": "otagh",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: кажется, кажется.\nТут одни х*********и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/541210/#10832286",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-26",
+      "time": "23:32",
+      "account": "otagh",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: и самое печальное, что украинский брат уверен, что он страдает из–за того, что на него напал м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/541181/#10832318",
+      "archive": ""
+    }
+  ]
+}

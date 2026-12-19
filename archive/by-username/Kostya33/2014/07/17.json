@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-17",
+      "time": "19:42",
+      "account": "Kostya33",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: по кому в воздухе х****м стрелять? а вот Стрелкову есть по кому, он этого и не скрывает....",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576362/#11537391",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-17",
+      "time": "19:53",
+      "account": "Kostya33",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: знаете, это из серии: \"А у Вас там в Америке негров линчуют\". Отвечать нужно по поступкам. А не казать что рожа кривая. Ситуация такая — х***ы сбили самолет с пассажирами. Кто по–правде сбил — про–российски х***ы или про–западные — не суть дела. Виновных назначать про–российских. Это выгодно всем, кроме России, но она в меншинстве",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576362/#11537566",
+      "archive": ""
+    }
+  ]
+}

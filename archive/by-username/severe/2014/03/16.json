@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-16",
+      "time": "16:16",
+      "account": "severe",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Он не отсутствует. Он пока не острый.\nПротивостояние с кавказцами и азиатами есть и оно нарастает. Антисемитизм жив. И тенденции в сторону раскачивания.\nПока враг у РФ рисуется внешний, но довольно скоро начнется поиск внутренних врагов. Вектор уже виден — пятая колона, это же либералы, а они же все е***и.\nПоказателен случай с Макаревичем после вчерашнего марша.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536490/#10732652",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-16",
+      "time": "23:24",
+      "account": "severe",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Информации о событиях и их юридических толкованиях валом. Хотите верить в ч********у — верьте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536526/#10738146",
+      "archive": ""
+    }
+  ]
+}

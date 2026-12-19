@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-13",
+      "time": "01:56",
+      "account": "mku",
+      "community": "linguopsy",
+      "kind": "comment",
+      "quote": "Смешно читать всё это. Всем известно, что все языки произошли от х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/512221/#10207838",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-13",
+      "time": "12:59",
+      "account": "mku",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Только ч*******а спасет нас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/512499/#10209935",
+      "archive": ""
+    }
+  ]
+}

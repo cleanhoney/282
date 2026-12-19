@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-04",
+      "time": "01:47",
+      "account": "podstava",
+      "community": "u",
+      "kind": "comment",
+      "quote": "Круг замкнулся. Снова е***и во всем виноваты. Ожидаем погромов в Киеве и где они там еще традиционно проходят. Тут–то русские и украинские братья смогут снова плечом к плечу встать супротив единого извечного врага — спокон века трясущегося Мойши!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/564855/#11303332",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-04",
+      "time": "19:34",
+      "account": "podstava",
+      "community": "u",
+      "kind": "comment",
+      "quote": "[user]: Не. Когда инопланетные фашисты–бендеровцы нападут на святую Русь, снова е***и будут виноваты, вот увидите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/564855/#11307132",
+      "archive": ""
+    }
+  ]
+}

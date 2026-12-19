@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-20",
+      "time": "16:45",
+      "account": "vanik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: теперь Екатерина II строила... а х***ы стояли и смотрели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10777266",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-20",
+      "time": "16:47",
+      "account": "vanik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: И ты проецируешь свой опыт общения с гопниками на всю нацию, прогоняешь тут про м******й... Чувак ты вообще здоров?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10777287",
+      "archive": ""
+    }
+  ]
+}

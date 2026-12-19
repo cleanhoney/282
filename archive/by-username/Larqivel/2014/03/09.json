@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-09",
+      "time": "16:28",
+      "account": "Larqivel",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Х***ы забудут откуда Днепр начинается и перекроют воду Крыму?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/532970/#10663742",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-09",
+      "time": "16:31",
+      "account": "Larqivel",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Х***ы одни такие умные? Просрали Крым — успокойтесь и сидите на жопе ровно, дел внутри Украины полно. А Крым через несколько дней станет наш. И Россия это уже признала.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/532970/#10663760",
+      "archive": ""
+    }
+  ]
+}

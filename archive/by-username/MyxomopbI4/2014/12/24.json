@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-24",
+      "time": "01:56",
+      "account": "MyxomopbI4",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: С трудом верится, что украинский Генштаб делал заявления в СМИ от том, что они сами пригласили м******й–наблюдателей. На Украине и за меньшее принято орать про зраду.\n\nНу а так–то, российские военные работают, общаются с украинскими коллегами, контачат с ОБСЕ, ротируют личный состав... Так что Киев в курсе, его эта ситуация устраивает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640401/#12687698",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-24",
+      "time": "14:53",
+      "account": "MyxomopbI4",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я понял, почему ты такой злой. У тебя, русского (или всё–таки е***я?), он короче, чем у окружающих тебя украинцев. Бедненький... Понимаю, тебе приходится сублимировать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640401/#12691435",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-29",
+      "time": "17:15",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: то то я и думаю, ну не могли франзузики нас так подвести! Пущай таперичи м*****и на своей консервной банке вокруг земли катаются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/614574/#12249712",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-29",
+      "time": "17:21",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: кляты м*****и, по контрактам живут. Не то, что мы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/614574/#12249758",
+      "archive": ""
+    }
+  ]
+}

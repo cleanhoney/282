@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-22",
+      "time": "02:01",
+      "account": "_Nemorino_",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "\"кляты м*****и\" ещё",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/624097/#12422461",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-22",
+      "time": "14:46",
+      "account": "_Nemorino_",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: говорят же тебе, что голод был во многих регионах. \"М*****и\" страдали так же, как и \"х***ы\". Виноваты тогдашние власти (среди которых также были и \"м*****и\" и \"х***ы\").\nВсе утверждения, что русские специально морили украинцев голодом — это недобросовестные спекуляции, с целью посеять вражду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/624097/#12424845",
+      "archive": ""
+    }
+  ]
+}

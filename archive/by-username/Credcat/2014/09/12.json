@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-12",
+      "time": "12:56",
+      "account": "Credcat",
+      "community": "zdorov",
+      "kind": "comment",
+      "quote": "Какая–то безобразная истерика.\nПочему–то вспомнился типаж вечно умирающей е*******й мамы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/596937/#11941374",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-12",
+      "time": "13:00",
+      "account": "Credcat",
+      "community": "zdorov",
+      "kind": "comment",
+      "quote": "[user]: Моя покойная мама предвкушала этот момент: как она будет долго и мучительно (мучительно для окружающих) помирать, а все будут вокруг нее скакать:\n — А лежать я буду дома, ни в какую больницу не поеду\n — И никаких сиделок мне не нанимайте, ч***к этих грязных\nА померла в одночасье: шла, шла, и померла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/596937/#11941403",
+      "archive": ""
+    }
+  ]
+}

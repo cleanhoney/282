@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-08",
+      "time": "09:25",
+      "account": "3-DenTessier-Ashpool",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: вы серьезно сейчас? нет, вот правда?\nя понимаю, что мне всего 22 года, куда мне тут спорить с взрослыми бородатыми дядьками, которые сидели на d3 до того, как понабежали.\nно извините меня, эти двадцать два года я прожил в Украине. и никак не могу считать \"одним из немногих адекватных\" человека, который рассказывает мне об избиениях подвернувшихся м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/556994/#11146619",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-08",
+      "time": "10:13",
+      "account": "3-DenTessier-Ashpool",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: можно сейчас вспомнить и постоянные беседы о ворованном газе, сале и х*******и, которые были задолго до этого самого Майдана. но на них как–то внимание не обращали, да и не обижались. и от обид войска не посылали.\n\nизвините, но я не могу вести беседу с человеком, который видит в происходящем вину только одной стороны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/556994/#11146836",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-08",
+      "time": "01:23",
+      "account": "azimutalius",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: однако это \"говно\" транслировалось в Интернете, а не на государственном канале. И люди его смотрели.\n\nУ вас в России, кстати, заседание СовБеза ООН можно в прямой трансляции по телевизору увидеть? Нет, у вас только нарезку заявлений ч*****а покажут и всё.\n\nА \"громодянське\" даёт возможность видеть всё в прямом эфире.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/545255/#10918577",
+      "archive": ""
+    }
+  ]
+}

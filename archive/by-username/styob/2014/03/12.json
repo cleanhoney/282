@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-12",
+      "time": "19:33",
+      "account": "styob",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "\"Х***л\" от Навального как–то особенно покоробило. Скажите ему кто–нибудь, ведь в братстве признаваться можно и не обзываясь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/534936/#10695957",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-12",
+      "time": "22:06",
+      "account": "styob",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: спасибо, к***п, буду считать такое обращение нормой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/534936/#10697562",
+      "archive": ""
+    }
+  ]
+}

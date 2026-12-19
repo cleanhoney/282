@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-26",
+      "time": "14:13",
+      "account": "old_fuel44",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Мне всегда было интересно, какого МПЧ, наши гарные украинские хлопцы сидят, на сайте, который в доменной зоне \"ru\"?\nПравда пишут на суржике, но все равно. Мы ж тут все \"клятые монго–к****ы\",которые виноваты во всех бедах Украины. Не понимаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/516637/#10300324",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-26",
+      "time": "15:58",
+      "account": "old_fuel44",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: нет, в отличие от х****в и ватников, я не думаю, что я Д'Артаньян, а все кругом педерасты. Меня удивляет непоследовательность украинских товарищей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/516637/#10300978",
+      "archive": ""
+    }
+  ]
+}

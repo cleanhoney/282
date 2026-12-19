@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-23",
+      "time": "23:02",
+      "account": "Serfi",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я помню, я читал тогда. Но вот этого: \"Эге–гей, м*****ь пришел! Щас мы тебе насуём за невосторженный образ мысли!\" — вот этого не было. Иногда начнешь говорить с адекватным собеседником, но уже через пять минут в голове пингвин с известного демотиватора.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/551844/#11042845",
+      "archive": ""
+    }
+  ]
+}

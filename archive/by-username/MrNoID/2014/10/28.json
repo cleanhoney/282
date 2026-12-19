@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-28",
+      "time": "18:43",
+      "account": "MrNoID",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ваш коммент огорчает \"х***й\".\n[image: https://cdn.jpg.wtf/futurico/02/6d/1414511016-026d5981299fb0b0849389ba8fcc8083.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/614052/#12242261",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-28",
+      "time": "23:08",
+      "account": "MrNoID",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: лол, ну давайте конкретные примеры \"доброй половины\" иностранных комплектующих на военных ЛА.\nЯ из крупного могу припомнить навскидку только завод по сборке е*******х беспилотников, но их мало пара десятков.\nИ это не критичный вид ВиВТ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/614152/#12244430",
+      "archive": ""
+    }
+  ]
+}

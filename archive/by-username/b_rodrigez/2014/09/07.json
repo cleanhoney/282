@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-07",
+      "time": "20:01",
+      "account": "b_rodrigez",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да ладно, все равно скажут, что мирные ополченцы сложили оружие и сидели безоружные читали друг другу стихи и танцевали хороводы с местными жителями. А подлые ж************ы начали обстреливать всех их из минометов фосфорными бомбами и убили сто мирных детей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/595273/#11910049",
+      "archive": ""
+    }
+  ]
+}

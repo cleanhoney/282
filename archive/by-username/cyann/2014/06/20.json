@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-20",
+      "time": "11:45",
+      "account": "cyann",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты — к***п! И ты — к***п! А я — чатланин!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/568888/#11385023",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-20",
+      "time": "19:21",
+      "account": "cyann",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "VarVar–A: Это такая неудачная перепевка из Бременских музыкантов. Российские футбольные фанаты иногда используют этот мотив для своих кричалок. Харьковское фанатье не нашло ничего удачнее, чем просто опять перенять м*********й пример. Но получилось, как говорили у нас в детстве: Не в склад и не в лад — поцелуй кошку в зад.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/568887/#11387548",
+      "archive": ""
+    }
+  ]
+}

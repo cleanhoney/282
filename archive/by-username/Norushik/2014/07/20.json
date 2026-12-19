@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-20",
+      "time": "13:31",
+      "account": "Norushik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а все просто. Когда кушать нечего становится, в кошелька пусто, а последние трусы дырявые, то начинается поиск врага, который во всем виноват. И появляются е***и, чубайсы, осетины, армяне, азербайджанцы, румыны, русские и пр.пр.пр. можно этот список делить до бесконечности",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576877/#11558725",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-20",
+      "time": "13:39",
+      "account": "Norushik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: и об этом вещают те же морды, которые в 2001 сшибли самолет из Новосибирска, а потом брехали \"это не я!\" Нормально, продолжайте\nНе надо разводить трагедию — кажется, так Кучма сказал? Конечно, русские и е***и несравнимы по качеству с европейцами, эти на класс выше, да и в ЕС хочется, поднапрягитесь, выдайте  ещё что–то столь же бесспорное",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576877/#11558774",
+      "archive": ""
+    }
+  ]
+}

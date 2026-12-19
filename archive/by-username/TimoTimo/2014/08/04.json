@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-04",
+      "time": "16:30",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не уловил связи ж*****о кала в штанах с языковыми проблемами. Впрочем, пофиг.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/582294/#11673155",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-04",
+      "time": "17:07",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вже ти запиздав. Геть, клятий м*****ь! Я зараз вже випив немировки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/582294/#11673517",
+      "archive": ""
+    }
+  ]
+}

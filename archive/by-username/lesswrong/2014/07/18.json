@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-18",
+      "time": "01:27",
+      "account": "lesswrong",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: я не знаю, как там Путин. Но российское общество совершенно точно не в здравом уме.\nА когда имеешь дело с безумцем — бесполезно рассуждать о выгоде и пользе, когда у него на уме одни ж************ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576365/#11541238",
+      "archive": ""
+    }
+  ]
+}

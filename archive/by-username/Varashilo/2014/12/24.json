@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-24",
+      "time": "16:29",
+      "account": "Varashilo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: мне всегда нравились \"е***и\", как только их пытаются прижать они сразу поют о холокосте и о 6млн убитых во вторую мировую, однако как только чувствуют что в ответ не прилетит, позволяют себе всё что им нужно.\nЧерез чур уж воинствующая нация.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640577/#12692421",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-24",
+      "time": "16:53",
+      "account": "Varashilo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А ядерные бомбы не глупость? Зато как про хим оружие в Сирии пели. Е***и, они такие е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640577/#12692643",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-24",
+      "time": "17:22",
+      "account": "Varashilo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  как сейчас эти же 2 десятилетия забираете у Украины.\nОпять м*****и виноваты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/639008/#12692908",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-21",
+      "time": "12:51",
+      "account": "Nepot",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: еще один с двойной моралью? Как насчет Крыма? Там все в порядке с выборами, народными представителями, заправилами политикой и экономикой? И насчет клятых м******й — это здесь причем? Я где–то дал повод считать, что путаю Отечество с Вашблагородием? Путин — не Россия и не русские. Это упырь на теле России и русских. Но многие россияне считают его \"собирателем земель русских\", и многие донбассовцы ошибочно верили, что они такие же люди, как крымчане.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/638709/#12665230",
+      "archive": ""
+    }
+  ]
+}

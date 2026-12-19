@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-23",
+      "time": "09:34",
+      "account": "lobachevsky",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ага. Кругом враги!!!\nНе дают денег расчудесной Украине,\nкоторая балансирует на грани гражданской войны и помаленьку катится в пропасть.\n\nА почему Россия должна давать деньги непойми кому? Кто их возвращать будет? У вас революция в стране (или переворот), хрен знает что творится — а мы вам деньги? Ловко!\nУ Европы просите, там вам помогут... может быть.\n\nИ не надо заводить шарманку про \"братский народ\" — Кто не скачет, тот м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/526203/#10503185",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-23",
+      "time": "18:00",
+      "account": "lobachevsky",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Что стало главной причиной обострения ситуации на Украине?\nУ всьому винні кляті м*****і!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/526452/#10507045",
+      "archive": ""
+    }
+  ]
+}

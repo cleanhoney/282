@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-06",
+      "time": "09:44",
+      "account": "topPoster",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: у тебя пукан горит от того что вашу х**********ю братию ссаными тряпками на редит выгнали)), проследуй туда, не понось здесь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/556179/#11130736",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-06",
+      "time": "11:06",
+      "account": "topPoster",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: скоро к тебе такие приедут х******е, будешь пукан свой теперь в магадане на рудниках разряжать, хахах))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/556179/#11131318",
+      "archive": ""
+    }
+  ]
+}

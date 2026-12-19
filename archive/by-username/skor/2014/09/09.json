@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-09",
+      "time": "11:49",
+      "account": "skor",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Ч*****у дайте прочитать, а то он бедный так беспокоился и страдал, что злые укры не дали записи переговоров.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/595981/#11919307",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-09",
+      "time": "12:56",
+      "account": "skor",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну тогда давайте я вам напомню, с чего началась эта ветка.\n> Ч*****у дайте прочитать, а то он бедный так беспокоился и страдал, что злые укры не дали записи переговоров.\nТо есть якобы украинская сторона зажала записи переговоров, что опровергается в отчёте.\nИ тут вы приходите и начинаете нести чушь про \"самописцы\", которых нет в отчёте.\nЯ честно говоря уже и не знаю как после такого надо интерпретировать ваши тексты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/595981/#11919780",
+      "archive": ""
+    }
+  ]
+}

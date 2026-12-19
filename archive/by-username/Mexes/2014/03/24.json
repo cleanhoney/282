@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-24",
+      "time": "11:28",
+      "account": "Mexes",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Стали известны шокирующие своей бесчеловечностью подробности захвата среднего десантного корабля проекта 773 U401 «Кіровоград» спецназом ГРУ ВС РФ. В течение более 20 часов сменяющие друг друга российские спецназовцы кричали украинским морякам в громкоговоритель команду “Хто не скаче – тої м*****ь”. Через 20 часов изможденных матросов и офицеров погрузили в грузовики и отправили в госпиталь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/540098/#10807607",
+      "archive": ""
+    }
+  ]
+}

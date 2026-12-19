@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-12",
+      "time": "17:17",
+      "account": "Putnik-ost",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "Читая злобную и глупую писанину х********в я ясно вижу что русские, в массе своей, вполне приятные люди.\nВозможно не я один это понимаю",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/534694/#10694491",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-12",
+      "time": "19:36",
+      "account": "Putnik-ost",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "[user]: а Йован х********в понемногу выпиливает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/534694/#10695989",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-26",
+      "time": "10:45",
+      "account": "Dolbozuka",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Я не хочу назад в совок! Тем более, что это будет ещё хуже чем совок. В СССР хоть что–то своё было — промышленность, наука. Мы куда с голой жопой лезем? Ну зачем Путину Украина понадобилась? Х*******е мудачьё на уши всю европу поставило — нехай в своём собственном дерьме барахтаются, мы–то что туда впряглись?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/552757/#11061281",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-26",
+      "time": "15:55",
+      "account": "Dolbozuka",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Смешно, что такой же пост на юкраине.д3 набрал 7 комментариев — видать там всех м******й перебанили. Теперь тащут на политоту, корм же нужен",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/552757/#11063225",
+      "archive": ""
+    }
+  ]
+}

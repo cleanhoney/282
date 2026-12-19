@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-01",
+      "time": "01:16",
+      "account": "vodolaz",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Странно, что написано не на украинской мове, а  на м*********й гавкоте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529040/#10564272",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-01",
+      "time": "17:41",
+      "account": "vodolaz",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Заметь, что я никому не заявлял, что буду ненавидеть его до конца жизни.... Почему х***ы сперва творят фигню, а потом обижаются, когда получают в ответ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529252/#10569302",
+      "archive": ""
+    }
+  ]
+}

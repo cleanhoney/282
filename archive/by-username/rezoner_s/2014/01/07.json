@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-07",
+      "time": "18:22",
+      "account": "rezoner_s",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user]: >У людей не было понятия о личной гигиене, а вы от них инженерных открытий ждете.\n\n\"Если вы были в Бобруйске, вы видели, в каком состоянии город. Страшно было зайти, свинушник был. Это в основном е*******й был город, вы знаете, как е***и относятся к месту, где они живут. Посмотрите в Израиле, я вот был... Я ни в коем случае не хочу их обидеть, но они не очень заботятся, чтобы подстрижена трава была, как в Москве, у россиян, белорусов. Такой город был...\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/510654/#10174519",
+      "archive": ""
+    }
+  ]
+}

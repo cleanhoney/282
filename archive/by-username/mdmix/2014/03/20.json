@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-20",
+      "time": "11:04",
+      "account": "mdmix",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "ну, м*****и и м*****и. что ж тут обидного? я вот и в \"х***е\" ничего обидного не вижу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10773832",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-20",
+      "time": "11:45",
+      "account": "mdmix",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: вы уверены, что вы меня поняли? я не вижу ничего плохого в словах \"м*****ь\" и \"х***л\". про лозунги я ничего не говорил...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10774332",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-20",
+      "time": "11:51",
+      "account": "mdmix",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: не надо х***а сравнивать с ч****й и узкоглазым. даже вот почему:\n\nВ Москве на Бульварном кольце между Покровским бульваром и площадью Покровские ворота находится Х********я площадь, рядом Х********й переулок, на котором расположен храм Троицы живоначальной «в Х****х». Названа так по жителям Украины, заселявшим эту местность с XVII века. Также есть местность Х******а в районе Нижегородский, с топонимами Х********й ручей, Новохохловская, Верхняя и Нижняя Х********е улицы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10774407",
+      "archive": ""
+    }
+  ]
+}

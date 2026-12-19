@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-25",
+      "time": "14:55",
+      "account": "se-se",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Вспоминается анекдот:\nСтарый е***й заходит в мастерскую, над которой на плакате изображены часы:\n — Вы ремонтируете часы?\n — Нет, мы тут делаем обрезание.\n — А что ж у вас на вывеске часы висят?\n — А что бы вы хотели, чтобы мы туда повесили?!?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/551670/#11055178",
+      "archive": ""
+    }
+  ]
+}

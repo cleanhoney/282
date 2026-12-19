@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-08",
+      "time": "20:45",
+      "account": "Geffixe",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Потому что х***ы только на камеру по–своему трындят. Между собой по–русски, потому что удобнее.\n\nНу а если серьезно, то привыкли. Хоть власть и запретила, а все равно по–русски сподручнее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/565973/#11325246",
+      "archive": ""
+    }
+  ]
+}

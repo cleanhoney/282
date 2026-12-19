@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-14",
+      "time": "08:29",
+      "account": "Siddhartha",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вам же, недалекому, объяснили, что там можно выбрать язык подсайта, т.е. разговор будет на русском, о чем все знают. Не говоря уж о том, что писали х***ы на русском в основном. 20 рублей заработали, а дураком себя показали. Стоило оно этого?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535668/#10710629",
+      "archive": ""
+    }
+  ]
+}

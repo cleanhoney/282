@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-24",
+      "time": "10:28",
+      "account": "Shk",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "С Киевом не получилось, сейчас к*****е будет орать по всем интернетам что война теперь в Севастополе",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/526718/#10513283",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-24",
+      "time": "11:57",
+      "account": "Shk",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: спасибо. Под рукой будет список к*****я с которыми общаться безполезно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/526718/#10514073",
+      "archive": ""
+    }
+  ]
+}

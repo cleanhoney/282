@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-04",
+      "time": "23:04",
+      "account": "Barceloneta",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Это вам куратор соврал, никуда она не пойдет. А я вот сейчас курить пойду, на радость всем м******м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530893/#10609514",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-04",
+      "time": "23:16",
+      "account": "Barceloneta",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Я в инбокс скину, в тот е******о–масонский, с фотками голого Атиффа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530893/#10609652",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-04",
+      "time": "23:18",
+      "account": "Barceloneta",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Степан Бандера питается душами забаненных м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530893/#10609670",
+      "archive": ""
+    }
+  ]
+}

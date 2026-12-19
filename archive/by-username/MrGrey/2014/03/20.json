@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-20",
+      "time": "17:28",
+      "account": "MrGrey",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Как, собственно, и я. Несмотря на репутацию ж************а и бан на soyuz.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538547/#10777697",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-20",
+      "time": "20:39",
+      "account": "MrGrey",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Сказать: \"Славик Вова, мы что–то с х*****и погорячились, давай зафиксируем статус–кво, Крым уже наш, а Донецк пусть сам крутится как хочет\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538547/#10779243",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-20",
+      "time": "20:54",
+      "account": "MrGrey",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Снова мой стандартный коммент: м*****и, отдайте Смоленск. Историческая справедливость  обязана восторжествовать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538728/#10779352",
+      "archive": ""
+    }
+  ]
+}

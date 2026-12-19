@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-03",
+      "time": "01:49",
+      "account": "Anatoly_v01",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Погодите–погодите, так может и Правый Сектор — это всё м*****и из Ростова, а?\nА Ярош вообще ж*д? Украинцы тут ни при чем?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529881/#10585661",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-03",
+      "time": "11:14",
+      "account": "Anatoly_v01",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А памятники Ленину и закон о русском языке тоже м*****и отменили?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529881/#10588251",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-03",
+      "time": "21:15",
+      "account": "Anatoly_v01",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А ещё Путин спаивает народ. На деньги международного олигархата! Русский крест! Травят ГМО! Кругом одна химия!\nМедведев — на самом деле Мендель, е***й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530258/#10595089",
+      "archive": ""
+    }
+  ]
+}

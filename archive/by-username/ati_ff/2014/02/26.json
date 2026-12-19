@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-26",
+      "time": "12:24",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это выдумки ж**о–коммунистов–энкаведе. У них просто форма похожая была.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527767/#10537025",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-26",
+      "time": "13:25",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Только бы м******м и к*****м не достался!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527795/#10537613",
+      "archive": ""
+    }
+  ]
+}

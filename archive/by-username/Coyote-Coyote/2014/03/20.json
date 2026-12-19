@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-20",
+      "time": "18:36",
+      "account": "Coyote-Coyote",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/86/db/1395329791-86db4c597f836ff526a7d5f77cf386c2.jpg]\n[user]: К***п — изначально — чувак с большой окладистой бородой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10778300",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-20",
+      "time": "18:40",
+      "account": "Coyote-Coyote",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: По поводу \"к***п–цап\"см. фото выше",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10778345",
+      "archive": ""
+    }
+  ]
+}

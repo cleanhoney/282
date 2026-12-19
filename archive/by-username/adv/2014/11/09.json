@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-09",
+      "time": "19:24",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Есть надежда что сами поломают трубы с к*******м теплом и оборвут провода с м*********м электричеством.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/618666/#12325864",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-09",
+      "time": "19:58",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Кляти м*****и же!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/616362/#12326123",
+      "archive": ""
+    }
+  ]
+}

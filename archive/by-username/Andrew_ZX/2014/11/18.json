@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-18",
+      "time": "15:52",
+      "account": "Andrew_ZX",
+      "community": "story",
+      "kind": "comment",
+      "quote": "Гитер — е***й?, ну это старая басня \"очевидно же\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/622294/#12394152",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-18",
+      "time": "16:31",
+      "account": "Andrew_ZX",
+      "community": "story",
+      "kind": "comment",
+      "quote": "[user]: нет, безусловно, но Гитлер — явный е***й, Пассионарии (тираны или благодетели) в основном, народ израилев ИМХО",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/622294/#12394512",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-18",
+      "time": "16:33",
+      "account": "Andrew_ZX",
+      "community": "story",
+      "kind": "comment",
+      "quote": "[user]: Ещё, не хочу никого обидеть, но Чехов сказал \"Нет такой вещи — которая бы не подошла е***ю для фамилии\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/622294/#12394533",
+      "archive": ""
+    }
+  ]
+}

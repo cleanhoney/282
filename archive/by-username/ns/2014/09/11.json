@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-11",
+      "time": "02:17",
+      "account": "ns",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Даже не знаю, что вам ответить, вы увидели в моем, предельно кратком мессадже, что–то свое, я лишь имел ввиду, что на территориях, где ранее процветал антисемитизм, сейчас его заменила русофобия, и увидел в этом плюсы, теперь не только ж**ы, но и м*****и, виноваты, во всех бедах, поделили вину на двоих, так сказать.\n\nВо многом согласен — политика двойных стандартов — \"Убей Ивана\", как лозунг в USMC — нормально, ведь за \"убей Авраама\" — посадят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/596570/#11932063",
+      "archive": ""
+    }
+  ]
+}

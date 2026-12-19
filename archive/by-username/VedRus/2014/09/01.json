@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-01",
+      "time": "15:58",
+      "account": "VedRus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: простые украинцы из Центральной и западной части этого не хотят. Разговаривал с сестрой вчера из Сумской области — кровожадность и желание \"знищити\" всех террористов. Но — при этом чтоб ее родные на ту бойню не попали.\nВот такой вот фашизм х*********о розливу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/593314/#11870983",
+      "archive": ""
+    }
+  ]
+}

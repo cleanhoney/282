@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-21",
+      "time": "12:25",
+      "account": "wereman",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Веселье по поводу \"[user], Крым наш, утритесь х*************ы\" — это не соль на рану? Бандитское отжимание, другого слова не подберешь, кораблей и военной техники — это не соль на рану? Убитые прапорщик и парень из татар — это тоже норма. А вот напоминание, что великая и могучая Россия, которая диктует свою несокрушимую волю всему миру, откупается от хорошо вооруженной этнической банды — это соль?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538288/#10784721",
+      "archive": ""
+    }
+  ]
+}

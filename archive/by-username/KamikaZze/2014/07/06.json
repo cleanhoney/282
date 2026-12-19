@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-06",
+      "time": "17:50",
+      "account": "KamikaZze",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В моем не будут. Я не зазывал террористов защищать меня от ж********************в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/573269/#11470134",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-06",
+      "time": "17:52",
+      "account": "KamikaZze",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А, к вам тоже ж************ы приходили в Пятигорск? Сочувствую.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/573269/#11470153",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-06",
+      "time": "23:14",
+      "account": "KamikaZze",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: дык у вас с тем же успехом кругом одни фашисты, жгут, насилуют, разбирают на органы. Вам же с дивана виднее, у вас фейсбук есть. А тут что, одни тупые ж************ы. Кургинян один правду говорит, да, а как же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/573269/#11471710",
+      "archive": ""
+    }
+  ]
+}

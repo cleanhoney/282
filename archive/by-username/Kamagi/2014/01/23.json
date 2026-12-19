@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-23",
+      "time": "20:43",
+      "account": "Kamagi",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: школьный курс истории — бандерствующие е***и из правого крыла на летающих тарелках забрасывали кротких бойцов вермахта бутылками с зажигательной смесью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/515839/#10281457",
+      "archive": ""
+    }
+  ]
+}

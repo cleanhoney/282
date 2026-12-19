@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-08",
+      "time": "00:12",
+      "account": "iwormus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ох уж эти м*****и... и тут поднасрать умудрились...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/545321/#10918360",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-08",
+      "time": "19:32",
+      "account": "iwormus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: вот упырина м*********я! еще и глумится над жертвой",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/545761/#10923850",
+      "archive": ""
+    }
+  ]
+}

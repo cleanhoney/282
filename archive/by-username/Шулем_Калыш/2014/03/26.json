@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-26",
+      "time": "23:33",
+      "account": "Шулем_Калыш",
+      "community": "openmind",
+      "kind": "comment",
+      "quote": "[user]: Что ни утро, то на Д3, ох блять, у нашей мартышки новая причина валить на всех вокруг, что проебали страну. Просто по–человечески заебали. Проебали, так сделайте так, чтоб не проебать всё остальное, если для вас это важно. У вас для х********а мильонстотыщь подсайтов, ну срите там, чтож вы везде то дриснуть хочете уже?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/541196/#10832324",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-26",
+      "time": "23:46",
+      "account": "Шулем_Калыш",
+      "community": "openmind",
+      "kind": "comment",
+      "quote": "[user]: Да, я сраная обезьяна, пишущая с пальмы, но просьба Вам, интеллигентнейшему, огромная, в который раз — ну усритесь вы своим х*********м там, где отгорожено, много же там места. Хватит плодить, пожалуйста, белый господин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/541196/#10832428",
+      "archive": ""
+    }
+  ]
+}

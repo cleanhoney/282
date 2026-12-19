@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-27",
+      "time": "12:42",
+      "account": "Brass",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: мы тут не об отношении к х*****м и чеченам в РФ говорим, а о захлестнувшей Украйну ненависти к даунбассам — ко всем, без разбора — даже к тебе.\nЭто мне не Киселёв напел — почитай соцсети, посмотри тысячи антироссийских акков ВКонтакте.\nТы — домбас.\nТы — мирный житель.\nПо тебе сейчас стреляет твоя армия, и ты ховаешься за монком.\nПовесь броник на моник, может и убережёшься от случайной пули того парня, которого Порошенко нанял за 1000 гривен в сутки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/562616/#11258131",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-27",
+      "time": "14:36",
+      "account": "Brass",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: не, ну чесслово!\nХарактерно, что официанты — местные, кухонных мужиков к деньгам не допускают...\nМ–м–м... паста карбонара, блин, сейчас вспомнил, аж слюна потекла! Хорошо х***ы готовят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/562633/#11259058",
+      "archive": ""
+    }
+  ]
+}

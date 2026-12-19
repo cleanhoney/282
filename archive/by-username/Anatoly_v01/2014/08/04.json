@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-04",
+      "time": "10:25",
+      "account": "Anatoly_v01",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: У х****в стадия отрицания обычно проходит примерно за 1–2 дня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/582214/#11669957",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-04",
+      "time": "15:09",
+      "account": "Anatoly_v01",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не скачешь потому что. Оселедца нет, вышиванку не носишь, на мове не гутаришь, какой же ты х***л недоразвитый после этого?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/582214/#11672310",
+      "archive": ""
+    }
+  ]
+}

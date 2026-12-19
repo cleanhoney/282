@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-05",
+      "time": "05:40",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Так вот откуда украинский долбоебизм — это польские гены. Ну хоть не так обидно за х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/605066/#12083248",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-05",
+      "time": "15:32",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Е***и не бывают настоящими (not antisemith).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/604894/#12084820",
+      "archive": ""
+    }
+  ]
+}

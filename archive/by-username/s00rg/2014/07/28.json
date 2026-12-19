@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-28",
+      "time": "18:42",
+      "account": "s00rg",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ваш вопрос некорректен, ваши фантазии говорят вам, что все мы тут слепо верующие Путину м*****и, жрущие все что производят российские СМИ, и не понимающие того что происходит. И отвечая на ваш вопрос, вы хотите, чтобы я признал это. Но вы где–то просчитались. Либо ненависть залила вам глаза, либо методичка так себе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/580108/#11619879",
+      "archive": ""
+    }
+  ]
+}

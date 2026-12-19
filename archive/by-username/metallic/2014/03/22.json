@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-22",
+      "time": "22:29",
+      "account": "metallic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Знаете, я коренной крымчанин, с русскими корнями. И меня всегда бесили люди, которые во всех бедах Украины, обвиняли \"клятых м******в\". Никогда не видел, в лице России врага. А теперь вижу. Точнее даже не в лице РФ, а в лице, вашего ботексного карлика.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/539543/#10797178",
+      "archive": ""
+    }
+  ]
+}

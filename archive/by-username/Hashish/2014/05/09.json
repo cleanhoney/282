@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-09",
+      "time": "05:53",
+      "account": "Hashish",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "> высшей почести, которую может получить не е***й\n\nА какая высшая почесть для е***я?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/557303/#11152109",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-09",
+      "time": "11:35",
+      "account": "Hashish",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Да меня не интересуют Праведники мира, это для гоев. Я спросил, какая высшая почесть для е***я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/557303/#11153030",
+      "archive": ""
+    }
+  ]
+}

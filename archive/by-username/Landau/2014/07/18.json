@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-18",
+      "time": "03:12",
+      "account": "Landau",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: дык, сами х******И такие сообщения и оставляют. Чёрт его знает, что у них там творится и так уже 7–й месяц.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576362/#11541614",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-18",
+      "time": "17:01",
+      "account": "Landau",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: фотофакт чего? Твоих фантазий?\nТы представляешь, что ты сейчас делаешь? Ты лживо пытаешься выдать свои влажные фантазии, как факт.\nМоральная деградация х****в на лицо. Иди в бан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576362/#11546151",
+      "archive": ""
+    }
+  ]
+}

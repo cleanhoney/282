@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-27",
+      "time": "19:14",
+      "account": "zamaz",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Есть же старый анекдот про наших:\nЕ***й вытаскивает из моря золотую рыбку.\nРыбка смотрит на него подозрительно.\n — Е***й?\n — Да.\n — Лучше зажарь…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/517030/#10309741",
+      "archive": ""
+    }
+  ]
+}

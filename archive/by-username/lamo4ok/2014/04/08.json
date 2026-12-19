@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-08",
+      "time": "11:47",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Sher–Khan: все–все, Володя, мы же с тобой не спорим, ты забыл? У вас проблем нет, все дружненько с м*******и, мой пост радостный, а еще я раскачиваю лодку. Мы все поняли, вопросов нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/545221/#10920540",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-08",
+      "time": "18:38",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: извини, но обосранные последние полгода тут ходят только х***ы, и еще десяток лет очередной ходить так будете ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/545221/#10923519",
+      "archive": ""
+    }
+  ]
+}

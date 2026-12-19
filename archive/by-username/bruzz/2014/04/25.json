@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-25",
+      "time": "17:48",
+      "account": "bruzz",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А как же \"м******к\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/552501/#11056546",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-25",
+      "time": "17:57",
+      "account": "bruzz",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Там внизу один уже был, я разочарован, что больше никто не присоединяется. А то такой годный аргумент в дискуссии. Бьет прямо наповал. Гиляки только не хватает.\n\nНет правда, я тут много полезной информации узнал.\n\"М******к\" правда к ней не относится.\n\nЗабанен за троллинг на месяц.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/552501/#11056622",
+      "archive": ""
+    }
+  ]
+}

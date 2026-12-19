@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-20",
+      "time": "01:10",
+      "account": "Brass",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Янин вторит ему, кстати. Помрут ведь старики, услыхав, что на грамотах–то, оказывается, х***ы писали, на украинском...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/559771/#11213928",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-20",
+      "time": "17:19",
+      "account": "Brass",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: не на 3 порядка, всё–таки. Да и степень встроенности в госсистему у этого весёлого е***я — высшая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/560553/#11217808",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-20",
+      "time": "17:25",
+      "account": "Brass",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: ну не ж***в же, чесслово!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/560553/#11217849",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-20",
+      "time": "23:41",
+      "account": "Brass",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: русские это новые е***и. Да и вообще — это модно, это тренд.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/560553/#11219867",
+      "archive": ""
+    }
+  ]
+}

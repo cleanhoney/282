@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-23",
+      "time": "19:24",
+      "account": "Макс90",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Stalin–Ist: а что все так зиму ждут? Чтобы у братьев х****в еще хуже все было? Да пусть у них все хорошо будет, помоги им Господи,  не видеть и не слышать бы ничего про эту Украину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/600531/#12009216",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-23",
+      "time": "21:13",
+      "account": "Макс90",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ватник, раб,м*****ь, оккупант! У тебя карты крапленые!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/600601/#12009825",
+      "archive": ""
+    }
+  ]
+}

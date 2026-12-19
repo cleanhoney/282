@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-19",
+      "time": "02:25",
+      "account": "old_bucket",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:\nНе надо, мне кажется у него большой потенциал.\n\"трибуну для закомплексованных х****в с чувством имперского величия\" не каждый так завернет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576675/#11549461",
+      "archive": ""
+    }
+  ]
+}

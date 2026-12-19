@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-16",
+      "time": "07:21",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Поосторожнее насчет матери. А то как бы из этого не вышло, что м*****и — потомки укров и стало быть это части одного народа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/575777/#11523605",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-16",
+      "time": "08:12",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Как же так, украинские ученые доказали, что м*****и это отдельный народ, а вы говорите — потомки. Вы наверное подзапутались там? Успокойтесь, разберитесь, придумайте уже себе непротиворечивую историю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/575777/#11523737",
+      "archive": ""
+    }
+  ]
+}

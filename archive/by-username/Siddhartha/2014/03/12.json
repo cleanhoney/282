@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-12",
+      "time": "10:34",
+      "account": "Siddhartha",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "[user]: Хоть плюсуй друг друга для восстановления кармического равновесия.\nДа чего там. Меня еще и на Политикс забанили (невелика беда на самом деле, это рассадник ватников и кремлеботов) с уточнением, чтобы я пошел на х..., гнида м*********я, а проститутка Никпо аппрувил этот бан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/534694/#10690229",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-12",
+      "time": "11:02",
+      "account": "Siddhartha",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "[user]: пошли вы нахуй все, кто с войной к нам пришел. Не брат ты мне, гнида м*********я. Что из этого мой комментарий?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/534694/#10690504",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-12",
+      "time": "12:03",
+      "account": "Siddhartha",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: М******й на ножи! Очень гостеприимно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/532970/#10691157",
+      "archive": ""
+    }
+  ]
+}

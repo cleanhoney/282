@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-29",
+      "time": "13:28",
+      "account": "mr_Dukakis",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nХ***ы — такой же паразит на теле украинцев, как ж**ы, на теле е********о народа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/553744/#11083575",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-29",
+      "time": "14:14",
+      "account": "mr_Dukakis",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nДля промытых х***о–интеллигентов это не треш, а неприметное повышение градуса охуелости.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/553835/#11083990",
+      "archive": ""
+    }
+  ]
+}

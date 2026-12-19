@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-01",
+      "time": "20:05",
+      "account": "neuroscience",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Я счас спорную вещь скажу, но патриотизм он всегда национальный. Патриотизм приемлем в сочетании с уровнем жизни. Ровно как в Америке — мы, американцы, самые лучшие, а мексиканцы просто очень нищие и хотят быть как мы — их пожалеть надо.\nА при нищете основного населения, патриотизм быстро перерастает в нацизм — \"понаехали и пляшут\". (с)\nНу или как у меня здесь — чой–то мы, русские, х****м налоги платим?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/554559/#11100051",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-01",
+      "time": "20:27",
+      "account": "neuroscience",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Зато наши умеют гордится чужой историей.\nhttp://kucha.d3.ru/comments/552039/\n\nПерескажи это какому–нибудь англичанину — на что–нибудь да обидится. Попробуй в таком ракурсе подать Великую Отечественную (а там сто пудов есть что), обидятся здесь.\nОдни е***и хохочут над всем подряд. )))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/554559/#11100190",
+      "archive": ""
+    }
+  ]
+}

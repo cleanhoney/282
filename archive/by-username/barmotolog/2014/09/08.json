@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-08",
+      "time": "16:25",
+      "account": "barmotolog",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А вот эти вот Боголюбов енд Мартынов с Украины, или из России? Первый раз слышу. Хотя и о Коломойше только по майданутым событиям узнал. Доподлинно известно, что ж*д и козел. Больше ничего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/595664/#11914953",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-08",
+      "time": "16:40",
+      "account": "barmotolog",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ладно, принял. Хотя и не имел ввиду е****в. Для меня ж*д, фашист, укроп, козел и подобное не имеет привязки к нации, социуму.. Ну и т.д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/595664/#11915043",
+      "archive": ""
+    }
+  ]
+}

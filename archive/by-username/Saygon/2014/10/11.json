@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-11",
+      "time": "22:26",
+      "account": "Saygon",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Упоротые х***ы даже на img.d3 говорят только о России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/607599/#12125110",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-11",
+      "time": "23:03",
+      "account": "Saygon",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: чо за бред? Откуда ушли крымские моряки? Из моря? Бугага.\nМоре — оно по умолчанию интернациональное. Специалисты нужны всегда и везде. Даже х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/607599/#12125291",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-02",
+      "time": "23:14",
+      "account": "d_n_d",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вопрос \"можно ли?\" в таких ситуациях неуместен. Тут, к сожалению, больше подойдет вопрос \"придется ли?\".\nВряд ли Вы смогли бы найти в России (до 2014 года) человека, даже среди националистов, который бы высказывал, пусть и в шутку, что–нибудь вроде \"х***а — на кол!\". Даже наши недобитые нацики не разделяли славянские нации.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/542143/#10883796",
+      "archive": ""
+    }
+  ]
+}

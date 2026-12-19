@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-02",
+      "time": "15:12",
+      "account": "Malgrim",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Putnik–ost: Хто не скаче, той м*****ь...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529310/#10579705",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-02",
+      "time": "15:13",
+      "account": "Malgrim",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Putnik–ost: Львов взломали какие–то хакеры... М*****и, само собой. Слава Зайцев! Смерть творогам!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529310/#10579719",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-28",
+      "time": "18:00",
+      "account": "Adsumus",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "предотвратить тот хаос, террор, который сегодня есть на Украине\n\nпростите, но блять, реально заебали с этой киселёвщиной!\nесли и есть какой–то хаос и бардак, то он исключительно из москвы, на деньги москвы и при абсолютной поддержке москвы.\nесли бы не, к счастью, уже бывшие, \"братья\" с востока, то уже дела к ладу бы шли...\nхотя.... может и поблагодарить стоит позже — всё–таки во многом благодаря м******м мы стали нацией.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/541867/#10847303",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-28",
+      "time": "21:03",
+      "account": "Adsumus",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: расскажите, пожалуйста, о \"вилянии\"\nчто я, по–вашему, сначала сказал, а потом от этого отказался?\n\nа может вы все–таки русский, а не м*****ь? к слову, для меня это не равнозначные понятия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/541867/#10848505",
+      "archive": ""
+    }
+  ]
+}

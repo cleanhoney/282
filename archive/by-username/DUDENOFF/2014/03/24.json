@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-24",
+      "time": "17:52",
+      "account": "DUDENOFF",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А в целом В Х*******и все спокойно Бандеровцев нет, Киселев врет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/540170/#10811379",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-24",
+      "time": "20:38",
+      "account": "DUDENOFF",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Аааа... точно. К****ы и м*****и виноваты. Извини. Я вечно забываю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/540170/#10812928",
+      "archive": ""
+    }
+  ]
+}

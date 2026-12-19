@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-12",
+      "time": "03:56",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Пока Яйценюх строит потешный забор на границе с Россией, х***ы потихоньку возводят антиукраинскую евростену. Вот ещё один кирпичик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/634647/#12588565",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-12",
+      "time": "19:21",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Дай угадаю. У Украинцев особый, европейский менталитет, совсем не такой, как у дикарей из монголо–к*****и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/634596/#12594453",
+      "archive": ""
+    }
+  ]
+}

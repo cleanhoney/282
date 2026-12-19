@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-24",
+      "time": "13:13",
+      "account": "Megavatnik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: конечно редко стали на политексе появляться чисто внутренние темы РФ, но на укр подсайтах я совсем таких тем не вижу — там практически к каждой теме можно ставить тег \"#путинхуйло\". Вот шел бы ты сам и написал там сто хорошего или плохого нав Украине не касающегося клятых м******й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/578695/#11592009",
+      "archive": ""
+    }
+  ]
+}

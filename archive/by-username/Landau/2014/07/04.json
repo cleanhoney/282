@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-04",
+      "time": "12:23",
+      "account": "Landau",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: х******и, такая х*****а.\nУслышав взрыв, украинские военные отправились в сторону места происшествия, где и нашли раненую девочку.\nТ.е. они знали, что больше мин там нет. Ублюдки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/572682/#11459198",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-04",
+      "time": "15:50",
+      "account": "Landau",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Хорошо, что украинцы появись, а х****в всё меньше и меньше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/572682/#11460373",
+      "archive": ""
+    }
+  ]
+}

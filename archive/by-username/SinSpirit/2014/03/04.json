@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-04",
+      "time": "11:21",
+      "account": "SinSpirit",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Кто стоял против этого? Правый Сектор или е***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530526/#10601152",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-04",
+      "time": "20:50",
+      "account": "SinSpirit",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну, я и говорю там русские фашисты, тут украинские. Русские войска стоят чтобы те не передрались друг с другом, татарами, е*****и и кто там еще живет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530526/#10607868",
+      "archive": ""
+    }
+  ]
+}

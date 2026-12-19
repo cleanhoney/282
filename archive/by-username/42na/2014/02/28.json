@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-28",
+      "time": "21:55",
+      "account": "42na",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Коль, там много мелких букв. Скажи своими словами: Ты какой ход событий предпочитаешь — захватить всю Украину, только Крым, просто ввести войска для острастки, типа мы миротворцы. И как ты относишься к пакту о ненападении 93 года. Всё–таки Украина тебе не чужая, ты же сам х***л наполовину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/528939/#10562683",
+      "archive": ""
+    }
+  ]
+}

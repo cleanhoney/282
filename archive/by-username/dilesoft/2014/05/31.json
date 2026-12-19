@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-31",
+      "time": "09:19",
+      "account": "dilesoft",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Грустный анекдот\nНегр отдаёт приказы е***ю, который отдаёт приказ украинцам, которые убивают русских. Гитлер сейчас смеётся в могиле.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/563894/",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-31",
+      "time": "09:54",
+      "account": "dilesoft",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\n\nНегр Обама руководит украинской хунтой, включающей в себе е***я Коломойского, который руководят украинскими боевиками, убивающими русских на Донбассе. Это меня печалит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/563894/#11283803",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-31",
+      "time": "23:11",
+      "account": "dilesoft",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: любят, если е***и платят и командуют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/564052/#11287160",
+      "archive": ""
+    }
+  ]
+}

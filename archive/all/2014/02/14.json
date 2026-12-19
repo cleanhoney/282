@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-14",
+      "time": "11:56",
+      "account": "Sly_Cooper",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А если цвет кожи выходит за пределы нормы, как с этим быть? Неграм дозволено вовлекать других членов общества?\nА е****м? А женщинам?\n\nИ откуда взялось это передёргивание с требования равных прав на \"вовлекание\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/522806/#10430597",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-14",
+      "time": "17:51",
+      "account": "Putnik-ost",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Деликатненько Вы меня в кремлеботы определили.\n\nВообще–то я — совок, либераст, ж*******й прихвостень, упоротный нацик, квасной патриот и ещё чего–то уже не вспомню.\n\nВот видите как меня много, а Вас — мало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/522559/#10432956",
+      "archive": ""
+    }
+  ]
+}

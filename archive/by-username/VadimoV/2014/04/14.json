@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-14",
+      "time": "10:31",
+      "account": "VadimoV",
+      "community": "labs",
+      "kind": "comment",
+      "quote": "[user]: Какой же ты х***л, если не знаешь, что означает слово \"мова\"? Тьфу, непотрiбний хранцуз!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/547583/#10964800",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-14",
+      "time": "10:31",
+      "account": "VadimoV",
+      "community": "labs",
+      "kind": "comment",
+      "quote": "[user]: Какой же ты х***л, если не знаешь, что означает слово \"мова\"? Тьфу, непотрiбний хранцуз!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/547583/#10964802",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-14",
+      "time": "10:39",
+      "account": "VadimoV",
+      "community": "labs",
+      "kind": "comment",
+      "quote": "[user]: М*******у на гiляку! Гоп–гоп–гоп, чи да гоп, а я танцюю. Юкрейн неизлечим, и тут у них м*****и виноваты, зря меня там везде забанили, я бы сутками экстремистские комментарии писал, за шматок сала, гривни не предлагать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/547583/#10964868",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-05",
+      "time": "13:09",
+      "account": "Mauop_Buxpb",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это ты е***ю рассказать пытаешься?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/543508/#10901879",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-05",
+      "time": "21:41",
+      "account": "Mauop_Buxpb",
+      "community": "odessa",
+      "kind": "comment",
+      "quote": "Красиво, но бессмысленно. Процесс уже пошёл, е****в не остановить. Где пенсии побольше они–то знают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/544692/#10904311",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-05",
+      "time": "22:12",
+      "account": "Mauop_Buxpb",
+      "community": "odessa",
+      "kind": "comment",
+      "quote": "[user]: Беззащитность не убавилась. Просрали армейку свою, незалэжненцы.\n\nПровокатор, зачинщик х********а, бан",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/544675/#10904527",
+      "archive": ""
+    }
+  ]
+}

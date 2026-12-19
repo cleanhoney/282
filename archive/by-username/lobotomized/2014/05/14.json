@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-14",
+      "time": "09:59",
+      "account": "lobotomized",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ну это же болгар проблемы? Ну пусть и х***ы сходят, посмотрят, попробуют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/558491/#11181149",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-14",
+      "time": "11:47",
+      "account": "lobotomized",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А я то откуда знаю? В России нацикам е***и не интересны никак, они больше по кавказцам и азиатам.\nМожет на случай заварухи от всех гоев?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/558474/#11181789",
+      "archive": ""
+    }
+  ]
+}

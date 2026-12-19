@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-28",
+      "time": "16:11",
+      "account": "bruzz",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну хожу и чо. Ни одного нет, кто бы такое делал или рассказывал.\nЭто не русские, а казахи, или этнические немцы или е***и, двоечник. Я не шпатауссидлер и не юде.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/579795/#11618883",
+      "archive": ""
+    }
+  ]
+}

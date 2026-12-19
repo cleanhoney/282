@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-26",
+      "time": "10:25",
+      "account": "TalesMan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А давайте не будем останавливаться, а? Как в старом анекдоте \"Бей ж***в и велосипедистов!\". Все русские пьяницы, х***ы — фашисты, а чукчи — охотники.\nЛетом работала таджикская бригада у меня — изумительные люди при правильной мотивации.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/613154/#12223188",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-26",
+      "time": "16:37",
+      "account": "TalesMan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: у х****в получилось поменять коррумпированную верхушку\nАнекдот месяца, бля.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/612936/#12225419",
+      "archive": ""
+    }
+  ]
+}

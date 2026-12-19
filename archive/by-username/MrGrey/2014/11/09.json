@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-09",
+      "time": "19:42",
+      "account": "MrGrey",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Как жить дальше, вот о чём думать надо.\nВы решили добить меня танцемиронией? В России все зашибись, как я понимаю, кроме как учить х****в жизни заняться больше нечем?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/618814/#12326002",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-09",
+      "time": "19:48",
+      "account": "MrGrey",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:  С какой кстати надо учить жизни х****в?\nВот я и спрашиваю — с какой стати вы учите х****в жизни?не научившись жить сами",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/618814/#12326042",
+      "archive": ""
+    }
+  ]
+}

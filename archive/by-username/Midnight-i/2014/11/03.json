@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-03",
+      "time": "02:40",
+      "account": "Midnight-i",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Я знаю эту породу, в армии служили вместе. Клятые м*****и пизды получали, но не ломались, а эти... Их 80%, черножопых 20%, угадай кто кровати заправлял, носки стирал и в наряды ходил. СССР, если чо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/615211/#12279699",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-03",
+      "time": "02:48",
+      "account": "Midnight-i",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Не все, конечно, но м*****и вены резали, бегали, но ни один не прислуживал. А этим даже приказывать не надо было, и так всё делали. По–деловитому так, как будто так и надо. Тфу, блядь, мерзость.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/615211/#12279706",
+      "archive": ""
+    }
+  ]
+}

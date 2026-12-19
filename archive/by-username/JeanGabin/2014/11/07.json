@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-07",
+      "time": "14:05",
+      "account": "JeanGabin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: патамушта Розчинна Кава по десятке... так им, х*****Ъ",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/617913/#12309226",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-07",
+      "time": "16:34",
+      "account": "JeanGabin",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ш–Т–А?? и хотели, как луче, и получили, как и должно быть, но тут влезло ХУЙЛО и не единожды... а так, да, для вас он и показал на х****х, что вас ожидает, если только начнёте бузить. Ну а различные кремлеботы типа тебя ещё и напоминают об этом везде и всюду в тырнетах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/617903/#12310651",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-26",
+      "time": "19:26",
+      "account": "Saygon",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Некоторые ватники и жители Севастополя знают сколько стоит газ для коммунэнерго и поэтому им объяснять ничего не нужно.\n А для тупых х****в будет \"приятным\" удивлением, что уже этим летом счета на горячую воду у них вырастут на 40%. А к зиме раза в три.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/540478/#10830150",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-26",
+      "time": "20:21",
+      "account": "Saygon",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]:  все вопросы к движку d3.ru, который не дает ссылаться на finance.obozrevatel.***\nИ да, вы спутали — не к к*****м, а к ватником.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/540478/#10830681",
+      "archive": ""
+    }
+  ]
+}

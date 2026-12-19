@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-10",
+      "time": "12:55",
+      "account": "rongo",
+      "community": "moscow",
+      "kind": "comment",
+      "quote": "[user]: Я спокоен как кирпич. А вам вот сюда, любезный. Подсадить?\nГы, Барсю из модеров попёрли. Видать за м*********е происхождение :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/584234/#11716602",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-10",
+      "time": "22:51",
+      "account": "rongo",
+      "community": "moscow",
+      "kind": "comment",
+      "quote": "[user]: Всё, надоел ты мне унылый х*********ь, больше кормить не буду, даже не проси.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/584234/#11719938",
+      "archive": ""
+    }
+  ]
+}

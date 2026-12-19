@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-11",
+      "time": "11:36",
+      "account": "Zolin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Зовсім, м*****ь,  з глузду зъiхав? Зрада, конiчно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/607435/#12122234",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-11",
+      "time": "15:34",
+      "account": "Zolin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: они потеряли 20% населения с начала незалэжности. Осталось 40 из 50 млн. Кляти м*****и наплодили украинцев несоответственно их уровню развития.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/607435/#12123182",
+      "archive": ""
+    }
+  ]
+}

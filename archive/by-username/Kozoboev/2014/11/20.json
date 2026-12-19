@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-20",
+      "time": "09:32",
+      "account": "Kozoboev",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Ню–ню. Посмотрим, согласится ли простой русский мужичок жрать свои ботинки в обмен на метафизическое воздаяние в будущем. Что–то мне подсказывает, что Прилепин будет висеть на таком же столбе, что и Быков с Шендеровичем (не дай бог, конечно). Умники городские, нет на них Сталина, разорили Россию–матушку. А этот ваш Прилепский тоже ж*д небось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/623199/#12406577",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-20",
+      "time": "09:41",
+      "account": "Kozoboev",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Конечно же, надо пиздить либералов, белоленточников, ж***в, гейропейцев, бендеровцев, правосеков и пиндосов. Ведь это они гаражи у москвичей отжимают, ага.\nПожалуйста, проходите, не задерживайтесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/622512/#12406606",
+      "archive": ""
+    }
+  ]
+}

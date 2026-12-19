@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-13",
+      "time": "09:36",
+      "account": "kybik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Нету воина храбрей, чем испуганный е***й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/558474/#11174440",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-13",
+      "time": "09:51",
+      "account": "kybik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: е***й что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/558474/#11174522",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-13",
+      "time": "11:07",
+      "account": "kybik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: точно е***й. на простой вопрос, разродился целой тирадой про маленькую, но очень гордую птичку.\nвыдыхай бобер",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/558474/#11174985",
+      "archive": ""
+    }
+  ]
+}

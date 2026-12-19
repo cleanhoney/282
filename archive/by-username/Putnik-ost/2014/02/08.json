@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-08",
+      "time": "05:20",
+      "account": "Putnik-ost",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: А законы кто принимал?\nДепутаты Рады.\n А депутатов Рады кто выбирал?\nЯ? Монгол? Это мы вам депутатов подсуропили?\n Или Вы же сами их выбрали?\n\nА виноваты — м*****и клятые.\nДалёко вы так уедете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/520825/#10389633",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-08",
+      "time": "17:54",
+      "account": "Putnik-ost",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вы считаете оскорбительным обращение — х***л, а я считаю всякие писюли–писули. Хотите общаться на мове или суржике? Ищите мовоговорящий сайт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/520825/#10392316",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-08",
+      "time": "18:14",
+      "account": "Putnik-ost",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Украинцы, вы о чём в течении 25 лет думали? Вы даже депутатов отозвать не можете? Они абсолютно бесконтрольны. Как вы собирались своей страной управлять? Вы же имея все возможности просто просирали своё будущее. И обвиняли в этом нас. И продолжаете обвинять. Ну настанет вам жопа, вы будете и в этом м******й винить, но жить то придётся в том что вы сами себе понаделали. Вам от этого легче будет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/520825/#10392395",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-17",
+      "time": "20:13",
+      "account": "Den2121",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:  Охотно. Если сбили х***ы — охотно извинюсь и вступлю в ряды кремлеботов. Однако, если сбили наши или ополченцы — извиняйся ты.\nМогу предложить дуэль. До удаления аккаунтов. Я здесь раньше, чем ты, мой аккаунт дороже. Кто проиграл — выпиливается нахуй. Только вот без этих ссылок: на нашистских или там на украинских инфобойцов. Пусть решают западники.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576362/#11537838",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-17",
+      "time": "22:49",
+      "account": "Den2121",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну давай. Мне пох. То есть, ты за то, что сбили х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576362/#11539841",
+      "archive": ""
+    }
+  ]
+}

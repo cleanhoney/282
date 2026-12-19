@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-07",
+      "time": "10:31",
+      "account": "Kisslove",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:\nДохнут ветераны, и банкиры плачут.\nДоллар с еврой, бляди, как м*****и скачут.\nШестьдесят сегодня, нам пиздец ужели?\nКляти гейропейцы, суки охуели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/617516/#12307048",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-07",
+      "time": "11:03",
+      "account": "Kisslove",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Принесу из вчерашнего поста свое творение, зря что–ли писал:\n\nДохнут ветераны, и банкиры плачут.\nДоллар с еврой, бляди, как м*****и скачут.\nШестьдесят сегодня, нам пиздец ужели?\nКляти гейропейцы, суки охуели.\n  Написал [user] *, сегодня в 13.31",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/617829/#12307257",
+      "archive": ""
+    }
+  ]
+}

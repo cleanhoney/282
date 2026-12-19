@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-27",
+      "time": "22:21",
+      "account": "opl34",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Мне тоже,он по сути,\nеще более крамольно выразился.\n_______________\nМинусите как хотите,но почему,\nбилят, все это говорят е***и,\nа не русские или допустим татары,\nили эвенки,не суть?!\nПо не воле и правда поверишь\n в рабский менталитет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/528476/#10552490",
+      "archive": ""
+    }
+  ]
+}

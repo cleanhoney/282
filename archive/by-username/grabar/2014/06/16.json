@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-16",
+      "time": "15:54",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:... х***ы уже удаляют эти ссылки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/567762/#11363778",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-16",
+      "time": "16:44",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Опаньки: кто бы мог подумать\n— Ватники, дайте газу.\n — Так х***ы кран перекроют.\n — Да хрен с ними, с х*****и... Дайте газу, ватники.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/567826/",
+      "archive": ""
+    }
+  ]
+}

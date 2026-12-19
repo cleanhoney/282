@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-26",
+      "time": "00:17",
+      "account": "Geffixe",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: потому что \"почему–то\" пишется через дефис, ч***а нерусский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/579343/#11603945",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-26",
+      "time": "14:57",
+      "account": "Geffixe",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: х***ы в приступе уже слюной бешеной исходят )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/579453/#11606422",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-26",
+      "time": "20:51",
+      "account": "Geffixe",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х********е. Знаешь разницу между разведчиком и шпионом? Здесь такой же принцип.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/579453/#11608246",
+      "archive": ""
+    }
+  ]
+}

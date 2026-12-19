@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-10",
+      "time": "01:52",
+      "account": "venet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: х******т головного мозга?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/566257/#11331259",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-10",
+      "time": "01:56",
+      "account": "venet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вова ждет мандата от ООН. Когда будет мандат на миротворческую операцию, тогда и будет \"принуждение к миру\". Х****м мало не покажется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/566257/#11331269",
+      "archive": ""
+    }
+  ]
+}

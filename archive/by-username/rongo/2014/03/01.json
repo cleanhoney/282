@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-01",
+      "time": "08:21",
+      "account": "rongo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Вот–вот. Западенские х******и в массе симпатичные, а тут одна только ничего, остальные крокодилы какие–то. Тема любви не раскрыта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529040/#10565572",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-01",
+      "time": "18:07",
+      "account": "rongo",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Не, ну \"Вас\" в блакiтной маечке ещё ничего.\nВозьму девушку на перевоспитание, научу хорошему и даже больше. М*****ь — газ, нефть, все дела. Телефон в инбокс.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529040/#10569587",
+      "archive": ""
+    }
+  ]
+}

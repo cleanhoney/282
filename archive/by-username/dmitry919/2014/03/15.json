@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-15",
+      "time": "00:13",
+      "account": "dmitry919",
+      "community": "illustrators",
+      "kind": "comment",
+      "quote": "[user]: у х********и месячные?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535890/#10718324",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-15",
+      "time": "23:58",
+      "account": "dmitry919",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "так майдауны же только и могут, что банить и минусовать всех несогласных. а как батькивщину от м******й защищать с оружием надо, так куча в штанах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536469/#10727046",
+      "archive": ""
+    }
+  ]
+}

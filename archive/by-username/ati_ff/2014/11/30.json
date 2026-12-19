@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-30",
+      "time": "11:08",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а Розенталь плачет о неграмотном е***е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/627832/#12480880",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-30",
+      "time": "11:21",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Е***ю можно плакать по е***ю. А ты что–то нервный какой–то. Обрезание неудачно сделали и песок в вагину попал?\n\nПс. Не совсем ясно, что я должен найти в гугле. Если то, что Крым начали готовить заранее, так я полагаю, что его с 2008 года готовили. Сразу после 888 спохватились.\nБан за опускание и переход на личности",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/627832/#12480956",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-20",
+      "time": "00:40",
+      "account": "taslos",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ой,таки да!  А что ж вы так Украину не любите? Свои исторические места оседлости..где вас никто никогда не гнобил и не трогал. Что ж вы при жирике живете, спокойно, который \"без ж***в\" все девяностые призывал, а какой то Тягнибок вас вдруг до усеру испугал...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/524625/#10470974",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-20",
+      "time": "00:59",
+      "account": "taslos",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это мне пишет аид, из государства где Антисемитизм практически народная религия. Если ты называешь людей, готовых отдавать свою жизнь за свободу и волю Бандерлогами, то ты\n1) вонючая путлеровская блядина\n2) пархатая ж*****я\n3) и ни один уважающий себя е***й, с таким куском говна как ты, с тобой срать не сядет на одном гектаре своего кибуца.\nЭто я тебе как Самуил Шмульевич Херцвольф говорю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/524625/#10471140",
+      "archive": ""
+    }
+  ]
+}

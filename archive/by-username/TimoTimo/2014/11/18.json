@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-18",
+      "time": "10:33",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Воистину здорово, что у нас в тоталитарной к*****и моральных уродов, порождающих такие тексты закрывают по 282 статье. А вообще, это конечно болезнь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/621995/#12391715",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-18",
+      "time": "18:11",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Перевожу на русский, коротенько:\nНе каждый русский — м*****ь, но вы все суки — м*****и!\nИ это чудо ещё удивляется, почему его не любят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/621995/#12395368",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-18",
+      "time": "19:17",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Украину, как государство в существующем нацистском варианте не уважает подавляющее большинство россиян. Включая тех, у кого в Украине родственники. Так то увы, я прав, все мы для вас суки м*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/621995/#12395879",
+      "archive": ""
+    }
+  ]
+}

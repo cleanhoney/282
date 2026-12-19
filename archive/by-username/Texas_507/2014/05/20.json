@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-20",
+      "time": "23:04",
+      "account": "Texas_507",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "Раз в сто лет громят е****в. \"Закон природы\", если че...\nА еще, раз в сто лет Россия дает кому–нибудь пи..ды... Вы тока не подумайте, что я это как–то связываю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/560553/#11219684",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-20",
+      "time": "23:47",
+      "account": "Texas_507",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Е*******й? Гы–гы–гы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/560553/#11219897",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-20",
+      "time": "23:47",
+      "account": "Texas_507",
+      "community": "historyporn",
+      "kind": "comment",
+      "quote": "[user]: Это обычный вопрос, или это \"е*******й вопрос\"? Гы–гы–гы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/560553/#11219899",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-07",
+      "time": "16:22",
+      "account": "TrenchFouch",
+      "community": "labs",
+      "kind": "comment",
+      "quote": "[user]: Простите, а что значит \"без причины\"?\nХотите пример: появляется бот, пишет быстре и3–4 сообщения в стиле \"х***ы–козлы, сжечь всех нафиг\", я эти единственные его сообщения на сайте удаляю и баню бессрочно, да, был момент когда таком причину бана не писла просто, их было много, просто выбрасывал, как мусор. Вы об этих пишите \"без причины\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/532290/#10644555",
+      "archive": ""
+    }
+  ]
+}

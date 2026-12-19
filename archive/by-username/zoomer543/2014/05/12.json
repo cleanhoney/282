@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-12",
+      "time": "01:23",
+      "account": "zoomer543",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Не, по–братски это когда сначала кричишь м*******у на гиляку, а потом хочешь дешевый газ от м*****я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/557871/#11166302",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-12",
+      "time": "12:03",
+      "account": "zoomer543",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Конечно же, вас не так поняли. Никаких призывов убивать не было, это просто такая детская считалка. Можно пройти на подсайт юкрейн и почитать комментарии и посты, которые совпадают по датам с обострениями ситуации на Украине в последние пол–года.\nПусть будет так, м*****и, как всегда, ебнулись. Посмотрим чем это для вас–сознательных закончится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/557871/#11168404",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-12",
+      "time": "21:18",
+      "account": "zoomer543",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А в чем разница между х***л и х*****ь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/556731/#11172097",
+      "archive": ""
+    }
+  ]
+}

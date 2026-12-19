@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-23",
+      "time": "12:03",
+      "account": "clrscr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: твою? подставляй\n\nps если в твоем х********е зарплаты на уровне зимбабве, то это не значит что у меня в Москве такая же",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/539674/#10800105",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-23",
+      "time": "12:07",
+      "account": "clrscr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: будешь первым х**************м? http://politics.d3.ru/comments/539670/#10799904",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/539670/#10800133",
+      "archive": ""
+    }
+  ]
+}

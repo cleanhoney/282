@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-14",
+      "time": "03:46",
+      "account": "Nigollka",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: вот–вот, утка да. Если что–то выглядит как «м*****ь», говорит как «м*****ь», и думает как «м*****ь» – то это, вероятно, м*****ь и есть. А его на ножи.\n\nВ связи с этим вопрос. Вот про это ваше определение, все украинцы знают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535710/#10710024",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-14",
+      "time": "19:16",
+      "account": "Nigollka",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: «Да мы тут все фашистсткие жыдобендеровцы», а спорим, это вам промыли мозги ваши сми, а в наших вы такого не найдёте? Можете привести, хотя бы, пару примеров про то, чо вы все фашиствующие ж************ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535984/#10715788",
+      "archive": ""
+    }
+  ]
+}

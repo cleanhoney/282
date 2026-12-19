@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-08",
+      "time": "13:25",
+      "account": "KpSS",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: В Карелии живут Русские и Х***ы.\nВ \"Кабарде\" живут чеченцы, которые со всего населения, будь хоть кто другой (не чеченец), они берут налог с зарплаты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/520962/#10391179",
+      "archive": ""
+    }
+  ]
+}

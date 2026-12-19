@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-20",
+      "time": "22:41",
+      "account": "Jetboy",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Не. Там всем селом собирали хлопцев. Вышиванку, обрез, напутствие \"мочить клятих м******й\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/524954/#10480355",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-20",
+      "time": "22:44",
+      "account": "Jetboy",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Говорят, что Наташа Королева тоже сломала ноготь. Срочно м******й на столбы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/524505/#10480393",
+      "archive": ""
+    }
+  ]
+}

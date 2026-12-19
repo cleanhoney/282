@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-28",
+      "time": "17:17",
+      "account": "bobail",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Он объяснит, война по любому. Сегодня уже предлагал украинских прокуроров отстреливать, наравне с м*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/642714/#12726202",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-28",
+      "time": "17:46",
+      "account": "bobail",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Огребу, наверное, но вспомню — ещё при Советском Союзе поговорка была такая: украинец живёт на Украине, а х***л где лучше. Это тот случай, похоже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/642706/#12726390",
+      "archive": ""
+    }
+  ]
+}

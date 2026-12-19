@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-26",
+      "time": "13:49",
+      "account": "otagh",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: отключение пресной воды своему народу — аргумент железный, Вы не находите?\nЯ бы на месте крымчан напал бы х****в и обеспечил военным путем работу канала. Тем более что все, что осталось от вооруженных сил Украины сейчас находится в Донецкой области, и помешать никто не сможет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/552780/#11062443",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-26",
+      "time": "17:44",
+      "account": "otagh",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: чисто по–х*******и. но это — не европейский стиль мышления!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/552780/#11063801",
+      "archive": ""
+    }
+  ]
+}

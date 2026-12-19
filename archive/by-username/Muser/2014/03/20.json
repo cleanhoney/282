@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-20",
+      "time": "16:56",
+      "account": "Muser",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: конечно есть, вот несколько: \"хто не скаче той м*****ь\", \"Україна це Європа\" (аналог фразы \"заграница нам поможет\"), \"одна мова — одна країна\", \"м*******у на гіляку\", \"українці це титульна нація\" ну и т.д. и т.п.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538618/#10777405",
+      "archive": ""
+    }
+  ]
+}

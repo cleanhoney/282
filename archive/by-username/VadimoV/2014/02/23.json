@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-23",
+      "time": "16:04",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Они с Европой ещё ни о чём не договорились, а уже с Россией визовый режим требуют, молодцы, чё. Всё, сейчас начнут строительные компании потихоньку увольнять х****в с работы, я думаю уволенные этому только обрадуются, приедут в Киев, упадут на колени перед Радой, и скажут \"Слава Гэроям!! Хай живе Стёпан Бандэра, та ёго жинка Параска!!!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/526399/#10506046",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-23",
+      "time": "20:09",
+      "account": "VadimoV",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: \"Хто нэ скаче, той м*****ь!!\" — это любовь ко всему русскому, и русским, да? И когда это кричали на майдане, не напомните ли нам?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/526397/#10508100",
+      "archive": ""
+    }
+  ]
+}

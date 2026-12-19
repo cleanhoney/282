@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-12",
+      "time": "12:02",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Именно такие люди являются национальными героями.\n\nКакая нация — такие и герои.\n\nНо виноваты клятые м*****и, если бы не м*****и всё было бы по–другому.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/618449/#12345353",
+      "archive": ""
+    }
+  ]
+}

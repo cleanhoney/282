@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-27",
+      "time": "13:17",
+      "account": "Kalinin",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну надо же, одолжение сделали — нормально к нам!\nХ***ы в своей Малороссии должны благодарить столетиями Россию, уже за одно то что из дикости и дикобразия вытащили за оселедец ещё 300 лет назад.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/516637/#10307099",
+      "archive": ""
+    }
+  ]
+}

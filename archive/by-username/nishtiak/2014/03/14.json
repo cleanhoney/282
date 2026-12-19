@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-14",
+      "time": "03:29",
+      "account": "nishtiak",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: М*****ь — враг украинской государственности, какой бы национальности он сам не был (хотя как правило он сам называет себя \"русским\"). Человек не признающий права существования Украины, украинцев, украинского языка. Для м*****я это окраина, малоросы, неправильный русский. Мысль понятна?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535710/#10709960",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-14",
+      "time": "03:56",
+      "account": "nishtiak",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Но чем сильнее натиск путинских м******й — тем больше будет сторонников у этих еще вчера маргинальных товарищей. Ведь насилие порождает только насилие. Извините за разбитую на три комента мысль.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535710/#10710054",
+      "archive": ""
+    }
+  ]
+}

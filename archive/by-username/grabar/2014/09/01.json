@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-01",
+      "time": "15:46",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:... этот парень правильно говорит — скоро полный пипец в Крыму будет: х***ы ломанутся в крымские банки доллар/евро/рубль скупать.\nКстати, это относится и к драгметаллам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/593326/#11870877",
+      "archive": ""
+    }
+  ]
+}

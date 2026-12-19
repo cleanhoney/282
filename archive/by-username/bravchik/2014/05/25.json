@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-25",
+      "time": "07:07",
+      "account": "bravchik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: «убей ватника» найдено 872 000 страниц, «убей колорада» найдено 532 000 страниц, «убей х***а» найдено 66 000 страниц",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/561861/#11245724",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-25",
+      "time": "09:17",
+      "account": "bravchik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: у них там что–то вроде флешмоба было, куча одинаковых сообщений. А \"убей х***а\", что характерно — тоже флешмоб. \"Убей в себе х***а\" назывался",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/561861/#11245919",
+      "archive": ""
+    }
+  ]
+}

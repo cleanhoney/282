@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-16",
+      "time": "17:52",
+      "account": "helldoll",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Как угодно, лишь бы не как у м******й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536654/#10733709",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-16",
+      "time": "17:56",
+      "account": "helldoll",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да, есть такое. Бугурт у свидомых после окончания заварушки в Киеве заметно поутих. Хануковыич слился, перемога, радость, эйфория, вот это все. Прямо на глазах х*******ы попритихли. Но потом бугурт грянул с новой силой уже по поводу Крыма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536654/#10733745",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-04",
+      "time": "16:30",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: $500 000 000 000? Неужели правда? Это ж до какой степени надо иметь параноидальную подозрительность к м******м, чтобы отказаться от такого гешефта? Ой вэй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/572743/#11460610",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-04",
+      "time": "17:19",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Все может быть. Сербов же потрошили на органы. С точки зрения сознательного украинца, почему бы и не распотрошить м*****я на нужды перемоги? Вот на юкрейн–подсайте думаю многие были бы за. Обосновали бы, что это компенсация за Крым или что–то подобное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/572678/#11460816",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-16",
+      "time": "15:51",
+      "account": "Newnic",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну, статья–то явно однобокая. Я не раз видел, как \"пассажиры–азиаты\" начинают разговаривать на весь автобус/маршрутку по телефону, часто ещё и на своем наречии. Это не нормально.\nЕсли водитель ему сделал замечание, а он, очевидно, его проигнорировал, это, разумеется, злит, и водителя, и пассажиров. И то, что его называли ч****й — национальность тут уже просто наслаивается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/609508/#12158039",
+      "archive": ""
+    }
+  ]
+}

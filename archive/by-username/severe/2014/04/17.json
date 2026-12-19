@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-17",
+      "time": "19:08",
+      "account": "severe",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Опять забавно. Этой фразой я только оправдывал русские словари, которые в угоду политической конъюктуре несколько искажают смысл слова.\n\nКак, кстати, и вы в последнем предложении по–модному (по–ч*******и) исказили смыслы не менее чем полностью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/549415/#10999434",
+      "archive": ""
+    }
+  ]
+}

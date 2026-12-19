@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-17",
+      "time": "07:35",
+      "account": "krab73",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Спасибо за наводки, но блин еще один дыбил, пардонте, дура.\nПост о \"Россия и Украина используют этот довод в дискуссиях\". Какого хера вы тут лезете со своим Кавказом?!\nИли вам под косы взбрело, что у русских отношение к украинцам такое же как и к ч****м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536891/#10740340",
+      "archive": ""
+    }
+  ]
+}

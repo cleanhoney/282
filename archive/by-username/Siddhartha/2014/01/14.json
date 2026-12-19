@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-14",
+      "time": "21:14",
+      "account": "Siddhartha",
+      "community": "story",
+      "kind": "comment",
+      "quote": "[user]: Про раввина — это просто одна из теорий. Не приемный он был, не пустили бы не Рюриковича на столе сидеть. Тем паче ж**а, представителя официальной религии ненавистной Хазарии, которая сотни лет терзала Русь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/512485/#10219957",
+      "archive": ""
+    }
+  ]
+}

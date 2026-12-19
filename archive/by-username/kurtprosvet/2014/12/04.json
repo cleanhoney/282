@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-04",
+      "time": "15:47",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: как минимум проблемы телевещания на х*******е.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/630823/#12522499",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-04",
+      "time": "16:03",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: на укро мове никто не разговаривал, зато всё вещание на мове, реклама на мове, делооборот на мове, это настоящий х*********р, теперь с этим покончено, это их выбор.\nА дотации, поэтому это и благо для укропии, не надо больше их платить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/630823/#12522703",
+      "archive": ""
+    }
+  ]
+}

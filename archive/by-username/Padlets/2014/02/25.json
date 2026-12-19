@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-25",
+      "time": "21:38",
+      "account": "Padlets",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Опять во всем виноваты м*****i та ж**i!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527542/#10531510",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-25",
+      "time": "21:39",
+      "account": "Padlets",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Немедленно забить м*****я до смерти — как это сделали мирные протестанты в Киеве при погроме офиса Партии Регионов!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527542/#10531536",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-25",
+      "time": "22:12",
+      "account": "Padlets",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: И Пушкину тоже продолжайте сносить, и Кутузову, который Киев спас от Наполеона. М*****ю Гоголю тож не забудьте снести.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527242/#10531846",
+      "archive": ""
+    }
+  ]
+}

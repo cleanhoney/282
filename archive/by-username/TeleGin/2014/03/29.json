@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-29",
+      "time": "14:20",
+      "account": "TeleGin",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user]: ндя, не торт пошел е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/542049/#10852348",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-29",
+      "time": "17:46",
+      "account": "TeleGin",
+      "community": "kosterok",
+      "kind": "comment",
+      "quote": "[user]: понятно же, для любого мыслящего проблема одна: выбор из двух зол, либо — дураки и плохие дороги, либо — хорошие дороги и е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/542049/#10853312",
+      "archive": ""
+    }
+  ]
+}

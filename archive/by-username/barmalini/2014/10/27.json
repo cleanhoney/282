@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-27",
+      "time": "11:20",
+      "account": "barmalini",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: извините, но расизм, это сегрегация по цвету кожи, и посему либо я негр, либо макаревич негр или хотя–бы краснокожий, либо мне лучше с вами не разговаривать вообще, чем разговаривать на мате.\nТем более, что это в вашем словаре присутствуют ж**ы пархатые, точь–в–точь как у рашиствующей гопоты. Не знаете, к чему бы это?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/612971/#12230394",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-27",
+      "time": "11:23",
+      "account": "barmalini",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: это у вас он национал–предатель, а у нас он обычный ж**о–бандеровец, ничем не хуже Коломойского\n[image: https://cdn.jpg.wtf/futurico/72/47/1414398191-7247501282d25d9f939c9317249202dd.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/612971/#12230401",
+      "archive": ""
+    }
+  ]
+}

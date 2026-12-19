@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-24",
+      "time": "10:58",
+      "account": "i-1",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: я так и знал, что насчёт е****в вопросов не возникнет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/599788/#12434887",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-24",
+      "time": "18:35",
+      "account": "i-1",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: ой, тут много непонятных слов, начну–ка е****в потихоньку ненавидеть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/599788/#12438358",
+      "archive": ""
+    }
+  ]
+}

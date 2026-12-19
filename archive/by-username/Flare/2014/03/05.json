@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-05",
+      "time": "08:23",
+      "account": "Flare",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:а ти м*******у вже приїхав",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530893/#10612406",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-05",
+      "time": "13:12",
+      "account": "Flare",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Ага, украинские националисты (ОУН) ну и нахтигаль главой которого был будующий герой Украины Шухевич имеют весьма запятнаную репутацию в вопросах обращения с е*****и пруф ну или погуглите (хотя это конечно ложь м******й/ж***в/инопланетян).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/531108/#10615486",
+      "archive": ""
+    }
+  ]
+}

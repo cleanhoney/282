@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-02",
+      "time": "05:34",
+      "account": "Putnik-ost",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Работать скучно и неинтересно. Мечтать о тотальной халяве гораздо приятнее. В том, что несмотря на постоянные заклинания — Халява приди. Халява приди.\nХалява так и не приходит, всегда виновато кто–то посторонний у одних м*****и, у других пендосы, у третьих ж**ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529427/#10576517",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-02",
+      "time": "06:27",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Мы – не русофобы.\n\nПросто мы вас оскорбляем по любому поводу и без повода, потому что нам это приятно и мы считаем вас скотиной, холопами и рабами. Так сложилось исторически. Вы, м*****и и к****ы, должны быть толлеранты и уважать наши национальные традиции.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529310/#10576611",
+      "archive": ""
+    }
+  ]
+}

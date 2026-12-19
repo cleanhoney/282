@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-23",
+      "time": "00:24",
+      "account": "Stalin-Ist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: так ведь орды ж************в и монголов затравили художника и довели до самоубийства демократически и законно избранного лидера просвещенной европейской державы, создавшей первый ЕС...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/550526/#11036171",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-23",
+      "time": "01:20",
+      "account": "Stalin-Ist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user] как всегда проснется в мокрой постели и с тоской посмотрит на шаровары, которые м*****и испачкали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/551130/#11036430",
+      "archive": ""
+    }
+  ]
+}

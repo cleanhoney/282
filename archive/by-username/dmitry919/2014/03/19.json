@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-19",
+      "time": "21:58",
+      "account": "dmitry919",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]:хорошая идея, но  откуда х***ы узнают о перемещениях россиян по территории росии?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538235/#10769456",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-19",
+      "time": "22:30",
+      "account": "dmitry919",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: малолетние долбоёбы и люмпены — надежда х********а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538035/#10769854",
+      "archive": ""
+    }
+  ]
+}

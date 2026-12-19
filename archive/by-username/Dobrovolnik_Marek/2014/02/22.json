@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-22",
+      "time": "22:25",
+      "account": "Dobrovolnik_Marek",
+      "community": "img",
+      "kind": "comment",
+      "quote": "delta–bravo: Ха! В \"Энеиде\" у него сплошь политнекорректные стихи:\nПропали! Як сірко в базарі!\nГотовте шиї до ярма!\nПо нашому х*******у строю\nНе будеш цапом, ні козою,\nА вже запевне, що волом:\nІ будеш в плузі походжати,\nДо броваря дрова таскати,\nА може, підеш бовкуном.\nЛях цвенькати уже не буде,\nЗагубить чуйку і жупан,\nІ «не позвалям» там забуде,\nА заблеє так, як баран.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/525961/#10500067",
+      "archive": ""
+    }
+  ]
+}

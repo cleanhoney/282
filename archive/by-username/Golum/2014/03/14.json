@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-14",
+      "time": "10:46",
+      "account": "Golum",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nМитинг в Киеве. Выступает оратор от оппозиции:\n — И нэхай на этой площади будэ памятник Стэпану Бандэре!\n Толпа:\n — Нэхай!\n — И нэхай у Стэпана Бандэры будэ в руке трезуб!\n Толпа:\n — Нэхай!!\n — И нэхай у Стэпана Бандэры будэ на трезубе м*****ь!\n — Нэхай!!!\n Голос из толпы:\n — И нэхай каждый день новый!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535710/#10711556",
+      "archive": ""
+    }
+  ]
+}

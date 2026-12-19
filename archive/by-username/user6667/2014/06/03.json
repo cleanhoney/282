@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-03",
+      "time": "01:24",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: что ж ты, сукин сын, про простых украинцев убитых пилотами украинских ВВС ни одного слова не сказал? Только про свою морду поганую. При чем тут м*****и? Да ты свой народ ненавидишь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/564461/#11297939",
+      "archive": ""
+    }
+  ]
+}

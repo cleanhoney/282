@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-19",
+      "time": "08:05",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Тут ещё и е*******е корни дают о себе знать )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/610534/#12174824",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-19",
+      "time": "09:23",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Сочиню тоже парочку:\nСправжний хлопчик Тарас — пиздит м*********й газ.\nМ*****и ядерний удар нанесли — але сломить козацький дух не смогли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/610229/#12174998",
+      "archive": ""
+    }
+  ]
+}

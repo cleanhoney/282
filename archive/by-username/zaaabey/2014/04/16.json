@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-16",
+      "time": "14:53",
+      "account": "zaaabey",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: пришёл х***л, насрал на пол, пришёл к***п — зубами цап!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/548604/#10987070",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-16",
+      "time": "17:18",
+      "account": "zaaabey",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "irina–maria: Твоя мама и есть х***к.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/549030/#10988727",
+      "archive": ""
+    }
+  ]
+}

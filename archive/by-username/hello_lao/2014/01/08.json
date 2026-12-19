@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-08",
+      "time": "12:08",
+      "account": "hello_lao",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Согласно вашей логике, те, кто минусует в постах, посвящённых превосходству нацизма — ж**ы. Причём, такие стереотипные ж**ы, в ермолках, в золоте, непременно воры.\n\nМы вам говорим про аксиологические противоречия, вы же нам выдаёте какие–то посредственные шуточки. Будьте взрослее, а то я как–будто с подростком разговариваю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/510954/#10178513",
+      "archive": ""
+    }
+  ]
+}

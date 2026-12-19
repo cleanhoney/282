@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-04",
+      "time": "09:45",
+      "account": "Mizhik_s_toporom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: можно вообще ничего не делать, в итоге, в голодоморе 2.0 обвинят М******Й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/555447/#11117549",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-04",
+      "time": "18:49",
+      "account": "Mizhik_s_toporom",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты думаешь что спец. подразделение ГРУ \"Х******и клофелинщицы\" зря проходило тренировки во всех электричках страны?\nУ подданых Турчинова нет шансов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/555636/#11120482",
+      "archive": ""
+    }
+  ]
+}

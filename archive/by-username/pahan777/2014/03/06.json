@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-06",
+      "time": "01:38",
+      "account": "pahan777",
+      "community": "u",
+      "kind": "comment",
+      "quote": "[user]: да запросто. По–чешский е***й — ж*д. И да, что ты еще не читал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/531581/#10624862",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-06",
+      "time": "01:56",
+      "account": "pahan777",
+      "community": "u",
+      "kind": "comment",
+      "quote": "[user]: к***п более обидное, по идее. Раньше м*****ь — это просто служивый был.\nЯ себя обычно м******м зову, и украинцы реагируют от нейтрального, до отрицательного, что не стоит мне себя м******м звать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/531581/#10625022",
+      "archive": ""
+    }
+  ]
+}

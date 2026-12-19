@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-27",
+      "time": "21:58",
+      "account": "porshen",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "а виноваты будут всё равно м*****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/541586/#10840746",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-27",
+      "time": "22:06",
+      "account": "porshen",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ни. к****ы горилку жруть и в грязи валяються, а м*****и только и гадят нэньке незалэжной",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/541586/#10840839",
+      "archive": ""
+    }
+  ]
+}

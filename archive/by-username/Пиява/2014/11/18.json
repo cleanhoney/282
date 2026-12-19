@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-18",
+      "time": "13:17",
+      "account": "Пиява",
+      "community": "story",
+      "kind": "comment",
+      "quote": "[user]: Да нет у их позиции сути. Все примитивно и просто — вы, е***и, жыды поганые, нашего Христа распяли, ростовщики поганые, грабите честный народ,  правильно вас Гитлер гнобил, а да, кстати, он же ваш, е***й по бабушке, видите, вас даже свои же ненавидят и так далее и тому подобное.\nИх очень много. даже здесь с подобными пару раз пришлось столкнуться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/622294/#12392846",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-18",
+      "time": "16:21",
+      "account": "Пиява",
+      "community": "story",
+      "kind": "comment",
+      "quote": "[user]: Да не его же. Или вы считаете, как и он, что даже четвертушка е*******й крови очерняет?)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/622294/#12394421",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-18",
+      "time": "16:34",
+      "account": "Пиява",
+      "community": "story",
+      "kind": "comment",
+      "quote": "[user]: Бу–га–га! Ж***********я ложа приветствует этот комментарий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/622294/#12394549",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-22",
+      "time": "18:59",
+      "account": "unhandled_exception",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Напоминает бессмертное видео: \"Эй, мужики, чё творите, зачем машину курочите — С бандеровцами воюем — Да это ж Донбасс, откуда тут бандеровцы? — Да вы все тут, х***ы, бандеровцы!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/569449/#11395319",
+      "archive": ""
+    }
+  ]
+}

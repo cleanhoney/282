@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-14",
+      "time": "18:48",
+      "account": "viska",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Польша отменила упрощённые визы для Х********в\nИнтересно, а как там с кружевными трусиками? Так же, как и со всем прочим — полная перемога?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/608720/",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-14",
+      "time": "23:08",
+      "account": "viska",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: так и есть. х***л продолжает заискивать перед поляком, даже когда тот его лупит. нерабский, европейский менталитет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/608720/#12144731",
+      "archive": ""
+    }
+  ]
+}

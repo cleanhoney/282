@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-04",
+      "time": "19:08",
+      "account": "vl55",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Я ответил вам и так и эдак. Послушайте, я все таки не на суде чтоб представлять вам железобетонные доказательства насчет Японии, я высказываю свою точку зрения. Здесь же можно это делать? Я наверное адресом ведь не ошибся, это точно старый добрый D3?\n\nНасчет вашего предложения об обрезании  и вообще данной дискуссии невольно вспомнилось    \"х***л родился, е***й заплакал \". Это я вам как  сибиряк с украинскими корнями говорю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/594301/#11892755",
+      "archive": ""
+    }
+  ]
+}

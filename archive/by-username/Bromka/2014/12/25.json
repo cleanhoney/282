@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-25",
+      "time": "10:51",
+      "account": "Bromka",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Отличный ролик. Прям видно, как интеллектуального защитника демократии бьют непонятные личности, разговаривая между собой на ж***********м, с добавлением зиг хайль.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640964/#12698159",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-25",
+      "time": "14:51",
+      "account": "Bromka",
+      "community": "true_ukraine",
+      "kind": "comment",
+      "quote": "Двумя днями ранее, 23 декабря Рада провалила законопроект об усилении СНБО. За президентский закон депутаты дали лишь 223 голоса при необходиміх 226–ти.\n\nКак это удивительно, что законы не принимаются в едином порыве. Дискутируют еще небось поди, ж************ы проклятые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/641091/#12700078",
+      "archive": ""
+    }
+  ]
+}

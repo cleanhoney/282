@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-22",
+      "time": "23:37",
+      "account": "ArthurN",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я не говорю о конкретных людях, при желании можно легко найти любое необходимое количество обратных примеров. Это мое общее впечатление.\nНу а Коля всем хамит, стиль такой. За это мы его и ценим. Как ценим, например, и [user], который получил тут моральную травму и поклялся не жалея живота защищать Нэньку и бороться с м*******и на просторах dirty.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/525692/#10500894",
+      "archive": ""
+    }
+  ]
+}

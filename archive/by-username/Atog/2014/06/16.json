@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-16",
+      "time": "10:19",
+      "account": "Atog",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: А по мне так и норм. Наставят всякие истеричные личности минусов  в обсуждении х****в или зоошизы, а ты, заметьте, в общем–то приличный человек, потом на котиках и в музыке писать не можешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/567563/#11361346",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-16",
+      "time": "17:58",
+      "account": "Atog",
+      "community": "cinema",
+      "kind": "comment",
+      "quote": "[user]: а, еще один озлобленный х***л. Этот момент я упустил. Ну вопросов больше не имею.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/567701/#11364511",
+      "archive": ""
+    }
+  ]
+}

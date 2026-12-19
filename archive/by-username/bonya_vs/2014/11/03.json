@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-03",
+      "time": "02:00",
+      "account": "bonya_vs",
+      "community": "cinema",
+      "kind": "comment",
+      "quote": "полинезиец в главной роли (всегда были е***и).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/616224/#12279579",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-03",
+      "time": "02:16",
+      "account": "bonya_vs",
+      "community": "cinema",
+      "kind": "comment",
+      "quote": "Дуэйн Джонсон wiki\n\nЭто у меня сарказм такой. Геракл не был ни е****м ни негром ни полинезийцем. Даже славянином не был.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/616224/#12279637",
+      "archive": ""
+    }
+  ]
+}

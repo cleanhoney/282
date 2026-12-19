@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-07",
+      "time": "01:43",
+      "account": "Sheldon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: мне всегда было любопытно, что вас оскорбляет в этой фразе? Долго пытался понять. Вы что, причисляете себя к м******м шоле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529310/#10638499",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-07",
+      "time": "15:53",
+      "account": "Sheldon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: нет, на диване блять сидел. пошли вы нахуй все, кто с войной к нам пришел. Не брат ты мне, гнида м*********я.\n\nБлять на диване отправляется отдыхать на диване блять учить грамматику блять месяц блять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529310/#10644235",
+      "archive": ""
+    }
+  ]
+}

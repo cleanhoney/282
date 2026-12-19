@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-07",
+      "time": "14:11",
+      "account": "VadimoV",
+      "community": "diary",
+      "kind": "comment",
+      "quote": "[user]: Надо было деньги ставить на этот ваш комментарий, я бы выиграл. Х************у гляжу изучили на пять, \"п.15: нечего ответить, обвиняй во лжи\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/583137/#11697381",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-07",
+      "time": "14:19",
+      "account": "VadimoV",
+      "community": "diary",
+      "kind": "comment",
+      "quote": "[user]: там не моя обезьяна сидела, и не в Буке, читать что ли разучился, что малоазийские эксперты сказали? А хотя да, это же не на х********е сказали, и не по сиэнэн, я забыл.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/583137/#11697468",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-07",
+      "time": "15:36",
+      "account": "VadimoV",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: научи меня писать букву \"Э\" зеркально, а то х***ы возмущаются, что неправильно пишу слово Европа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/583390/#11698202",
+      "archive": ""
+    }
+  ]
+}

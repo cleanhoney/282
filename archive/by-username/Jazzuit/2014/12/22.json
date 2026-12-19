@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-22",
+      "time": "01:03",
+      "account": "Jazzuit",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Права категории \"Б\" у меня уже есть, а на работу предпочитаю брать умных х****в, да и не обязательно х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/639008/#12670411",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-22",
+      "time": "02:41",
+      "account": "Jazzuit",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты всё неправильно понял. Не ненавижу все русское, я и сам русский. М******й не надо, русские — пожалуйста.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/639008/#12670802",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-22",
+      "time": "19:56",
+      "account": "Jazzuit",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты ничего не знаешь о том, как я воспринимаю Украину. Но при этом предпочел мне же обо мне рассказать какую–то ахинею, вместо того чтобы этим поинтересоваться. Надеюсь, ты так себя повел не по простодушнию, а потому что все происходит как бы на людях, и тебе гораздо важнее нарисовать для своих читателей образ несуразного х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/639008/#12676345",
+      "archive": ""
+    }
+  ]
+}

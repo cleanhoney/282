@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-21",
+      "time": "12:22",
+      "account": "Sher-Khan",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: В ФБ реальный разговор наблюдал:\n— Вы фашисты!!! Вас всех вырезать нужно!!!\n— Ничего, что я е***й и фашистом не могу быть по определению?\n— Сука!!! Мало вас Гитлер в печах жёг!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/560692/#11222199",
+      "archive": ""
+    }
+  ]
+}

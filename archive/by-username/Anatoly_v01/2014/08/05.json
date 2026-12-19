@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-05",
+      "time": "18:45",
+      "account": "Anatoly_v01",
+      "community": "labs",
+      "kind": "comment",
+      "quote": "[user]: Конечно, там ведь любят националиста Навального и не любят х***й. Значит точно русский!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/582572/#11682495",
+      "archive": ""
+    }
+  ]
+}

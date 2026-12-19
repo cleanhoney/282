@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-16",
+      "time": "00:30",
+      "account": "LiberastishPraktischGut",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Ну что вы такое говорите, всем прогрессивно мыслящим людям понятно, что это были провокаторы из России.\n\nМ******В НА НОЖИ!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536469/#10727413",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-16",
+      "time": "01:03",
+      "account": "LiberastishPraktischGut",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "Я сам крымчанка, дочь офицера. На Украине нет фашизма! Никто бандеровцев не видел! Кто не скачет, тот м*****ь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536469/#10727793",
+      "archive": ""
+    }
+  ]
+}

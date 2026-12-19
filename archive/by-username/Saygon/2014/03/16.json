@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-16",
+      "time": "11:20",
+      "account": "Saygon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Если х***ы сами заблокировали списки избирателей и отказались прислать наблюдателей, то кто им теперь злобный буратино?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536654/#10730017",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-16",
+      "time": "16:02",
+      "account": "Saygon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Прекрасная новость! Х***ы стремительно движутся в направлении каменного века.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536746/#10732502",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-16",
+      "time": "22:20",
+      "account": "Saygon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Сейчас продавать — то некому будет.  Все верно, щирые свидомые х***ы вернутся в 17 век и обойдутся кизяком.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536707/#10737121",
+      "archive": ""
+    }
+  ]
+}

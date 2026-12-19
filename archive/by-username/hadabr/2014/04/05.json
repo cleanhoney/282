@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-05",
+      "time": "06:22",
+      "account": "hadabr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я на бандеровщине с русским языком жил, чтобы знать, что это все ерунда. Из–за того, что я подрался с луганскими гопниками \"за мову\" или получил от крымских ментов \"за Черновцы\" я же не буду писать, что в Украине гонения украиноязычного населения.\nПо поводу ПМЖ — в России Вы будете \"х****м\", у немцев — \"русиш/украиниш\" — либо смиритесь, что жизнь это страдание, либо дело в  общей истерии и Вашем окружении.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/544462/#10900618",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-05",
+      "time": "06:31",
+      "account": "hadabr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: будет. Это в любой стране и городе так, даже толерантном и на 40% состоявшим из иностранцев, потому что обычная человеческая практика.\nВ стране, где \"пшеки, х***ы, ч***и и пиндосы\" все будет по–другому?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/544462/#10900630",
+      "archive": ""
+    }
+  ]
+}

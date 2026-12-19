@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-05",
+      "time": "06:26",
+      "account": "Дениска",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Никогда и нигде в России он не будет \"х****м\".\n[user], извини, что в твоём присутствии в третьем лице.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/544462/#10900624",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-05",
+      "time": "06:41",
+      "account": "Дениска",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Будет. Обязательно будет. Знаешь, когда? Когда мы будем сидеть с ним в кабаке и он закажет варенников. Я ему обязательно скажу — вот же ты х***л (если близость отношений позволит), а сам закажу картошку жаренную на шкварках и ещё горилки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/544462/#10900638",
+      "archive": ""
+    }
+  ]
+}

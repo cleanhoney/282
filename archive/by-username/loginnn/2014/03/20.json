@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-20",
+      "time": "16:37",
+      "account": "loginnn",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Говорите правильно: комуняку на гиляку. А м******в на ножи. Сорри, украинского нет компьютере.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10777196",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-20",
+      "time": "16:43",
+      "account": "loginnn",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Слово м*****ь в прессе допускается только второсортными изданиями, желтушными. Думаю, если поискать можно кучу найти русских газет, где украинцев называют х*****и. Не брезгуют так делать и ваши политики. Вы делите все на белое и черное. А правда где–то между. Дебилы есть везде...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10777237",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-20",
+      "time": "19:50",
+      "account": "loginnn",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я смотрю Вас реально парит этот вопрос — \"в\" или \"на\", вы не х***л случаем?)))))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10779058",
+      "archive": ""
+    }
+  ]
+}

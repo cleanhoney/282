@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-30",
+      "time": "00:30",
+      "account": "phenom",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: я уже писал на своём подсайте — в польском е***й это ж*д :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/563444/#11276661",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-30",
+      "time": "11:05",
+      "account": "phenom",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: это старый анекдот.\n — Слушай, Вася, если по–польски е***й это ж*д, то как же тогда будет по–польски ж*д?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/563444/#11278210",
+      "archive": ""
+    }
+  ]
+}

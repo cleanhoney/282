@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-24",
+      "time": "13:11",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: проще: \"С х****м договоров не заключай\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640577/#12690439",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-24",
+      "time": "18:02",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Х****м постоянно приходится в разговорах вспоминать то Чечню, то Кёниг или Карелию — а кули делать, только говорить и остаётся, да любоваться через погранзаставу на Крым...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640577/#12693246",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-24",
+      "time": "18:05",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: там х***л — какой надо х***л. Тихий и незлобивый, народ–труженик, немножко пропойца, немножко хитрец — в аккурат по Николаю Васильевичу (который уже не главный украинский писатель...).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640577/#12693273",
+      "archive": ""
+    }
+  ]
+}

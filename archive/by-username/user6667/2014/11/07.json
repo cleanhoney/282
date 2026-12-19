@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-07",
+      "time": "20:30",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а чего просто забанить? давай найдем его и люстрируем нахуй? можно сжечь например или расстрелять, ну если помягче, то жестоко избить. Так ведь надо поступать с теми, с кем ты не согласен, верно? И почему сразу кремлебот? Почему не ватник, м*****ь сраный, сепар, фашист, сын киселева, хуйло?\nПокрасить буковки забыл",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/618073/#12312429",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-07",
+      "time": "21:28",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Midnight–i:\nБачу хлопець що ти не м*****ь! Може й не блакитної крові, але хоча б ліберал",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/618073/#12312874",
+      "archive": ""
+    }
+  ]
+}

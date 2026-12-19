@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-14",
+      "time": "02:28",
+      "account": "orange-virus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а снимали на студии имени Кой–кого.\nПо легкому акценту и кинематике человек выглядит именно уроженцем тех краев, получившим неплохое образование в СССР.\n\"Сядай синку, бачу — нi ж*д и нi м*****ь...\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/575135/#11511095",
+      "archive": ""
+    }
+  ]
+}

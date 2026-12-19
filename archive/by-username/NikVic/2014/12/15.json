@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-15",
+      "time": "17:39",
+      "account": "NikVic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Бедненький. М*****и, значит, заставили. Но я верю, что он сможет собраться с духом и принять решение. Цэ ж така гарна людына, стильки мов знаэ. Хыба ж воно ще ему допомогло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/635910/#12615420",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-15",
+      "time": "18:02",
+      "account": "NikVic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: О Джаззуите, коварный м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/635910/#12615638",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-15",
+      "time": "18:07",
+      "account": "NikVic",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Конечно. Главное — верить в это самому. А если о приличиях станут говорить какие–то м*****и — их всегда можно назвать шовинистическими ксенофобами и отказаться подчиняться их тоталитарным приличиям. На том и стоите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/635910/#12615681",
+      "archive": ""
+    }
+  ]
+}

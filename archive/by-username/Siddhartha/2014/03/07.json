@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-07",
+      "time": "10:56",
+      "account": "Siddhartha",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: И вообще, м*****и — это не все русские, а служаки русского царя. И пофиг, что большинство словарей твердит обратное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/532161/#10641022",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-07",
+      "time": "13:07",
+      "account": "Siddhartha",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Не понял юмора. Да и с украинским у меня плохо.\nРасскажите полностью про мертвого русского. Я такой нашел.\nМиколо, кориду учора бачив?\" \"Ні, а що?\" \"А там бугай м*****я затоптав\" \"Чому ти вирішив, що то був м*****ь?\" \"Ну а який ще дурень попре на бугая із червоним прапором?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/532161/#10642386",
+      "archive": ""
+    }
+  ]
+}

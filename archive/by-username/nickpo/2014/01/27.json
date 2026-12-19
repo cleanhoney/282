@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-27",
+      "time": "14:53",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Тебя, литовского е***я, там повесят неправильно. Ты ж кривой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/517198/#10307861",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-27",
+      "time": "15:01",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: У этой ёлки нет — и уже не будет — верхушки, учи матчасть, литовский е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/517198/#10307930",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-27",
+      "time": "15:22",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Литовские е***и типа тебя обычно тухнут недели три. Запах соответствующий.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/517198/#10308069",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-01",
+      "time": "06:20",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Обычный человек не так уж много. Но вот х***л способен понадкусывать до трех тонн еды за день.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/603547/#12058300",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-01",
+      "time": "10:31",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Бля, заехал я тут на стройку к приятелю. Такого подобострастия, как от западенских х****в я не видел более ни у кого. Только что руку не целовали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/603618/#12059228",
+      "archive": ""
+    }
+  ]
+}

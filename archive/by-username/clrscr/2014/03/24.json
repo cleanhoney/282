@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-24",
+      "time": "21:34",
+      "account": "clrscr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а ч***е какляцкой хоть ссы в глаза все божья роса",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/540170/#10813524",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-24",
+      "time": "21:39",
+      "account": "clrscr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: пукан у тебя треснет, х****к, иди в свое гетто на ukraine.d3. all your base are belong to us",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/540170/#10813588",
+      "archive": ""
+    }
+  ]
+}

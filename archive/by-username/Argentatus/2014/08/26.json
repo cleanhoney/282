@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-26",
+      "time": "01:04",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nЧасть 2 — Як говорити з німецьким паном?\nЧасть 3 — Як просити збільшення заробітної плати?\nЧасть 4 — Кого звинуватити, якщо німецький пан не збільшує зарплату?\nЧасть 5 — М*******у на гiляку!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/590984/#11825887",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-26",
+      "time": "20:28",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: это в Чехии, там полно поверженных х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/591258/#11832384",
+      "archive": ""
+    }
+  ]
+}

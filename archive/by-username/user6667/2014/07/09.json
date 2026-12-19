@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-09",
+      "time": "00:24",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: пиши українською к***п смердючий!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/573813/#11484737",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-09",
+      "time": "13:48",
+      "account": "user6667",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: не путайте х****в с украинцами. Очень много порядочных людей, но полно и всякой мрази, это война, а на ней вся низменная сущность человеческая проявляется. Я специально в шапке темы указал, что не надо думать, что это некое виртуальное зимбабве с терами и ватой, еще вчера никто представить себе не мог, что война придет на Украину, а сейчас это уже реалии...Большинство из нас живет в мире, но это видимость, нет никаких гарантий, что это не коснется завтра нас. Все ли готовы родную сестру сдать? Убить брата? Об этом пора задуматься уже сейчас.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/574044/#11487336",
+      "archive": ""
+    }
+  ]
+}

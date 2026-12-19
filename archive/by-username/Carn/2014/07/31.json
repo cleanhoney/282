@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-31",
+      "time": "13:17",
+      "account": "Carn",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Местный житель российского приграничного города Гуково, рассказывающий о том, что через границу хуярят то ли ракетами то ли артиллерией, сопровождает это словами \"Молодцы наши, дали прикурить х****м!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/581035/#11645386",
+      "archive": ""
+    }
+  ]
+}

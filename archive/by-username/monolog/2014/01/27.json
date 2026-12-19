@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-27",
+      "time": "01:00",
+      "account": "monolog",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Без обид, но вы сейчас похожи на женщину, разнимающую драку — истошные крики и ничего более. Своей \"гласностью\" украинцы настолько настопиздели, что читать про события на Украине нет никакого желания, и не только у меня, и судя по количеству вылитого друг на друга лживого дерьма, х****м стоит вздернуть на столбах обе стороны конфликта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/516637/#10304712",
+      "archive": ""
+    }
+  ]
+}

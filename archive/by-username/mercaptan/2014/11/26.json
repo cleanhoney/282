@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-26",
+      "time": "13:33",
+      "account": "mercaptan",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Устроиться делопроизводителем корпусного артполка само по себе весьма неплохо.\nЗЫ. За что люблю вики, так это за то, что как Печерский — так \"е***й\", а как Гайнцвах — так \"сын юриста раввина\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/625075/#12450362",
+      "archive": ""
+    }
+  ]
+}

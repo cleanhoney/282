@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-12",
+      "time": "12:15",
+      "account": "WedRus",
+      "community": "streetart",
+      "kind": "comment",
+      "quote": "[user]: ну вот и здесь начался х*******ч!\nДобавлю и я свои 5 копеек.\nПрезидент у укров — ШПНКа — шоколадная параша на крови.\nУкры тупые, раньше были америкосы, но укры их переплюнули.\nУкры хотят самоубиться об российскую армию, но та не идет, посылает каких–то гопников, а армия РФ то входит, то выходит — фрикции какие–то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/596432/#11941092",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-12",
+      "time": "12:59",
+      "account": "WedRus",
+      "community": "streetart",
+      "kind": "comment",
+      "quote": "[user]: дык отож.\nА чтоб не дай бог не началось, надо как–то мозги х****м вправить. Чтоб перестали обожествлять запад и демонизировать Россию. А вот как это сделать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/596432/#11941391",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-12",
+      "time": "16:46",
+      "account": "WedRus",
+      "community": "streetart",
+      "kind": "comment",
+      "quote": "[user]: не знаю какие гены включились у х****в.\nНо явно не воинов. Воюют они отвратительно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/596432/#11943076",
+      "archive": ""
+    }
+  ]
+}

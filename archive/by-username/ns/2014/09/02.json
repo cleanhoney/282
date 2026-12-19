@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-02",
+      "time": "01:21",
+      "account": "ns",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Я надеюсь что увижу настоящую реконквисту, когда ближний восток очистится от исламской и арабской скверны и оккупанты, например, турки и азербайджанцы, будут выбиты с оккупированных территорий и уйдут, как е***и в Палестину, к себе на историческою родину — в Казахстан, когда Кипр вздохнет свободно, когда будут освобождены большая часть Армении и Палестины, когда курдам, наконец, удастся сформировать свое государство, когда Индостан станет индийским, а Индонезия — буддийской.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/593344/#11874463",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-02",
+      "time": "01:26",
+      "account": "ns",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"мочи х****в\" — это нацистский лозунг, что чуждо русскому.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/593270/#11874471",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-02",
+      "time": "02:21",
+      "account": "ns",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: тыща лет оккупации, мама дорогая. — сербы, греки и болгары тебе рукоплещут, как и моравцы с богемцамии и многие другие народы, которые по окончанию ПМВ получили свободу, кроме армян, греков, е****в и курдов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/593344/#11874551",
+      "archive": ""
+    }
+  ]
+}

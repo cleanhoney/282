@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-29",
+      "time": "15:07",
+      "account": "kakashechka",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а пролетала где–то новость, что диспетчер пропал, а записи с переговорами пилотов х***ы потеряли. Ну вот такая вот у них ситуация :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/580421/#11627101",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-29",
+      "time": "15:18",
+      "account": "kakashechka",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а какие надо? Тут варианта два: виновны ополченцы или виновна х********я армия.\nУверен, что как минимум 200 человекам это уже фиолетово.\nДумаю, что если бы Порошенко не вставал в позу, то уже сто раз бы договорился с ополченцами и этой ситуации с самолетом вообще не было.\nА теперь тут все  в очень непростой ситуации.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/580421/#11627224",
+      "archive": ""
+    }
+  ]
+}

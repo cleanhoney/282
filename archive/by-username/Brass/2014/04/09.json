@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-09",
+      "time": "12:32",
+      "account": "Brass",
+      "community": "antistupid",
+      "kind": "comment",
+      "quote": "[user]: Х***к — армянское имя, кстати.\nА вообще, традиционно (я служил ещё в советской армии) ч*****и называли азиатов, х******и — кавказцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/545960/#10928760",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-09",
+      "time": "23:59",
+      "account": "Brass",
+      "community": "antistupid",
+      "kind": "comment",
+      "quote": "[user]: е****в И негров?\nСравнил дигитус с афедроном...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/545960/#10934478",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-24",
+      "time": "00:24",
+      "account": "McMulder",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ой, Самбука, милый... Скоро мы всех захватим, и коммунизм наконец построим! И до вашей палаты доберёмся — придут добрые дяди–врачи, принесут таблетки, которых вам так не хватает. А пока держитесь — стереотипно сжимайте металлические части кровати и уничтожайте тракциллионы м******й! Мы с вами! Мы поможем!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/600685/#12011190",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-24",
+      "time": "17:47",
+      "account": "McMulder",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: и красили, и скакали вокруг, и «Героям слава!!!» кричали двое суток не переставая — всё тщетно... Какой–то к***п предлагал полить водой — диверсант колорадский! — но линчевали его, слава Украине!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/600943/#12015799",
+      "archive": ""
+    }
+  ]
+}

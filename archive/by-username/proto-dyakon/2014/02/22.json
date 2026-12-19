@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-22",
+      "time": "17:19",
+      "account": "proto-dyakon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nАлександрас, а чо это так е***и взялись любить майдан, а? Ты из Литуании, AY — из Израиловки? И, главное, взрослые мужики оба. Какой, прорастающий зелёным ростком, позитив там узреваете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/525815/#10496943",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-22",
+      "time": "23:49",
+      "account": "proto-dyakon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\n––Он — оккупировал Украину––\nОкау–окау. В 21 году большевики–м*******и выбили з Украины законных хозяев — поляков и оккупировали страну. Западенцев оккупировать не смогли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/526104/#10501015",
+      "archive": ""
+    }
+  ]
+}

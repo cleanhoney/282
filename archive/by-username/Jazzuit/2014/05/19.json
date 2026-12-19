@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-19",
+      "time": "13:41",
+      "account": "Jazzuit",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Так это такое русское наказание х****м, чтоб выборы вовремя проводили? \"Возникли проблемы\", бля. Не было, не было, потом янукович съебал в РФ, зарядили киселева, и \"возникли проблемы\". Как бы и когда бы у нас не происходили выборы, это не ваше дело.\n\nА про нацистов и националистов это древний прием. Слова похожие, можно миксовать до потери смысла. Вот ты, к примеру, очевидный российский националист. А значит, нацист. То есть получается, что фашист, коричневая чума, гестаповец, власовец, скинхед, и скорее всего, передаст. Ну ок, не педераст.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/559829/#11210129",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-19",
+      "time": "13:51",
+      "account": "Jazzuit",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да мне уже разница понятна, убедил: русский — значит националист. Х***л — значит нацист.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/559829/#11210212",
+      "archive": ""
+    }
+  ]
+}

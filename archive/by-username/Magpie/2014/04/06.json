@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-06",
+      "time": "16:09",
+      "account": "Magpie",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: что характерно, даже в таком саркастическом комментарии вы не удержались от \"х****в\" в ответ на \"русских\". Чем тут же обосрали всю суть своего комментария. Великороссы такие великороссы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/544753/#10907956",
+      "archive": ""
+    }
+  ]
+}

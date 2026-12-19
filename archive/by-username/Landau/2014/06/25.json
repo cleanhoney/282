@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-25",
+      "time": "15:56",
+      "account": "Landau",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Меня поражает забота х****в о пенсии россиян.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/570380/#11410632",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-25",
+      "time": "16:13",
+      "account": "Landau",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: появился таки. Нет милок, ты х***л, а не украинец. Забыл, что ты про беженцев мне рассказывал? А я помню, и буду всегда тебе об этом напоминать. Ты х***л, а не украинец, не надо себя превозносить:\n[image: https://cdn.jpg.wtf/futurico/99/cf/1403234095-99cfa51a0e570cdea03274e3d9afc78a.png]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/570380/#11410743",
+      "archive": ""
+    }
+  ]
+}

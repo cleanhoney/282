@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-14",
+      "time": "12:48",
+      "account": "vlad-bis",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: когда толпа под названием майдан вторит оратору \"м*******у на гиляку\" это не процент радикалов. Это настроение общества.\nКто не скачет тот м*****ь — из той же серии. В России никому на ум не приходит всем митингом орать \"режь х****в\". В отличие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535710/#10712527",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-14",
+      "time": "20:18",
+      "account": "vlad-bis",
+      "community": "mults",
+      "kind": "comment",
+      "quote": "Воистину. Но не дай Бог!\nХ***ы. Ну ладно Путин гандон. Вы хоть умнее будьте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535976/#10716316",
+      "archive": ""
+    }
+  ]
+}

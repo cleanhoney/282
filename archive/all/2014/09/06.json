@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-06",
+      "time": "00:30",
+      "account": "xenon",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну у них уважительная причина — если б не х***ы, мы б выгнали Рамзана и Грозный к России присоединили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/594748/#11902106",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-06",
+      "time": "01:25",
+      "account": "Yanis",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]:\nПришел х***л — насрал на стол.\nПришел к***п — зубами цап!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/594769/#11902239",
+      "archive": ""
+    }
+  ]
+}

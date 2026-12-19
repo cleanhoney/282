@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-15",
+      "time": "10:32",
+      "account": "proto-dyakon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\n––бессмысленно перемалывая своих солдат?––\nЗачем х***ы постоянно посылают на убой ребеловской артиллерией своих солдат в аэропорт? Они планируют с этого \"плацдарма\" оккупировать Донецк?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/635915/#12612185",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-15",
+      "time": "11:12",
+      "account": "proto-dyakon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nТак зачем на убой х****в гонят в аэропорт?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/635915/#12612428",
+      "archive": ""
+    }
+  ]
+}

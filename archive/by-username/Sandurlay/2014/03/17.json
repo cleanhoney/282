@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-17",
+      "time": "15:53",
+      "account": "Sandurlay",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Сколько не майдань, к власти всё равно придут х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/537201/#10744286",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-17",
+      "time": "20:38",
+      "account": "Sandurlay",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Кто–нибудь может объяснить, почему х***ы минусуют все подряд, кроме разве что горячих изъявлений любви и криков \"слава украине\"? Совершенно же нейтральная информация, факты, озвученные их же деятелями. Ять, если раньше симпатизировал Украинцам, после общения с ними на д3 начинаю их люто ненавидеть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/537304/#10747029",
+      "archive": ""
+    }
+  ]
+}

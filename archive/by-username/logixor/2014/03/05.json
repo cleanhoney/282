@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-05",
+      "time": "12:20",
+      "account": "logixor",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "На чешском телевидении открыто признают: \"Правый сектор\" — это всё только одни украинские е***и\n\nВедущий спрашивает: \"Много говорится об радикальном правлении, об украинских нацистах...\" и В.Люлия (Valentina Lyulya ) отвечает: \"Это абсолютно абсурдно, потому что \"Правый сектор\" состоит из одних украинских е****в которые вернулись домой из Израиля.. никакие это не бандеровцы или нацисты...\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/531108/#10614840",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-24",
+      "time": "16:18",
+      "account": "papa_s_perforatorom",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: а что ты делаешь на к*******м сайте в доменной зоне.ru?\nМожет ты латентный к***п?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/526718/#10516636",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-24",
+      "time": "19:51",
+      "account": "papa_s_perforatorom",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: таки ты уже определись, мальчик ты или девочка.\nДля свидомого русский == к***п. А нормальные люди понятие \"к***п\" не используют...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/526718/#10518923",
+      "archive": ""
+    }
+  ]
+}

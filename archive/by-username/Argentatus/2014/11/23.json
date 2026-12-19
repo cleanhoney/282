@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-23",
+      "time": "11:48",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: только в Вильной Х*******и всё не так, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/624455/#12429542",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-23",
+      "time": "15:38",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: из–за эндемичных байкальских х****в?\nПрально: опасные, сцуки — поднимаются из глубин и ка–а–ак тяпнут!..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/624384/#12430460",
+      "archive": ""
+    }
+  ]
+}

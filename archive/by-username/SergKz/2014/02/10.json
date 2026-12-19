@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-10",
+      "time": "10:50",
+      "account": "SergKz",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: если прочитать вслух, то гораздо понятнее.\nХотя да, украинский язык намеренно делается всё более непохожим на русский.\nЕщё удивляюсь, как это они ещё не перешли на латинский алфавит с кучей самоизобретённых умляутов, или для пущей лучшести (шоб кляты м*****и не поняли) на арабскую вязь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/521521/#10401220",
+      "archive": ""
+    }
+  ]
+}

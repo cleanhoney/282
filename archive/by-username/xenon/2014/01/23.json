@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-23",
+      "time": "21:15",
+      "account": "xenon",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ржака! Все таки остроумные парни у нас работают в ментовке! Интересно, через сколько времени тоже будут искренне удивляться — странно — ведь это же все натовские ж***********е госдеповские провокаторы устраивают, почему это весь народ так глуп и идет у них на поводу бить ментов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/515839/#10281773",
+      "archive": ""
+    }
+  ]
+}

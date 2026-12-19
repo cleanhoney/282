@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-17",
+      "time": "11:28",
+      "account": "mentat",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: по телеку вовсю идет розжиг на национальной почве, народ уже выпучив глаза рвется воевать с \"неверными\", а вы про прививку от фашизма.\nСамое популярное в сети ругательство от \"борцов с фашизмом\" — это \"ж*****я\" и \"свидомые\". До сих пор не понимаете или страшно понять, что произошло?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/586330/#11764591",
+      "archive": ""
+    }
+  ]
+}

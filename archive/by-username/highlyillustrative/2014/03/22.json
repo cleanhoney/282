@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-22",
+      "time": "17:16",
+      "account": "highlyillustrative",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Это не армия, а мудачье какое–то! Давить х****в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/539452/#10795063",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-22",
+      "time": "17:28",
+      "account": "highlyillustrative",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: примечательно, что нормальный офицер — русский, а мудак адмирал х***л!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/539452/#10795131",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-22",
+      "time": "17:29",
+      "account": "highlyillustrative",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: это жопа у х****в без всякой пропаганды!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/539452/#10795139",
+      "archive": ""
+    }
+  ]
+}

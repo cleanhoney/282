@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-18",
+      "time": "11:30",
+      "account": "wiki",
+      "community": "sprosi",
+      "kind": "comment",
+      "quote": "[user]: создал статью про шлосберга (за несколько месяцев до истории с захоронениями солдат), так вот после избиения льва марковича почти сутки там какой то участник ставил везде слова \"ж*д\", \"е***й\", \"американский агент\", а я откатывал\n\nпотом, конечно, того забанили, а статью привели в порядок (истории правок тоже почистили, так делают после войны правок)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/610231/#12170511",
+      "archive": ""
+    }
+  ]
+}

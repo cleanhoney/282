@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-30",
+      "time": "01:49",
+      "account": "Ragero",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Мне казалось — вы — контролер власти, \"народоизъявленной\" власти в Уркаине, зачем за путиным подсматриваете? Опять м*****и не скачут?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/542244/#10856531",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-30",
+      "time": "02:25",
+      "account": "Ragero",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "[user]: Эй, ч***и не русские, секретики наши, так не выдавайте. А то ведь захватят, на шара–бару, наш Таджикистан и Узбекистан. Потом, будут вежливые люди, пить чай–мяй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/542168/#10856636",
+      "archive": ""
+    }
+  ]
+}

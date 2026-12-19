@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-24",
+      "time": "18:13",
+      "account": "otagh",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: не, зачем думать, прыгать надо, чтоб м******м не стать!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/552047/#11048845",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-24",
+      "time": "18:20",
+      "account": "otagh",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: так сами х***ы на штамп напрашиваются.\nна европейскую страну не тянут, от силы на немецко–фашистский протекторат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/552047/#11048912",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-24",
+      "time": "19:38",
+      "account": "otagh",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: тут может быть по–другому, Россия войска вводить свои не будет, а просто разфигячит армию Уркаины с воздуха, как в Грузии.\nПВО у х****в или нет, или древние как их идеология.\nВони будет, однако ж Израиль чуть ли не каждый месяц налет на Сирию и Палистину делает — и никто не жужжит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/552047/#11049467",
+      "archive": ""
+    }
+  ]
+}

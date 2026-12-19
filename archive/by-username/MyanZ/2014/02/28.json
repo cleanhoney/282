@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-28",
+      "time": "12:01",
+      "account": "MyanZ",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Кажется, эту дебильную связку \"в этой связи\" все в своё время дружно за Путиным подхватили. Ч***и нерусские.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/528476/#10556800",
+      "archive": ""
+    }
+  ]
+}

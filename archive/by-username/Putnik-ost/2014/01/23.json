@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-23",
+      "time": "18:14",
+      "account": "Putnik-ost",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: 100% — виноваты ж**ы. Блондо — искажённая ж*******я фамилие Блондер.\nСтрёмно, когда во всём виноваты м*****и клятые. Справедливо что бы  50% — виноваты  ж**ы, а 50% — м*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/515400/#10280098",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-23",
+      "time": "21:20",
+      "account": "Putnik-ost",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Конечно навеяло. На фото ОУНовец? Не в курсе сколько е****в на Украине сами украинцы поубивали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/515839/#10281830",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-23",
+      "time": "21:56",
+      "account": "Putnik-ost",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ээээ нет. Майданство не пройдёт. Оно будет всё чаще и чаще. И м******й будут ненавидеть всё сильнее и сильнее. Надо же кого–то ненавидеть.\nТак что мы лучше через Белорусь и Польшу, чем через Львов. Неизвестно когда западенцы в очередной раз взбесятся и кого рвать начнут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/515455/#10282190",
+      "archive": ""
+    }
+  ]
+}

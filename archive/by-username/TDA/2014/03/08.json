@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-08",
+      "time": "22:26",
+      "account": "TDA",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: русские нацики тоже по своему ебанутые.\nНо они не жгут украинские флаги и не  кричат  \"х****в на ножи\" или  \"киевлянина на виселицу!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/533012/#10657318",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-08",
+      "time": "22:38",
+      "account": "TDA",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nНеистово рукопожимаю!\nНе зря стояли на Майдане!!\nГероям Слава! Ворогам  смерть! М******й на ножи!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/533012/#10657435",
+      "archive": ""
+    }
+  ]
+}

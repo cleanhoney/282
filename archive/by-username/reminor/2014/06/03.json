@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-03",
+      "time": "00:40",
+      "account": "reminor",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Товарисч C–Real, продолжает нас радовать идиотскими смешными постами. В ополчении уже воюют немцы и вот скоро, к ним присоединятся е***и...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/564487/#11297813",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-03",
+      "time": "01:16",
+      "account": "reminor",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да–да, мы такие, западенские ж************и, нас хле.. то есть салом не корми, только дай поненавидеть клятых м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/564461/#11297920",
+      "archive": ""
+    }
+  ]
+}

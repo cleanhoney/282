@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-31",
+      "time": "22:40",
+      "account": "arwm",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "эти пидоры еще меня и выгоняют. на этом сраном дёрти одни х***ы да и пидоры рулят",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/518768/#10340265",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-31",
+      "time": "23:19",
+      "account": "arwm",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ага, каждый раз как на д3 захожу, постоянно в карму срут. раньше хоть х*********ы были, а терь вот ты со своими дружками",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/518768/#10340543",
+      "archive": ""
+    }
+  ]
+}

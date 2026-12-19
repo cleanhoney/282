@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-19",
+      "time": "14:14",
+      "account": "Horosho",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: красавчик, так ж******о обделаться — вот они диванные войска в действии!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/568498/#11380406",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-19",
+      "time": "14:36",
+      "account": "Horosho",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: да чет и х****в то тоже всего 3 батальона набрали с горем пополам, айдар вон все, тютю.... Считать Киев мудаками и реально идти под ружье — разные понятия, тут и душок нужен, да и семьи держат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/568666/#11380520",
+      "archive": ""
+    }
+  ]
+}

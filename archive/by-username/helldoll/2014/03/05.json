@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-05",
+      "time": "12:11",
+      "account": "helldoll",
+      "community": "all",
+      "kind": "comment",
+      "quote": "[user]: С кармой ниже –100 (а до этой отметки х*******ы сливают в момент) — не могут. Плюс нельзя минусовать посты на том подсайте, на котором тебя забанили. Очень удобно, ящетаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530888/#10614723",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-05",
+      "time": "18:17",
+      "account": "helldoll",
+      "community": "all",
+      "kind": "comment",
+      "quote": "[user]: Но–но, пшеков не трожьте — у них ебанаты в основном на государственном уровне. У простых людей есть мозги, память и нет комплексов присущих малым народам. У них есть история, им есть чем гордиться. Х***ы же (в плохом смысле) отреклись от нашей общей истории и в итоге остались ни с чем. Оттуда и злоба и пидорасы–м*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530888/#10619095",
+      "archive": ""
+    }
+  ]
+}

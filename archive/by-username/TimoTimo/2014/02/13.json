@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-13",
+      "time": "11:52",
+      "account": "TimoTimo",
+      "community": "afflatus",
+      "kind": "comment",
+      "quote": "[user]: Насколько я помню, он там пьет ж*******й коньяк? (да простят меня е***и)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/522448/#10423536",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-13",
+      "time": "11:58",
+      "account": "TimoTimo",
+      "community": "afflatus",
+      "kind": "comment",
+      "quote": "[user]: Ни то ни другое. Водка, подкрашенная ж****и луковой шелухой. Швейк, чтобы не спалить своего командира выпил это как ржавую воду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/522448/#10423589",
+      "archive": ""
+    }
+  ]
+}

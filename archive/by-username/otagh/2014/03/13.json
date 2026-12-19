@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-13",
+      "time": "12:55",
+      "account": "otagh",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "[user]: согласен, что с х********й стороны собрался неадекват. интересно было бы поисследовать, что они верещат как в попу ужаленные. могу предположить, что есть корреляция с чем–то. Например, с верой в гуманистические ценности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535061/#10702091",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-13",
+      "time": "18:53",
+      "account": "otagh",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а х***ы тогда сума сходят, когда их русскими называют :–)\nхотя это показательно — среднестатистический амер, который знает что такое Украина, уверен, что она является частью России!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535286/#10705264",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-13",
+      "time": "22:13",
+      "account": "otagh",
+      "community": "quotes",
+      "kind": "comment",
+      "quote": "[user]: в которых будут виноваты м*****и как обычно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535061/#10707334",
+      "archive": ""
+    }
+  ]
+}

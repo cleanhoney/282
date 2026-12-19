@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-11",
+      "time": "18:58",
+      "account": "Krueger",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "Бруклинска Рада ж***в — это зачОт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/584607/#11725371",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-11",
+      "time": "19:37",
+      "account": "Krueger",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: И ни какого антисемитизма, если что е***й по польски — ж*д, у них в языке нет других синонимов.\n\nЯ знаю. Звучит просто классно — потому и обратил внимание. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/584607/#11725614",
+      "archive": ""
+    }
+  ]
+}

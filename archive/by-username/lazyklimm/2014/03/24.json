@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-24",
+      "time": "22:34",
+      "account": "lazyklimm",
+      "community": "politics",
+      "kind": "comment",
+      "quote": ">\"бей х****в\"\n\nтут недавно рассказывали историю, про то как парня с фамилией Пономаренко нехило отпинали в поезде из Кирова, последние услышанные слова были \"Чо, х***л, штоле?!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/540098/#10814155",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-24",
+      "time": "22:35",
+      "account": "lazyklimm",
+      "community": "politics",
+      "kind": "comment",
+      "quote": ">Это как раз результат насаждения нацизма на Украине.\n\nугу, а е***и сами виноваты в холокосте",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/540098/#10814162",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-26",
+      "time": "19:36",
+      "account": "Midnight-i",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Другого варианта и нет — х***ы сами в арбитраж подали. Если наши прогнутся, арбитраж автоматом будет проигран.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/602045/#12030036",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-26",
+      "time": "22:56",
+      "account": "Midnight-i",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В случае с фашнёй — именно так и есть. Это твари без совести и чести, с одной ненавистью: к е****м, русским и прочим, кто, по их мнению не заслуживает права жить. Однако, с радостью прислуживающие своим исконным хозяевам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/602045/#12031428",
+      "archive": ""
+    }
+  ]
+}

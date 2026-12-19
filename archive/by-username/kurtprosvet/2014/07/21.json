@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-21",
+      "time": "11:04",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: основная версия — сбили х***ы по своей криворукости, как уже бывало.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/577241/#11565783",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-21",
+      "time": "11:13",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: х***ы будут всё отрицатт, как отрицали сбитый ту154",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/577224/#11565859",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-21",
+      "time": "20:48",
+      "account": "kurtprosvet",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: чтобы х***ы не уничтожили улики, это ж очевидно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/577690/#11570726",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-17",
+      "time": "09:49",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: да до греков ещё появилось. Туда османы ещё не пришли, а проклятая к*****я уже вторглась вукраину.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/598424/#11969562",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-17",
+      "time": "13:06",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: оппозиция вукраине это не 112, а отсутствие буквы \"у\" в начале словосочетания \"бей м*****я\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/598516/#11970597",
+      "archive": ""
+    }
+  ]
+}

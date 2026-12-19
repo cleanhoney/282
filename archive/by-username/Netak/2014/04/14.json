@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-14",
+      "time": "15:45",
+      "account": "Netak",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Там русских процентов 20 от всего населения.\r\n\n„...Представитель Правого Сектора начал людей шантажировать, угрожать им, а потом дошло до фразы \"Ну, м*******и, тримайтесь!!!!\" “\r\n\nА не надо обзываться „м*******и“. Вот местные жители и обиделись.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/547826/#10967628",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-10",
+      "time": "18:54",
+      "account": "Navookhodonosor",
+      "community": "openmind",
+      "kind": "comment",
+      "quote": "один пророссийский\nдругой проукраинский\n\nТаки, не поверите, но как всегда победит анекдот про е****в.\nНи х***ы, ни м*****и не заслуживают хорошей хохмы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/534039/#10675066",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-10",
+      "time": "19:00",
+      "account": "Navookhodonosor",
+      "community": "openmind",
+      "kind": "comment",
+      "quote": "[user]: А Вам было смешно от пророссийского?\n\nАнекдот, дружище — это то, что заставляет тебя посмеяться.\nА \"Вступила Украина в ЕС... Х***л и говорит...\" — это, дружище, петросянщина в самом чистом дистилированном виде. Эссенция же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/534039/#10675122",
+      "archive": ""
+    }
+  ]
+}

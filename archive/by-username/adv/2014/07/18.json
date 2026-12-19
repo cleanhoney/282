@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-18",
+      "time": "11:52",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Может человек понимает что х***ы сбили и таким образом извиняются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576362/#11543625",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-18",
+      "time": "11:55",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Знают х***ы чей Боинг сбили. (с)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576362/#11543640",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-18",
+      "time": "13:29",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А и не надо ничего никуда доводить. Идиоты–х***ы уже довели: http://youtu.be/U2eGNPJlkMo?t=52s",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576362/#11544355",
+      "archive": ""
+    }
+  ]
+}

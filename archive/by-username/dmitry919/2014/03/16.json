@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-16",
+      "time": "17:39",
+      "account": "dmitry919",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "интересно, куда попрутся гастарбайтерничать одноклеточные укры, кричащие \"м*******у на гиляковцы\" и т.п.,  когда эйфория окончательно закончится, а лозунги и транспаранты без хлеба не очень вкусные?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536660/#10733562",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-16",
+      "time": "20:24",
+      "account": "dmitry919",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\nвопрос армянскому радио:\n — почему от х****в(на д3) так мерзко воняет?\n — чтобы даже слепые могли их ненавидеть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536681/#10735431",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-23",
+      "time": "23:59",
+      "account": "gonedaft",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А как же извечная тема про то, что м*****и — это только борцы с украинской свободой. Или мат — тоже форма подавления инакомыслия? Навязывание кремлевского дискурса, так сказать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/526416/#10510378",
+      "archive": ""
+    }
+  ]
+}

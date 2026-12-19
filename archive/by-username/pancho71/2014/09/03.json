@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-03",
+      "time": "08:26",
+      "account": "pancho71",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Нет, херачить их еще долго надо, х***ы упертые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/593885/#11882250",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-03",
+      "time": "18:10",
+      "account": "pancho71",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Значит приперло, х***ы по другому не понимают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/593960/#11885909",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-03",
+      "time": "22:30",
+      "account": "pancho71",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Я знал, что новый х********й тренд изменится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/594141/#11887348",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-23",
+      "time": "12:16",
+      "account": "bravchik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а что вам не нравится?\n\nА по прочему — и правда, идите назад в свою маленькую запрещенную норку. Верьте там, что вас окружают зомби, что протестуют против вас привозимые на автобусах враги, что все любят украинцев, кроме м******й.\n\nЯ вам напоследок открою маленькую тайну. Вы знаете, почему не самозатопился украинский флот? Потому что свидомые — не тонут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/550526/#11038560",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-23",
+      "time": "23:41",
+      "account": "bravchik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Если там Яценюк, то ждем откровений, что индейцев загеноцидили м*****и. А затем в состав РФ внезапно войдет Калифорния",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/551850/#11043095",
+      "archive": ""
+    }
+  ]
+}

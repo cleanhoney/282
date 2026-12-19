@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-09",
+      "time": "16:17",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: М******й на ножи — еще смешнее. Но если орать на каждом углу обязательно найдутся клоуны, которые возьмутся за ножи. А виселицу дома у себя поставь. Искусство же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/533179/#10663643",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-09",
+      "time": "21:58",
+      "account": "ati_ff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Правый сектор — няши! М*****я ни одного не зарезали, никого еще не повесили, до Крыма так и не доехали, а ты тупой мент и разжигаешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/533614/#10666639",
+      "archive": ""
+    }
+  ]
+}

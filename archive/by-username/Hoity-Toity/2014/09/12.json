@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-12",
+      "time": "16:08",
+      "account": "Hoity-Toity",
+      "community": "sweden",
+      "kind": "comment",
+      "quote": "[user]: Ну, когда у тебя телевизор в руках, можно всё.\nНе будет НАТО — будут пугать смертельными лучами инопланетян, язык которых понимает только мудрый лидер, и поэтому только благодаря его переговорам с инопланетянами эта планета ещё жива.\nВерят же в грузинских фашистов, потом в украинских фашистов, завтра будут белорусские чеченские сибирские фашисты. Ну или инопланетяне, смотря какая ж******ь и какой концентрации фюреру в голову вдарит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/597046/#11942784",
+      "archive": ""
+    }
+  ]
+}

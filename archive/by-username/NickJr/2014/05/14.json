@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-14",
+      "time": "00:38",
+      "account": "NickJr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ничего особенного, простые обыватели демонструють свою національну гідність. Ну это как \"разом нас багато, нас неподалати\" только у м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/558724/#11179858",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-14",
+      "time": "01:05",
+      "account": "NickJr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: будто бы я этого не понимаю. Я объяснял товарищу из Донецка на доступном ему языке, что в тех комментариях \"доставляющего\" не больше, чем в майданных речёвках парубков с оселедцями. А на \"м******й\" не обижайтесь, это для Вадима, чтобы он наверняка понял о ком идёт речь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/558724/#11179934",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-14",
+      "time": "18:25",
+      "account": "NickJr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: спросите его, какого сорта е***и во Франции, можно ли их безнаказанно бить нагайками или тоже нельзя, как и французов. Мальчик, похоже, слабо понимает то, о чём он пытается рассуждать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/558776/#11184057",
+      "archive": ""
+    }
+  ]
+}

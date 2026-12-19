@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-25",
+      "time": "13:01",
+      "account": "Geffixe",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: При том, что эти долбоебы — х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640936/#12699188",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-25",
+      "time": "13:56",
+      "account": "Geffixe",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я х*****и в основном бендеру называю. Но это дело вкуса. У нас тут фуршет с укропом. Называть их можно по–разному.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/640936/#12699615",
+      "archive": ""
+    }
+  ]
+}

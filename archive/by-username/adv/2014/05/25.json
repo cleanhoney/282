@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-25",
+      "time": "01:01",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: СШАшники тоже много чего просили, и что? Для начала х***ы должны со своими фашистами разобраться, которых 23 года растили, а потом уж посмотрим кто кому брат и что куда присоединять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/561898/#11245278",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-25",
+      "time": "01:15",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Мне радость что х*******х фашистов скоро на столбах развесят. А там глядишь и до наших доберутся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/561898/#11245348",
+      "archive": ""
+    }
+  ]
+}

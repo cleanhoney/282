@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-08",
+      "time": "17:00",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ну почему, некоторые люди и правда себя ведут, как быдло, ж**ы, х***ы, да кто угодно еще. Главное тут — давать эту оценку конкретным действиям, если уж невтерпеж, конкретно человека. Проблема начинается тогда, когда их вешают на группы людей без разбора, хоть по признаку нахождения в одной комнате, хоть по признаку проживания в одной стране.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/595664/#11915158",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-08",
+      "time": "20:46",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ну, а фашистов мне как называть теперь? Ж*д — он и есть ж*д, как фашист и есть фашист.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/595664/#11916438",
+      "archive": ""
+    }
+  ]
+}

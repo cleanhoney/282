@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-13",
+      "time": "14:53",
+      "account": "christo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну после того как глуповатым х****м пришли на смену злые укры уже не считают. Раньше не то что второсортными считали, вообще никем не считали. Вас нет, мова диалект, государство искусственно. А щас смотрю осмысление происходит",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/607661/#12133686",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-13",
+      "time": "17:37",
+      "account": "christo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Честно, говоря согласен, власть тупила, и тупила часто.\n\nP.S. Согласен со всем кроме м******й. Сказать что м*****и не виноваты, тоже самое что море сухое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/607661/#12134793",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-13",
+      "time": "17:57",
+      "account": "christo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Если бы Россия была нормальным государством, никаких м******й не существовало бы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/607661/#12134896",
+      "archive": ""
+    }
+  ]
+}

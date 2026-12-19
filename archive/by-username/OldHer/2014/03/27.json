@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-27",
+      "time": "12:35",
+      "account": "OldHer",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Крым — наш! И теперь–то жадные х***ы не будут обкрадывать простодушных россиян. Будут бесплатные путевки для пенсионеров, пони и радуга!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/541272/#10835625",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-27",
+      "time": "21:42",
+      "account": "OldHer",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Это раньше они жадными х*****и были. А теперь станут гостеприимными русаками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/541272/#10840587",
+      "archive": ""
+    }
+  ]
+}

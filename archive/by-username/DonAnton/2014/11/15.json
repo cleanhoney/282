@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-15",
+      "time": "17:34",
+      "account": "DonAnton",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну они верят, что х***ы с Россией воюют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/621321/#12372503",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-15",
+      "time": "18:10",
+      "account": "DonAnton",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "ivilai: Украина никому ничего не объявляла, а х***ы объявили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/621321/#12372753",
+      "archive": ""
+    }
+  ]
+}

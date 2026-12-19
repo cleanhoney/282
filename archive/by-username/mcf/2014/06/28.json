@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-28",
+      "time": "12:34",
+      "account": "mcf",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: скажут что опять виноваты м*****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/571108/#11426616",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-28",
+      "time": "19:55",
+      "account": "mcf",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: м*****ь! бгг ))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/571192/#11428192",
+      "archive": ""
+    }
+  ]
+}

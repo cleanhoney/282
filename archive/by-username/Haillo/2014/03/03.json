@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-03",
+      "time": "01:53",
+      "account": "Haillo",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: Для любого человека — прохождение крайне низко, и наличие е*******х родственников это не самый большой плюс. А вот после того как человек прошел гиюр, это становится средством иммиграции.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529863/#10585684",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-03",
+      "time": "02:39",
+      "account": "Haillo",
+      "community": "traktor",
+      "kind": "comment",
+      "quote": "[user]: Вы е****м станете только для религиозной бюрократии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/529863/#10585887",
+      "archive": ""
+    }
+  ]
+}

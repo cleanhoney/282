@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-19",
+      "time": "14:02",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Народ сказал:\n\nУкраина – единственная страна в мире, которая хочет доказать, что во всем виноваты не е***и, а м*****и. (с)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/586954/#11778463",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-19",
+      "time": "15:01",
+      "account": "grabar",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:... простите, х***ы..., я просто пошутил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/587110/#11778886",
+      "archive": ""
+    }
+  ]
+}

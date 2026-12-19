@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-08",
+      "time": "18:00",
+      "account": "FakeOctopus",
+      "community": "anekdot",
+      "kind": "comment",
+      "quote": "Терпеть не могу такие е*******е анекдоты. Е***и они же очень умные. Они все понимают. А русские это нация дурачков. Они за партию, за Брежнева в первых рядах. Могут только на демонстрациях Ура КПСС кричать.\nТак что я пожалуй буду е****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/583634/#11707693",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-27",
+      "time": "16:41",
+      "account": "tvasija",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Я думаю, что если русские перестанут убивать х****в в Украине, то больше времени останется на создание комфортного и безопасного жития в своей собственной стране — РФ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/612936/#12232618",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-27",
+      "time": "21:18",
+      "account": "tvasija",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: ну а почему то, что в Литве справедливо, в Донбасе  не приемлемо? Почему, отдав крым, х***ы так цепляются за Донбас?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/612936/#12234839",
+      "archive": ""
+    }
+  ]
+}

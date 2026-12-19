@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-20",
+      "time": "16:34",
+      "account": "Uri",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нет, я не думаю, что россиянам хочется нас видеть покорной колонией. Я думаю, что им нас хочется видеть хуже себя — да, у нас трындец, но у этих х****в еще хуже.\n\n> И разговоры про русский мир не следует воспринимать как великодержавный шовинизм, к слову, хотя да, смысл выражения не вполне прозрачен. Но он прост. Конфедерация россов.\nТогда я не понимаю, что чем тут война с украинцами? Если они никакого отношения к россам не имеют?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/620500/#12409786",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-01",
+      "time": "17:12",
+      "account": "Stalin-Ist",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: я думал, вы неглупый человек, но теперь понимаю, что ошибался. Вы точно е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/586112/#11871631",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-01",
+      "time": "17:29",
+      "account": "Stalin-Ist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Как только у Америки начнутся проблемы (рано или поздно они должны начаться, ничто не вечно) все соседи Израиля вспомнят накопившиеся обиды и оскорбления, которыми е***и щедро их одаривали и Израилю наступит...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/593344/#11871762",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-17",
+      "time": "05:16",
+      "account": "Putnik-ost",
+      "community": "fidelius",
+      "kind": "comment",
+      "quote": "[user]: Привет привет. Будучи ватником, я одновременно являюсь гнилым либерастом, сукой–власовцем, которого надо расстрелять, ж*******м прихвостнем и нацистом\nВидишь как много меня и как мало тебя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/586056/#11763781",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-17",
+      "time": "14:02",
+      "account": "Putnik-ost",
+      "community": "math",
+      "kind": "comment",
+      "quote": "Почему нет каментов про черножопых фанатиках понаехавших в Европу?\nГде замечательно–остроумные шутки о необходимости содежрания ч***к в концлагерях?\n\nИли существует универсальный рецепт  отличать  всех хороших выходцев из исламских стран от всех черножопых фанатиков?\nимхо секрет прост — все кто нарушает закон должны понести наказание предусмотренное в рамках законности",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/586004/#11765171",
+      "archive": ""
+    }
+  ]
+}

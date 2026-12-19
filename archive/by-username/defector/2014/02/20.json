@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-20",
+      "time": "20:13",
+      "account": "defector",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: главное что бы ни х***ы, ни украинцы по итогам дружеских перестрелок не ломанулись искать политического убежища в России.\nВаритесь в(на) своих унутренних разборках.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/524954/#10478717",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-20",
+      "time": "21:28",
+      "account": "defector",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[image: https://cdn.jpg.wtf/futurico/2a/fc/1392920885-2afc27584d37af31109558e55d9ecd91.jpg]\n[user]: от ненадо. м*****и они не такие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/524954/#10479512",
+      "archive": ""
+    }
+  ]
+}

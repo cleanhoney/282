@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-23",
+      "time": "10:11",
+      "account": "McMulder",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Нужно написать на labs.d3, с предложением сделать рядом с ником юзера цветовую полоску индикатора дибильности, который ведёт учёт плотности слов «вата», «к***п», «х***л» и т.д. в его комментариях.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/578165/#11582685",
+      "archive": ""
+    }
+  ]
+}

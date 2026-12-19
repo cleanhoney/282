@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-12",
+      "time": "23:06",
+      "account": "MrGrey",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]:\n\"Кто не скачет\" — тоже шутка?\n\"М*******у на гиляку\" — тоже юмор?\nТаки да. А вам рискну напомнить, что серьезное выражение лица не есть признак большого ума.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/634042/#12596305",
+      "archive": ""
+    }
+  ]
+}

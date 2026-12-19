@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-18",
+      "time": "20:53",
+      "account": "Zladey_Trismegist",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Опять клятi м*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/537787/#10758545",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-18",
+      "time": "21:30",
+      "account": "Zladey_Trismegist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: это будет \"Клятiй м*********й мост\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/537742/#10758995",
+      "archive": ""
+    }
+  ]
+}

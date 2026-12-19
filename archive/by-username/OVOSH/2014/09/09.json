@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-09",
+      "time": "11:22",
+      "account": "OVOSH",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: всё верно... и происходящее последний год — это АКТИВНАЯ фаза перекладывания ответственности, так как не было бы санкций — было бы всё тоже самое, но вот обвинять некого было бы, кроме собственного правительства...\nа так — получите и распишитесь, и х***ы, и гейропейцы, и пендосы с обезьяной... ведь это жэж раздолье то какое и главное — Рафик нэвыноват!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/595902/#11919161",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-09",
+      "time": "15:02",
+      "account": "OVOSH",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: не просто БУК, а целый комплекс из четырёх установок, ибо выше в теме по новому кругу идёт обсуждение про невозможность определения цели... хотя это только криворукие террористы не могу, а умельцы–х***ы так чуть ли не на глаз определят цель на высоте 10 км...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/596043/#11920738",
+      "archive": ""
+    }
+  ]
+}

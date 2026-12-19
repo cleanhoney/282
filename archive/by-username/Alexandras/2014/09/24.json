@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-24",
+      "time": "07:43",
+      "account": "Alexandras",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ну это же просто, это из буклета как сменить национальность в интернете:\nХочешь быть:\n\nе****м — меняй ы на и\nКавказцем — е на э\nУкраинцем — г на хэ\nЯпонцем — р на л\n\nЭто же смешно!!! Что, нет? Блин, черт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/600751/#12012235",
+      "archive": ""
+    }
+  ]
+}

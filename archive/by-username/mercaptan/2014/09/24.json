@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-24",
+      "time": "11:08",
+      "account": "mercaptan",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "Putnik–ost: Та тэ ж м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/600016/#12013178",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-24",
+      "time": "21:02",
+      "account": "mercaptan",
+      "community": "mobilography",
+      "kind": "comment",
+      "quote": "[user]: Ты недооцениваешь степень манкуртизации, а это опасно. Посмотри, что стало за двадцать лет с х*****и, как западэнское гуано впиталось им в моск. Ещё год назад я не поверил бы, что не захочу больше бывать в Харькове — но теперь не хочу, ибо это вотчина бень и геп, ровно таких же, которые науськивали Адольфа Алоизовича искать жизненные пространства, предварительно анально огородившись линией Мажино. А дальше на запад от Харькова ещё хуже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/599935/#12016806",
+      "archive": ""
+    }
+  ]
+}

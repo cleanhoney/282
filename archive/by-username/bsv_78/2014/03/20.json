@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-20",
+      "time": "11:57",
+      "account": "bsv_78",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Старый анекдот:\nВ киевском метро, поздно вечером едет негр и читает газету на украинском.\nКиевлянин видит это и происходит диалог:\n — \"Вибачте,звiдки ви ось так гарно розумiэте украiнську мову?\"\n — \"Та я ж украiнець!\"\n — \"Хм... а хто ж я тодi?\"\n — \"Не знаю, мабуть м*****ь!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10774473",
+      "archive": ""
+    }
+  ]
+}

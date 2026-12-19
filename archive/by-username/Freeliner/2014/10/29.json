@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-29",
+      "time": "11:31",
+      "account": "Freeliner",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Некто snob на stellar.d3.ru утверждает, что во всем виноваты м*****и.\n\"Взрыв произошел на этапе работы двигателей первой ступени AeroJet–26, которые являются глубокой модернизацией российских (точнее еще советских) двигателей НК–33 приобретённых у самарского СНТК им. Н. Д. Кузнецова.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/614364/#12246999",
+      "archive": ""
+    }
+  ]
+}

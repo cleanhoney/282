@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-05",
+      "time": "12:40",
+      "account": "Bizett",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Как уже писалось в другом месте и по другому поводу: \"Ребята, мы только что официально выиграли х*******ч!\" Рассадник свидомости сдох в муках. Жаль, что такой ценой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/555123/#11125070",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-05",
+      "time": "15:45",
+      "account": "Bizett",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Прекрати уже это лицемерие: ах, трагедия, бедная Одесса–мама. Вы разделили народ на плохих и хороших, на ватников и патриотов, а потом хорошие сожгли плохих. А еще позже все хорошие люди радовались смерти плохих и писали про шашлычки из колорадов.\nТак что не надо лицемерия, пиши прямо: м*******у на гиляку!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/555903/#11126184",
+      "archive": ""
+    }
+  ]
+}

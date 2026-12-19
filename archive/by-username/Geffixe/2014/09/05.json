@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-05",
+      "time": "15:56",
+      "account": "Geffixe",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Комментарий хороший:\n\noopsididagainster2\nНу что м*****и и теперь скажите что роися не воюет с Украиной?!!!﻿",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/594633/#11898865",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-05",
+      "time": "22:22",
+      "account": "Geffixe",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: зачем здесь это? х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/594769/#11901381",
+      "archive": ""
+    }
+  ]
+}

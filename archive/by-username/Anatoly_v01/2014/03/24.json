@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-24",
+      "time": "10:07",
+      "account": "Anatoly_v01",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Так на российской армией не американцы в рунете смеялись (они русского не знают), а те же х***ы, прибалты, «оппозиционеры».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/540023/#10806902",
+      "archive": ""
+    }
+  ]
+}

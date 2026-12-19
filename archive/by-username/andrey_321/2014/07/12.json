@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-12",
+      "time": "21:37",
+      "account": "andrey_321",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну, вы как–то все вокруг да около. Ни, что Путин, по вашему,  имел в виду, ни на сколько вы его точку зрения разделяете, я, если честно, не понял.\nДавайте, по–простому, е***и — плохо. Гитлер, Холокост — хорошо. Так? Или не совсем? Или совсем не так? В любом случае извиняюсь, если поставил вас перед неловким выбором, по крайней мере, по всем остальным вопросам, вы мне глубоко симпатичны. )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/574841/#11505597",
+      "archive": ""
+    }
+  ]
+}

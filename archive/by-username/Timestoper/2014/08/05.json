@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-05",
+      "time": "20:56",
+      "account": "Timestoper",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Вот о чём неприятно говорить, так об отношении своих земляков к беженцам\nМне многие знакомые пытались объяснить, что на востоке Украины живут, в основном, русские и что борятся они против дискриминации русскоязычного населения. Когда в результате этой борьбы в Подмосковье появились беженцы, мне эти же люди говорят: \"Долбаные х***ы понаехали, как бы они не оказались хуже ч***к!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/582701/#11683600",
+      "archive": ""
+    }
+  ]
+}

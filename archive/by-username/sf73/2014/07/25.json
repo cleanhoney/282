@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-25",
+      "time": "11:05",
+      "account": "sf73",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Что, и сайт http://www.octpib.info/FotoDays.aspx?idFotoDay=18241 путин взломал? Или это не х*******й ссайт? Ты по ссылке не ходи, там такое ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/578749/#11598537",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-25",
+      "time": "11:07",
+      "account": "sf73",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это вы, х***ы, несете эту \"фигню\", а я просто скрин этого сайта сделал ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/578749/#11598550",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-28",
+      "time": "00:40",
+      "account": "sales",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: у х****в ещё в ноябре",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/562877/#11262932",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-28",
+      "time": "13:55",
+      "account": "sales",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\n8. Украина получила приглашение вступить в Евросоюз\n27. Отменен утилизационный сбор на авто\n\nх***л, ну нельзя же быть таким мудаком!\nВ Евросоюзе утилизационный сбор есть",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/562996/#11265766",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-28",
+      "time": "15:50",
+      "account": "sales",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: о да, на всех х*********х реклама этой схемочки висит. чота не работает она только",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/563041/#11266535",
+      "archive": ""
+    }
+  ]
+}

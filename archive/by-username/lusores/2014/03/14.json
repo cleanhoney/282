@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-14",
+      "time": "13:29",
+      "account": "lusores",
+      "community": "krim",
+      "kind": "comment",
+      "quote": "[user]: \"Невнятный безродный угол\". Ленинградец, живу в Калининграде, чего и не скрываю. Да еще и не анонимен. А в Москве учился и работал десять лет.\n\nЗнаешь, а не пошел бы ты нахуй, к***п? С большей степенью вероятности подозреваю что ты — лимита.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535819/#10712912",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-14",
+      "time": "15:28",
+      "account": "lusores",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Главное — вовремя попросить м******й на ножи, орать фашистский лозунг, грабить, убивать и пр. Конечно, согласно принципам, ничего и не было. И никто никого не грабил. Это так, кремлевская постановка.\n\nКонтекст не забывайте, будьте добры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535771/#10713763",
+      "archive": ""
+    }
+  ]
+}

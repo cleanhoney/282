@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-19",
+      "time": "08:13",
+      "account": "StariyBashmak",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "[user]: скорее уж тогда — афро–ж**ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/599156/#11981653",
+      "archive": ""
+    },
+    {
+      "date": "2014-09-19",
+      "time": "19:56",
+      "account": "StariyBashmak",
+      "community": "israel",
+      "kind": "comment",
+      "quote": "[user]: значит для Вас \"ж**о–массон\" звучит приятнее, чем \"афро–ж*д\"??\nналицо политика двойных стандартов...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/599156/#11985914",
+      "archive": ""
+    }
+  ]
+}

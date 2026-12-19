@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-20",
+      "time": "11:09",
+      "account": "Saygon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Только почему–то никто из м******й не призывает на площадях вешать х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10773880",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-20",
+      "time": "18:00",
+      "account": "Saygon",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Балбес ты сам, Бобик.\nТыщу раз пережевано, что за уродов во власти голосовали лишь только потому, что не хотели прихода еще больших уродов — западенских.  Из двух говн... А нормальных политиков Украина родить не в состоянии.\nВ Керчи был, ей полный пиздец пришел при х*********и. Все заводы встали, порты еле дышат, работы нет вообще...\nНу и т.д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538652/#10778021",
+      "archive": ""
+    }
+  ]
+}

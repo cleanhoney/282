@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-09",
+      "time": "10:53",
+      "account": "yt369",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Не тот вопрос предвосхитили. Меня другое интересует — отношение к тем, кто кричит \"М*******у — на гиляку!\" и \"Чемодан–вокзал–Россия!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/566040/#11327367",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-09",
+      "time": "14:57",
+      "account": "yt369",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Подождите–ка! Вы против тех, \"кто отождествляет себя с Великой Россиией, с её Богатствами и Победами...\", но положительны к \"М*******у — на гиляку!\"?\nВспомнилось из старого: \"Ненавижу две вещи — расизм и негров!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/566040/#11328502",
+      "archive": ""
+    }
+  ]
+}

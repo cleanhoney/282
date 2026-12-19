@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-22",
+      "time": "03:13",
+      "account": "vaslobas",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ох, никогда меня ещё не называли прокси–х****м. Но видимо всё бывает в первый раз.\n[image: https://cdn.jpg.wtf/futurico/9e/63/1419207182-9e63b5678ba9d46c40ecabeacd6fd97a.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/639262/#12670887",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-22",
+      "time": "11:20",
+      "account": "vaslobas",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: И по всем тем ссылкам, что я привел в посте пишут тоже именно прокси–х***ы. Специальный элитный отряд х****в–ботов, ага.\nВам на политикс, там такое на ура воспримут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/639262/#12672278",
+      "archive": ""
+    }
+  ]
+}

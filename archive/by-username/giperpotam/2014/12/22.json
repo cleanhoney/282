@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-22",
+      "time": "10:52",
+      "account": "giperpotam",
+      "community": "leprosorium",
+      "kind": "comment",
+      "quote": "[user]: Ждал этого коммента от обиженного х***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/639335/#12672080",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-22",
+      "time": "12:43",
+      "account": "giperpotam",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Как же смешно, когда очередной х***л тужится в попытке обосрать Россию, пишет ее с маленькой буквы в своей мелкой, бессильной злобе. Это интервью было до АТО, болезный, и Венедиктов тебе ничего не должен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/639008/#12672879",
+      "archive": ""
+    }
+  ]
+}

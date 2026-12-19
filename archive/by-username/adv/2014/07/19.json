@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-19",
+      "time": "10:57",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Осталось понять откуда у х****в возьмется подводная лодка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576362/#11550878",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-19",
+      "time": "14:43",
+      "account": "adv",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: \"Зачем развернут Бук если у ДНР нет авиации? Затем, что она есть у УВС\"\nТак х***ы хотели сбить свои–же самолеты? Какое коварство!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576837/#11552253",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-26",
+      "time": "06:44",
+      "account": "Boberman",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: А я думаю, зассут! Таки не приедут никто. Будут гонять неуловимого Джо–Янычарова, по х*******и и Дубаям. Гнобить местных за неправильное произношение слова пыво, звезды пилить и на погоны цеплять. С трубы воровать и денег просить на каждом углу.\nИ никуда не рыпнуться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/525989/#10534572",
+      "archive": ""
+    }
+  ]
+}

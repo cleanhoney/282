@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-19",
+      "time": "12:02",
+      "account": "Brass",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: не держал свечку — понятно... Больше нечего сказать о ведущем специалисте. Наверное, в х************х всё не так, и другие специалисты ведут...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/559771/#11209307",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-19",
+      "time": "17:46",
+      "account": "Brass",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: где личности, где? (*нервно оглядывается*).\nХ***********в — вижу, всё как под копирку: Россия произошла от Украйны, русский язык — вариант украинского — да.\nЛичностей — нет.\nЯ ж говорил — не ищи тут падаванов, набирай из львовских ПТУ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/559771/#11211646",
+      "archive": ""
+    }
+  ]
+}

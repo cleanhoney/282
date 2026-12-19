@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-12",
+      "time": "00:26",
+      "account": "reminor",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вы написали:\nДа, могу, но я хочу узнать сначала, почему вы считаете эти слова обидными/ругательными.\nНаписал [user], 9 Мая 2014 в 19.25\nЯ ответил.\nВы слово сдержите и извинитесь? Причем нормально, \"без всяких\":\n–...не так, как в анекдоте — \"Маша не блядь — ну извините\", а нормально. Достаточно просто написать — \"Извините за — свидомые и х***ы\" — и все.\nСможете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/556731/#11166014",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-29",
+      "time": "09:55",
+      "account": "Bikerrr",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: это зеленый какой–то на подмену. Постоянный представитель Украины в ООН [image: https://cdn.jpg.wtf/futurico/93/09/1409295357-93097f80d6314600257f4b15f7e43791.png]Сергеев Юрий\n\nИ вот этот Сергеев Юрий нормально давал жару Ч*****у",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/592113/#11849739",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-29",
+      "time": "09:56",
+      "account": "Bikerrr",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: *Сергеев Юрий нормально давал жару Ч*****у на прошлых заседаниях. Интересно, почему в этот раз не он.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/592113/#11849749",
+      "archive": ""
+    }
+  ]
+}

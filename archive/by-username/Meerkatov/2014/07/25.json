@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-25",
+      "time": "09:19",
+      "account": "Meerkatov",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не надо паниковать. Начнутся укротеракты на территории России, все х**********ы тут же поедут в Европу, ценностями заниматься.\n\nА если бы ты не писал ради плюсиков, ты бы про них вообще ничего не сказал. Ты мне просто нагло завидуешь. Потому что меня все любят, а тебя никто не любит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/578780/#11597781",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-25",
+      "time": "15:09",
+      "account": "Meerkatov",
+      "community": "animals",
+      "kind": "comment",
+      "quote": "[user]: Е***й на корабле может быть только шипчандлером.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/579069/#11600518",
+      "archive": ""
+    }
+  ]
+}

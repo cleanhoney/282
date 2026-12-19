@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-14",
+      "time": "01:55",
+      "account": "Apex",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Sher–Khan: Странные вы люди. А зачем войну развязали, если без нее проще с коррупцией бороться?\nПочему не побороли при Ющенко? Тоже клятi м*****i?\n\nЕсли действительно теперь–то уж точно получится — не забудьте Путину спасибо сказать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/608416/#12137904",
+      "archive": ""
+    },
+    {
+      "date": "2014-10-14",
+      "time": "09:41",
+      "account": "Apex",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Sher–Khan: Бесит, когда х***ы учат русских русскому языку. У себя на суржике как хотите предлоги расставляйте, а нас учить не надо. Русский язык для меня родной, я его носитель, учить меня ему не надо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/608416/#12138818",
+      "archive": ""
+    }
+  ]
+}

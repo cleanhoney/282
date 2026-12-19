@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-04",
+      "time": "14:29",
+      "account": "sunsun",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: мне вчера по этой теме х***ы всю карму засрали, они как зомби думают, что у них там терминаторы воюют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/630645/#12521717",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-04",
+      "time": "16:36",
+      "account": "sunsun",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: я не ч***а и в Москве не проживаю, еще вопросы есть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/630799/#12523124",
+      "archive": ""
+    }
+  ]
+}

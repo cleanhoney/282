@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-23",
+      "time": "00:10",
+      "account": "Lisss",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: не.. может, не ч***а, а х***к — даже, скорее всего — завтра еще посмотрю талмуды\nне славянин точно — по роже понятно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/588263/#11805271",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-23",
+      "time": "15:16",
+      "account": "Lisss",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: не пизди, кстати, что ты \"к сожалению, русский\"\nч***а ты — видно как строишь фразы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/588263/#11808225",
+      "archive": ""
+    }
+  ]
+}

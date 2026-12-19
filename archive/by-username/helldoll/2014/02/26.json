@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-26",
+      "time": "21:45",
+      "account": "helldoll",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ну разумных объяснений может быть множество:\n1. Это все кремлевская пропаганда!\n2. М*****и подбросили.\n3. За неимением в Киеве специалистов, компьютеры были изъяты и вывезены в экспертный центр в Тернополе, на предмет поиска важных доказательств.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527701/#10541929",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-26",
+      "time": "22:03",
+      "account": "helldoll",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Да, но он же м*****ь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527960/#10542098",
+      "archive": ""
+    }
+  ]
+}

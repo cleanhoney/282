@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-26",
+      "time": "20:45",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А вот кстати подошла добрая новость, Мариновку взяли и Южный Котел закрыт. Х***ы в окружении. Будут их долбить по полной. Может западенские тетки взбунтуются наконец когда поймут что их мужей и сыновей убивают низачто.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/579517/#11608212",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-26",
+      "time": "21:58",
+      "account": "Zianovietrusiki",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: самые хитрожопые мол и дружат только с тем и и тогда, когда поиметь что–то можно.\nХм. А может претензии х****в на Кубань не такие уж необоснованные?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/579525/#11608607",
+      "archive": ""
+    }
+  ]
+}

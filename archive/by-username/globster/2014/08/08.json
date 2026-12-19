@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-08",
+      "time": "22:18",
+      "account": "globster",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Скажем так — безоружных — легхо.\nА с оружием –\n1 фаза — а нас за що?\n2 фаза — ой м*******и, рятуйтэ, нас колорады вбывають!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/583241/#11709200",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-08",
+      "time": "23:07",
+      "account": "globster",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Звучит, как утверждение. Да, могу. Что не ясно–то?\nОполчение начинает внезапно их херачить — недоумение и обида.\nОполчение начинает ликвидировать котлы — трэба тикать в клятый Мордор м*********й. Там дадут помыться и пожрать впервые за месяц. А потом ещё и до границы довезут.\nЗыСы Чуть не забыл! М*****и скакаты не заставляют! И гымна спываты. Хотя могли бы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/583241/#11709498",
+      "archive": ""
+    }
+  ]
+}

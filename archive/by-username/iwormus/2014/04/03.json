@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-03",
+      "time": "18:51",
+      "account": "iwormus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: все к****ы — русские, но не все русские — к****ы, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/543508/#10889477",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-03",
+      "time": "20:19",
+      "account": "iwormus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: дык я ж\nа) уточнить\nб) понять разницу\nвсегда считал к***п=русский, а вы мне шаблон по живому рвете...\n\nбандеровец, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/543508/#10890006",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-03",
+      "time": "22:10",
+      "account": "iwormus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: да, с х*****и лучше не связываться, даже к*****м... жестокие ссссуки... кровожадные... и при этом обиженные... адская смесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/543508/#10890833",
+      "archive": ""
+    }
+  ]
+}

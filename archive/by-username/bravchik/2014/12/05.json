@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-05",
+      "time": "07:32",
+      "account": "bravchik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: вы слово «х*******ч» слышали? оно далеко не вчера появилось",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/630603/#12529489",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-05",
+      "time": "17:22",
+      "account": "bravchik",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Это будет сложно свалить на м******й, но они постараются",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/631393/#12534634",
+      "archive": ""
+    }
+  ]
+}

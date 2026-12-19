@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-16",
+      "time": "08:20",
+      "account": "Czelle",
+      "community": "fidelius",
+      "kind": "comment",
+      "quote": "[user]: Нет, просто я увидел в данном опусе посыл:\nОдин только IT–шник ум, честь и совесть нации, а все остальные недолюди — полоумные, агрессивные, ч***и — плюются, дерутся, в красных мокасинах ходят.\n\nМожет быть автор и хотел сказать что то другое, но я воспринял его текст именно так. И судя по комментариям не только я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/566683/#11360880",
+      "archive": ""
+    }
+  ]
+}

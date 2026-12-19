@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-04",
+      "time": "11:27",
+      "account": "clrscr",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: х***ы х***у готовы заплюсовать любой бред, даже вселенского масштаба)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530583/#10601222",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-04",
+      "time": "11:32",
+      "account": "clrscr",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: х***л  это же морозостойкий е***й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530539/#10601285",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-04",
+      "time": "15:33",
+      "account": "clrscr",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: х******ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530608/#10604213",
+      "archive": ""
+    }
+  ]
+}

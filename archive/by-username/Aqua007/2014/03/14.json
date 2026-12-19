@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-14",
+      "time": "19:10",
+      "account": "Aqua007",
+      "community": "soyuz",
+      "kind": "comment",
+      "quote": "[user]: Ты ошибаешься! Виноваты м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/535970/#10715727",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-14",
+      "time": "19:36",
+      "account": "Aqua007",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Свидетельство подлинное для Евросоюза — затримали м*****я! Это правда — оккупация есть! Банду — геть!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536006/#10715945",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-14",
+      "time": "22:25",
+      "account": "Aqua007",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: вот вы побежите тогда! Как ж**ы по–гоголю!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536062/#10717387",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-14",
+      "time": "22:54",
+      "account": "Aqua007",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: В россии в чечне служат чеченцы. забудь х*********ю пропаганду киселева и шустера.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/536036/#10717700",
+      "archive": ""
+    }
+  ]
+}

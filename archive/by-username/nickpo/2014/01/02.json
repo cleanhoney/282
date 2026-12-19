@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-02",
+      "time": "00:35",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Справка министра культуры Израиля\nНовый год — это праздник, которые многие поколения европейцев \"отмечали\", поджигая синагоги, грабя магазины, принадлежащие е****м, и устраивая погромы. Пролитая е*******я кровь не может быть поводом для вечеринки, поэтому хорошие е***и не отмечают Новый год.\n\nА вот гойская — может.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/509717/",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-02",
+      "time": "00:57",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это министр культуры Израиля. И она выражает позицию профильного министерства е********о государства. Она отвечает за е*******ю культуру. То есть е***и все такое говно. А кто не говно, тот должен разрушить это противоестественное образование и вернуть Палестину людям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/509717/#10146755",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-02",
+      "time": "01:13",
+      "account": "nickpo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Все они празднуют пролитую е*******ю кровь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/509717/#10146777",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-30",
+      "time": "19:22",
+      "account": "strega",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Нет, это не просто его мнение. Это его официальная позиция. Вот и официальный ответ на такую позицию. Одно дело вам Михалыч за бутылкой водки говорит, что передушил бы ж***в — а на завтра уже обнимается с соседом Абрамычем и души в нем не чает, а другое — когда Михалыч идет и пишет официальное письмо с просьбой передушить всех ж***в, а потом удивляется, за что ему сосед Абрамыч морду бьет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/542414/#10860383",
+      "archive": ""
+    }
+  ]
+}

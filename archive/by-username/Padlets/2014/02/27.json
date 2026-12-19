@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-27",
+      "time": "17:24",
+      "account": "Padlets",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: М*****и такие м*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527242/#10549341",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-27",
+      "time": "18:54",
+      "account": "Padlets",
+      "community": "monolog",
+      "kind": "comment",
+      "quote": "И тут я понял, почему добрi козаки должны вбiвать ж***в и м******в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/528391/#10550230",
+      "archive": ""
+    }
+  ]
+}

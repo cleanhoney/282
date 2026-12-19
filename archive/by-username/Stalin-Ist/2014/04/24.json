@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-24",
+      "time": "00:27",
+      "account": "Stalin-Ist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: [user] — проклятый м*****ь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/551844/#11043349",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-24",
+      "time": "11:31",
+      "account": "Stalin-Ist",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: почему профессиональным украинцам и демократическим либералам вечно так не везет с народом? Вокруг одни м*****и и (или) быдло...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/551844/#11045434",
+      "archive": ""
+    }
+  ]
+}

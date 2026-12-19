@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-29",
+      "time": "00:58",
+      "account": "beneth",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Что, и Музычко уже подзабыл?\nАхххха, какого хрена тут самые упоротые х***********ы все из за бугра? Что душа издали лучше болит?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/642658/#12729950",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-29",
+      "time": "01:05",
+      "account": "beneth",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ты же должен радоваться, вон как х***ы с чехами наваляли россиянам, а? А тут чего то заднюю включил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/642658/#12729996",
+      "archive": ""
+    }
+  ]
+}

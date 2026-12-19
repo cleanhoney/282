@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-07",
+      "time": "10:49",
+      "account": "CryWolf",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: а шо, м*****и, таки тоже скачуть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/617516/#12307144",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-07",
+      "time": "11:04",
+      "account": "CryWolf",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: та не, но оно жеж: \"хто не скаче той м*****ь\"\nи у меня, как бы, диссонанс.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/617516/#12307264",
+      "archive": ""
+    }
+  ]
+}

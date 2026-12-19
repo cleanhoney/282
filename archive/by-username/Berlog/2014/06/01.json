@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-01",
+      "time": "21:36",
+      "account": "Berlog",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: а в чем проблема то?\nЮзеры с укрейна решили что м*****и как враги привычнее, и решили выдать информацию от поляков за \"пропоганду м******й\".\nПост то отлично позволяет разобраться, кто там что писал.\nИ \"голдовые\" это что–то из WOT.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/564117/#11291306",
+      "archive": ""
+    }
+  ]
+}

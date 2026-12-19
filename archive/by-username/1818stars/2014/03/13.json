@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-13",
+      "time": "02:28",
+      "account": "1818stars",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да холокосточки там были, а не х***********и! И даже не х*************и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/534940/#10699440",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-13",
+      "time": "14:33",
+      "account": "1818stars",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Это не первый раз, когда он вещает тихий ужас про \"х*******е косточки\", который пришёл в голову только ему.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/534940/#10702960",
+      "archive": ""
+    }
+  ]
+}

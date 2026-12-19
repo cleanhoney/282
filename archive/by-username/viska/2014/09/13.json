@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-13",
+      "time": "08:43",
+      "account": "viska",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: А вот мы перед согражданами виноваты. Что допустили до власти этого ущерба, который ныне в Ростове обретается.\nИнтересно, а кто у вас не ущерб? Бо вся история х******ы — один эпичный просёр.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/597183/#11946660",
+      "archive": ""
+    }
+  ]
+}

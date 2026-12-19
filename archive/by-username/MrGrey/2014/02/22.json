@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-22",
+      "time": "13:17",
+      "account": "MrGrey",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Вот соберись Майдан в ноябре с требованиям \"долой Януковича и долой коррупцию\", я была бы на их стороне. Вообще целиком. А с чем они собрались? \"Только не в Россию!\"\"Хто не скаче, той м*****ь\".  Дальше не читал. Такой \"аналитики\" и на НТВ хватает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/525071/#10495041",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-22",
+      "time": "22:34",
+      "account": "MrGrey",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Про ее шансы не стоит так уверенно. Майдан за нее голосовать не будет (судя по отзывам х****в прямо тут на d3). Электорат Януковича тоже вряд ли. Олигархи ее могут поддержать, но не факт, что этого хватит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/526105/#10500157",
+      "archive": ""
+    }
+  ]
+}

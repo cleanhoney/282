@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-17",
+      "time": "20:32",
+      "account": "Byzantine",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: причина кризиса — в кризисоёмкости Украины как государства.\nУ вас воруют даже больше чем у нас, а народ — ещё более забитый, и хоть вы усритесь доказывавши, что вы — гордые укры, а мы — м*****и–рабы, но факты налицо.\nВы просрали. И кто–то на этом нажился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/523831/#10451670",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-17",
+      "time": "23:58",
+      "account": "Byzantine",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: хорошо что х***ы считают многомесячный бомжатник на центральной площади своей столицы гарантией свободы...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/523831/#10453369",
+      "archive": ""
+    }
+  ]
+}

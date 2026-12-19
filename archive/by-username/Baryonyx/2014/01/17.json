@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-01-17",
+      "time": "19:49",
+      "account": "Baryonyx",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Х***ы с е*******м гражданством. Это ништяк, господа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/513637/#10239171",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-17",
+      "time": "21:51",
+      "account": "Baryonyx",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: А х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/513637/#10239870",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-17",
+      "time": "22:03",
+      "account": "Baryonyx",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Не передергивайте. Я лишь спросил, х***ы — также дети Ноя?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/513637/#10239973",
+      "archive": ""
+    },
+    {
+      "date": "2014-01-17",
+      "time": "22:21",
+      "account": "Baryonyx",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Нет, ну это что такое, е***и всякий страх потеряли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/513637/#10240122",
+      "archive": ""
+    }
+  ]
+}

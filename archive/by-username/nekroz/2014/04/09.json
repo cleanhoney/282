@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-09",
+      "time": "12:21",
+      "account": "nekroz",
+      "community": "antistupid",
+      "kind": "comment",
+      "quote": "[user]: туда же слово \"гей\", которое еще в начале 20–ого века было просто названием для веселых людей. Да и слово \"педераст\" когда–то не имело никакой негативной коннотации. Какие–то слова становятся негативными, какие–то перестают ими быть — нормальный процесс развития языка.\nА так же \"ж*д\" и всякие его производные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/545960/#10928652",
+      "archive": ""
+    },
+    {
+      "date": "2014-04-09",
+      "time": "12:52",
+      "account": "nekroz",
+      "community": "antistupid",
+      "kind": "comment",
+      "quote": "[user]: оскорбительно не слово, как набор букв, а смысл, в него вкладываемый. Х***к — обычное армянское имя, но оно может быть употреблено с целью принизить собеседника. Более того, не просто может, а имеет сложившуся традицию словоупотребления именно с такой целью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/545960/#10928953",
+      "archive": ""
+    }
+  ]
+}

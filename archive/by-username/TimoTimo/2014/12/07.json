@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-07",
+      "time": "14:19",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Ты ведь не знал, что первый синхрофазотрон построили м*****и в Дубне в 50–х. Поэтому и облажался, как обычно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/631840/#12548835",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-07",
+      "time": "14:41",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Что характерно, без монголо–к********о мата двух слов связать не могут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/632102/#12548963",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-07",
+      "time": "14:47",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Прикинь, м*****ь. Даже ещё того хуже — вата.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/631840/#12548991",
+      "archive": ""
+    }
+  ]
+}

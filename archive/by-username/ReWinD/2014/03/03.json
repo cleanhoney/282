@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-03",
+      "time": "20:34",
+      "account": "ReWinD",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Блять, я так и знал, что делая запросы в яндекс на английском, я приближаю захват России войсками НАТО.\n\nКстати, я бы на вашем месте прекратил пользоваться этой картинкой в целях пропаганды. А то внезапно выяснится, что ж************ы, ненавидящие всё русское, это не основное население запада Украины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/530258/#10594567",
+      "archive": ""
+    }
+  ]
+}

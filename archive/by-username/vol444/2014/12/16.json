@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-16",
+      "time": "15:42",
+      "account": "vol444",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "Даже на политиксе есть про курсы — они скрупулёзно разбирают этот анекдот:\nВ Москве забегает мужик в обменку:\n— Доллары, евро есть?!!!\n— Нет.\n— А что есть?\n— Гривны.\n— Давайте гривны!!!\nговорят, что во всём виноваты х***ы, е***и и дизайнеры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/636689/#12623079",
+      "archive": ""
+    }
+  ]
+}

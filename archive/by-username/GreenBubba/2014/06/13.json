@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-13",
+      "time": "00:52",
+      "account": "GreenBubba",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Украинцы убивают украинцев, виноваты м*****и, ясно",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/566985/#11345838",
+      "archive": ""
+    },
+    {
+      "date": "2014-06-13",
+      "time": "01:11",
+      "account": "GreenBubba",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Да с чего вы решили что я забываю? Просто человек доказывает про зомбированных м******й которыми управляют фашисты. Но соринки в собственном глазу не видит, я ему пруфы что русские радикальные националисты воюют на стороне киевской власти, а он опять мне про фашизм. Хочется, скажем так, немного объективности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/566985/#11345895",
+      "archive": ""
+    }
+  ]
+}

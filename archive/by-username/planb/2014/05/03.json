@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-03",
+      "time": "01:04",
+      "account": "planb",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]:\n\nВот например почему. Цитата:\n\nЯ на украинских сайтах спрашиваю очень вежливо: Чем х***ы топить зимой хотят? 90% их товаров покупает Россия. Куда завтра это будете девать? В ответ меня банят и все. Это уже 12 раз)... И наоборот, если писать х***ы гады — комент висит)\n\nЯ тут тоже заметила. как только умные вопросы задаешь — банят. А просто ругань стоит столбом — все на месте. Модеры ничтожные.\n\nТак на Украине создается образ агрессивных и тупых противников майдана.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/554963/#11108811",
+      "archive": ""
+    }
+  ]
+}

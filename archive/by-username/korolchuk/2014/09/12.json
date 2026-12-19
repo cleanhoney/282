@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-09-12",
+      "time": "18:24",
+      "account": "korolchuk",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я ни одной тупой не знаю, может ссылку дадите для расширения кругозора?\nПС. Вру, одну знаю. \"Хто не скаче, той м*****ь!!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/597064/#11943759",
+      "archive": ""
+    }
+  ]
+}

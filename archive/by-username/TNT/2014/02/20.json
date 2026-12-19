@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-20",
+      "time": "19:40",
+      "account": "TNT",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Да ладно. Это от того, что на месте \"Беркута\" я уже побывал однажды, когда Родину сдали сверху. Да и я еще помню — когда \"протестующим мирным гражданам\" наступаешь на голову сапогом — они ж***о серят.  Так, что я нынче по клаве постучу, потому, что вас обосрашихся геволюционеров уже видел. Под сапогом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/524895/#10478376",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-20",
+      "time": "22:33",
+      "account": "TNT",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: скажешь мне это тогда, когда я тебе сапогом на морду наступлю. Еще раз повторю — таких, как ты я уже видал (мордой в говне) дай Бог еще увижу, смелые вы только за клавой,  а так — серётесь ж***о ( даже на болтно белогандонных высерах своих). ))))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/524895/#10480249",
+      "archive": ""
+    }
+  ]
+}

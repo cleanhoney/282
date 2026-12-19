@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-22",
+      "time": "09:34",
+      "account": "tel_mail",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "Ещё один повод обвинять \"м******й\" (деньги взял российский предприниматель Александр Катунин, а платить по кредиту Таруте). Ну да ладно.\nА если серьёзно, то думаю не стоит в этой новости искать политическую подоплёку. Тут исключительно бизнес.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/561082/#11227822",
+      "archive": ""
+    }
+  ]
+}

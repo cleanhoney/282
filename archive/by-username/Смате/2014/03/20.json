@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-20",
+      "time": "01:47",
+      "account": "Смате",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот вы не заметили, но у гражданина [user] контекстом основная мысль, приведу аналогией избитой:\n\"если в кране нет воды\nзначит выпили ж**ы,\nвыселяем всех ж***в,\nи из крана прёт потоп\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/537742/#10771643",
+      "archive": ""
+    }
+  ]
+}

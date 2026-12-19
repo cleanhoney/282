@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-07-18",
+      "time": "18:25",
+      "account": "vadim2",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ч****н на заседании СовБеза ООН\n[image: https://cdn.jpg.wtf/futurico/C0/CB/35054-99fd1bb652dd7f9a87e79bf2deedf3fe.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576675/#11546791",
+      "archive": ""
+    },
+    {
+      "date": "2014-07-18",
+      "time": "19:16",
+      "account": "vadim2",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "А кто этот мужчина в белой рубашке, который как бы сказал Ч*****у \"ну ты держись там\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/576675/#11547195",
+      "archive": ""
+    }
+  ]
+}

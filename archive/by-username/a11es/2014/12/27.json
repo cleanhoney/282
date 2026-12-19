@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-27",
+      "time": "12:17",
+      "account": "a11es",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Пропаганда легко и просто создаёт проблему. \"Донбасс кормит Украину\", \"Вас считают людьми второго сорта только потому, что вы говорите на ИстинноВеликомРусскомЯзыке, а х***ы говорят на \"ополяченной мове\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/642098/#12716370",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-27",
+      "time": "13:14",
+      "account": "a11es",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну, так тебе уже 40, может 50, и ты никак в таком возрасте, не будучи супер–умным и сохранившим гибкость молодого мозга, человеком, не будешь способен выучить язык как свой родной. И мотивации у тебя не будет.\nСиди на жопе ровно и не чирикай. Твои дети знают или почти сразу выучат язык.\nВся проблема в том, что \"русский — это язык ссср, а по–вашему, по–х******и, я не понимаю!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/642098/#12716709",
+      "archive": ""
+    }
+  ]
+}

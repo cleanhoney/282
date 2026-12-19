@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-30",
+      "time": "19:53",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Смотрю стрим http://live.manezhka.com/ Довольно ж******о. Некоторых уже ОМОН забрал. Они лепят гениальные смешные отмазки типа — мы просто тут гуляли.\nВ общем всё нормально, слава Богу, пока что белый презерватив сдулся.\nПосмотрим, теперь, что будет 15–го.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/643729/#12745078",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-30",
+      "time": "19:58",
+      "account": "TimoTimo",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: К****ы–генетические рабы.\nА политота ответит — да, мы вам завидуем. А кто не завидует — тех забаним, благо у нас модераторы с юкрейном одни и те же )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/643729/#12745117",
+      "archive": ""
+    }
+  ]
+}

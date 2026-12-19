@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-08",
+      "time": "09:24",
+      "account": "barmotolog",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Минусуют адекватные, а не патриоты. Знаете сколько таких перепутываний в России? Стомильондонеба. А вот ваш х*******й (не украинский) стеб уже раздражает. Вам заняться нечем? За газ заплатите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/556994/#11146612",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-08",
+      "time": "14:09",
+      "account": "barmotolog",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Так не корысти ради узнавал, а провериться. Кто вопросом на вопрос отвечает? Е***й. Это по фольклору. А кому живется хреновей всех? Украинцу.\nИначе бы не спрашивал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/556994/#11148288",
+      "archive": ""
+    }
+  ]
+}

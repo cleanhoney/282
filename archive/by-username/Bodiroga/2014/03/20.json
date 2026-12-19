@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-03-20",
+      "time": "19:16",
+      "account": "Bodiroga",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: м*****ь — это русский без штанов?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10778693",
+      "archive": ""
+    },
+    {
+      "date": "2014-03-20",
+      "time": "19:24",
+      "account": "Bodiroga",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: я доехал до Запорожья, а гривен не наменял — подхожу к кассирам ТНК. — Тюмень, налей м*****ю за рубли. Налили. Но на ножи и на гуляку не кричали, наверное, это все же призывы не к смеху и проявлению самоиронии, а к чему же?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/538484/#10778780",
+      "archive": ""
+    }
+  ]
+}

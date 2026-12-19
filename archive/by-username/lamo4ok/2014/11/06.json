@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-06",
+      "time": "13:56",
+      "account": "lamo4ok",
+      "community": "politics",
+      "kind": "post",
+      "quote": "В Армии РФ уроженцев Кавказа разрешат называть «ч*****и»\nКак сообщил представитель армии, слово было добавлено в устав, поскольку сами военнослужащие при оформлении документов идентифицировали себя как «ч***а». В свою очередь чиновник в Минобороны назвал это \"самой глупой вещью, о которой он когда–либо слышал\". По его словам, Минобороны не использует подобных слов при сборе данных о военных.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/617474/",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-10-17",
+      "time": "07:30",
+      "account": "Kafka_Grefnewaya",
+      "community": "experov",
+      "kind": "comment",
+      "quote": "[user]: Ну, тогда, я этому перцу сочувствовать не буду — с коричневой чумой надо бороться. И да, я разницы не вижу.\nНационалист он блин! В многонациональной стране. Какие нации у него в оппонентах? Узбеки?, Может кавказцы?, или может Буряты? Наверное Е***и, или Якуты? Кого ему неприятно видеть?\nНаверное Якут должен жить в Якутии, а в Москве ему жить нельзя, дабы Данилку своими раскосыми глазами не возмущать.\nА если Якут крещеный, можно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/609656/#12162767",
+      "archive": ""
+    }
+  ]
+}

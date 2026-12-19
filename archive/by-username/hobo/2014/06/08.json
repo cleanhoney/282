@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-06-08",
+      "time": "10:14",
+      "account": "hobo",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: Ну вот мне, иркутянину, есть дело до событий в вашей стране. С самого Майдана слежу и всячески поддерживаю. Но вот людей, не согласных со мной, в Иркутске действительно дофига. Я сам постоянно удивлялся — видишь знакомого, вроде умный человек, и он тебе начинает: бандеровцы, х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/565777/#11323349",
+      "archive": ""
+    }
+  ]
+}

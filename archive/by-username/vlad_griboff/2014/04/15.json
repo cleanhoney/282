@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-04-15",
+      "time": "13:52",
+      "account": "vlad_griboff",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: вот я и говорю, какой цинизм — пилить Украину и возмущатся вражой.\nсколько м******й было на ножах? можете привести цифры?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/548413/#10976031",
+      "archive": ""
+    }
+  ]
+}

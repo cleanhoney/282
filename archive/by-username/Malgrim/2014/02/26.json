@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-02-26",
+      "time": "08:02",
+      "account": "Malgrim",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: То есть русских, как считали на Украине вторым сортом, так и будут считать, ничего не изменится. Размовляйте на державной мове. Хто не скаче, той м*****ь...",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527242/#10534831",
+      "archive": ""
+    },
+    {
+      "date": "2014-02-26",
+      "time": "08:13",
+      "account": "Malgrim",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: То есть русские Украины должны поверить в то, что жить станут хорошо, а пока опять заткнуться в тряпочку и продолжать подмахивать господам земли украинской? Терпеть все эти \"хто не скаче, той м*****ь\" и ущемление по языковому признаку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/527242/#10534898",
+      "archive": ""
+    }
+  ]
+}

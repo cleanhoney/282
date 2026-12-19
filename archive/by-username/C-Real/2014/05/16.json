@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-05-16",
+      "time": "02:37",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "post",
+      "quote": "Украина нашла выход из газовой проблемы\nИ готова взять у России $15 млрд. на оплату газа. Западные кредиты — целевые, рассчитаны на войну с Россией и возврат Крыма.\nДа, Украина заранее благодарна, но потом непременно на ножи и никаких возвратов. А как вы еще хотели, кляты м*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/559384/",
+      "archive": ""
+    },
+    {
+      "date": "2014-05-16",
+      "time": "10:18",
+      "account": "C-Real",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: эта новость есть у наисвидомейшего информагентства х*******и.\nОпровержений нет — тексту верить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/559384/#11193519",
+      "archive": ""
+    }
+  ]
+}

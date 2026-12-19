@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-16",
+      "time": "17:10",
+      "account": "ingnews",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: ж*****а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/586112/#11761045",
+      "archive": ""
+    },
+    {
+      "date": "2014-08-16",
+      "time": "21:09",
+      "account": "ingnews",
+      "community": "img",
+      "kind": "comment",
+      "quote": "[user]: Ментовская твоя душа. Сразу полез в личное дело. Про манеры втирает.Ж*****е вон объясни, что такое хорошо,а что такое плохо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/586112/#11762273",
+      "archive": ""
+    }
+  ]
+}

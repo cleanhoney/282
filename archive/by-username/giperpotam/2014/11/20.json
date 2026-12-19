@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-11-20",
+      "time": "11:14",
+      "account": "giperpotam",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Вот и я говорю, сначала убивают на Украине миллионы псковских десатников, подбивают тысячи к*******х танков, но военное положение не вводят, АТО у них.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/623058/#12407066",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-20",
+      "time": "11:18",
+      "account": "giperpotam",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Еще и скидки на газ у к*****************ы выбивает, такая вот украинская смекалка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/623058/#12407096",
+      "archive": ""
+    },
+    {
+      "date": "2014-11-20",
+      "time": "12:56",
+      "account": "giperpotam",
+      "community": "auto",
+      "kind": "comment",
+      "quote": "[user]: Если места мало, то она перед перестроением дополнительно нажимает на клаксон.\nХрена себе, давно она водит? Нарвется же на ч***у с травматом, если в Москве, то стопудово.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/623254/#12407827",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-08-12",
+      "time": "23:33",
+      "account": "Paang",
+      "community": "politota",
+      "kind": "comment",
+      "quote": "[user]: ну это тогда были шюточки. Ну мы русские бухаем, украинцы произошли от протоукров, армяне всех наебут, е***и вообще молчу. В этом есть весь ужас пропаганды — она простые шутки делает ненавистью.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/585050/#11735268",
+      "archive": ""
+    }
+  ]
+}

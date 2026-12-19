@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-18",
+      "time": "20:38",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: пипец, неужто не нашлось местного российского е***я, который бы выращивал тут это говно? Говённая эта трава, невкусная, терпеть не могу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/637878/#12646737",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-18",
+      "time": "22:18",
+      "account": "Argentatus",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: типа, дядя Мойша из Питера поддерживает тётю Цилю из Хайфы, выращивающую там картоху? Не думал об этом, но как–то маловероятно, мне кажется. Ж**********а — хорошая, чистая, без фитофторы, я покупал не раз — и поставляется она годами, не всякая тётя Циля выдержит. Думаю, просто рынок, без землячества.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/637878/#12647421",
+      "archive": ""
+    }
+  ]
+}

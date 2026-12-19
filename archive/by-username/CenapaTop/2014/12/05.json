@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2014-12-05",
+      "time": "14:22",
+      "account": "CenapaTop",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Это в тоталитарной рашке начальник котельной так делает.\nВ свободной европейской украине любой начальник знает, что если факап произошёл по вине к*****в (а с углем нет никаких сомнений что так и есть) — то ему ничего не грозит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/631263/#12532484",
+      "archive": ""
+    },
+    {
+      "date": "2014-12-05",
+      "time": "14:55",
+      "account": "CenapaTop",
+      "community": "politics",
+      "kind": "comment",
+      "quote": "[user]: Не просто песок. А специальный к*******й песок из секретных лабораторий путина.\nОн доставляет невыразимые страдания воинам–героям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/631219/#12532860",
+      "archive": ""
+    }
+  ]
+}
