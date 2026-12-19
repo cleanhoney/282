@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-17",
+      "time": "12:34",
+      "account": "uBaHbl4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А в руках у него \"бонаква\" — зарегистрированная торговая марка The Coca–Cola Company! А это же компания потенциального врага нашей Родины! Ссуки, продажные! Вот кто гадит народу, а не е***и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308204/#6245846",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-17",
+      "time": "21:31",
+      "account": "uBaHbl4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Даже тогда м*****и жирно жили!\n[image: https://cdn.jpg.wtf/futurico/pit/dirty/1/2011/03/17/27858-213141-2eb76d47b93b370a984b69d94029eed9.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308151/#6248322",
+      "archive": ""
+    }
+  ]
+}

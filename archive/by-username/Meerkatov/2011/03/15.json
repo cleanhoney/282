@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-15",
+      "time": "23:00",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вам, е****м проклятым, всё глумиться бы. Человек испросил реального совета.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308053/#6240296",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-15",
+      "time": "23:32",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мы просто сплотимся однажды сильнее, и перестанем у них покупать их е*******ю хурму и мандарины. Пусть подавятся.\nИ водку тоже ихнюю не будем покупать. Сорвём им планы уничтожния и обогащния. Сами будем гнать. Повсюду и везде. Из буряка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308053/#6240468",
+      "archive": ""
+    }
+  ]
+}

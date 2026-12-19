@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-26",
+      "time": "09:47",
+      "account": "Dizza",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"Кто же дольше всех выживал в аду? Оказалось – что это мыши, способные справиться с как можно большим числом социальных связей. Во Вселенной 25 дольше всех выживали самые общительные, инновационные, хитрожопые мыши. \"\nА е***и то еще египтян пережили",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321315/#6671383",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-26",
+      "time": "12:01",
+      "account": "Ushat_Pomoev",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user]: Когда после ядерной войны все живое на Земле погибнет, е***и будут питаться тараканами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321315/#6671703",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-26",
+      "time": "16:58",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ага, еще наверное гей, и однажды у маленького е********о мальчика конфетку отобрал.\nПо существу исследования есть что?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321350/#6672950",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-02",
+      "time": "14:44",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***и не должны никому верить. Тебе еще мама говорила.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306778/#6197989",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-02",
+      "time": "15:00",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я уверен, что такого умного е***я не могла родить некрасивая женщина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306778/#6198069",
+      "archive": ""
+    }
+  ]
+}

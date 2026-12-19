@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-20",
+      "time": "14:47",
+      "account": "ivakhna",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Вставай, Украино!\nМ*****и вжэ годыну, як на роботи!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323219/#6742570",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-20",
+      "time": "15:29",
+      "account": "jokey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Как м*****ь, живущий в Киеве..\n\nЗачем ты так?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323219/#6742754",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-20",
+      "time": "15:53",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Пишут, пишут. Я смотрел вики–статистику. Но пишут по–английски и тусуются в англовике. Как х***ы в Русской Википедии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323212/#6742842",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-20",
+      "time": "15:58",
+      "account": "Sher-Khan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ни дня без х****в!\n\n«Постеснялся хоть посла б!..\nАль совсем башкой ослаб?..\nГде бы что ни говорили —\nВсе одно сведет на баб!»\n© Л. Филатов",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323212/#6742856",
+      "archive": ""
+    }
+  ]
+}

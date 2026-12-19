@@ -1,0 +1,71 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-05",
+      "time": "17:18",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот никто не знает ничего, а е***и переживают!\nХороший народ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324298/#6785258",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-05",
+      "time": "17:20",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А что, в российском пасспорте уже пишут национальность? М*****и они были! М*****и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324295/#6785272",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-05",
+      "time": "17:39",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Экий вы медленный. Мы уже на х*******ч перешли",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324295/#6785329",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-05",
+      "time": "17:46",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тю! Какой ты украинец если жалеешь м******й. Сиди ото в своей Москве, а во Львов не суйся. Там тебя с потрохами съедят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324295/#6785361",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-05",
+      "time": "18:49",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: х******г.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324297/#6785504",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-05",
+      "time": "19:49",
+      "account": "Genki",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Известно кто. Х***ы да госдеп.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324302/#6785660",
+      "archive": ""
+    }
+  ]
+}

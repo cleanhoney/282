@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-27",
+      "time": "11:20",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Эту родину е***и уже продали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325892/#6846596",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-27",
+      "time": "13:26",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вот все у вас е****в не как у людей",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325797/#6847089",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-27",
+      "time": "14:05",
+      "account": "Ightorn",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а ты знаешь всех серийный убийц по национальности?\nЯ сплашиваю просто. Е*******о как–то гарантирует, что маньяка не будет?\n\nТроцкий пойдёт за серйного маньяка?\nПро такого Harold Shipman'a опять же говорят, но я не в курсах, кто он такой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325797/#6847248",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-27",
+      "time": "16:53",
+      "account": "svb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: продолжает бить ж***в прямо из застенков?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325920/#6847790",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-07",
+      "time": "11:29",
+      "account": "13dead",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Хищный клюв в презреньи скривив,\nГордый беркут из миски клюёт.\nСрать хотел он на всех, воспарив,\nТолько цепь на ноге не даёт.\n\nВдалеке от родимой земли\nВ зоопарке сидит в заточеньи,\nА довольные м*****и\nСквозь решётку бросают печенье.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324451/#6790897",
+      "archive": ""
+    }
+  ]
+}

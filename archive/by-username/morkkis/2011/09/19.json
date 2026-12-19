@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-19",
+      "time": "11:11",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: разделка е*****и трупов палестинцев за органы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323128/#6739378",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-19",
+      "time": "13:09",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ким Чен Иру хочется его славы? Надо сначала е****м стать. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323094/#6739604",
+      "archive": ""
+    }
+  ]
+}

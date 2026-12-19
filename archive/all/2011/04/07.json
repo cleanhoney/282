@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-07",
+      "time": "15:30",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ага, как украинцев похвалили, так уже половина острова Мэн  наши. Как сало с горилкой есть  так тут уже и Куба с Ботсваной подтягиваются. А как газовую трубу у м******й отбивать  нету никого, все попрятались в камышах. Стыдно, товарищи космополиты!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310062/#6302914",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-07",
+      "time": "23:07",
+      "account": "13dead",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Yuo–yuo: Да, пусть лучше цитирует без ссылки! Пропаганда гомосексуализма и е*******а…  и все заёрзали, пытаясь понять, из кого же это цитата…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310097/#6303863",
+      "archive": ""
+    }
+  ]
+}

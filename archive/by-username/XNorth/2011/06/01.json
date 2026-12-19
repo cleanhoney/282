@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-01",
+      "time": "17:22",
+      "account": "XNorth",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не вмешиваясь в суть дискуссии, но\n\nВам, х****м, действительно пора, а нам, украинцам уже давно поздно.\n\nи одновременно в профиле [user]:\n\nСемён\nРоссия, Москва\n\nвызывает когнитивный диссонанс.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314200/#6432458",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-08",
+      "time": "10:46",
+      "account": "agesha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: там где появляется ж***к никпо — жди срача.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317503/#6538444",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-08",
+      "time": "10:53",
+      "account": "agesha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: 2 ж***а — большой срач?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317503/#6538466",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-08",
+      "time": "15:30",
+      "account": "agesha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: там всё просто — ж**ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6539357",
+      "archive": ""
+    }
+  ]
+}

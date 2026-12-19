@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-18",
+      "time": "20:04",
+      "account": "Sher-Khan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ок. Пост о чём? Что англичанину в Киеве не всегда комфортно и с этим полезно что–то сделать. Ты затеял беседу, что, видите–ли, говорят у нас, оказывается, по–русски, а ты имел опыт общения с украинской милицией на украинском и тебе великоимперские тапки жмут.\nКуда дальше поведём разговор, если не в очередной х*******ч?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315803/#6481638",
+      "archive": ""
+    }
+  ]
+}

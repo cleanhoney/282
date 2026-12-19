@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-05",
+      "time": "08:34",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ага! Почувствовал конкуренцию? В раньшие–то времена все монгола хотели, а теперь Ходора хотят. Евгений, смиритесь, где вам конкурировать с миллиардером, е*******м красавцем, а теперь еще облаченным в терновый венец мучиничества: се царь иудейский истинно говорю вам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304282/#6118293",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-05",
+      "time": "23:17",
+      "account": "restartmylife",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Да что вы! Египетские муслимы такие лапочки! Зря наверное Израиль обосрался ж******о, и просит весь мир не поддерживать этих типа революционеров.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304228/#6119832",
+      "archive": ""
+    }
+  ]
+}

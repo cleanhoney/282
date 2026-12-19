@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-15",
+      "time": "20:26",
+      "account": "Tehgnarr",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Блистает в воздухе чеченская секира,\nБлестит алмаз е********о банкира.\nС тех пор, как у меня на сердце лед,\nМне другом стал один гранатомет.\nЛети, лети, печальная граната,\nЗа Терек, за Дунай — до штабквартиры НАТО.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308042/#6239665",
+      "archive": ""
+    }
+  ]
+}

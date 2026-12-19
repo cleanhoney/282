@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-20",
+      "time": "20:50",
+      "account": "NikVic",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Видя слова\n     ключевые\n          в посте\nТрудно\n     пройти\n          мимо.\n\"Х***ы?\" —\n— ясно сразу!\n          Коля писал.\nПро церковь?\n     Писал [user].",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308564/#6258382",
+      "archive": ""
+    }
+  ]
+}

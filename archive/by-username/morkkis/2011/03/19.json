@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-19",
+      "time": "17:47",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А ты участвуешь в представлении? Может ты и есть тот летающий е***й? Как в том анекдоте, мужчина прыгающий из под купола на арену без страховки и батутов?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308481/#6254896",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-19",
+      "time": "17:52",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: он галахический е***й, это все остальное перекрывает. Да и ему летать то не надо. Только кричать \"Куда вы меня тащите?!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308481/#6254905",
+      "archive": ""
+    }
+  ]
+}

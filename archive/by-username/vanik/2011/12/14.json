@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-14",
+      "time": "17:45",
+      "account": "vanik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:  Солянка — цэ вроди нашого борща, — пояснил он гостям. — Борщ к****ы варыть нэ умиють, а солянку — нычого, йисты можно…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330385/#6999462",
+      "archive": ""
+    }
+  ]
+}

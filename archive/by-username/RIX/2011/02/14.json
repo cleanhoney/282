@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-14",
+      "time": "18:03",
+      "account": "RIX",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nДа я там лет 10 не заглядывал.\nРаньше там е***и все были голубые.\nКак сейчас — не знаю. Попробовал зайти, комп повис.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305130/#6146613",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-14",
+      "time": "22:02",
+      "account": "RIX",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nИ в догонку и вообще —  —  — —\nвсе мои — друзья–е***и, смотавшие когда–то в Эрэц — Исраэль,\nсионисты проникнутые, т.е. крайне не любят иудеев–ортодоксов, и считая их придурками завёрнутыми, любят новообращённых прозелитов.\n\nЧто им не поможет, впрочем — Израилю каюк, добро пожаловать Обратно в Европу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305130/#6147244",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-13",
+      "time": "08:08",
+      "account": "city-rat",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это у вас, круглоглазые обезьяны, в обратную, а у великой островной расы — в самую что ни на есть правильную сторону.\n\nОбратите внимание — е***и тоже что–то про это знают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330142/#6992607",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-13",
+      "time": "11:57",
+      "account": "tLS",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это может быть жест чего угодно, но дума должна быть сформирована на основании волеизъявления граждан, а не на основании магии ч****а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330203/#6993503",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-13",
+      "time": "19:35",
+      "account": "Al9000",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Короче, во всем виноваты е***и. На Украине!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330283/#6995553",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-13",
+      "time": "19:49",
+      "account": "Dolph",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Состовляете графики — подписывайте оси и всегда, всегда озвучиваете методику построения графика. Убирайте экстримальные значения, выпадающие из нормального распределения (что бы слева и справа закорючек не было).\n\nЯ смотрю на график и не понимаю его.\nНа графике по вертикальной оси идут проценты. Сумма всех значений(всех линий) в каждой точке графика должна быть равна 100. А  тут слева 15, справа 340 (Ч********к?)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330280/#6995611",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-13",
+      "time": "20:42",
+      "account": "as_is",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: у ч****а учитесь (волшебству)? или это у вас свободное изложение на тему?\nтак как похоже в 18.35 13.10.2007 GeRom написал несмываемыми чернилами прямо вам в мозг",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330269/#6995824",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-13",
+      "time": "20:45",
+      "account": "TalesMan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: риторические е***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330280/#6995833",
+      "archive": ""
+    }
+  ]
+}

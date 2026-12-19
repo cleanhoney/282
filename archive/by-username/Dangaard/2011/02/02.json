@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-02",
+      "time": "18:17",
+      "account": "Dangaard",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: >но ничего не слышно о 80 миллионах гоев, уничтоженных в СССР чисто е*******м политическим режимом?\n>а второй принадлежит к коммунистической партии, на совести которой 200 миллионов человеческих жизней.\n>Hастоящим холокостом, унесшим жизни 60 миллионов человек, стала война, которую в 1933 году развернули е***и против Гитлера.\nМиллиарды расстрелянных лично Сталиным, ага.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/303884/#6109381",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-23",
+      "time": "16:07",
+      "account": "shepik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: на несуществующем предложили очень хорошую аналогию:\n\nесли бы ты был е****м и был бы обвинён в совершении преступления, ты бы хотел, чтобы в качестве эксперта привлекли националиста?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325550/#6833847",
+      "archive": ""
+    }
+  ]
+}

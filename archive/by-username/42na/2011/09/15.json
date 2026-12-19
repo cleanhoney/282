@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-15",
+      "time": "08:11",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Запев трудно ему даётся. Как школьник с тройкой по пению. Коган красивая.  Люблю эфектных е****к, но не люблю когда они поют про народ. Бросай этого мудака.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/322876/#6729709",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-15",
+      "time": "09:07",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Интересно, что х***ы плюсуют, а москвичи минусуют. Есть о чём подумать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/322825/#6729758",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-15",
+      "time": "16:55",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: На руссом телевидении ведущие пока что обязаны говорить на московском акценте. Поэтому я думаю ты смотришь только дом–2. Там все, кроме Ксений говорят на х*******м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/322825/#6731175",
+      "archive": ""
+    }
+  ]
+}

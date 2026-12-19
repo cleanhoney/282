@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-13",
+      "time": "00:38",
+      "account": "glavryba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Чего минусуете, проклятые е***и украли музыку у чёрных, пока те находились под гнётом расизма, и делали на чёрной музыке бабло. Хоть одного чёрного человека в кадре видите?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315341/#6464801",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-13",
+      "time": "15:29",
+      "account": "glavryba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: План Даллеса, протоколы сионских мудрецов, мировая закулиса, ж********ы. Кащенко плачет по нему.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315235/#6465685",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-09",
+      "time": "14:28",
+      "account": "13dead",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Как это можно сравнивать? В проклятом совке у власти были кровавые жыдобольшевики, которые сажали только невиновных. А в РоССииъ при царе–батюшке [крестится и бьёт челом] сажали только негодяев и жыдобольшевиков, а у власти были руССкие патриоты. Кроме того, считаю необходимым выразить сомнение в ваших цифрах, потому что все архивы были подделаны ж**************и, чтобы скрыть свои преступления и оклеветать царя–батюшку [крестится трижды].",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307347/#6218291",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-09",
+      "time": "14:37",
+      "account": "volcano187",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Шутка про ж***в еще должна быть",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307368/#6218319",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-09",
+      "time": "14:50",
+      "account": "wolfkur",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "значит выпили… эти, как их… ж**ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307368/#6218363",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-09",
+      "time": "15:48",
+      "account": "Vegall",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ну что ж, теперь, если я скажу \"Бей х***й!\", могу оправдаться, что вовсе не призывал к насилию, а просто хотел привлечь внимание к проблеме межэтнических конфликтов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307371/#6218620",
+      "archive": ""
+    }
+  ]
+}

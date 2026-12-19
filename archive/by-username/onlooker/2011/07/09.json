@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-09",
+      "time": "17:44",
+      "account": "onlooker",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Меня не надо убеждать, я не политик. Я говорю о том почему трудно изменить закон. Яблони на Марсе не канают. Еще раз, представьте что Дума таки есть место для дискуссий и кто–то захочет провести некий закон в пользу, скажем, Польши или Эстонии. Порвут ведь, окажут полькую газету про м******й и порвут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317665/#6542003",
+      "archive": ""
+    }
+  ]
+}

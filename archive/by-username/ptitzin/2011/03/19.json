@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-19",
+      "time": "17:31",
+      "account": "ptitzin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Как в том анекдоте:\n— Расстрелять е****в и велосипедистов!\n— А велосипедистов–то за что?\n— Ага, значит против е****в вы ничего не имеете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308481/#6254878",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-19",
+      "time": "18:35",
+      "account": "ptitzin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ага, можно просто персов и арабов сразу в \"ч***и\" записывать, а болгар и румын в \"цыганьё\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308481/#6255016",
+      "archive": ""
+    }
+  ]
+}

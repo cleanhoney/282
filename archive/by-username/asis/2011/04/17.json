@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-17",
+      "time": "15:43",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да ты не стесняйся, тут на Дёрти куда не ткни либо украинец либо е***й, так что все свои.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310936/#6327015",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-17",
+      "time": "15:50",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да не, все логично, е***и придумали интернет, а украинцы … ну а куда же без украинцев то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310936/#6327021",
+      "archive": ""
+    }
+  ]
+}

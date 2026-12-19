@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-17",
+      "time": "00:47",
+      "account": "zerlegmuur",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Откуда у диких ч***ккочевников небоскрёбы? Окститесь!\nВ многоэтажной валяной юрте!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330626/#7008923",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-17",
+      "time": "01:00",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Устроили тут, блядь, кружок мёртвых поэтов. Где путин, где фальсификации, где х*******ч хотя бы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330636/#7008958",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-17",
+      "time": "23:52",
+      "account": "uBaHbl4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: только зашореный москвич назовет ч*****е настоящих казахов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330626/#7010743",
+      "archive": ""
+    }
+  ]
+}

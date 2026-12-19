@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-24",
+      "time": "16:50",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Еней, стихи, флирт.\nУтонченный х*******ч [x]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302811/#6080392",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-24",
+      "time": "16:54",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А! Я понял! Круче забираем. Бог создал человека по своему образу и подобию. А е***й создал бога по своему образу и подобию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302809/#6080406",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-24",
+      "time": "17:16",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Так это Котляревский здесь х*********я? Глыба–человек!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302811/#6080508",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-24",
+      "time": "17:25",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Дада, я все понял. А уточнил во избежание х*************а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302811/#6080546",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-24",
+      "time": "17:52",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вроде по принципу транзитивности е***й должен быть худшим австралийцем, чем бог. Хотя, е***я, могла удалить цензура.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302809/#6080666",
+      "archive": ""
+    }
+  ]
+}

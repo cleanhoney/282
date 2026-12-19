@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-06",
+      "time": "10:33",
+      "account": "nort0n",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Казалось бы, причём тут fc–zenit. Каким же надо быть весёлым человеком, чтобы х****ь сайт футбольной команды с целью политической агитации.\nГде же мне теперь посмотреть ассортимент сине–бело–голубых шарфов??77 Где, я вас спрашиваю",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/309973/#6299123",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-06",
+      "time": "10:37",
+      "account": "homola",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: х****ь…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/309973/#6299135",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-06",
+      "time": "17:03",
+      "account": "HueponiK",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не хочу разводить холивар, но винда–маздай, линукс–круто.\nНе хочу разводить х*******ч, но х***ы воруют газ\n\nИ.т.п.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/309997/#6300167",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-06",
+      "time": "19:21",
+      "account": "vl55",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "блатяк под гитару в исполнении настоящего зэчары это весьма и весьма…вспомним того же Высоцкого. Но эстрадные вариации это такая же пошлятина как е***и Розя или Шифутинский поющие казацкие песни — это же тоже самое что наши ветераны ВОВ  распевали бы \"Дойче золдатен унд унтерофицырен..\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/309986/#6300418",
+      "archive": ""
+    }
+  ]
+}

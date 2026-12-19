@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-19",
+      "time": "03:07",
+      "account": "komu_zaitza",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Под влиянием этого поста предлагаю ввести в обиход термин \"ч*******о\", как синоним мошенничества и кражи, преимущественно в области избирательного права. Понятие \"ч*******а\" охватывает такие виды преступной деятельности, как вброс бюллетеней, манипуляции при подсчете голосов, воровство голосов у одной партии и передача их другой и иные подобные нарушения избирательных прав граждан.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330836/",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-19",
+      "time": "10:44",
+      "account": "komu_zaitza",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Пора бы уже им основать Институт Ч*********а и Ч*******а",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330836/#7013780",
+      "archive": ""
+    }
+  ]
+}

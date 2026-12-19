@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-24",
+      "time": "13:33",
+      "account": "IMA",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user]: Бывает, что демонстрируют и здесь.\nТолько ведь национализм (а не национальное самосознание) подогревался в государственных масштабах.\nВот как вы объясните запрет на использование русского языка, к примеру? Ведь этнических русских более 20% населения Украины. Да многие и из этнических украинцев говорят только на русском языке.\nВ общем, некрасиво это, как минимум. Не хочу я очередного \"х********а\". Вчера праздник был, завтра пятница — ну его.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306112/#6177957",
+      "archive": ""
+    }
+  ]
+}

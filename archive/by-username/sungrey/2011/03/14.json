@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-14",
+      "time": "00:10",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: они уже в нахуйссылке, уймись. Лучше придумай, что делать с ж****и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307800/#6231844",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-14",
+      "time": "00:41",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: она у нас с такими ж****и, как ты, общая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307800/#6231949",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-14",
+      "time": "00:45",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ой, у него в крови такого понамешано, что даже и радиолог с анализом ДНК не разберется:\n[user]: они уже в нахуй–ссылке, уймись. Лучше придумай, что делать с ж****и?\nНаписал [user], 14.03.2011 в 00.10 |\n[user]: А что с нами надо делать, по–твоему?\nНаписал [user], 14.03.2011 в 00.14 |",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307800/#6231968",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-14",
+      "time": "01:06",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Россия  великая страна, и нехуй на узкоглазых негров равняться. Стремиться надо к совершенству, ибо только богоизбранный народ спасет человечество от Пиздеца и Ада. и я сейчас не о е****х, извини.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307800/#6232046",
+      "archive": ""
+    }
+  ]
+}

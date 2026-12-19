@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-10",
+      "time": "08:49",
+      "account": "striker",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Анекдот дня:\nПриходят е***й, негр и латинос в бар, а бармен им и говорит: Пошли нахуй отсюда!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324630/#6797743",
+      "archive": ""
+    }
+  ]
+}

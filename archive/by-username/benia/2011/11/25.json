@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-25",
+      "time": "15:59",
+      "account": "benia",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Он и на е****в, и на русских батон крошит.\n«Я не расист, я ненавижу все нации одинаково».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/327992/#6927892",
+      "archive": ""
+    }
+  ]
+}

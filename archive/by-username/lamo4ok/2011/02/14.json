@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-14",
+      "time": "02:36",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а что плохого в употреблении оборота ж*******я морда и этом предупреждении? Где национализм? :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305082/#6144648",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-14",
+      "time": "02:47",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну так национализм–то где? Есть совершенно определенное в умах русскоязычных людей понятие \"ж*д\", применено адресно к определенной персоне. Я бы понял, если бы там было \"ж**ы ж**ы ж**ы ж**ы\", но ведь нету.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305082/#6144672",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-14",
+      "time": "02:52",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: то есть е***и — это такие обидчивые девочки, которых лучше вообще не трогать, как покойников на похоронах? А то лично у меня никакой реакции не вызывает \"русское быдло\" или \"русская свинья\", если применено к месту.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305082/#6144684",
+      "archive": ""
+    }
+  ]
+}

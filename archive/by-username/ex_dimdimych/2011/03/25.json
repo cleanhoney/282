@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-25",
+      "time": "19:34",
+      "account": "ex_dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я не серб, я частично татарин и сожженную Казань вам, м*****и, не прощу!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308974/#6271082",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-25",
+      "time": "20:06",
+      "account": "ex_dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: сжигай, я там не разу не был, но обозлюсь на м******й еще больше!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308974/#6271176",
+      "archive": ""
+    }
+  ]
+}

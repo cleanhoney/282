@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-04",
+      "time": "10:01",
+      "account": "3dmax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: научная база, технологическая база.. умеют выращивать одни кристаллы, пусть пробуют выращивать другие.. они же не квадратные ч***и из глины делают..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319624/#6613707",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-04",
+      "time": "11:30",
+      "account": "Gringo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"Любая либеральная экономическая реформа в России имеет своим предельным конечным результатом появление нового сверхбогатого е***я в Лондоне\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319514/#6613975",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-04",
+      "time": "17:11",
+      "account": "OmSoft",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: там, к сожалению, нет графы \"национальность\". Х***л я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319636/#6615296",
+      "archive": ""
+    }
+  ]
+}

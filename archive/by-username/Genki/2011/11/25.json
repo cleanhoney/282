@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-25",
+      "time": "12:46",
+      "account": "Genki",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user]:\nЭто называется \"предвзятость подтверждения\".\nУ Николая первое сообщение после бана почему–то было про Новую Зеландию, второе про поляков и грузин, что вполне укладывается в стереотип. Настала очередь е****в и х****в, а тут Агафья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328159/#6927018",
+      "archive": ""
+    }
+  ]
+}

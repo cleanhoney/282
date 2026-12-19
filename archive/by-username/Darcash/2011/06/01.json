@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-01",
+      "time": "14:47",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***и задумайтесь! Кому выгодно чтоб украинцы веселились с вашей подачи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314200/#6431755",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-01",
+      "time": "14:50",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Думаете придется ловить сетями по степям Украины? Мы ж сами в сети сбегаемся и в постах толкемся.\nСоциальныя сеть ВДирти. Все х***ы записаны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314200/#6431764",
+      "archive": ""
+    }
+  ]
+}

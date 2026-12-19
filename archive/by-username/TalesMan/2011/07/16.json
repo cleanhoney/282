@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-16",
+      "time": "17:18",
+      "account": "TalesMan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вы и правда не знаете, чем украинец от х***а отличается?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318191/#6560847",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-16",
+      "time": "17:28",
+      "account": "TalesMan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Украинец живет на Украине, а х***л — там, где лучше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318191/#6560865",
+      "archive": ""
+    }
+  ]
+}

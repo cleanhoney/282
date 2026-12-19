@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-03",
+      "time": "02:20",
+      "account": "Nicholas",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Урря! Бей ж***в, спасай Россию! Пардон, в смысле долой всех инакоязычных (и, вероятно, инакомысялящих) с Д3!!! Вы бы хоть демографией сайта, что ли, поинтересовались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328911/#6952917",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-03",
+      "time": "03:14",
+      "account": "Nicholas",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Одни х***ы? Так они бы Актау не допустили, куда там.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328911/#6953034",
+      "archive": ""
+    }
+  ]
+}

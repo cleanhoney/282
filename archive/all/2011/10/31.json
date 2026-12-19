@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-31",
+      "time": "00:40",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Как все–таки хорошо что у вас кончились е***и… Просто замечательно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326134/#6854911",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-31",
+      "time": "19:57",
+      "account": "tundra",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ну и повезло же вам, е****м!\nВы себе отчет не отдаете,\nЧто бы было, если б в Мавзолее\nМумия была без крайней плоти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326192/#6856977",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-31",
+      "time": "21:04",
+      "account": "PocketElephant",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: бей ж***в!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326188/#6857208",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-31",
+      "time": "22:13",
+      "account": "city-rat",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В те годы ваши родители были примерно таким же объектом социальной ненависти, как сейчас буржуины, вселяющиеся в новостройки в Новогиреево.\n\n\"Ж*******е морды\" и все такое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326193/#6857456",
+      "archive": ""
+    }
+  ]
+}

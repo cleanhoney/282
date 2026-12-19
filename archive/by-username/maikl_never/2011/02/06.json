@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-06",
+      "time": "00:09",
+      "account": "maikl_never",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: какойто не характерный пример у нас в Калуге нашли. Были приколы и веселей. Например, было дело, менты отмудохали гастров в обезьяннике, выкрикивая \"ч***и вон из России\", им пришили еще и разжигание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304326/#6119966",
+      "archive": ""
+    }
+  ]
+}

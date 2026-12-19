@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-14",
+      "time": "17:13",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "В рамках е*******х недель никпо на Dirty.\nНе хочу расстраивать николая, но длинная волосатая рука сиона залезла в самое дорогое — в милые сердцу сказки. Айболит — е***й! К чему этот пост? Просто если бы николай жил в то время, он бы мог лечиться у Цемахa. Цемах был хороший ветеринар.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305130/",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-14",
+      "time": "17:28",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Сразу видно, что вы не разбираетесь в вопросе. Е***И ДЕТЕЙ НЕ ЕДЯТ!!!\nони из них выжимают кровь и готовят мацу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305130/#6146453",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-14",
+      "time": "17:50",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: С 1 марта все авторы постов и комментарии за авторством е****в должны помечаться звездой Давида.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305130/#6146544",
+      "archive": ""
+    }
+  ]
+}

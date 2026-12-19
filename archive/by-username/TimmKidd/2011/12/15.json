@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-15",
+      "time": "19:57",
+      "account": "TimmKidd",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: хоть я и не сторонник теории заговоров, но есть мнение, что соловьев такой же механизм в этой игре, как и ч***в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330537/#7004169",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-15",
+      "time": "23:10",
+      "account": "TimmKidd",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да и ч***в уже всем показал свое кунг–фу, земля должна будет перевернуться, чтобы цик зарегистрировал кандидатуру навального, а этого никто делать не будет. я так дУмаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330567/#7004854",
+      "archive": ""
+    }
+  ]
+}

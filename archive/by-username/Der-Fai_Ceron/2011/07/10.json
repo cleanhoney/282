@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-10",
+      "time": "11:04",
+      "account": "Der-Fai_Ceron",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: То есть 3 мертвых мирных жителя на 1 боевика — это мизерные потери? Может это в израиле мизерные потери, где за 10 лет обстрелов погибло всего 20 человек. Или в е*******й математике любые нееврейские потери считаются \"мизерными\"? И я молчу о тех, кто умер от голода из–за блокады.\n\nКстати, у тебя партизаны в Великую Отечественную тоже совершали \"терракты\" против мирного населения? А то в прибалтике такая позиция. Только вот сложно называть террористами тех, кто пытается вернуть СВОЮ ИСКОННУЮ землю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6543024",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-10",
+      "time": "11:07",
+      "account": "Der-Fai_Ceron",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: нет, е***и просто молча устраивают им холокост",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6543026",
+      "archive": ""
+    }
+  ]
+}

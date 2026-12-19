@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-02",
+      "time": "02:37",
+      "account": "isen_",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот бронебойные:\nОружие–на–пол–руки–за–голову–всем–лежать–мордой–в–пол!\n\nЯ вообще–то режиссёров не очень люблю…\n\nСкоро всей вашей Америке — кирдык. Мы вам всем козьи рожицы устроим…\n\nД: — Е***й, что ли?\nН: — Немец.\nД: — А–а. А то я е****в как–то не очень…\nН: — А немцев?\nД: — Немцев — нормально.\nH: — А в чём разница?\nД: — Ну чё ты пристал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319393/#6607212",
+      "archive": ""
+    }
+  ]
+}

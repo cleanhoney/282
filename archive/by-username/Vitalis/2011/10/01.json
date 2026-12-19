@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-01",
+      "time": "13:14",
+      "account": "Vitalis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Никполай, таки не находим. Е***и по твоему мнению позировали художникам или принимали непосредственное участие в отъёме хлеба у населения? :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324012/#6774597",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-01",
+      "time": "13:32",
+      "account": "Vitalis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я предлагаю тебе немедленно прекратить позорить своим ЧСВ профессию программиста и должность е***я — к обоим позициям я имею настолько же непосредственное отношение, насколько твоё мнение уже почти догнало Пионер–1. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323078/#6774636",
+      "archive": ""
+    }
+  ]
+}

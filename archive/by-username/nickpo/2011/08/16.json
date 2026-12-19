@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-16",
+      "time": "17:36",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***и это болезнь головного мозга. А китайцы нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320606/#6645746",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-16",
+      "time": "17:50",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не могла бы. Совокупно в Маньчжурию по зову японцев переехало около 5–6 тысяч е****в — голодранцы без ничего вообще. Как японцы это увидели (что тем ещё надо подъёмные выписывать, а не наоборот), так сразу и обрубили весь проект. Они наслушались пропаганды и надеялись на то, что гонимые е***и начнут вкладывать бабло из Европы. Авотхуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320606/#6645777",
+      "archive": ""
+    }
+  ]
+}

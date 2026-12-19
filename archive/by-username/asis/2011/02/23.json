@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-23",
+      "time": "14:33",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Троцкий Ж*д :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306002/#6175184",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-23",
+      "time": "20:39",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: пиво тоже м*****и пить заставили? Не знал, не знал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306048/#6176290",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-23",
+      "time": "20:48",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну вот видишь, пересилили же себя, отказались от этого м**********о пива, осталось от праздников отказаться и сразу заживете как в Европах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306048/#6176307",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-23",
+      "time": "23:43",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Майбах? Е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306069/#6176782",
+      "archive": ""
+    }
+  ]
+}

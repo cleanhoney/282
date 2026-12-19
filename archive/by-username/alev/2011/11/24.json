@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-24",
+      "time": "21:19",
+      "account": "alev",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\n— Ну, слухай. Унутренними врагами мы называем усех сопротивляющихся закону. Например, кого?.. — Он встречает искательные глаза Овечкина. — Скажи хоть ты, Овечкин.\nОвечкин вскакивает и радостно кричит:\n— Так что бунтовщики, стюденты, конокрады, ж**ы и поляки!\n\nА.И.Куприн. Поединок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328117/#6925321",
+      "archive": ""
+    }
+  ]
+}

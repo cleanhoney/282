@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-19",
+      "time": "00:46",
+      "account": "Alex509",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не оскорбляй мою родину, х*******я рожа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305614/#6162160",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-19",
+      "time": "02:22",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Если ты русский, какая я тебе х*******я рожа? Я тебе е*******я рожа.\n\nНо ты американец. И у вас президентов стреляют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305614/#6162396",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-19",
+      "time": "11:48",
+      "account": "Baron_Myxa",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "У этой трагедии последствия будут ещё хуже чем от взрыва в Домодедово. Это новая молодая волна террора.\nРаньше бородатые дома не грешили. Нынешним на это абсолютно насрать, у них ж****й азот в голове. Появились они от попустительства властей и понимания абсолютной безнаказанности, земляки же прикроют. Они сытые, молодые, злые и у них есть враг который должен быть их рабомэто вы кстати. Есть призрачная надежда на то что вменяемые люди на Кавказе дадут ремня этим клоунам, но они сами их боятся.\nВместо того чтоб накладывать гипс, власть лечила открытый перелом обезболивающим.\nБудет ещё круче, скоро весна.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305638/#6162900",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-19",
+      "time": "22:41",
+      "account": "Rommor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот и мне было очень похоже. А м*****и просто не знают старых красивых городов, кроме Питера.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305577/#6164222",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-19",
+      "time": "23:41",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А ты вообще съебался в Киев и притворяешься х****м. Стыд какой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305623/#6164286",
+      "archive": ""
+    }
+  ]
+}

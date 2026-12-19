@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-03",
+      "time": "12:06",
+      "account": "Kolbasevich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Маленький Алекс побывал на восточном фронте. Кроме того, он раздавал шоколадки около железнодорожных составов, чтобы завлечь е****в в вагоны для скота, в которых их увозили в концлагеря.\nШоколад — виноват?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301141/#6016889",
+      "archive": ""
+    }
+  ]
+}

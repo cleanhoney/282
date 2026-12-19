@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-14",
+      "time": "14:57",
+      "account": "filin47",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: не, вялый х*******ч получается. мало ненависти.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307895/#6233831",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-14",
+      "time": "15:07",
+      "account": "filin47",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: не, ещё х***л нужен. или второй россиянин )\nчто характерно  попросил в ветке топика перевести /действительно даже смысл не улавливался/, заминусовать  заминусовали. но не перевели. братский народ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307895/#6233893",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-28",
+      "time": "11:34",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Кстати если бы все по честному, то должен быть везде 3891 год. Но в свое время е***и украли у России 1880 лет, и оставили 2011",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323786/#6765524",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-28",
+      "time": "11:40",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да, у всех. Но е***и бесят больше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323786/#6765538",
+      "archive": ""
+    }
+  ]
+}

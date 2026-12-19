@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-16",
+      "time": "01:18",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Зачем ты в бородатый анекдот СССР приплёл, е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302063/#6055135",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-16",
+      "time": "01:33",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это х***л Иван Яковина писал, он в Киеве пасётся. Родовая травма.\nОн у них на Ленте специализируется по описалову украинских междусобойчиков. Агитатор–герой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302076/#6055198",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-16",
+      "time": "19:53",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Чувак из Винницы, попробуй разуть глаза и взглянуть на цену: $14 тыс. Вот по какой цене реально продаётся описанное тобой в ненормальных США, Японии, ЕС и Австралии.\n\nА х***ы в жопе, кстати.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302033/#6057120",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-16",
+      "time": "21:51",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот хоть бы ты не издевался, х***л. Тут у нас горюшко всероссийское — Ёйик. Так ещё и ты добавляешь огонька…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302147/#6057502",
+      "archive": ""
+    }
+  ]
+}

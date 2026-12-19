@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-30",
+      "time": "02:38",
+      "account": "den_g",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: напомнил мне одного жителя Урала, которого довелось лицезреть в Турции. Он подошел к бармену–турку, сказал \"ту пива, бля\", постоял секунд пять и, повернувшись к своему другу, крикнул \"эти ч***и даже по английски нихуя не понимают\"…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321584/#6679559",
+      "archive": ""
+    }
+  ]
+}

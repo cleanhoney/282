@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-18",
+      "time": "02:55",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Израильский театр \"Гешер\" успешно станцевал на е*******х костях в Москве. Израильтян не предупредили.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308309/",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-18",
+      "time": "03:15",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Но не везде этот \"кто–то\" е***й. На гоев можно и хуй забить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308309/#6249379",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-18",
+      "time": "03:22",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: …и явно взаимосвязаны. Е***и вообще неважные актёры и плясуны, судя по всему.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308309/#6249384",
+      "archive": ""
+    }
+  ]
+}

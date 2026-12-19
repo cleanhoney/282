@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-25",
+      "time": "19:29",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Чуть ли ни в каждом ДТП погибают е***и. Морги и кладбища забиты е*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302913/#6083865",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-25",
+      "time": "19:30",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Кстати, я тоже не сильно люблю французских е****в. Я антисемит?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302913/#6083866",
+      "archive": ""
+    }
+  ]
+}

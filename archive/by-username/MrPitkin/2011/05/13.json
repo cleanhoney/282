@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-13",
+      "time": "16:44",
+      "account": "MrPitkin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Они, как по команде, вдруг стали выкрикивать лозунги, оскорбляющие местных жителей. Причём, заметьте, лозунги не политические, а оскорбляющие людей по национальному признаку. Больше всего запомнилось \"Х***ы — параша! Победа эта наша!…\nБлин, да я бы им в Киеве собственноручно репу начастил за такие лозунги, что уж там про Львов говорить",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/312817/#6385650",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-15",
+      "time": "17:37",
+      "account": "Alex509",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ссылки на гугл это очень ж***о. Да, для многих русскоязычных слово штази звучит пренебрежительно, а многие копипастят (как ты, например в этом посте). Так и рождаются мифы.\nПренебрежительно штази называли SSD. Staatssicherheitsdienst, по аналогии с СС.\nСокращение составных слов c гласной на конце очень приняты в немецком и не имеют никакого уменьшительноласкательного или пренебрежительного оттенка.\nSolidaritätsZuschlag  Soli\nKindernahrung  KiNa\nPotenziometer  Poti\nAkkumulator  Akku",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320519/#6642579",
+      "archive": ""
+    }
+  ]
+}

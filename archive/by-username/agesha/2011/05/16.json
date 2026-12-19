@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-16",
+      "time": "13:13",
+      "account": "agesha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Это е***и, блядь! ©",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313003/#6390600",
+      "archive": ""
+    },
+    {
+      "date": "2011-05-16",
+      "time": "13:38",
+      "account": "agesha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: так не пойдёт — на Евросоюз смахивает. Больше е********о в название надо дать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313003/#6390649",
+      "archive": ""
+    }
+  ]
+}

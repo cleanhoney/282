@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-05",
+      "time": "07:51",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это испанские е***и. Наши, немецкие расово верные е***и это Рейсмус, Шпатель, Рейсфедер, Кульман, Ватман и Штангенциркуль. А также Штурман, Боцман, Лоцман, Кацман и Шкипертафель.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306929/#6206817",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-05",
+      "time": "08:34",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Зензубеля забыли! И Бугеля с Нагелем. Картофель и Надфиль ещё. А также Гафель и Муфель. Теперь все? Перекличка окончена, товарищи е***и, или ещё кто желает?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306929/#6206875",
+      "archive": ""
+    }
+  ]
+}

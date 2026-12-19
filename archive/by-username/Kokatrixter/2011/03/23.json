@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-23",
+      "time": "13:45",
+      "account": "Kokatrixter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Обожаю историю.\nОна заставляет немецких негров петь о вавилонском плене е****в, который зороастрийский царь Кир даже отменил уже 2500 лет назад.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308847/#6266066",
+      "archive": ""
+    }
+  ]
+}

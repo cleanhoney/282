@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-06",
+      "time": "18:08",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Омант, вот если бы такие, как этот Гейка, вдруг пришли к власти, в России была бы большая вечная Х*******я. Слава Богу, они сидят в своей жопе на \"Авторадио\" и не петюкают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304360/#6121278",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-06",
+      "time": "18:12",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Про е****в, конечно. А что, есть ещё кто?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304352/#6121282",
+      "archive": ""
+    }
+  ]
+}

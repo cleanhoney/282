@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-10",
+      "time": "22:50",
+      "account": "jiapoboz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "простите, но после очередных агитаторов–е****в перестал читать..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326934/#6884389",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-10",
+      "time": "22:56",
+      "account": "jiapoboz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: у меня отчим — е***й. В связях с мировой закулисой не замечен, как и десяток его знакомых, е****в. Хотя, суки, знакомы ведь.. Мне надо подумать, беру дополнительную минуту.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326934/#6884413",
+      "archive": ""
+    }
+  ]
+}

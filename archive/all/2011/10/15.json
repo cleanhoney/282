@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-15",
+      "time": "23:51",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Почему–то вспомнился анекдот из сборника \"Jewish jokes\". Перевод звучит примерно так: –Как е***й совершает самоубийство? –Прыгает со своего самомнения на свой IQ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325057/#6814556",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-15",
+      "time": "23:57",
+      "account": "hckid",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "И совсем неудивительно.\nВы видели е*******й детей? Вы видели то, как их надрачивают и внушают с детства, что нужно быть упертым.\nДело не в IQ. А дело в упертости. В том, что они всегда доходят до самой сути.\nМолодцы они. Уважаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325057/#6814567",
+      "archive": ""
+    }
+  ]
+}

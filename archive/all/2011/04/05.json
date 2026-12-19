@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-05",
+      "time": "04:31",
+      "account": "dieselspaceship",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Хе… какой там блять сраный  космос! Вон за окном, дорожные рабочие опять кладут асфальт в лужи со тающим снегом. Как и 50 лет назад клали, и будут еще пятьдесят класть, хоть ты каждого ч***у с лопатой, еще айпадом и  глонассом обзаведи.   И колонизация марса, между прочим, этому никак не поможет — так как там, те же ч***и в замусоленных скафандрах, будут по марсианской весне заливать дыры от метеритов гудроном сразу в песок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/309868/#6296042",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-05",
+      "time": "12:52",
+      "account": "Nave",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ошибаешься, дорогой ты мой м*****ь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/309900/#6296511",
+      "archive": ""
+    }
+  ]
+}

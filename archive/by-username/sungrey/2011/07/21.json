@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-21",
+      "time": "00:01",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Коля, у х****в отличное чувство юмора, я так давно не смеялся. А ты что, этот пост серьезно писал? Или ты не х***л, или спишем на жару.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318507/#6573899",
+      "archive": ""
+    }
+  ]
+}

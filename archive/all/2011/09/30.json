@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-30",
+      "time": "11:40",
+      "account": "TalesMan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "При такой скорости поглощения блюда у молодого и менее опытного соперника Менделя не было шансов.\nГде х***л прошёл, там е***ю делать нечего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323942/#6771745",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-30",
+      "time": "15:37",
+      "account": "Alex509",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В смысле ж**ы бы не угнетали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323962/#6772698",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-30",
+      "time": "17:02",
+      "account": "Rommor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Зато ты дохуя шаришь про моих конкретно предков. У моих конкретно предков еду отбирали твои конкретно предки–к****ы. Ебанутых у меня в роду не было, чтоб самим себе устраивать голод.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323885/#6773086",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-30",
+      "time": "22:14",
+      "account": "Alex509",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: трусливая р***я харахорится сидя на диване.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323991/#6773752",
+      "archive": ""
+    }
+  ]
+}

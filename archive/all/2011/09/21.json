@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-21",
+      "time": "21:30",
+      "account": "geo33",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну, греки от е****в недалеко ушли…\nА вообще, — забавляют эти попытки \"наскрести\" ну хоть какие–то свидетельства того, что психическое расстройство — это норма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323295/#6747044",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-21",
+      "time": "22:17",
+      "account": "homola",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: не изображайте из себя е********о адвоката, вся Украина обвешана эмблемой Евро–2012. Надо быть или реальным похуистом или реально тупым, чтобы не понимать, что за такое берут за жопу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/322387/#6747153",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-21",
+      "time": "23:47",
+      "account": "ritouz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Православная Тверь святорусская\nНенавидит вонючих ж***в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323347/#6747429",
+      "archive": ""
+    }
+  ]
+}

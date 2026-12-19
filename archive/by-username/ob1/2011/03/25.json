@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-25",
+      "time": "17:28",
+      "account": "ob1",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да ладно не мог раскусить, от него за километр этим смердит. Любитель сильной руки и империи, во всем у него виноваты либералы и е***и. типичный поклонник Адольфа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308974/#6270718",
+      "archive": ""
+    }
+  ]
+}

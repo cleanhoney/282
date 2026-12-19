@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-08",
+      "time": "12:26",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не слушайте е****в. Они вас плохому научат. И где это видано, чтобы е***й указывал русскому как жить.\nРусский правитель уже сказал однажды, что с народом ему не повезло, а значит единственные ресурсы страны — невосполняемые продукты разложения.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304525/#6126815",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-08",
+      "time": "14:42",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Присоединяйся, ахейну. Ну вот, превратили такой пост в ж********у.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304533/#6127399",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-08",
+      "time": "16:13",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Сочувствующие — автоматически записываются в участники ж************о заговора.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304533/#6127850",
+      "archive": ""
+    }
+  ]
+}

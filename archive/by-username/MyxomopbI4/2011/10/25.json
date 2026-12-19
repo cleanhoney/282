@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-25",
+      "time": "09:41",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: так ведь дали им 7 книжек почитать, а они их не возвращают. Гнать воров из библиотеки! Ну или какой–нибудь е*******й парусник в ответ конфисковать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325683/#6839098",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-25",
+      "time": "09:51",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а учебные парусники есть? Или придётся отбирать яхты, нажитые непосильным трудом, у простых е****в?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325683/#6839119",
+      "archive": ""
+    }
+  ]
+}

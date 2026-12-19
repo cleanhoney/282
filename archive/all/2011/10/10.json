@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-10",
+      "time": "08:49",
+      "account": "striker",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Анекдот дня:\nПриходят е***й, негр и латинос в бар, а бармен им и говорит: Пошли нахуй отсюда!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324630/#6797743",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-10",
+      "time": "10:45",
+      "account": "vanik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Такие авторитетные издания и агенства как \"Взгляд\", \"Дни.ру\", \"newsru.com\", \"Лента\" и даже \"РИА Новости\" пишут \"на Кузбассе\". Хотя конечно, надо призвать филологов и лингвистов к полемике.\nДа начнется х********ъ!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324644/#6797946",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-10",
+      "time": "14:28",
+      "account": "Alex71",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: корейцы даже суп едят без ложек. Твёрдую компоненту выбирают палочками, ж******ь хлебают через край миски.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324497/#6798634",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-10",
+      "time": "14:49",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ой–вэй, е*******я физика это отдельная тема.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324653/#6798712",
+      "archive": ""
+    }
+  ]
+}

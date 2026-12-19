@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-13",
+      "time": "09:00",
+      "account": "estum",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Там е****в столько же, сколько в кефире алкоголя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/322636/#6722204",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-13",
+      "time": "10:53",
+      "account": "Fury",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: нет, не поломает, я знаю тех кто подобным образом шутит, но это не значит что они так думают. А для нацистов это вопрос принципиальный, вчера на Ютубе прочитала что и Олобыстин е***й, и теперь–то сразу понятно, кто во всем виноват.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/322626/#6722508",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-13",
+      "time": "19:58",
+      "account": "ex_dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: блять, ну почему очередное созданное на Земле разумное существо, будет опять е****м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/322762/#6725068",
+      "archive": ""
+    }
+  ]
+}

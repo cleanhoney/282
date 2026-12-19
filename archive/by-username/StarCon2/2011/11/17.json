@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-17",
+      "time": "23:09",
+      "account": "StarCon2",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Developer(Разработчик) — это не дизайнер, что в твоем понимании, и даже не гейм–дизайнер, которых в то время вообще не было. Ровно так же как Коган — одесский е***й. Я лучше буду гордиться Пажитновым или Дёминым, а ты — гордись Коганом наздоровье.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/327468/#6903144",
+      "archive": ""
+    }
+  ]
+}

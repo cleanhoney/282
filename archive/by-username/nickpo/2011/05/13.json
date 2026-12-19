@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-13",
+      "time": "19:17",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мне эту ссылку прислал буквально плачущий х***л, с которым мы горячо спорили по поводу раздела Украины. Он отстаивал сохранение Украины. Так вот, сегодня он мне сказал, что — теперь согласен. Потому что дальше терпеть подобное в своей стране он не может. Это черта. Край.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/312823/#6386151",
+      "archive": ""
+    }
+  ]
+}

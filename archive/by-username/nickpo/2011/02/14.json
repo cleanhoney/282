@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-14",
+      "time": "01:38",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Уже понедельник. Е*******е недели на Дёрти.\n\nКоличество жертв холокоста может увеличиться до 8 миллионов. Но, понимаете, местное население не всё помнит, у него много предрассудков, невежества. Тогда надо ездить по деревням и помогать вспомнить. (en|ru)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305082/",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-14",
+      "time": "02:55",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты что, е***й? Или просто примазываешься, я никак не пойму.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305082/#6144690",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-14",
+      "time": "16:03",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Араб не эксперт по определению. Вот е***й другое дело.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305110/#6146104",
+      "archive": ""
+    }
+  ]
+}

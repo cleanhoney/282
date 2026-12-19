@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-01",
+      "time": "12:14",
+      "account": "ultratim",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Він же продався клятим м******м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314200/#6431103",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-01",
+      "time": "14:31",
+      "account": "ultratim",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"комсорго–м*********й форме\", пиитет, дрожь в голосе\". Действительно, патриотизм головного мозга  очень опасное и заразное заболевание. Вот если какойнибудь украинец скажет, что для него некоторые русские слова кажутся смешными, мне это будет абсолютно безразлично. Ну кажутся и кажутся. Здесь же сразу  \"продался\", \"блядство\", \"м*****и\". Похоже на какойто комплекс неполноценности.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314200/#6431703",
+      "archive": ""
+    }
+  ]
+}

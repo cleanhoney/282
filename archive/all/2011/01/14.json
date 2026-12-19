@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-14",
+      "time": "01:34",
+      "account": "keo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ага и е***и убили Иисуса, а я думал Римляне.\n\nТем более в своем идейном плане бог не может кого либо ненавидеть.\n\n[user]: Афро–е***й, соблюдаем политкорректность :)\n\nВидимо сигареты тоже е***е и дальние родственники Обамы.\n\nВообще новость о том, что кто–то покричал чушь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301925/#6048814",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-14",
+      "time": "08:44",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Хм, тролль испортил святую воду. Я думал Сатана. Или е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301933/#6049223",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-14",
+      "time": "09:23",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: на кладбище, причем без головы. Кляті м*****і!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301908/#6049300",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-14",
+      "time": "18:30",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты гляди шо оци м*****и роблять!\n[image: https://cdn.jpg.wtf/futurico/fb/db/1369440552-fbdb957028a5470716ad0f9dce952198.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301991/#6051411",
+      "archive": ""
+    }
+  ]
+}

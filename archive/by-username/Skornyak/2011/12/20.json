@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-20",
+      "time": "06:20",
+      "account": "Skornyak",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вы отстали от жизни. Астрахань — уже не российская. Тут уже сплошное ч*****о–фасо.\nИ сделайте одолжение — смените тон. Поучать у Вас не получится даже дурачков–школьников.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/330836/#7017193",
+      "archive": ""
+    }
+  ]
+}

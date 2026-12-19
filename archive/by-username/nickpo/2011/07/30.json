@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-30",
+      "time": "11:18",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е****м никто не давал полномочий учителей коренного народа Палестины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319229/#6600645",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-30",
+      "time": "23:51",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Зачем и кого ты обманываешь? В Великобритании ХАМАС террористической организацией не является: они чётко разделяют ХАМАС и боевое крыло ХАМАС.\n\nИ вот так у вас во всём, е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319229/#6602115",
+      "archive": ""
+    }
+  ]
+}

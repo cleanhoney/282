@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-16",
+      "time": "17:56",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: заманить побольше наивных доверчивых м******й в логово русофобов и…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313024/#6391392",
+      "archive": ""
+    },
+    {
+      "date": "2011-05-16",
+      "time": "21:52",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: съесть — это слишком легкая смерть. Особо рьяных м******й во Львове привязывают к бамперу локомотива метро, после чего он на полном ходу врезается в бетонную стену туннеля. Я сам не видел, но мне друг рассказывал — инфа 100%.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313024/#6391924",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-31",
+      "time": "10:14",
+      "account": "estum",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Так что не хер винить честных е****в, теперь–то вы знаете, что во всем виноваты татары.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/309514/#6285825",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-31",
+      "time": "13:22",
+      "account": "murTi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Анекдот:\n\"Во всем виноваты е***и и велосипедисты.\n Господи, а велосипедистыто почему?\n Я рад, что первая часть не вызывает у вас возражений.\"\n\nНаконецто стало понятно, о каких это велосипедистах",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/309550/#6286447",
+      "archive": ""
+    }
+  ]
+}

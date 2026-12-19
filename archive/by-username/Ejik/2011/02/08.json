@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-08",
+      "time": "14:20",
+      "account": "Ejik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Пост про грузина Сталина, таджиков, русских и х***а Коленьку неумолимо мигрирует в е*******ю тему. А потом они еще спрашивают, за что мы их не любим!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304533/#6127285",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-08",
+      "time": "21:45",
+      "account": "Ejik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А вообще, все это ужасно комично  украинский е***й Никпо обличает грузин за нелюбовь к русским. Прости, Колян, но без здорового национализма грязные шутки про Сухумский обезьяний питомник не работают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304585/#6129314",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-08",
+      "time": "21:59",
+      "account": "Ejik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А чего е***и нас с кавказцами стравливают? Е***й? Иди арабов бей!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304585/#6129386",
+      "archive": ""
+    }
+  ]
+}

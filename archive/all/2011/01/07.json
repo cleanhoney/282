@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-07",
+      "time": "02:07",
+      "account": "FakeFactFelis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "7 января родился человек, с весьма трагической судьбой.\nЧеловек, на чью долю выпали страдания, которые ничем не оправдать, но о которых стоит вспоминать, хотя бы чтобы сделать все возможное, чтобы это не повторилось.\n\n7 января  день рождения Сасаки Садако, которая так и не сложила тысячу бумажных журавликов.\n\nИ отстаньте уже с вашим плотникоме****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301376/#6026315",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-07",
+      "time": "04:52",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***й в Кремль даже бульдозером не войдёт. Ты в своей Германии, я вижу, расслабился. А зря.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301368/#6026648",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-07",
+      "time": "15:52",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: так он не наш, е****в–бандеровцев не бывает. А вот откуда у тебя столько порошка… В инбокс?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301392/#6027490",
+      "archive": ""
+    }
+  ]
+}

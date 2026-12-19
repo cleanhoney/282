@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-20",
+      "time": "02:28",
+      "account": "Sher-Khan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это ответ истинного патриота России. Расстрелять. Без вариантов. Стрелять всех несогласных, это рунет, детка. Гитлер, Сталин — полемика проста, — пистолет к виску или сам, или помогут.\nКоля ты не х***л и не е***й. Не сохранилось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320653/#6656418",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-20",
+      "time": "03:46",
+      "account": "unsobill",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: обывательские штампы? вы себе льстите.\nда дело и не в ж***х, хотя и у них есть дело. Дело в менталитете нации а тут уже льсти не льсти, все равно лучше не будет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320851/#6656488",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-20",
+      "time": "07:19",
+      "account": "maikl_never",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Sher–Khan: это не я рисовал. Х***ы прислали, чисто поржать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320653/#6656541",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-20",
+      "time": "14:34",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Т.е. я всеже был прав? Дырки в салоне спецально пиндосы и х***ы понаделали?\n\nХлеб покупаю Palanga, Medaus duona, иногда Vilniaus Duonos lavašas и Guoja.\nЖду фоток. После их получения обязуюсь сменить хлеб в своем рационе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320959/#6657062",
+      "archive": ""
+    }
+  ]
+}

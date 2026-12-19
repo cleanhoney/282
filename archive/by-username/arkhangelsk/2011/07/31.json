@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-31",
+      "time": "20:39",
+      "account": "arkhangelsk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "колян, а зачем русским знать ненормальные правила х*******й мовы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319312/#6603531",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-31",
+      "time": "20:45",
+      "account": "arkhangelsk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: говорят, х***ы жадные очень\nкак мой папа, например",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319312/#6603544",
+      "archive": ""
+    }
+  ]
+}

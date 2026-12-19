@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-04",
+      "time": "10:41",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***й, ты же сам знаешь ответ: продать арабам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/312156/#6366840",
+      "archive": ""
+    },
+    {
+      "date": "2011-05-04",
+      "time": "10:49",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты е***й–дальтоник. Редкое сочетание.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/312156/#6366857",
+      "archive": ""
+    }
+  ]
+}

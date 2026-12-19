@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-01",
+      "time": "09:06",
+      "account": "vanik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В том–то и дело, что не \"бухая к*******я баба\", а девочка… Чувствуешь какая гуманность?\nИ русская, с большой буквы почему–то. И ты упрекаешь этих милых людей в национализме?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321733/#6686319",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-09",
+      "time": "13:13",
+      "account": "ifrond",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Интересная цитата из биографии:  С нач. 1970–х каждую субботу у здания моск. синагоги давал бесплатные юрид. консультации, советы…\nвот ведь сволочь какая. Сразу понятно, что ему это ж***********я ложа оплачивала кровавыми деньгами голодных сирот через американские банки ротшильда",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304640/#6131097",
+      "archive": ""
+    }
+  ]
+}

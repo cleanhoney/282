@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-14",
+      "time": "08:06",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Коля, ты решил совместить жж и е*******ю неделю?\nНо ты нашел плохой жж, там фигню пишут, такую, например:\nБольшевиков (плохих е****в) они типа е*****и не признают",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305082/#6144839",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-14",
+      "time": "22:00",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х***ы из Галичины и им подобные.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305082/#6147233",
+      "archive": ""
+    }
+  ]
+}

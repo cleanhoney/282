@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-10",
+      "time": "10:01",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Der–Fai_Ceron: е*******я клика держит свой склеротический палец на крючке войны",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6542956",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-10",
+      "time": "16:30",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну что ты делаешь? Обычно утверждения никпо никто не проверяет, а тут ты такой умный нашелся. Е***й одним словом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6543652",
+      "archive": ""
+    }
+  ]
+}

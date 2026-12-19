@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-15",
+      "time": "10:27",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ах да, туда же м******й не пускают. Коля, это геноцид.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310780/#6322795",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-15",
+      "time": "10:57",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я не знал, что это наше собственное изобретение. М*****и до такого не додумались? Трафик в ua–ix стоит действительно копейки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310780/#6322914",
+      "archive": ""
+    }
+  ]
+}

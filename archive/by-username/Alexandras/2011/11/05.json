@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-05",
+      "time": "10:45",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты бы, Коленька определился, кто я: Литовец или Е***й.\nХотя ты и с собой то определиться не можешь. То ты украинец то е***й а то и русичь, в зависимости от того где выгоднее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326484/#6869603",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-05",
+      "time": "11:01",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну что ты коленька, какое же е***и национальноее меньшинство? Просто многие из них, трусливые приспособленцы, и любят мимикрировать под славян, под великороссов (потом, как дурак с писаной торбой, бегают с имперскими идеями по форумам). А там е****в очень много, так что ты опять пукнул в лужу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326484/#6869626",
+      "archive": ""
+    }
+  ]
+}

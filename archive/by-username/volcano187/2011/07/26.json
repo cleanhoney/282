@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-26",
+      "time": "15:30",
+      "account": "volcano187",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Когда кто–то пишет пост о беспределе ч***к, первым делом надо выяснить кто пострадал, найти у него самую плохую сторону и давить на нее. Болельщиков побили? Так болельщики же сами жлобы и нацисты, а то вы не слышали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318925/#6588403",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-26",
+      "time": "15:50",
+      "account": "volcano187",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Приличный человек, в первую очередь, считает что насилие в данном случае неуместно и является прерогативой ч***к и дикарей.\n\nА вот провокаторы и тролли как раз любят цепляться к словам, в своих интересах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318925/#6588509",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-23",
+      "time": "10:03",
+      "account": "unbannable",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: конечно, он феноменальный антисемит, ведь е***и не ошибаются.\nКонечно, вы можете фантазировать о содержании книги, ведь я её не читал.\nКонечно, в той книге формулы на каждой странице относятся не к ТО, а к столь близкому вам замеру черепов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323434/#6751712",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-23",
+      "time": "21:42",
+      "account": "unbannable",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: так и е***и не русские.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323346/#6754085",
+      "archive": ""
+    }
+  ]
+}

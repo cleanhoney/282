@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-26",
+      "time": "01:00",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ламочок е***й. Бже!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318412/#6586720",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-26",
+      "time": "17:08",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: У нас особый Вагнер. Е*********й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318937/#6588881",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-26",
+      "time": "18:16",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Разбирайся с е*****и в Cursorinfo.co.il и в следующий раз не трепи моё имя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318931/#6589145",
+      "archive": ""
+    }
+  ]
+}

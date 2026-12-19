@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-02",
+      "time": "14:00",
+      "account": "Ostrich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: И Дуров — Ч***в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328830/#6949971",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-02",
+      "time": "14:01",
+      "account": "Sidecar",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Похоже, вот и еще одно русское блатное слово с е********и корнями. \"Хипес\" (ударение на втором слоге) — \"искать, искал\".\nИскал приключений — и нашел…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328831/#6949975",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-02",
+      "time": "15:19",
+      "account": "Ostrich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "slavka123: Не Дуров, а Ч***в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328830/#6950290",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-02",
+      "time": "23:19",
+      "account": "werwooolf",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ура, начинаем х*******ч!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328892/#6952254",
+      "archive": ""
+    }
+  ]
+}

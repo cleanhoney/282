@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-08",
+      "time": "10:37",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Дёрти–х***ы, высунув языки, минусуют гордость своей республики.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324529/#6793583",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-08",
+      "time": "21:01",
+      "account": "Major_Payne",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Потому что он вызывает злость в моей душе? А почему так? Наверное американская пропаганда! Вот же подлые пиндосы, и ж**ы, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324543/#6794525",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-08",
+      "time": "21:25",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ты бачь  кликають Стииив. Ж*д але  м*****ь!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324544/#6794580",
+      "archive": ""
+    }
+  ]
+}

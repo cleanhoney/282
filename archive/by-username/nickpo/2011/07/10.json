@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-10",
+      "time": "11:51",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А е*******м оккупантам что за дело? Один хрен земля чужая. Уёбывайте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6543071",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-10",
+      "time": "12:16",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Учи матчасть, е***й, пригодится. ООН выделила не ту землю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6543108",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-10",
+      "time": "13:22",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вы уже 60 лет выкручиваетесь, е***и. Смешно.\n\nКстати, ЦРУ с этим тоже не согласно. Учи карту, учи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6543254",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-10",
+      "time": "15:16",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Загляни на сайт ООН. Ни одно государство мира не признаёт наличие у Израиля хоть какой–нибудь территории.\n\nУчи матчасть, е***й. Козлёночком станешь иначе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6543512",
+      "archive": ""
+    }
+  ]
+}

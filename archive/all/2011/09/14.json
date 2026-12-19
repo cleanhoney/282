@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-14",
+      "time": "08:58",
+      "account": "Den2121",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Представляете, как обидно: все эти автомеханики, добропорядочные работяги, строители, солдаты, чиновники, и прочие обычные хорошие люди сгинут, как и чуть позже сгинут плоды их трудов. А поэзия какого–то рыжего е***я останется в веках. Сознание этого невыносимо, правда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/322779/#6726610",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-14",
+      "time": "17:22",
+      "account": "Martin_Iden",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ДА ЛАДНО Я ЕБАНЫЙ М*****Ь МОГУ СКАЗАТЬ ЧТО ЭТО ЛЕСЯ УКРАИНКА А ЭТИ ТВАРИ НЕ МОГУТ А ОНИ ЭЛИТА УКРАИНЫ",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/322825/#6728206",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-14",
+      "time": "22:00",
+      "account": "Paang",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: и бомжей, и курящих, и ч***к\nвы знаете такую штуку \"доводить до абсурда\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/322861/#6729015",
+      "archive": ""
+    }
+  ]
+}

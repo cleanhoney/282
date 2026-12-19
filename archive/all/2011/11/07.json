@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-07",
+      "time": "18:15",
+      "account": "gansta",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Как страшно жить  кругом заговоры, ж**ы и проклятые империалисты, ууу!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326556/#6874543",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-07",
+      "time": "22:54",
+      "account": "kofman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да какие там националисты? там был марш организованный ж****и для быдла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326632/#6875194",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-07",
+      "time": "23:47",
+      "account": "Der-Fai_Ceron",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Нацист Навальный и ж*******н Носик в одной команде. Без комментариев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326654/#6875307",
+      "archive": ""
+    }
+  ]
+}

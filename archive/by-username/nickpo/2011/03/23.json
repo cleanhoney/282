@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-23",
+      "time": "09:12",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: …и поэтому надо было её вводить, чтобу упрочить дружбу, ага.\n\nТебе рассказать, с кем дружили е*******е бандиты в период британского мандата?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308714/#6265488",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-23",
+      "time": "09:29",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Поздно, ты уже признался, е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308762/#6265502",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-23",
+      "time": "11:10",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***й в независимости [x]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308762/#6265695",
+      "archive": ""
+    }
+  ]
+}

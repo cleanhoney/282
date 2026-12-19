@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-17",
+      "time": "16:20",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Шок–видео: в Германии обнаружена куча е****в, добровольных иммигрантов. Вот это и правда шок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318260/#6562569",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-17",
+      "time": "16:28",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Шести миллионам е****в их хватило на ближайшие тысячелетия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318260/#6562599",
+      "archive": ""
+    }
+  ]
+}

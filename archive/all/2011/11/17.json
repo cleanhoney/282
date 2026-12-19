@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-17",
+      "time": "19:42",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\nСтыдитесь, ведь русский же человек  а так картавите. Вам срочно надо к логопеду. Есть же приличные е*******е логопеды на dirty, я точно знаю, не оскудела земля русская талантами! Помогите [user]у!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/327449/#6902633",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-17",
+      "time": "22:31",
+      "account": "renzor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А я когда своему однокурснику Когану говорил, что он е***й — тот упирался, бил в грудь что х***л, сало ел…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/327468/#6903045",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-17",
+      "time": "23:09",
+      "account": "StarCon2",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Developer(Разработчик) — это не дизайнер, что в твоем понимании, и даже не гейм–дизайнер, которых в то время вообще не было. Ровно так же как Коган — одесский е***й. Я лучше буду гордиться Пажитновым или Дёминым, а ты — гордись Коганом наздоровье.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/327468/#6903144",
+      "archive": ""
+    }
+  ]
+}

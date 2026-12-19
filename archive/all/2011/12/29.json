@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-29",
+      "time": "09:20",
+      "account": "Agraf",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тырить чужие посты нехорошо. Писать пост про е****в, чтобы потом посрать на русских  гадко.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/331967/#7052932",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-29",
+      "time": "12:21",
+      "account": "homola",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: так ёбнутые они или нет?! Вот ведь е***и никогда прямо не ответят. У Путина, наверное, научились.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/331967/#7053539",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-29",
+      "time": "13:57",
+      "account": "Al9000",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: На один ч*****с.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/331966/#7053905",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-29",
+      "time": "15:10",
+      "account": "Ayrat",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Пост радости антисемитов. Для них наконецто нарисовался путь, ведущий е****в в задницу цивилизованного мира. Е***и сами хоть это понимают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/331967/#7054181",
+      "archive": ""
+    }
+  ]
+}

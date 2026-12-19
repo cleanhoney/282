@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-17",
+      "time": "17:40",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Использование слов которые кажутся говорящему умными, всегда выдает человека недалекого.\n\n[user]: ты настолько плох, что даже тролль из тебя никакущий. В общем как в старом е*******м анекдоте: на конкурсе мудаков ты бы занял 2–е место.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313069/#6394203",
+      "archive": ""
+    }
+  ]
+}

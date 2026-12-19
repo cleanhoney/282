@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-14",
+      "time": "09:31",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: …а е***й умеет. Но его эра закончилась.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315370/#6467252",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-14",
+      "time": "14:13",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Белорусы тем более русские. А е*****и только придуриваются некоторые. Ну, пусть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315410/#6468086",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-14",
+      "time": "16:50",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты всё слышал, е***й? Теологический фашизм! Вот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315370/#6468570",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-14",
+      "time": "17:29",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот настоящие е***и. Никуда не бегали, никакого галута. И презирают понаехавшее быдло.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315370/#6468698",
+      "archive": ""
+    }
+  ]
+}

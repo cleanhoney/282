@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-09",
+      "time": "09:25",
+      "account": "puru-shin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Задача  дискредитировать идеи толерантности и мультикультурализма  в стране.\n1. Спровоцировать нигеров и ч***к на массовые беспорядки.\n2. Не препятствовать им силой.\n3. Под этой маркой вытравить их, как клопов.\n4. \n5. PROFIT!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319971/#6625103",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-09",
+      "time": "15:47",
+      "account": "puru-shin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: что за желтая ж******ь в стакане?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320023/#6626295",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-29",
+      "time": "08:20",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Чертовы ж***и! Вчетвором на одного Вейдера!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/316639/#6508344",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-29",
+      "time": "18:17",
+      "account": "ModusVivendi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ч***и мои верные!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/316718/#6510804",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-29",
+      "time": "19:30",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот она — сущность х***а!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/316734/#6511099",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-29",
+      "time": "21:20",
+      "account": "Eskimos",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ж******о",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/316735/#6511447",
+      "archive": ""
+    }
+  ]
+}

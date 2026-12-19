@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-17",
+      "time": "04:53",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Эй, м*****и! Москва – город нищебродов–дизайнеров, обгорелых фотографов и пожирателей фаст–фудов. Никогда ей не стать европейской столицей, пока в ней живут такие нытики, как вы.\nТак сказали швейцары. Или швейцарцы – черт их разберет…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320663/",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-17",
+      "time": "11:46",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ага, со Сталиным боролись, тем что е****в вырезали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320653/#6647420",
+      "archive": ""
+    }
+  ]
+}

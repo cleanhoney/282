@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-13",
+      "time": "21:11",
+      "account": "Luayan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: у чат–бота сбой: вместо реакции \"защита богоизбранных депутатов\" и запуска программы \"очистка образа власти\" или, на крайний случай, активации резервного модуля \"а в США дефолт и негров линчуют\" дебилушка бот ошибочно среагировал на кейворд с е*******й фамилией и запустил алгоритм \"ж*********о\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320389/#6638272",
+      "archive": ""
+    }
+  ]
+}

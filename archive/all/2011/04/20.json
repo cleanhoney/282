@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-20",
+      "time": "09:45",
+      "account": "GeRom",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: :))) Фашисты! Е***и! И ТУТ СУКА ВЗРЫВ НАХУЙ КИШКИ В СТЕНУ БЛЯДЬ МОЗГИ ГОВНО РАСЧЛЕНЕНКА ПРОЕБАШИЛО БЕШЕНО РАЗДРЮЧИЛО В ГОВНО СУКА РАСПИДОРАСИЛО БЛЯТЬ В ДЕРЬМО.\n\nАааа, ой, уморил, спасибо. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310996/#6333372",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-20",
+      "time": "15:33",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Нате вам афоризм от меня:\n\"Родина для е***я, это то место, откуда он уехал.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/311181/#6334491",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-20",
+      "time": "21:32",
+      "account": "MexaHuk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nДревнесоветское:\n\n\"Хорошо, что наш Гагарин\nне е***й и не татарин,\nне калмык и не узбек,\nа советский человек!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/311188/#6335440",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-20",
+      "time": "23:46",
+      "account": "sezonsnega",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "volkkuraga: Вот действительно,  для е****в, както, некреативны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/311142/#6335800",
+      "archive": ""
+    }
+  ]
+}

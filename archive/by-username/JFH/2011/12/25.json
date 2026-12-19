@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-25",
+      "time": "10:04",
+      "account": "JFH",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Длина автобуса ПАЗ по внешнему габариту 8, 2 метра — на салон остаётся где–то 6,5. Ширина проходов 1,5 метра. Получается площадь ~ 10 метров квадратных. Я правильно понимаю, что в ПАЗ–ик стоя помещается 100 человек?\n\nШирина плеч–рук человека около 0,6 м. Делим 1 кв. м. на 0,6 и получаем 1,67. Делим на 10… Правильно я понимаю, что человек \"не кореец в зимней одежде\" имеет толщину 16,7 см.\n\nПерелогинься, \"ч***в\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/331502/#7036975",
+      "archive": ""
+    }
+  ]
+}

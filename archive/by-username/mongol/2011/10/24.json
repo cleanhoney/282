@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-24",
+      "time": "03:41",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Странные люди ожесточились на автора поста, как будто он лично шил эти дурацкие костюмы, а в паузах на бреющем полете душил Ливийскую Джамахирию.\nХотя, как и положено е***ю, не может скрыть своей радости по этому поводу.\n Или это было просто приглашение поликовать вместе с тобой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325579/#6835267",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-24",
+      "time": "05:09",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Твои мысли радикальны, я не судья тебе. Но на твоей стороне лишь потому, что хорошо знаю изнутри эту сволочную породу человечества. Я про арабов, не про е****в. Мне Коля даже пару раз зарплату задерживал за проявленную симпатию к вашему племени.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325579/#6835291",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-21",
+      "time": "08:08",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Если м*****ь в чесночном соусе и с подливкой, то его очень любят…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315993/#6487693",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-21",
+      "time": "12:23",
+      "account": "Malchus",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вы не считаете, что ответственность журналиста распространяется на эстетику? Давайте будем писать, как разит мочой от ортодоксальных е****в. Пытался обсудить статью о русских туристах со знакомыми немцами, ответом было: \"приличные люди этот журнал не читают\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/316021/#6488286",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-21",
+      "time": "14:09",
+      "account": "rasmus_22",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: нет места бедной украинской душе, где бы она могла себя чувствовать не под прицелом взглядов с высока! На Востоке  м*****и, на Западе  пшеки! Дайте же нам жить спокойно! )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/316021/#6488620",
+      "archive": ""
+    }
+  ]
+}

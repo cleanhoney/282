@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-04",
+      "time": "00:19",
+      "account": "RozovieTrusiki",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: современная палестинская проблема вообще является внутренним израильским делом\nПримерно как отношения е****в и Гитлера  внутренняя проблема Германии?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328924/#6955159",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-04",
+      "time": "14:58",
+      "account": "RozovieTrusiki",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А ты езжай в гитлеровскую Германию, расскажешь. Может, е***и тоже были злые толстые ублюдки? И по делу им досталось, а? Буду учиться е*******й аргументации. Неплохо получается, а? Может, я тоже таки да",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328924/#6956307",
+      "archive": ""
+    }
+  ]
+}

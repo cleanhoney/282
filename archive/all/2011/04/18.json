@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-18",
+      "time": "10:41",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***й решил обсудить с х****м чужого премьера?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310977/#6328205",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-18",
+      "time": "16:24",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а, ну ладно, а то я уже хотел начать бегать кругами с криком: \"Х***ы е****в бьют. Опять!!!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310996/#6328891",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-18",
+      "time": "16:34",
+      "account": "stopmashina",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***и моют руки для того, чтобы они легче проскальзывали в чужой карман.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310996/#6328939",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-18",
+      "time": "18:22",
+      "account": "Prosti",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: тебя заминусовали 18–тилетние х**и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310719/#6329322",
+      "archive": ""
+    }
+  ]
+}

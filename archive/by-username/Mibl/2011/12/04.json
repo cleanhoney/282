@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-04",
+      "time": "00:40",
+      "account": "Mibl",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Нет, е***и сами построили лагеря смерти и уехали туда жить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328924/#6955216",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-04",
+      "time": "00:51",
+      "account": "Mibl",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это не подъебка. Ты на вопросыто поробуй ответь.\nПросто я хотел сказать, что ни ты, ни славка123 на роль обличителей е********о народа не тянете. Все, что здесь обсуждается уже съедено и высрано много раз. Тем же Колей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328924/#6955243",
+      "archive": ""
+    }
+  ]
+}

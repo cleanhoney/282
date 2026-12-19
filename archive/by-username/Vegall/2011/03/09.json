@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-09",
+      "time": "15:48",
+      "account": "Vegall",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ну что ж, теперь, если я скажу \"Бей х***й!\", могу оправдаться, что вовсе не призывал к насилию, а просто хотел привлечь внимание к проблеме межэтнических конфликтов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307371/#6218620",
+      "archive": ""
+    }
+  ]
+}

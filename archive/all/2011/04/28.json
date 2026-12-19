@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-28",
+      "time": "10:52",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Что, завидно, е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/311807/#6354545",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-28",
+      "time": "13:47",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Диду Егор, ты шо м*****ь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/311787/#6354991",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-28",
+      "time": "15:17",
+      "account": "volcano187",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: потому что в Европе всем рулят Тайные Е***и, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/311820/#6355294",
+      "archive": ""
+    }
+  ]
+}

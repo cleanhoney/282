@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-13",
+      "time": "04:57",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А, так ты ещё и ж*д. Прямо как я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304960/#6142559",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-13",
+      "time": "06:56",
+      "account": "isen_",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Д: — Тебя как звать–то?\nН: — Гофманн.\nД: — Е***й, что ли?\nН: — Немец.\nД: — А–а. А то я е****в как–то не очень…\nН: — А немцев?\nД: — Немцев — нормально.\nH: — А в чём разница?\nД: — Ну чё ты пристал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304927/#6142600",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-13",
+      "time": "17:42",
+      "account": "cosmopolit",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Но попробую ускорить процесс : либералы, помимо хавки, вполне могут умереть за свободу — свою и чужую. — звучит как е***й сталевар. Может пример такой личности покажите. Только не совсем что б шизоид был…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304946/#6143309",
+      "archive": ""
+    }
+  ]
+}

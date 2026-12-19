@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-30",
+      "time": "12:52",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да хоть е****в, разница то какая?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321567/#6680525",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-30",
+      "time": "18:21",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Сейчас прогонят всех негров и засрутся окончательно. Ливийцы и так особой бытовой культурой не отличаются, а уж срач убирать совсем не умеют. Ливиец с метлой это даже смешнее чем е***й–оленевод.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321649/#6681714",
+      "archive": ""
+    }
+  ]
+}

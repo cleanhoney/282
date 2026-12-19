@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-15",
+      "time": "19:19",
+      "account": "na100ika",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Написаное там троллизм в стиле Николая. Мне русскому по факту и украинцу по месту неприятно когда оскорбляют людей. Если в тебе живо чуство справедливости оцени что \"свидомиты\" написал [user], я его весьма культурно попросил сменить лексикон, он пропал, но появился никпо и вбросил говна на вентилятор. И по классической теме начался перевод темы в \"х*******ч\". Теперь мне даже кажется что [user] запасной ник никпо. Кстати ты ему в этом активно помогаешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302033/#6054209",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-15",
+      "time": "19:55",
+      "account": "na100ika",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user]: Что, х***л, завидуешь?\n  Написал [user], 15.01.2011 в 04.57",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302033/#6054294",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-15",
+      "time": "20:03",
+      "account": "na100ika",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не замечал я чтобы Омант называл Колю к*****м например. Но если называл то он тоже мудак.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302033/#6054309",
+      "archive": ""
+    }
+  ]
+}

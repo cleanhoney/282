@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-25",
+      "time": "01:17",
+      "account": "Rommor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты не только на х*******м читать не умеешь, ты еще и русского не знаешь, невежда. Бредбері — по–украински, Брэдбери — на русском.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323553/#6756520",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-25",
+      "time": "04:02",
+      "account": "Rommor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А \"потому что был в плену\"  это недостаточный повод? Вас кроме е****в чтото интересует?\n\nМеня смущает, что в Бухенвальде при советской власти умерло больше людей, чем при фашистах до войны. За те же пять лет. Но вас это совсем не напрягает. Не е***и ведь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323017/#6756600",
+      "archive": ""
+    }
+  ]
+}

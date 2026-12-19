@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-23",
+      "time": "17:49",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ж***********н пишется с пятью \"с\", грамотей украинский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306048/#6175803",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-23",
+      "time": "19:15",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А Азаров так вообще не х***л ни разу, ему–то что.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306043/#6176115",
+      "archive": ""
+    }
+  ]
+}

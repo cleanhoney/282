@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-24",
+      "time": "17:01",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nЕней из ебеней, стишки про кишки, флирт про спирт.\nХ*****************ч [х]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302811/#6080434",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-24",
+      "time": "17:23",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну так я и курсивом специально написал, дав понять, что Х*****************ч не у нас, а в более другом посте. А у нас милые посиделки с пампушками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302811/#6080537",
+      "archive": ""
+    }
+  ]
+}

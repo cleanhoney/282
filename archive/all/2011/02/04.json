@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-04",
+      "time": "01:17",
+      "account": "gazgolder",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну уж х***ы–то могли бы сделать пародию нормальную, злую. Чего им боятся?\nА все равно получилась реклама.\nДа еще вторичная и провинциальная. Чего ржут — не пойму.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304122/#6114353",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-04",
+      "time": "17:57",
+      "account": "xenon",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: отчасти было б правильно. Русский язык  это язык, на котором говорят сто миллионов жителей, включая малограмотных жителей деревень. А не то, что по этому поводу думают немец, татарин и три е***я из института русского языка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/304219/#6116571",
+      "archive": ""
+    }
+  ]
+}

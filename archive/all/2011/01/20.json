@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-20",
+      "time": "11:03",
+      "account": "zloi_samurai",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Х********а там симпатичная в репортаже. Корреспондентка которая.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302460/#6068655",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-20",
+      "time": "11:59",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тут скорее всего дело не в песне. Просто признайся, что тебе нравятся е*****и, особенно, когда они наполовину х******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302458/#6068809",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-20",
+      "time": "13:18",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А зачем нам кузнец? Нам кузнец не нужен. Тем более е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302458/#6069048",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-20",
+      "time": "15:20",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Что интересно, там те же самые цифры. В чём суть претензий х***а [user], непонятно. Но душа у него явно протестует.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302501/#6069544",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-20",
+      "time": "20:09",
+      "account": "Vyatich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Православный е***й антисимит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302529/#6070477",
+      "archive": ""
+    }
+  ]
+}

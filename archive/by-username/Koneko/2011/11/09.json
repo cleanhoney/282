@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-09",
+      "time": "21:11",
+      "account": "Koneko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Понтий Пилат знает толк в е****х!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326842/#6880400",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-09",
+      "time": "21:55",
+      "account": "Koneko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Так то же грек. А это е***и  почувствуй разницу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326842/#6880536",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-28",
+      "time": "18:00",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Депутат Львовского горсовета Юрий Михальчишин:\n«Надоело говорить о примирении, о \"Восток и Запад вместе\"? Будет день, когда наша бандеровская армия перейдёт Днепр, зайдёт в Донецк и выбросит ту синежопую банду, которая сегодня узурпировала власть, с Украины. Мы — не х***ы, мы — бандеровцы! И тут у тех собак азиатских сразу закрывается рот. За нами — золотые короны Даниила Галицкого, за нами красно–чёрные флаги Бандеры и за нами зелёно–белые карпатские львы!»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/303258/",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-28",
+      "time": "20:53",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Она лучше уже тем, что против м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/303228/#6093729",
+      "archive": ""
+    }
+  ]
+}

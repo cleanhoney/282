@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-03",
+      "time": "15:27",
+      "account": "Baca6u",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Вот есть такая книга Виктора Некрасова \"В окопах Сталинграда\". Написана участником и непосредственно после войны, по свежим следам, по воспоминаниям и дневникам. И, кажется, еще при культе личности. И вот что странно — ни разу не упоминается \"За Родину! За Сталина!\". Наверное тоже е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306848/#6201402",
+      "archive": ""
+    }
+  ]
+}

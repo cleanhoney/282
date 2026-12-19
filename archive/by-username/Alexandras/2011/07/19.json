@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-19",
+      "time": "09:21",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ты 100% оправдываешь свой принцип. Тобой высказанное мнение аналогично мнению бабушки из далееекого села кукуева, посмотревшей новости 1 канала и кричащей соседке: \" Анфис, слыхала, ж**ы опять людей убивають! \"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6567664",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-30",
+      "time": "12:11",
+      "account": "GeRom",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Что за тупая фигня? Какие ещё пруфы тебе нужны? Я делюсь с тобой опытом и знанием. Не веришь — твои проблемы, я бисер сэкономлю. Можешь привести контраргументы — валяй, поучи е***я торговле. ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321586/#6680269",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-30",
+      "time": "23:09",
+      "account": "GeRom",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот именно, ж********я. Или ты считаешь, что из–за тебя не уйдут, а из–за меня — уйдут? Сомневаюсь. Я себя значительно скромнее оцениваю. Как и ты себя. Молодец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321586/#6682505",
+      "archive": ""
+    }
+  ]
+}

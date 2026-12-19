@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-17",
+      "time": "03:28",
+      "account": "st_yourself",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Судя по идее разделения, вы по второй статье проходите?\nОткуда бздиловатых напустили? Вот ведь, дрянь какая!\nЯ не знаю, как вы там, в своем ментальном просранстве, ж***в \"тгавите\", но почему же вас с нормальной вебплощади вытравить сложней, чем тараканов?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313003/#6392452",
+      "archive": ""
+    },
+    {
+      "date": "2011-05-17",
+      "time": "03:46",
+      "account": "st_yourself",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Либо выберите себе украинский, и тогда не лезьте в русский, либо не выебывайтесь: \"на Украине\".\n\nЛибо давайте устроим х*******ч, коль не стыдно, sungrave.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313057/#6392459",
+      "archive": ""
+    }
+  ]
+}

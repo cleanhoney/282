@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-04",
+      "time": "15:36",
+      "account": "Khasim",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Хасим — е*******е имя? Юркевич — е*******я фамилия?\n\nА ты и в атропологии силён, я смотрю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/312047/#6367391",
+      "archive": ""
+    },
+    {
+      "date": "2011-05-04",
+      "time": "17:41",
+      "account": "Khasim",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ага.\n\nСССР всё делал, следуя глубоким и дальновидным целям, в том числе, и развалился.\n\nНо конечно, эти глубокие цели, они все из себя такие глубокие, что совершенно недоступны е********у пониманию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/312047/#6367698",
+      "archive": ""
+    },
+    {
+      "date": "2011-05-04",
+      "time": "21:02",
+      "account": "Khasim",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я признал? ух ты :–)\n\nА, так ты ещё и в е****х разбираешься?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/312047/#6368265",
+      "archive": ""
+    }
+  ]
+}

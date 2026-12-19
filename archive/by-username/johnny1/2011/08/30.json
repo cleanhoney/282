@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-30",
+      "time": "12:50",
+      "account": "johnny1",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Если 1020 Ч***к будет улюлюкать в мою сторону, у меня сразу случится инфаркт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321617/#6680510",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-30",
+      "time": "18:33",
+      "account": "johnny1",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Среди русских тоже говна много, только вот жаль, что среди ч***к хороших  единицы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321617/#6681747",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-30",
+      "time": "19:25",
+      "account": "johnny1",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: С чего я взяла? А вы почитайте сводки? Да что уж, далеко ходить не будем. Вспомним хотя бы историю с фанатом Спартака, которого убил ч***а. Ч***у же отпустили, и если бы толпа на Манежку не вышла, скорее всего дело бы замяли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321617/#6681832",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-30",
+      "time": "22:33",
+      "account": "johnny1",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Пиздец. И потом ктото говорит, что ч***и нас уважают. Срать, Сраааать они хотели на все.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321617/#6682407",
+      "archive": ""
+    }
+  ]
+}

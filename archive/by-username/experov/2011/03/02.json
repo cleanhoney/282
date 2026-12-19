@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-02",
+      "time": "00:08",
+      "account": "experov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Отсутствие указание на национальность в заголовке не спасёт от ч***о–срача, если останется национальность в тексте статьи. Или вы за то, чтобы национальность преступника нигде не упомнилась. Ну так и этого всё равно недостаточно — характерные ФИО убийцы и так спровоцируют ч***о–срач.\n\nА цель любого заголовка — привлечь внимание аудитории. Заголовок, по которому больше кликают, лучше заголовка, по которому меньше. Это бизнес, ничего личного.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306703/#6196305",
+      "archive": ""
+    }
+  ]
+}

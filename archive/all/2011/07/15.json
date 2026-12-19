@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-15",
+      "time": "13:17",
+      "account": "Koneko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да, да. Газ, е***и. Что–то есть тут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318147/#6558011",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-15",
+      "time": "13:46",
+      "account": "DJGlooM",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: автономная республика со своим языком. Просто подсудимый сам таким образом признал, что он ч***а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318151/#6558136",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-15",
+      "time": "18:32",
+      "account": "Shkurka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это все от того, что ч***и в последнее время беспределят кругом",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318151/#6559110",
+      "archive": ""
+    }
+  ]
+}

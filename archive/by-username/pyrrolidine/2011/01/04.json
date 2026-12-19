@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-04",
+      "time": "01:11",
+      "account": "pyrrolidine",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Попал е***й в армию. Ему приказывают: \"Копай яму!\"\n— А вы дайте мне лопату с моторчиком.\n— Где ты видел лопату с моторчиком?\n— А где вы видели е***я с лопатой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301167/#6018457",
+      "archive": ""
+    }
+  ]
+}

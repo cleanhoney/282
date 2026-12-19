@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-19",
+      "time": "02:22",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Если ты русский, какая я тебе х*******я рожа? Я тебе е*******я рожа.\n\nНо ты американец. И у вас президентов стреляют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305614/#6162396",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-19",
+      "time": "23:41",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А ты вообще съебался в Киев и притворяешься х****м. Стыд какой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/305623/#6164286",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-02",
+      "time": "11:00",
+      "account": "svino-belka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:Ч****а на них нет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314295/#6434069",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-02",
+      "time": "13:41",
+      "account": "Ambilight",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Интересно, а если ж****ю сковороду смешать с ж****м азотом?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314256/#6434638",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-02",
+      "time": "16:02",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "И всех е****в туда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314332/#6435116",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-02",
+      "time": "20:18",
+      "account": "Xudoi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "онищенко — он как ч***в, только при огурцах. выпрыгивает когда скажут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314308/#6435917",
+      "archive": ""
+    }
+  ]
+}

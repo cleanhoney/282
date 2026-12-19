@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-28",
+      "time": "21:05",
+      "account": "Samail",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А где вы вычитали, что его обвиняли в антисемитизме? ФСБ потребовало удалить страницу со стишком, признаным судом экстремистским. Причём здесь е***й или не е***й? Распространение экстремистских материалов запрещено без всяких поправок на национальность.\nа е***и антисемиты кстати встречаются периодически, Жириновский например.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313923/#6421936",
+      "archive": ""
+    }
+  ]
+}

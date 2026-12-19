@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-06",
+      "time": "14:10",
+      "account": "Colonel_Payne",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ж******о.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/329186/#6963963",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-06",
+      "time": "15:17",
+      "account": "IMA",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Даже не знаю… Ж****й спирт привычнее, хотя жевать его — прикольнее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/329190/#6964215",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-06",
+      "time": "17:40",
+      "account": "istomin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:и кто же станет их считать \"легитимными\" после этого? нет, это совершеннейшим образом невозможно, ч****у не пережить, если коммунисты вдруг пойдут против системы, они же так в нее хорошо вписаны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/329208/#6965021",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-06",
+      "time": "17:53",
+      "account": "svb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:вечно вы, ж********ы, подстрекаете честных богоносцев!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/329213/#6965096",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-06",
+      "time": "22:20",
+      "account": "agra",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Там Ч***в внутри!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/329235/#6966481",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-16",
+      "time": "17:03",
+      "account": "majakovskij",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"м*****и\" — это шутливое слово для анекдотов про кумов, сало и Украину :) В реале говорят либо \"к****ы\" (негативное) либо \"росияны\" (и далее идет что–то негативное) :)\nЕще любят коверкать русские слова украинским произношением — выглядит как издевка. Потому что русский по сравнению с укр. слишком, пардон, гомосексуальный, что ли…\n\n— Кумэ! А вы знайэтэ як м*****и варэныкы з мъясом называють?\n— Як?\n— Пьельме–е–ени–и–и\n— Вбыв бы гадив!…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320427/#6645658",
+      "archive": ""
+    }
+  ]
+}

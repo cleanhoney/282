@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-04",
+      "time": "01:06",
+      "account": "Wasted",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Столбик в Санкт–Петербурге выше чем в Москве. Всегда подозревал что клятые м*****и гуглом пользоваться не умеют.\nИ кстати действительно очень красиво.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326420/#6866781",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-04",
+      "time": "15:31",
+      "account": "Skornyak",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А вдруг там по краям ч***к ГЛОНАС прилеплен?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326451/#6867734",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-04",
+      "time": "22:24",
+      "account": "C0p0ka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "— Были фараоны и е***и. Фараоны вымерли, е***и остались. Были инквизиторы и е***и. Инквизиторы вымерли, е***и остались. Были нацисты и е***и. Нацисты вымерли, е***и остались. Теперь есть коммунисты и е***и…\n — Ты что хочешь сказать?\n— Да ничего, просто е***и вышли в финал…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326488/#6868829",
+      "archive": ""
+    }
+  ]
+}

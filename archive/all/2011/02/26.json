@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-02-26",
+      "time": "03:02",
+      "account": "benia",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вне контекста, в виде просмотра только новых комментов, выглядит как мерс охуевших х*****в перекрывших движение чтобы попиздеть о своём.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306284/#6185360",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-26",
+      "time": "05:27",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х***ы иначе не могут. Пиздят — и потом обижаются.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306233/#6185490",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-26",
+      "time": "05:42",
+      "account": "Evgverh",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Неправда, что русские не любят х****в. Русские любят х****в. Русские не любят украинцев.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306233/#6185497",
+      "archive": ""
+    },
+    {
+      "date": "2011-02-26",
+      "time": "20:57",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Образец некой запатентованной ж******и был похищен во время пребывания в штаб–квартире этой компании китайской делегации: один из гостей просто обмакнул кончик своего галстука в резервуар с ж*******ю, после чего вывез секрет в Китай.\n\nПосади китайца за стол — он и яйца в борщ обмакнёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/306375/#6186583",
+      "archive": ""
+    }
+  ]
+}

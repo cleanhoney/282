@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-28",
+      "time": "12:33",
+      "account": "niroz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nХвост огромный в кабинет\nИз людей, пожалуй, ста,\nМишке там сказали:\"Нет\",\nНу а мне: \"Пожалуйста\".\nОн кричал:\"Ошибка тут,\nЭто я е***й!\",\nА ему:\"Не шибко тут,\nВыйди из дверей!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313923/#6421269",
+      "archive": ""
+    }
+  ]
+}

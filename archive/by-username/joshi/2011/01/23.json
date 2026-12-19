@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-23",
+      "time": "23:32",
+      "account": "joshi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну, понятно отчего — катаешься себе спокойно на доске, а тут у тебя из–под ног снег м******м фурами увозят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302724/#6078682",
+      "archive": ""
+    }
+  ]
+}

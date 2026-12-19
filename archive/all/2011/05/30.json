@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-30",
+      "time": "13:43",
+      "account": "Rommor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это вам понятно, мне понятно. А м******м — нет, они и собственный язык–то редко знают.\n\nКстати, есть ли где–то текст этой замечательной песни? На слух не всё смог разобрать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313946/#6425245",
+      "archive": ""
+    },
+    {
+      "date": "2011-05-30",
+      "time": "20:26",
+      "account": "tundra",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Вот упал метеорит,\nА под ним е***й лежит.\nЭто что же за напасть\nНегде камушку упасть?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314063/#6426620",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-06",
+      "time": "12:38",
+      "account": "casualman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "не к месту вспомнилась разжигающая частушка:\n\"Наш советский водолаз\nМальчугана в море спас\nА узнав, что он е***й\nУтопил его скорей\"\nА.Северный, если память меня в очередной раз не подвела.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319796/#6619396",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-06",
+      "time": "19:30",
+      "account": "Evgverh",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Так, почему Пинчук ее за е*****у дрежит? Гиюр?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319759/#6620010",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-06",
+      "time": "20:12",
+      "account": "KEMBL",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А, пардон, я подумал вы меня про мужа спросили. Про отношения с Пинчуком я не знаю, слышал, что они как–то нехорошо пересекались, только и всего. Почему он её за е*****у держит я не знаю, видимо он не читает мои посты на дёти )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319759/#6620078",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-06",
+      "time": "20:25",
+      "account": "yabloko_moloko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Сейчас выяснится, что добрая половина из них была е*****и и прибалтами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319798/#6620103",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-06",
+      "time": "21:44",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это праславянское руническое письмо, ещё не испоганенное м********о–монгольскими наслоениями.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/319824/#6620218",
+      "archive": ""
+    }
+  ]
+}

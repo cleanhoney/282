@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-26",
+      "time": "15:10",
+      "account": "Ejik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я не очень понимаю, о чем мне дискутировать с человеком, чьи боевики воевали в Чечне. Не на стороне русских. Разве что о том, как правильно ему горло резать.\n\nПроцитированный вами отрывок  это то, что сейчас в украинских учебниках пишут? Откуда этот горячечных бред? Или это и есть размышления друга Басаева Корчинского? Тогда ощутимо не хватает ХОЧУ М*********Й КРОВИ КРОВИ КРОВИ!!!!!1111111111",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302801/#6086487",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-26",
+      "time": "16:16",
+      "account": "Ejik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот смотри, Никпо — ты полухохол, а я чистый русский. Я — лучше тебя, на 150%, значит, чистые русские намного лучше полухохлов, все просто!\n\nЕще проще — попробуй не трахаться с армянами и е*****и и с твоей кровью все будет в полном порядке!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302959/#6086702",
+      "archive": ""
+    }
+  ]
+}

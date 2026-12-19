@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-11",
+      "time": "09:04",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "да, именно так  они сеют потихонечку доброе и вечное, а потом приходят м*******и и вытаскивают их грязное бельишко для всеобщего порицания, предварительно потоптавшись по нему своими чистыми сапогами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301156/#6038638",
+      "archive": ""
+    },
+    {
+      "date": "2011-01-11",
+      "time": "18:05",
+      "account": "perch",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Думаю, и зачем это здесь? Нашел ответ\nОднако погром являлся лишь крайним выражением политики российского государства в е*******м вопросе.\nУра, вслед за попосрачем, открыт новый хлев!!!\nЗаходи, юзернейм, посремся!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301692/#6040174",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-28",
+      "time": "11:10",
+      "account": "Josef_Knecht",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Х***ы переплюнули м******й.\n\"Самая дорогая квартира в Израиле куплена украинским олигархом за 54 миллионов долларов\".\nРусские олигархи оказались способными выложить только по 32 лимона.\n\nПравда, ходят слухи, что Коган обиделся, и решил оставить Украину за это без газа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/331876/",
+      "archive": ""
+    }
+  ]
+}

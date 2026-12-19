@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-24",
+      "time": "10:42",
+      "account": "agesha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: почему не \"к***п\"? Проклятые к****ы едят щи даже с тараканами. Гоголь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313606/#6409758",
+      "archive": ""
+    },
+    {
+      "date": "2011-05-24",
+      "time": "10:55",
+      "account": "agesha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а ты, надо полагать, к***п.\n\nКаца́п — унизительно–оскорбительное прозвище русских.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/313606/#6409806",
+      "archive": ""
+    }
+  ]
+}

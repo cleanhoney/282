@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-31",
+      "time": "13:59",
+      "account": "mr_Burns",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вы там в х*******и и впрям тупые. Носились все со своей Ораньжевой революцией, а вам сразу сказали, что вы идете по российскому пути. Не слушали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/303462/#6100466",
+      "archive": ""
+    }
+  ]
+}

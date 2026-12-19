@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-08",
+      "time": "09:32",
+      "account": "nort0n",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да я понятия не имею. выше ктото начал дискуссию про докеров. Это же дёрти, Вы написали про вакуумный разуплотнитель, а десятью комментариями ниже уже вовсю идёт х*******ч. Ну вот, например. Первая ссылка из поиска гугла.  рабочий на промышленном предприятии, техник: 1015 евро в час;  предложим, что это максимально близкий уровень оплаты труда. 150 евро за 10 часов работы. 750 за неделю, около 3 тыс в месяц. 120 тыс. рублей. Можно вычесть налоги, это около 35 процентов, получаем 80 тысяч рублей. Не 150, конечно, но и не 20.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326706/#6875906",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-08",
+      "time": "18:13",
+      "account": "Rozornick",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: По–руськи — Білорусь. А ото як там по–м*********і — біс їх зна!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/326755/#6877266",
+      "archive": ""
+    }
+  ]
+}

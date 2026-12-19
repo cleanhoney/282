@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-23",
+      "time": "15:32",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "По–моему, это х***ы. Мне так с первого раза показалось. Я их узнал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/311449/#6342694",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-23",
+      "time": "17:54",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Судя по моему опыту, среди прибалтов нет самых нормальных. Самые отъявленные головорезы е****в  именно литовцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/311452/#6342903",
+      "archive": ""
+    }
+  ]
+}

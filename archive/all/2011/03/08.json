@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-08",
+      "time": "02:30",
+      "account": "Pavol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "ImHo–Ho–Ho: Папа у себя в свое время вывел всех е****в и теперь спокоен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307248/#6214790",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-08",
+      "time": "03:09",
+      "account": "2ck",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: е***й–антисемит) как мой отчим",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307248/#6214861",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-08",
+      "time": "21:43",
+      "account": "demiorg",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Увы, е****м так и не удалось выйти в трехмерное пространство. И даже семисвечник у них плоский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307304/#6216626",
+      "archive": ""
+    }
+  ]
+}

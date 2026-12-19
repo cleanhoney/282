@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-08",
+      "time": "21:01",
+      "account": "Major_Payne",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Потому что он вызывает злость в моей душе? А почему так? Наверное американская пропаганда! Вот же подлые пиндосы, и ж**ы, да.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324543/#6794525",
+      "archive": ""
+    }
+  ]
+}

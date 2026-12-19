@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-20",
+      "time": "10:46",
+      "account": "ned",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ингуши — это чеченские е***и. Поумнее в среднем и работать им не западло. Это не я придумал, это они сами про себя говорят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315905/#6485484",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-20",
+      "time": "11:59",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вас м******й не разберешь!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315931/#6485627",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-20",
+      "time": "17:49",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вышли люди и громко пославили Гитлера. Написали на стене \"Бей ж***в\". Избили ни в чем не повинных смуглых детей.Их все услышали. Они многим понравились.\n\nС ними встретился даже премьер министр (тот у которого есть свой ручной Рамзан \"я убил первого русского в 16 лет\" Кадыров).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315931/#6486549",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-20",
+      "time": "18:21",
+      "account": "unbannable",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n> громко пославили Гитлера\n— Есть ссылка на кого–нибудь, кроме армянина–провокатора?\n> Написали на стене \"Бей ж***в\".\n— Кто написал?\n> Избили ни в чем не повинных смуглых детей.\n— Детей бить плохо. Замечу лишь, что дети должны жить дома, а не в гостях. (Да, к русским это тоже относится.)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315931/#6486650",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-12-24",
+      "time": "15:58",
+      "account": "mkmk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Чуваааак!!! А ну–ка давай мне мои комменты об этом митинг был не правильный, и народу мало, и говорили там не так, и разошлись быстро.\n\nИли опять ж***о убежишь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/331423/#7034296",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-24",
+      "time": "16:03",
+      "account": "mkmk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я думаю, что больше не следует ей отвечать — я так и думал, опять ж***о ушёл от ответа, потому что открыто и бесстыдно соврал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/331423/#7034307",
+      "archive": ""
+    },
+    {
+      "date": "2011-12-24",
+      "time": "16:37",
+      "account": "mkmk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Лучше чучку. Он точно не е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/331423/#7034401",
+      "archive": ""
+    }
+  ]
+}

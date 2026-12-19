@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-26",
+      "time": "17:49",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: лол, а ты правда не понимаешь, что он плюс там поставил за информацию в посте, а ту, которая его не устроила — от отметил отдельно, написав что не мудак а просто е***й? Не, правда, ответь мне :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/311626/#6349857",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-26",
+      "time": "19:14",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну а ты–то значками на Лепре поторговал и сразу весь такой на коне. Тьфу, одно слово — е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/311563/#6350061",
+      "archive": ""
+    }
+  ]
+}

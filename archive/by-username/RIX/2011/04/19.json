@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-19",
+      "time": "15:54",
+      "account": "RIX",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nПо этому поводу есть старинный советский анекдот\n\n\"Если бы спорт действительно приносил пользу и продлевал жизнь, на каждом турнике висело бы по пять е****в\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/311097/#6331513",
+      "archive": ""
+    }
+  ]
+}

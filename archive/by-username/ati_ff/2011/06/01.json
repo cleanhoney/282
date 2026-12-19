@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-01",
+      "time": "11:15",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Причем с обеих сторон будут х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314200/#6430905",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-01",
+      "time": "11:58",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А е***и и русские разжигают, сталкивая лбами украинский и украинский народ!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314200/#6431036",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-01",
+      "time": "12:30",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ойвэй, х***ы Израиль захватилти!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314200/#6431185",
+      "archive": ""
+    }
+  ]
+}

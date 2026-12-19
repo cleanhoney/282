@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-11",
+      "time": "12:42",
+      "account": "Andreas",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да, собственно, только то, что Сталин такой же нерусский (чЮрка), как, например, Багратион или Витте, ну,  или Шойгу (чтобы поближе). Или как Д`Артаньян \"не француз\". А по сути — \"одна страна — одна нация\" (америкосам оно понятнее). А вот когда свое родо–племенное полезет (обычно, когда хочется от общего отгрызть свое, да побольше), тогда, действительно выясняется, что Д`Артаньян никакой не француз, а натурально х****а гасконский.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/309521/#6312317",
+      "archive": ""
+    }
+  ]
+}

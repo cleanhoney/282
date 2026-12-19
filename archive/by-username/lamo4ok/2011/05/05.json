@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-05-05",
+      "time": "14:19",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я же тебе говорил уже — вывеска важна только е****м. А для меня СССР — всего лишь часть развития истории моей Родины. И если бы СССР проиграл в WWII, то пиздец пришел бы в первую очередь не ему, а русскому народу. Но этого нет, живем и дальше. Такие дела, поц ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/312047/#6370103",
+      "archive": ""
+    },
+    {
+      "date": "2011-05-05",
+      "time": "14:33",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: но откуда об этом знать жителям Феодосии? Ой, мы только что сейчас Ирину таки в е*****и записали!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/312253/#6370135",
+      "archive": ""
+    }
+  ]
+}

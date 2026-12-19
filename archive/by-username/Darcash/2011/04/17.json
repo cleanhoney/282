@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-04-17",
+      "time": "15:21",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Все отлично у х****в. У нас лучшие менеджеры — Витеньки. Уже второй раз. Дай бог — последний.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310936/#6326978",
+      "archive": ""
+    },
+    {
+      "date": "2011-04-17",
+      "time": "15:34",
+      "account": "Darcash",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да, кем угодно быть проще если ты е***й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/310936/#6327001",
+      "archive": ""
+    }
+  ]
+}

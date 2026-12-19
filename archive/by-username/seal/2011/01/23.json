@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-23",
+      "time": "16:27",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Национальная идея: надо набить морду (обстрелять, сбросить атомную бомбу) кому нибудь (х***м, пиндосам, ж***м) за то что мы так плохо живём.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302745/#6077623",
+      "archive": ""
+    }
+  ]
+}

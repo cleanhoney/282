@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-05",
+      "time": "15:19",
+      "account": "oveter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А еще е***и нашего Христа распяли и — да, чуть не забыл! — пьют кровь христианских младенцев. Минус автору поста за это!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314596/#6443013",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-05",
+      "time": "15:28",
+      "account": "oveter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"Как ныне сбирается вещий Олег отмстить неразумным е****м…\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314596/#6443034",
+      "archive": ""
+    }
+  ]
+}

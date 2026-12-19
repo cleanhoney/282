@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-03",
+      "time": "00:01",
+      "account": "Pavol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: е***и должны бродить по пустыне. Я в книжке читал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317012/#6521527",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-03",
+      "time": "17:57",
+      "account": "skabbit",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: мне нравится Ротко. видимо, у меня плохой вкус, так что мне можно.\n\nоднако, ценители техничного и красивого академизма вряд ли ходили смотреть его работы на выставку, где кураторы постарались и сделали экспозицию точно по техрайдерам самого Ротко. а без этого все Ваши рассуждения о мазне — это повторение старого е********о анекдота про соседа напевшего Паваротти, с чем и поздравляю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317053/#6523290",
+      "archive": ""
+    }
+  ]
+}

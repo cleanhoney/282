@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-11",
+      "time": "14:44",
+      "account": "spatular",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот ведь вы пиздун, алев! Сент–Луис вернулся не в Гамбург, а в нейтральный Антверпен, е***и были распределены между Британией, Бельгией, Францией и Голландией.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324720/#6802444",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-11",
+      "time": "17:16",
+      "account": "Josef_Knecht",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Еще один пункт анамнеза, подтверждающий, что [user] не \"прелесть, какая дурочка\", а прямая противоположность этому диагнозу. Из пары десятков уникальных фотографий найти единственную, на которой е***и встречают субботу — и вынести её в КДПВ, с соответствующим текстом.\nТаки да — голова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324760/#6803103",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-11",
+      "time": "17:31",
+      "account": "alev",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ой, да тут все, похоже, кругом е***и… и некоторые даже знают слово \"хамец\"!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324760/#6803194",
+      "archive": ""
+    }
+  ]
+}

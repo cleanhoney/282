@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-11-25",
+      "time": "10:08",
+      "account": "LmD",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: при всей моей нелюбви к ч****м — это еще надо доказать. Озвучивается рассказ только одной стороны. К тем же фактам (труп в квартире, пистолеты, ранения) можно пристроить и совершенно другую историю — братья на улице повздорили с чуваком, убили, затащили в квартиру, оружие подкинули, нападение инсцинировали. Так что, пока не закончено следствие, достоверно известно только о наличии трупа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328067/#6926435",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-25",
+      "time": "12:46",
+      "account": "Genki",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user]:\nЭто называется \"предвзятость подтверждения\".\nУ Николая первое сообщение после бана почему–то было про Новую Зеландию, второе про поляков и грузин, что вполне укладывается в стереотип. Настала очередь е****в и х****в, а тут Агафья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/328159/#6927018",
+      "archive": ""
+    },
+    {
+      "date": "2011-11-25",
+      "time": "15:59",
+      "account": "benia",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Он и на е****в, и на русских батон крошит.\n«Я не расист, я ненавижу все нации одинаково».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/327992/#6927892",
+      "archive": ""
+    }
+  ]
+}

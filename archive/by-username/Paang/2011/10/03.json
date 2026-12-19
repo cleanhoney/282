@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-03",
+      "time": "10:23",
+      "account": "Paang",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Хотел на самом деле почитать но дошел только до\nВсе это, начиная с мифов о «великих русских» писателях, а на самом деле \nе****в (А.Пушкин, Л.Толстой\nи бросил это дело.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/324106/#6778141",
+      "archive": ""
+    }
+  ]
+}

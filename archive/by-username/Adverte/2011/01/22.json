@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-01-22",
+      "time": "23:31",
+      "account": "Adverte",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Построил прапорщик новобранцев в шеренгу.\n Запомните: старший всегда прав. Объясняю на конкретном примере. Рядовой Иванов, назовите какоенибудь число.\n 52.\n Не 52, а 25, болван! Теперь вы, Наливайко!\n 17.\n Не 17, а 71, кретин! Давай ты, Рабинович.\n 33.\n Не 33, а Ты мне, Рабинович, брось свои е*******е штучки!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/302658/#6076056",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-16",
+      "time": "12:41",
+      "account": "Garret",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Нет, блядь, им прораб рукой показывает: \"Слышь, ч***и, кладите плитку отсель и воооон до того желтого дома!\"  Ну и чтото ещё добавляет на русском разговорном об ответственности перед Родиной. Потом все идут пить водку, петь заунывные песни под балалайку и пьяно целоваться с медведями.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320514/#6644628",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-16",
+      "time": "21:20",
+      "account": "Garret",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Лентару вроде принадлежит ж*************у Носику, так что кошер, не?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320617/#6646211",
+      "archive": ""
+    }
+  ]
+}

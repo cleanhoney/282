@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-30",
+      "time": "13:25",
+      "account": "Nixarat",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да, неправильно судить о 10, когда их миллионы. В любой национальности мудаков, наверное, не большинство. Значит, все люди хорошие. Ура! В следующий раз, когда мне будет улюлюкать очередной десяток ч***к, я буду напоминать себе о том, что они отличные ребята.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321617/#6680688",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-30",
+      "time": "17:11",
+      "account": "Nixarat",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: х*******ч в посте о муслимах в Москве. Любимый d3!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/321617/#6681491",
+      "archive": ""
+    }
+  ]
+}

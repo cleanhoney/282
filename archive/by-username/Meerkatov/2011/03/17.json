@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-17",
+      "time": "14:37",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Даркаш Дебоширович Позор.\nЕ***й что ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308215/#6246469",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-17",
+      "time": "14:52",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я всего полчаса русский, а как уже вас, е****в, ненавижу!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/308215/#6246554",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-05",
+      "time": "10:57",
+      "account": "Jonathan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: сказанул бы ты такое в очереди на комиссию райкома — били ногами бы даже пенсионеры–е***и. Популярно бы объяснили и про \"гордиться\" и даже про \"рекламировать\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/314553/#6442588",
+      "archive": ""
+    }
+  ]
+}

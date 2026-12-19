@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-08-11",
+      "time": "16:43",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: прикинуться бедным е****м? О, это будет золотой пост.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320218/#6632695",
+      "archive": ""
+    },
+    {
+      "date": "2011-08-11",
+      "time": "22:40",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: шо, зажал м********м золотишка дармового? :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/320247/#6633598",
+      "archive": ""
+    }
+  ]
+}

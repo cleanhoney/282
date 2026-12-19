@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-22",
+      "time": "15:52",
+      "account": "mugz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: аквЕдук, ч***а не русскай!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325450/#6831706",
+      "archive": ""
+    },
+    {
+      "date": "2011-10-22",
+      "time": "17:06",
+      "account": "immutatus",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: аааа! я понял! в е****х, значит, дело!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325473/#6831785",
+      "archive": ""
+    }
+  ]
+}

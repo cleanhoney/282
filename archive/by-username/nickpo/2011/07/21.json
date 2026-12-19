@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-21",
+      "time": "00:13",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х***ы — тупые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318507/#6573925",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-21",
+      "time": "00:42",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х***л с литовцем обсуждают в Рунете кранты русского мира.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318546/#6573994",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-21",
+      "time": "00:46",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: с литовцами и х*****и. Без их советов в Рунете нам точно ничего не решить. Русские вот такие тупые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318546/#6574006",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-21",
+      "time": "23:05",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тогда не сри на окружающих, е***й. И вымой рот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/318507/#6576635",
+      "archive": ""
+    }
+  ]
+}

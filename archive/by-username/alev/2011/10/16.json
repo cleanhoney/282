@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-10-16",
+      "time": "18:22",
+      "account": "alev",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Когда я готовил к защите свою кандидатскую, мой шеф говорил так: \"Помни, е*******я работа должна быть как две русских…\" Он имел в виду всевозможные \"палки в колёса\", обусловленные излишней \"эмоциональностью\"  некоторых членов ученого совета, коих сам в своё время поимел немало. Вот вам и ответ на вопрос о причинах такого перекоса.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/325057/#6815625",
+      "archive": ""
+    }
+  ]
+}

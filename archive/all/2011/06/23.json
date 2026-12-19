@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-23",
+      "time": "15:27",
+      "account": "Indy_J",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да, а если бы он был е****м, то они бы растянули баннер с Гитлером? Или на поле \"циклон\" бросили? Как думаете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/316179/#6494383",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-23",
+      "time": "16:22",
+      "account": "Iskander",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "who–is–bb: дважды е****и оказывается существуют! Ведь, кто еще может заставить е***я работать в выходной день?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/316248/#6494572",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-23",
+      "time": "20:05",
+      "account": "cpttanka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Для работодателей, вестимо. Видимо, англо–ж*******я закулиса совсем жадная стала — переводчиков нанимать не хочет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/316281/#6495204",
+      "archive": ""
+    }
+  ]
+}

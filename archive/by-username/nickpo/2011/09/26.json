@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-09-26",
+      "time": "05:04",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "В городе Умань е***и избивают украинцев. Ногой в лицо, лопатой по голове и колесом скутера по ноге. И плюются. И начали говорить оскорбительные слова на своём негосударственном языке. Им говорят, выкинь лопату и поговорим, но они убегают. Подожди поговорим, что же ты делаешь? Пошёл за ним, но он где–то делся, а там группа хасидов.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323619/",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-26",
+      "time": "08:58",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это кого ты сейчас говном назвал — е****в или украинцев?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323619/#6758636",
+      "archive": ""
+    },
+    {
+      "date": "2011-09-26",
+      "time": "18:44",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Нет. Это тупое желание переиначить родной язык путём слепого заимствования чего угодно — лишь бы отличаться от клятых м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/323660/#6760660",
+      "archive": ""
+    }
+  ]
+}

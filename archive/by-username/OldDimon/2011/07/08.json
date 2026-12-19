@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-08",
+      "time": "20:03",
+      "account": "OldDimon",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Поскольку е***и — как и пидарасы — склонны приватизировать слова и произвольно объявлять то, что им не нравится, обидным и ущемляющим, как бы я ни назвался\nТеперь я жутко заинтригован. Жаль, что я не гомосексуал, да и е***й только по жене, но чес–слово, что не назову твоё самоопределение обидным и ущемляющим. Гюльчитай, открой личико!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6540317",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-08",
+      "time": "20:08",
+      "account": "OldDimon",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: …от некошерной китайской хавки. Е***и–то доказали, что могут облагородить хоть пустыню, хоть советскую культуру. Но вот убрать политический сортир в центре Москвы им слабо.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317594/#6540335",
+      "archive": ""
+    }
+  ]
+}

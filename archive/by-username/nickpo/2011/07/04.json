@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-07-04",
+      "time": "13:43",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мне как украинцу интересно. И судя по наличию внимания к нему в СМИ, это интересно не только мне. Но и другим украинцам. А гопникам и м********м это неинтересно, я полагаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317122/#6525603",
+      "archive": ""
+    },
+    {
+      "date": "2011-07-04",
+      "time": "14:25",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "М*********е имперцы ненавидят всё украинское на Дёрти. Как стыдно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/317122/#6525737",
+      "archive": ""
+    }
+  ]
+}

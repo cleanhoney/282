@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-03-12",
+      "time": "00:25",
+      "account": "maikl_never",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ноги так росли, что жить в воде уже было невозможно.\nСотни поколений е****в делают обрезание крайней плоти, а опять с ней рождаются. Рыбка, что, умнее е****в?\nНемедленно разобрать на цитаты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307605/#6225603",
+      "archive": ""
+    },
+    {
+      "date": "2011-03-12",
+      "time": "03:27",
+      "account": "maikl_never",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: можно я иносказательно скажу?\n— Плохо жениться на е*******х женщинах. Они такие слабые, часто болеют…\n — А русские женщины не болеют что ли?\n— Русские? Болеют. Но кого это ебет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/307620/#6226018",
+      "archive": ""
+    }
+  ]
+}

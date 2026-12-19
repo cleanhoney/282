@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2011-06-19",
+      "time": "21:37",
+      "account": "Caseman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: опять ж**ы на dirty со своими странными словечками.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315857/#6484457",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-19",
+      "time": "21:37",
+      "account": "Caseman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ж*д детектед",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315857/#6484459",
+      "archive": ""
+    },
+    {
+      "date": "2011-06-19",
+      "time": "21:38",
+      "account": "Caseman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ты просто пархатый ж****а, признайся.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/315857/#6484466",
+      "archive": ""
+    }
+  ]
+}
