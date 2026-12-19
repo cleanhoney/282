@@ -322,6 +322,7 @@ a.n:hover{text-decoration:underline dotted}
 .seg button:hover{border-color:var(--accent);position:relative}
 .seg button.on{background:var(--accent);border-color:var(--accent);color:#fff;position:relative}
 .stats-controls .reset{font-size:13px}
+.stats-controls .reset[hidden]{display:none}
 .stats-controls input[type=date].filled{border-color:var(--accent);background:var(--accent-soft)}
 /* user.html: the dates shown, with a cross that drops them */
 .range-chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 4px 0 10px;border-radius:13px;
