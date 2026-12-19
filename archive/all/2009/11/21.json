@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-21",
+      "time": "05:31",
+      "account": "MaxMVP",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Бляди и ч***и, две извечные беды России… я ничего не путаю?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262559/#5054282",
+      "archive": ""
+    },
+    {
+      "date": "2009-11-21",
+      "time": "16:28",
+      "account": "MixSander",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Вообще–то, граждане, такая заява Алиева не может быть не согласована с кем–то большим и мощным. В данном случае кивать на Штаты, мне кажется, смысла нет. Посудите сами. Армянское лобби в США — второе после е********о, и вряд ли х********ы извлекут из этого какой–нибудь good.\nRussia? Тоже маловероятно. Ибо тогда конфликт может перестать быть локальным, распространится на весь Кавказ и примет густо–зеленую религиозную окраску.\nТаким образом, остается… Страшно, да? Китай.\nПомимо политических плюсов, Чайна заимеет и экономические, в том числе и Антинабукко.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262658/#5054660",
+      "archive": ""
+    }
+  ]
+}

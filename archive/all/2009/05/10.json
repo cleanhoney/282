@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-05-10",
+      "time": "00:19",
+      "account": "mooomr",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nТа нi! Я ж цую хлiбнину едав — iжа як iжа. Тiлькi смак дюжэ м*********й, як з блэвоти. Но iсти цэ вазможнэ\n\nЭх Коляна б сюда… Да чтоб Попова…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252983/#4842663",
+      "archive": ""
+    },
+    {
+      "date": "2009-05-10",
+      "time": "21:44",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Изношенные трубы, изношенные трубы… Причём тут трубы–то? Это фашисты и левые радикалы.  Ну и е***и, само собой, но об этом пока еще рано говорить",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/253024/#4843183",
+      "archive": ""
+    }
+  ]
+}

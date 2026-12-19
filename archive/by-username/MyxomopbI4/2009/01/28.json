@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-01-28",
+      "time": "18:43",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да, действительно. Вопрос, наверное к [user]. Или к е****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/247501/#4744587",
+      "archive": ""
+    },
+    {
+      "date": "2009-01-28",
+      "time": "23:59",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну да. Забыли денег потребовать. Извините, мне неприятен этот разговор. Бог (или Б–г, по–вашему) е*******м гешефт–махерам судья.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/247501/#4744988",
+      "archive": ""
+    }
+  ]
+}

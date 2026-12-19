@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-21",
+      "time": "00:05",
+      "account": "genavv",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Религия — убежище слабых? Рабов?\nПочему ж тогда ислам так консолидирует всех ч***к?\nЭта мразь делает свой оплот там, где он не должен быть. А религия здесь ни причём!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264455/#5097897",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-21",
+      "time": "00:10",
+      "account": "genavv",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Без паники!\n Хочешь, что б твои дети жили в Ч********е? Или когда этим прочно заштыняет съебать в Америку–Израиль?\nТак многие считают, а потом блядь нам всё восстанавливать",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264455/#5097904",
+      "archive": ""
+    }
+  ]
+}

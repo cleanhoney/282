@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-03-04",
+      "time": "17:58",
+      "account": "DMTRYO",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Хорошая отмазка! Рынок, оказывается бывает хороший, а бывает хреновый. Адаму Смиту такая классификация понравилась бы. И у нас как раз хреновый. Об этом надо было сразу народу сказать — может быть, СССР не развалился бы.\nА вместо этого говорили \"аналогичный труд в западных странах стоит на порядок дороже\", \"м*****ь съел твое сало\" и т.д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/249455/#4779101",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-08",
+      "time": "13:11",
+      "account": "yaranga",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Автор статьи однозначно мудак — свалил туда, где бабло, а теперь оттуда поливает свою малую родину ж****м, делает нам тут интеллигента, которому воняет его родной коровник. Зачем такое сюда постить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263700/#5078424",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-08",
+      "time": "14:00",
+      "account": "luminiscent",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Так это я у тебя хочу спросить, кто троллям сливает акки, благодаря чему БД превращаетсяпревращаетсяпрев ращается в политическую помойку из х***осрачей, новостных лент и умников, которые сидя на Ямайке учат как надо жить в России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263695/#5078568",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-08",
+      "time": "17:58",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это антинаучно! Е****в 7000 лет назад ещё не было. Зато уже были прото–укры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263718/#5079074",
+      "archive": ""
+    }
+  ]
+}

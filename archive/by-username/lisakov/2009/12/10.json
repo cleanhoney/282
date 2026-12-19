@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-10",
+      "time": "18:07",
+      "account": "lisakov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Или это таки вы так намекаете шо вы е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263884/#5082399",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-10",
+      "time": "18:52",
+      "account": "lisakov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ни в коем случае.\nПошутить про е****в люблю (привет, Одесса :)).\nНо отношусь к ним очень доброжелательно.\nСтереотипных е***в–жмотов даже не видел ни разу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263884/#5082510",
+      "archive": ""
+    }
+  ]
+}

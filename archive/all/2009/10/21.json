@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-10-21",
+      "time": "01:07",
+      "account": "Doj",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это эпизод с руководителем обороны — Фоминым. Когда его выдал один из пленных как комиссара и е***я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260928/#5014700",
+      "archive": ""
+    },
+    {
+      "date": "2009-10-21",
+      "time": "14:04",
+      "account": "Qumnica",
+      "community": "music",
+      "kind": "comment",
+      "quote": "[user]:\nне, я ч***а. (–;",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260544/#5015129",
+      "archive": ""
+    }
+  ]
+}

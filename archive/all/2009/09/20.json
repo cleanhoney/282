@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-09-20",
+      "time": "11:52",
+      "account": "prosto_mihail",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "У чехов пиво хорошее, а французов вино, поэтому и пьют там больше, но там пьют правильно, а у нас алкаши бухают водку и это в лучшем случае, совсем опустившиеся личности могут и технические ж******и пить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/259362/#4977651",
+      "archive": ""
+    },
+    {
+      "date": "2009-09-20",
+      "time": "12:55",
+      "account": "joshi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"аз есьм\" = \"я есть\". То есть ты утверждаешь, что \"ты есть бесовщина\".\n\nОбъясни мне, ч***е нерусской, что ты пытался поиметь в виду?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/259328/#4977691",
+      "archive": ""
+    }
+  ]
+}

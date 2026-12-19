@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-02-11",
+      "time": "12:57",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***и хуже х****в, но лучше грузин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/248282/#4757924",
+      "archive": ""
+    },
+    {
+      "date": "2009-02-11",
+      "time": "13:48",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Х***ы хуже грузин, но лучше е****в.\nТак пойдет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/248282/#4758004",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-09",
+      "time": "16:56",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n…кстати, когда читаю их имена/отчества, неизменно думаю, что или они группируются по национальному признаку, или законы статистики иногда не действуют…\nЧто–нибудь слышали про «4,5 года борьбы против лжи, глупости и коварства»?\nВаш коллега уже тогда говорил о е*******й угрозе.\nУвольте от дальнейшего диалога.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/261903/#5037468",
+      "archive": ""
+    }
+  ]
+}

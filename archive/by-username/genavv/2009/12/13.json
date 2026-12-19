@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-13",
+      "time": "15:45",
+      "account": "genavv",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Зачем вы вешаете эти картинки:\nфу, бля, ч***иобразины!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264037/#5086248",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-13",
+      "time": "15:55",
+      "account": "genavv",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Коммент не тупой.\nЯ знал 20 е****в, у меня только 1 друг е*******й национальности, 19 из 20  полное говно.\nНа самок черномазых не стоит вообще.\nА минусыплюсы  ваше право!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264037/#5086268",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-13",
+      "time": "16:02",
+      "account": "genavv",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Суперская диалектика! Далеко пойти с такой.\nПочему у меня есть друзья других национальностей?\nКстати, я тоже не очень русский, но ч***к вроде во мне нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264037/#5086278",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-09-09",
+      "time": "09:47",
+      "account": "jAN",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: У меня предложение с элементами новизны: а давайте во время беседы не менять обсуждаемые тезисы!\n\n\"Например произошло землетрясение с завалами\" и \"авария с заражением местности малой площади с небольшим колвом пострадавших\" — разные вещи.\n\nИ, блядь, что это за е******оворонежские штучки отвечать вопросом на вопрос да ещё и не по теме? Я поднял вполне однозначные вопросы, причём тут раздувание событий прессой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258695/#4963947",
+      "archive": ""
+    }
+  ]
+}

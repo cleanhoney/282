@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-03-25",
+      "time": "17:28",
+      "account": "Antardhan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "sky–in–life: странным образом, х*********й уже давненько не было. Вам не кажется? Разборки есть по поводу ВОВ или ещё каких вещей в стиле \"как нам обустроить Россию\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/250541/#4799540",
+      "archive": ""
+    },
+    {
+      "date": "2009-03-25",
+      "time": "17:37",
+      "account": "Antardhan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "sky–in–life: да! Конечно! Предлагаю изо всех сил! М*****и — дураки!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/250541/#4799561",
+      "archive": ""
+    }
+  ]
+}

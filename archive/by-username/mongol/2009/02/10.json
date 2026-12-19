@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-02-10",
+      "time": "14:32",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Знаете, здесь волной проходит: \"надоел х*******ч, надоело про Грузию …\"\nНаплюйте на это. Острые темы не могут надоесть. В любом случае это лучше, чем посты про оригами и нямок.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/248218/#4756652",
+      "archive": ""
+    }
+  ]
+}

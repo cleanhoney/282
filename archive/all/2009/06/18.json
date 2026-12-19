@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-06-18",
+      "time": "18:51",
+      "account": "clon51",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: точно не х***ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/255078/#4883030",
+      "archive": ""
+    },
+    {
+      "date": "2009-06-18",
+      "time": "19:15",
+      "account": "shocker",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "бывает типа х*******ч, дааа (затянулся)\nне ну ещё бывает крутой холивар, вроде как пингвины vs пандыыыы (затянулся)\nа этот прикол как назвать\nтипа алкоманы против нарколиков? хыхыххххы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/255070/#4883059",
+      "archive": ""
+    },
+    {
+      "date": "2009-06-18",
+      "time": "22:27",
+      "account": "maggen",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"Я же сказал, что е***и не успеют не хера…\" Эскадра боевых дредноутов из﻿ созвездия Большого Пса идут на Тель–Авив!!! \"Красиво идут…\" Написал Geofizic",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/255096/#4883223",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-10-10",
+      "time": "01:48",
+      "account": "AlexRWS",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Откуда у них ж****е пули?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260390/#5000709",
+      "archive": ""
+    },
+    {
+      "date": "2009-10-10",
+      "time": "23:36",
+      "account": "adv",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ололо! Надо меру знать. А то дойдем до того что для историчности придется Невский по колено ж*****и говнами залить и болота с осиновыми рощами за Обводным отреставрировать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260356/#5001365",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-06-27",
+      "time": "00:19",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мойша, ви таки сами говорили: на вашу е*******ю хитрожопость найдётся кенийский барак.\n\nТак может лучше сразу из амурского кедра Храм–то строить? Понятно, что Кижи получатся, и естественно, что топором вместо моген–довида крест православный сподручнее изготовить. Так, может, так оно и лучше для е********о народа? И шепчет, шепчет вам ваш е*******й будда на ушко: не б–у–у–дет вам счастья на басурманской крови, не б–у–у–дет вам гешефту на курсе доллара. Покуп–а–ай юани. Покуп–а–ай рубли. А вы и не слышите :(",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/255463/#4890015",
+      "archive": ""
+    },
+    {
+      "date": "2009-06-27",
+      "time": "08:45",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***и очень рады тому, что вы искренне считаете, что это они виноваты в том, что вы не умеете вникнуть в тонкости подписываемого договора.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/255463/#4890148",
+      "archive": ""
+    },
+    {
+      "date": "2009-06-27",
+      "time": "12:15",
+      "account": "deff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: — Васильиваныч, ты чо е***й? — Видите ли, Пётр…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/255481/#4890254",
+      "archive": ""
+    }
+  ]
+}

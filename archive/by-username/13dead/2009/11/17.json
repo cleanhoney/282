@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-17",
+      "time": "13:37",
+      "account": "13dead",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ой, кто же эти бяки, что устроили революцию, гражданскую войну, вторую мировую, перестройку… обычно в этом обвиняют ж***в и массонов, поведайте нам, кто эти загадочные личности в вашем случае?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262217/#5048168",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-06-04",
+      "time": "11:34",
+      "account": "pramax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: нет, конечно, холокост это добрая беседа милейших гестаповцев с е*****и, с целью вразумления их самостоятельно, без лишнего шума отдать все свои накопления и имущество на строительство Третьего рейха.\nПросто посмели спорить, жалкие людишки!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/254313/#4868231",
+      "archive": ""
+    },
+    {
+      "date": "2009-06-04",
+      "time": "12:00",
+      "account": "lezvie",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это мягко говоря не совсем правда. Дело в том, что за их имущество е****м предлагали компенсацию. Просто их не устроил ее РАЗМЕР :)\nТак что посмели они не спорить — а ТОРГОВАТЬСЯ!\nА это большая разница!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/254313/#4868278",
+      "archive": ""
+    },
+    {
+      "date": "2009-06-04",
+      "time": "12:37",
+      "account": "Chertopoloh",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: исходя из логики указанной статьи, причина холокоста должна изложена так — \"решительный отказ амбициозных е****в от выполнения умеренных требований Германии\". Под умеренными требованиями в данном случае подразумевается просьба незамедлительно и тихо, не напрягая международную общественность, умереть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/254313/#4868343",
+      "archive": ""
+    }
+  ]
+}

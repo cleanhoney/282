@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-09-02",
+      "time": "09:29",
+      "account": "alarih",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Думаю е****в это не удивит: \"алию гимель\" они сами себе предсказывали уже фиг знает сколько сотен лет назад, так что все пока идет по плану.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258426/#4955617",
+      "archive": ""
+    },
+    {
+      "date": "2009-09-02",
+      "time": "11:54",
+      "account": "na100ika",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ему вообще не везет. Клички: Писяй, Кролик, Киндер сюрприз. Его объявили: Е****м, Геем, Американским проектом. Но это ложь, конечно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258436/#4955792",
+      "archive": ""
+    }
+  ]
+}

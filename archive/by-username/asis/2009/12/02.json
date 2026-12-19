@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-02",
+      "time": "21:26",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: про рейсы Москва  Вена, Ленинград  Вена, именуемые в простонародии \"ж*****з\" разве не знаешь? Вот так и покидали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263356/#5071327",
+      "archive": ""
+    }
+  ]
+}

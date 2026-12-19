@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-08-09",
+      "time": "11:43",
+      "account": "Goodwin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Папа Карло, сумевший щедро  позолотить ч***у, нам пока неизвестен. А так хочется послушать его истории, полные\nнародного юмора и житейской мудрости, о его связях и источниках дохода. И что бы шарманка играла.\nКстати, о чем пока не догадывается мадам Бабосюк  патриарх на заднем плане не настоящий, а нарисован на куске старого холста.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/257309/#4931376",
+      "archive": ""
+    },
+    {
+      "date": "2009-08-09",
+      "time": "13:42",
+      "account": "stopmashina",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Позолотить ч***у\"  это ж надо!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/257309/#4931475",
+      "archive": ""
+    }
+  ]
+}

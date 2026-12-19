@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-06-22",
+      "time": "12:00",
+      "account": "noomiak",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Видимо так выглядят е*******е трансформеры.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/255236/#4885731",
+      "archive": ""
+    },
+    {
+      "date": "2009-06-22",
+      "time": "14:34",
+      "account": "Frun",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А еще на дерти можно узнать, что Эйнштейн это \"ж***к, который украл чужие патенты\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/255218/#4885844",
+      "archive": ""
+    }
+  ]
+}

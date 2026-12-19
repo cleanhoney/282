@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-10-24",
+      "time": "10:02",
+      "account": "YNK",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: этож надо издать специальный разговорник по х********у для сицилийской мафии. чтоб клятые неаполитанцы усвоили, что есть специализированные бригады Touristo hohlato с большим опытом как поделить остров (Змеиный), полуостров (Италия кстати тоже полуостров), и вообще весь Интернет",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/261111/#5019006",
+      "archive": ""
+    },
+    {
+      "date": "2009-10-24",
+      "time": "21:42",
+      "account": "YNK",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ага все понятно: на фото значит е***и прищурились",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/261141/#5019551",
+      "archive": ""
+    }
+  ]
+}

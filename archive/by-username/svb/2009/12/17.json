@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-17",
+      "time": "17:56",
+      "account": "svb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ты же уверял, что по женской линии у тебя всё пучком, значит, ты е***й–полнокровка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264276/#5093383",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-17",
+      "time": "23:53",
+      "account": "svb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а давай ты напишешь раввину и спросишь — являешься ли ты е****м или только четвертькровкой? Ответ поместим здесь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264276/#5094046",
+      "archive": ""
+    }
+  ]
+}

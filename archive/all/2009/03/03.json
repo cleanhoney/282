@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-03-03",
+      "time": "00:16",
+      "account": "Gerbitsid",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Запретить охоту, которой и так не существует (бельки), это примерно как сейчас запретить пассажироперевозки на дирижаблях в связи с их опасностью, вроде все согласны, но и смысла нет. Да и назвать охотой на серков, вылавливание х****ш и \"выдерживание\" их, как–то сложно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/249381/#4777542",
+      "archive": ""
+    },
+    {
+      "date": "2009-03-03",
+      "time": "12:06",
+      "account": "Slameny_Hubert",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А кто за ярлыком на княженье в Орду ездил? Е***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/249380/#4777813",
+      "archive": ""
+    }
+  ]
+}

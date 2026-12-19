@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-03",
+      "time": "11:06",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ценность его предсказаний — не в их истинности, а в их наличии. Коля — посол людей без интернета в интернете. Ты его предсказания послушай, и сразу поймёшь, чего токарь ждёт от жизни, в чём сварщик видит своё счастье. Я вот слушаю и охуеваю. Но всё равно интересно. А количество растёт — так это там в офф–лайн–России нарастает недовольство украиной и ж****и. Его Коля и индицирует.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263411/#5072109",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-03",
+      "time": "23:50",
+      "account": "samba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "и опять, поди, ни телепорта, ни ветки метро до калининграда, ни тебе чартерных рейсов до завалящего аеродрома гденибудь на задворках. тьфу на вас, м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263460/#5073271",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-09-21",
+      "time": "08:00",
+      "account": "botinok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: У них своя правда.\nВор должен в тюрьме сидеть, а е***й должен шабес соблюдать.\nИ грехи других е****в, по их мнению, ведут к бедам для всего народа.\nАревим, понимаешь ли, зе–базе.\n\nА то, что дармоеды, это конечно позор.\nДавно пора перестать их кормить, пусть работают. Этого Тора не запрещает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/259106/#4978336",
+      "archive": ""
+    },
+    {
+      "date": "2009-09-21",
+      "time": "19:02",
+      "account": "dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не могу молчать! Е***и! Пошто весь мир в ядреную катастрофу ввергнуть хотите?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/259424/#4978951",
+      "archive": ""
+    }
+  ]
+}

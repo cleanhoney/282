@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-11",
+      "time": "17:09",
+      "account": "tacostand",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Специально, чтобы сделать тебе приятное, скажу: заплатили!\nМного?\n\nМожно ведь написать \"бей ж***в!\", \"Рашка — говняшка!\" или \"Apple — ацтой!\"\nМожно, конечно. Если ты идиот. Ты мне не кажешься идиотом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263938/#5083993",
+      "archive": ""
+    }
+  ]
+}

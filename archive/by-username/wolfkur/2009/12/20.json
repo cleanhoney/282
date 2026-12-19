@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-20",
+      "time": "16:54",
+      "account": "wolfkur",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: е***и не решатся на самоубийство. им намного легче, да и привычнее уехать. другое дело, что нет никаких гарантий, что их к тому времени будут где–то ждать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264460/#5097379",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-20",
+      "time": "16:56",
+      "account": "wolfkur",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: тогда и е****в не было в планах. была бы ихней, если бы они в какой–то момент не решили съехать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264460/#5097384",
+      "archive": ""
+    }
+  ]
+}

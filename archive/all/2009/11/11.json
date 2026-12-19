@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-11",
+      "time": "02:22",
+      "account": "andreyvo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: генерал–майор Ж****в приказал своим подчиненным \"рашка–валить–друг–друга\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/261960/#5039641",
+      "archive": ""
+    },
+    {
+      "date": "2009-11-11",
+      "time": "17:02",
+      "account": "Shinjeshe",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: надеюсь ж******ь в банке не испортит нам впечатлений от просмотра. Главное, конечно, смотреть в хорошей компании :)\n[image: https://cdn.jpg.wtf/futurico/pit/dirty/1/2009/11/11/26905-170241-4f3446b2069d94e941d10bb6438f4825.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262008/#5040369",
+      "archive": ""
+    }
+  ]
+}

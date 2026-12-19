@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-08-25",
+      "time": "06:00",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А древнеукры их тогда уже ели!\n\nНет, не е****в. Е****в тогда ещё не было.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258006/#4946722",
+      "archive": ""
+    },
+    {
+      "date": "2009-08-25",
+      "time": "06:28",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Признавайся, кого ели твои предки до е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258006/#4946738",
+      "archive": ""
+    }
+  ]
+}

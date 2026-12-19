@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-28",
+      "time": "10:52",
+      "account": "OldPepper",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Один из функционеров Движения против нелегальной иммиграции (ДПНИ) опубликовал в своем блоге заявление, сделанное от имени националистической группировки Combat 18.\n\n«Мы, боевая автономная группа Combat 18, берем на себя ответственность за подрыв «Невского экспресса.\n\nА что они мирно пашущий поезд уже второй раз взрывают?\nВ нем ч***к катают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263119/#5064572",
+      "archive": ""
+    }
+  ]
+}

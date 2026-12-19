@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-02-11",
+      "time": "16:23",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***и без мацы сходят с ума:\n[image: https://cdn.jpg.wtf/futurico/pit/dirty/1/2009/02/11/8786-162341-1d05b4b32805a3d7ecf35bf166a7339d.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/248282/#4758365",
+      "archive": ""
+    },
+    {
+      "date": "2009-02-11",
+      "time": "21:46",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***и с \"Эха Мацы\" на аудиенции у кормилицы:\n[image: https://cdn.jpg.wtf/futurico/1c/d9/1369440580-1cd9dab5567d750ac5db7bac56dc2061.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/248282/#4758834",
+      "archive": ""
+    }
+  ]
+}

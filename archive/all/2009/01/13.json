@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-01-13",
+      "time": "17:48",
+      "account": "Green_Parrot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "МИД РФ назвал обвинения в антисемитизме искусственными.\n\n\"Это все ж*******е происки!\" — заявил официальный представитель\nМИД России Андрей Нестеренко.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/246574/#4729575",
+      "archive": ""
+    },
+    {
+      "date": "2009-01-13",
+      "time": "23:39",
+      "account": "Serduchka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: никпо тошнило от 2х вещей: от е****в и украинцев. Это все потому, что он был украинским е****м. А ты откуда родом? :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/246605/#4729896",
+      "archive": ""
+    }
+  ]
+}

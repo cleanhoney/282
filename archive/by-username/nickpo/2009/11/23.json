@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-23",
+      "time": "05:22",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nПо многим ездил я местам\nИ понял я, не без печали:\nЕ****в любят только там,\nГде их ни разу не встречали.\n\n©Губерман",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262682/#5056359",
+      "archive": ""
+    }
+  ]
+}

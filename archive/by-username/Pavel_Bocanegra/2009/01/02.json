@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-01-02",
+      "time": "22:17",
+      "account": "Pavel_Bocanegra",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В талмуде также написано что девочки гои могут насиловаться с 3х лет е*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/246108/#4721665",
+      "archive": ""
+    },
+    {
+      "date": "2009-01-02",
+      "time": "23:15",
+      "account": "Pavel_Bocanegra",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Можешь его не слушать. Вот ещё пару строк из талмуда:\nLibbre David 37: \"Если е***ю предоставят слово для объяснения какой либо части книги раввина, он должен давать только лживые объяснения. Тот,кто когда либо нарушит этот закон будет умервщлён.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/246108/#4721733",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-20",
+      "time": "12:01",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Плакать? Я радуюсь. У нас тут как раз есть правильная территория для е****в — ЕАО.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264460/#5097054",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-20",
+      "time": "14:55",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тогда хуйли ж ты выёживаешься? Сиди молчи — это не твоя война. Или таки твоя? Коль так, приступай к вырезанию е****в и поляков, а не только м******й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264435/#5097243",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-20",
+      "time": "16:04",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Рожать ему новых е********в Пушкин будет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264460/#5097317",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-20",
+      "time": "17:51",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Гойская твоя душонка трусливо вопит в самый неподходящий момент. Из благородного защитника е****в с полноценной кровью ты превратился в жалкого в своём убожестве гойского подпевалу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264460/#5097453",
+      "archive": ""
+    }
+  ]
+}

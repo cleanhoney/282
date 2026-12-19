@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-09-01",
+      "time": "00:01",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Сразу видно — е*******й интеллигент–очкарик дрожащей рукой (другой прижимает к себе узи) выводит квинтэссенцию арабо–израильских взаимоотношений: \"арабам — жопа\". Что это означает? Чья жопа? Жопа — ну максимум очень плохо. Жалкая надпись дает возможность маневра, ибо жопа не имеет четкого определения, ну постреляли через забор — вроде жопа им? Нет, русский выразился бы по другому — русские народ крайностей — \"Арабам — пиздец\". Не какая–то вялая жопа. Окончательно и бесповоротно. Все сказано. Возврата нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258345/#4953973",
+      "archive": ""
+    },
+    {
+      "date": "2009-09-01",
+      "time": "09:33",
+      "account": "ArthurN",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Землю — е****м! арабам — жопа!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258345/#4954159",
+      "archive": ""
+    }
+  ]
+}

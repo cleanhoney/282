@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-04-08",
+      "time": "18:23",
+      "account": "YNK",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: м******м алейкум :) Сен кандай (как дела)? Джакжи (хорошо)? Отвечать надо всегда  джакжи :)\nБольше ничего и не требуется. А вот еще, надо выучить эту команду: орусча айт! т.е. порусски говори :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/251425/#4815024",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-08",
+      "time": "18:39",
+      "account": "YNK",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: алейкум м******м :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/251425/#4815044",
+      "archive": ""
+    }
+  ]
+}

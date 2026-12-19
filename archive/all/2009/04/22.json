@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-04-22",
+      "time": "12:07",
+      "account": "Славик",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user], просто написав неправильно ни при чем, ты как бы обвинил е****в. Вот они и негодуют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252174/#4827504",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-22",
+      "time": "14:13",
+      "account": "archer",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мне кажется, минусуют не настоящие, негодные е***и — по моему опыту, у реальных чуство юмора есть.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252174/#4827652",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-22",
+      "time": "23:29",
+      "account": "kurnosor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Помнится, один активный е***й нетрадиционной религиозной орентации в свое время менял из синагоги пинками погнал.\nСойчас конечно таких буйных мало, вот и …",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252186/#4828050",
+      "archive": ""
+    }
+  ]
+}

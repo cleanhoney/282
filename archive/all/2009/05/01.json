@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-05-01",
+      "time": "04:35",
+      "account": "Stan07",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: если нет, то х***ы должны это исправить!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252530/#4835884",
+      "archive": ""
+    },
+    {
+      "date": "2009-05-01",
+      "time": "11:38",
+      "account": "Dimkin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Сначала прочитал в верхнем левом углу \"идиотизм и е***и\"…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252590/#4835985",
+      "archive": ""
+    }
+  ]
+}

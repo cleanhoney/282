@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-05",
+      "time": "00:14",
+      "account": "wanokin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А ракетные шахты уничтожили? Я был в музее РВСН, и видел фотографии  Боже ж мой, какими мерзкими ухмылками светились рожи американских экспатов, которые с огромным удовольствем смотрели, как \"тупые х***ы\" режут ракеты и заливают шахты бетоном",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263533/#5075117",
+      "archive": ""
+    }
+  ]
+}

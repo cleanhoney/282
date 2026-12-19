@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-01-27",
+      "time": "01:08",
+      "account": "YNK",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Lingua latina non penis canina est «латинский язык — не хуй собачий», означает неимоверную трудность изучения латыни и большую крутость ее освоивших. а вы тут про каких то скандинавов, которые не только не дружат со славянами, но и ваще бялоруса от х***а отличить не могут",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/247389/#4742548",
+      "archive": ""
+    },
+    {
+      "date": "2009-01-27",
+      "time": "16:37",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "С этого дня не смеюсь над х*****и. Жалеть буду.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/247435/#4743114",
+      "archive": ""
+    },
+    {
+      "date": "2009-01-27",
+      "time": "18:54",
+      "account": "luke",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "потешные к****ы..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/247440/#4743298",
+      "archive": ""
+    }
+  ]
+}

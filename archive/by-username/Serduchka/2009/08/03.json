@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-08-03",
+      "time": "15:23",
+      "account": "Serduchka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: >>  а РСФСР приняла декларацию независимости от СССР и союзных республик\nзгоден, у всьому знову винні \"м*****і\".  Щоб їх грець тримав незалежними! :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/257042/#4925241",
+      "archive": ""
+    },
+    {
+      "date": "2009-08-03",
+      "time": "15:54",
+      "account": "Serduchka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: потрібно, їм натякнути на китайців. \"М*****і\" полюбляють бути першими, а якщо вони об'єднаннаються з китаем, будуть гарантованими \"Намбер Ван\"! Уявляешь собі їх задоволення? :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/257042/#4925291",
+      "archive": ""
+    }
+  ]
+}

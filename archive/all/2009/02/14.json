@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-02-14",
+      "time": "13:17",
+      "account": "homola",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Грузинский народ очень любит русских… … И после войны в этом плане ничего не изменилось. Грузия — толерантная страна, здесь никогда не было е*******х погромов, например.\n\nИспытываю стыд за погромы и то, что не люблю грузинов так как они меня.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/248495/#4762052",
+      "archive": ""
+    },
+    {
+      "date": "2009-02-14",
+      "time": "18:29",
+      "account": "Rolf",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну Царь–пушка не в счет. Она стрелять не умеет :–)\n\nЦарь–Колокол не слышен поломатый,\nЦарь–Пушка не стреляет, мать ети.\nИ ясно, что е***и виноваты —\nОсталось только летопись найти.\n\n© Губерман.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/248498/#4762271",
+      "archive": ""
+    }
+  ]
+}

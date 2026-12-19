@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-08-01",
+      "time": "00:39",
+      "account": "MarvinHeemeyer",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ж********я у вас Говинда… Пойдете в химвойска служить…©",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256953/#4923281",
+      "archive": ""
+    },
+    {
+      "date": "2009-08-01",
+      "time": "06:27",
+      "account": "SergKz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: показалось сначала что он в косоворотке. Пригляделся — вроде нет, но сходство явное. Тоже х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256939/#4923343",
+      "archive": ""
+    },
+    {
+      "date": "2009-08-01",
+      "time": "10:25",
+      "account": "mertvaya_soba4ka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: тогда уж х******а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256939/#4923374",
+      "archive": ""
+    },
+    {
+      "date": "2009-08-01",
+      "time": "19:37",
+      "account": "Inga",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну, по крайней мере этим они точно гордиться могут. А вот в эрефии и с этим некоторый напряг. Со «свободой». Зато «в России» можно писать сколько угодно, что даёт, безусловно, ощущение чёткого своего превосходства над мерзкими х*****и, не так ли? )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256943/#4923560",
+      "archive": ""
+    },
+    {
+      "date": "2009-08-01",
+      "time": "23:00",
+      "account": "Dimonuch",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ощущение чёткого своего превосходства над мерзкими х*****и\n\nза что ты их так не любишь?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256943/#4923619",
+      "archive": ""
+    }
+  ]
+}

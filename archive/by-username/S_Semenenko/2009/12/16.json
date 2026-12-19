@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-16",
+      "time": "11:03",
+      "account": "S_Semenenko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Нелегальные М*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264200/#5090726",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-16",
+      "time": "11:12",
+      "account": "S_Semenenko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ж****й х***л?\nИ с каких пор у тебя деарея? Что нарвался со своими разжигающими разговорчиками до ФСБ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264200/#5090748",
+      "archive": ""
+    }
+  ]
+}

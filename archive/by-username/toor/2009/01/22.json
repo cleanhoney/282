@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-01-22",
+      "time": "14:12",
+      "account": "toor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"Да, вы правильно поняли, сейчас будет нечто на вечнозелёную е*******ю тему.\"\nСкука смертная, а автор её так и не вышел из школьного возраста. Вернее, вышел, но не до конца.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/246940/#4738410",
+      "archive": ""
+    }
+  ]
+}

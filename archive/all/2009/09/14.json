@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-09-14",
+      "time": "04:28",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "andreyvo: не утомился, чикано? ты хоть тресни, но славы Николая тебе никогда не видать.\n*красным выдели сам, можешь ж***о.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/259017/#4969360",
+      "archive": ""
+    },
+    {
+      "date": "2009-09-14",
+      "time": "21:10",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Смирение Николая пред судьбою, подобно смирению Иова. Но это кажущееся подобие имеет обратную сторону. Грузия — одна штука. Украина — одна штука. Вы, блядь, представляете СКОЛЬКО МАРОК у Николая?!! Dirty захлебнется в филателистической волне. Вы еще будете молить о живительном глотке х********а!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/259055/#4970050",
+      "archive": ""
+    }
+  ]
+}

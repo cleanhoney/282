@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-17",
+      "time": "11:06",
+      "account": "zagrebelion",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: какая замечательная логика! У меня вот в холодильнике второй год лежит х********я перцовка, но это ведь не значит, что другого бухла в доме не побывало, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262382/#5047982",
+      "archive": ""
+    },
+    {
+      "date": "2009-11-17",
+      "time": "13:37",
+      "account": "13dead",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ой, кто же эти бяки, что устроили революцию, гражданскую войну, вторую мировую, перестройку… обычно в этом обвиняют ж***в и массонов, поведайте нам, кто эти загадочные личности в вашем случае?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262217/#5048168",
+      "archive": ""
+    },
+    {
+      "date": "2009-11-17",
+      "time": "17:39",
+      "account": "wolfkur",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: таким вот незатейливым образом русские избавлялись от е********о засилия в стране (:",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262381/#5048463",
+      "archive": ""
+    },
+    {
+      "date": "2009-11-17",
+      "time": "20:48",
+      "account": "North",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "таким вот незатейливым образом русские избавлялись от е********о засилия в стране (:\n  Написал [user], 17.11.2009 в 17.39\n\nВ данном случае пикантность ситуации в том, что господа пrавозащитной национальности единогласно избавились от русской тещи Сичкина.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262381/#5048737",
+      "archive": ""
+    }
+  ]
+}

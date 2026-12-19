@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-05-14",
+      "time": "01:42",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вам, х****м, не впервой тырить нефтегаз. Замри и прислушайся к своему организму — глубинная этническая сущность подскажет тебе, что делать. Рой землю! Гири золотые!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/253019/#4845969",
+      "archive": ""
+    },
+    {
+      "date": "2009-05-14",
+      "time": "16:06",
+      "account": "Shir_man",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: и е***и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/253227/#4846678",
+      "archive": ""
+    }
+  ]
+}

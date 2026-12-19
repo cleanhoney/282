@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-07-20",
+      "time": "02:17",
+      "account": "dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Какой милый и дружелюбный х********ч сегодня выдался. Как говорил один великий серб — ем и нахваливаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256394/#4911353",
+      "archive": ""
+    },
+    {
+      "date": "2009-07-20",
+      "time": "14:52",
+      "account": "former",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Как же так? Ведь во всех первоисточниках написано, что всех троих грохнули е***и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256328/#4911768",
+      "archive": ""
+    },
+    {
+      "date": "2009-07-20",
+      "time": "18:20",
+      "account": "MarvinHeemeyer",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ж***и вперед!\n[image: http://www.svetolab.ru/neon/neon_mech.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256442/#4911954",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-20",
+      "time": "09:51",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Э–э–э, как бы так начать разговор, чтоб не оскорбить никого…\nСкажем, ослиный хуй тебе в глотку, лижи яйца у ч***к рыночных, тупорылая портовая блядь. Ты уж прости, я дилетант.\nКстати, к чему я это… А да, у меня вопрос.\nДавай драму замутим на дёрти, тут по–моему не было ещё.\nСлушай, а тебе ди7айн кто?\nВы с ним, наверное, строили любовьtm, а мерзкая [user] всё испортила и отбила его у тебя?Расскажи нам, мы прямо всех осудим, кто не прав.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262559/#5052428",
+      "archive": ""
+    },
+    {
+      "date": "2009-11-20",
+      "time": "12:26",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Аллах–то здесь при чём?\nЭто всё адаты(традиционные обычаи народов, объединяемых русскими под сквозным брендом \"ч***и\"). Ислам запрещает кровную месть.\nТак что им на Аллаха в некотором смысле плевать по всем широтам с параллелями.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262587/#5052586",
+      "archive": ""
+    }
+  ]
+}

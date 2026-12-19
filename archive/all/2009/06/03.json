@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-06-03",
+      "time": "01:58",
+      "account": "xenon",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Приходит Толик в посольство государства Израиль, и заявляет о своем желании переселиться.\n— А вы е***й?\n— Нет.\n— Тогда не получится. Вот если бы вы были тушкой или там чучелом…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/254221/#4866748",
+      "archive": ""
+    },
+    {
+      "date": "2009-06-03",
+      "time": "02:02",
+      "account": "isen_",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это у е****в–то!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/254221/#4866750",
+      "archive": ""
+    },
+    {
+      "date": "2009-06-03",
+      "time": "20:31",
+      "account": "BonesJovi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Был в окрестностях Истры в мае, в целом впечатление: «Вокруг стройка, везде срач и ч***и». Реквием по подмосковным вечерам куячат «люто и бешено»©",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/254275/#4867634",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-13",
+      "time": "09:50",
+      "account": "shturn",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а мы поделим. Кто взяток не берет — тот русский, ему и не присуще, а кто берет — тот татарин. Или, например, х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262093/#5043544",
+      "archive": ""
+    },
+    {
+      "date": "2009-11-13",
+      "time": "09:51",
+      "account": "shturn",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: склонность к демагогии и вынесение на публику — точно от е***я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262093/#5043547",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-19",
+      "time": "19:13",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не из–за ч***к, а из–за блядей в минобразования, продающих варианты заранее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262559/#5051790",
+      "archive": ""
+    },
+    {
+      "date": "2009-11-19",
+      "time": "19:24",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот именно. Пока будем бороться с результатами, система будет оставаться непоколебимой.\nПоэтому если выловить всех ч***к, то это не решит проблемы с блядями. А вот если выловить всех блядей, то и ч***и исчезнут.\nНу, кого выбираешь себе во враги?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262559/#5051817",
+      "archive": ""
+    }
+  ]
+}

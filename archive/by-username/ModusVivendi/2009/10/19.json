@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-10-19",
+      "time": "10:00",
+      "account": "ModusVivendi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "— Товарищ водитель, вы превысили скорость.\n— А какой русский не любит быстрой езды?\n— Платите штраф.\n— А откуда деньги у бедного е***я?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260883/#5011810",
+      "archive": ""
+    },
+    {
+      "date": "2009-10-19",
+      "time": "10:07",
+      "account": "ModusVivendi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: … по деревне бегали е***и и пугали всех своими обрезами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260873/#5011815",
+      "archive": ""
+    }
+  ]
+}

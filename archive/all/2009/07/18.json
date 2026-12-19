@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-07-18",
+      "time": "05:00",
+      "account": "Stan07",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: не хватает комиссарской тужурки и пристреленного е***я–телеграфиста у параши.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256328/#4910156",
+      "archive": ""
+    },
+    {
+      "date": "2009-07-18",
+      "time": "05:02",
+      "account": "Stan07",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: хм… есть поговорка \"где прошел х***л, там е***ю делать нечего\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256323/#4910157",
+      "archive": ""
+    }
+  ]
+}

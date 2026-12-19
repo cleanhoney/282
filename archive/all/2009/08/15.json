@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-08-15",
+      "time": "02:15",
+      "account": "luminiscent",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Парни брейк!!! Я вобще изначальный оригинал картинки в посте скропил и источник не указал (ибо там очередной х*******ч в комментах был), так что все претензии мне в карму, она всё стерпит! :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/257427/#4938155",
+      "archive": ""
+    },
+    {
+      "date": "2009-08-15",
+      "time": "22:45",
+      "account": "igorkri",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Давно отвыкли от сюрпризов мы\nСыны трудящегося класса.\nДвадцатый год уж в телевизоре\nОдни е***и с пидарасами.\nВ.Емелин",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/257600/#4938546",
+      "archive": ""
+    }
+  ]
+}

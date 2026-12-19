@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-29",
+      "time": "19:14",
+      "account": "ZorgeZorge",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: таки вижу е*******ю бизнес смекалку",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263183/#5066192",
+      "archive": ""
+    },
+    {
+      "date": "2009-11-29",
+      "time": "23:59",
+      "account": "ZorgeZorge",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "это оффициальный пост травли исламистов! [user], ты че все на х*******ч переводишь?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263183/#5066574",
+      "archive": ""
+    }
+  ]
+}

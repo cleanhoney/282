@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-04-23",
+      "time": "18:00",
+      "account": "joshi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:  так и останемся ж*****и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252225/#4828684",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-23",
+      "time": "19:54",
+      "account": "lisakov",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "\"Мой путь к иудаизму был долгим\", — заявил один е***й.\nНу ещё бы. Прадедушка, наверное, был бы против.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252257/",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-23",
+      "time": "21:36",
+      "account": "dram",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "опять е***й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252257/#4828832",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-23",
+      "time": "21:36",
+      "account": "dram",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "опять е***й",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252261/#4828833",
+      "archive": ""
+    }
+  ]
+}

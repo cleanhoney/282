@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-07-07",
+      "time": "12:41",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Греки — левые. Все левые. Только е***и правые.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/255844/#4897850",
+      "archive": ""
+    },
+    {
+      "date": "2009-07-07",
+      "time": "13:15",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: О! И решили построить большую башню. А потом им надоело — и они как бы отмазались, мол, ничего не знаем, мы вообще не отсюда и левые тута. И разошлись кто куда. С тех самых пор только е***и правые. Вот и целую бумажку откопали об этом — Синайский кодекс. А кто не поверит — по тому упреждающий удар. Чтоб верил!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/255844/#4897908",
+      "archive": ""
+    },
+    {
+      "date": "2009-07-07",
+      "time": "13:24",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Завидуешь, е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/255844/#4897913",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-04-30",
+      "time": "13:49",
+      "account": "andreyvo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А Вы не догадываетесь, что именно за ж*******ю морду и хочется от Вас брезгливо обособлятся? Причем не только е********у народу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252590/#4835184",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-30",
+      "time": "13:49",
+      "account": "pramax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ближайшая к Монголии ж*******я морда находится на расстоянии 1000 км.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252590/#4835185",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-30",
+      "time": "14:03",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user] — е***й, наверное поэтому",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252590/#4835199",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-30",
+      "time": "14:23",
+      "account": "s-moor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Типа такого?\nЧем е***и лучше нацистов?\n\nПочему весь мир возмущен расистскими законами нацисткой Германии, запрещающими арийцам жениться и выходить замуж за лиц е********о происхождения, если такие же законы и по сей день действуют в Израиле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252590/#4835217",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-30",
+      "time": "16:32",
+      "account": "just-flea",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "В моем городе тоже не растерялись и надписи типа \"медвдев наш бог\" (последнее зачеркнуто и написано \"лох\"), \"Ж**ы  когзлы\" и другие надписи заборного типа замазали краской в тон Георгиевской ленточке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252597/#4835344",
+      "archive": ""
+    }
+  ]
+}

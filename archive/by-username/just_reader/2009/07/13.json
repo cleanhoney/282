@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-07-13",
+      "time": "07:13",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Расовый е***й, славян не любишь, антисемит, расово полноценных европейцев тоже не любишь, как мне кажется. Скажи, а есть в этом нашем человечестве хоть одна симпатичная тебе группа людей?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256087/#4904256",
+      "archive": ""
+    },
+    {
+      "date": "2009-07-13",
+      "time": "07:17",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Странно слышать от человека, отвечающего на вопрос: \"Не любишь вонючих славян?\" — \"Я е***й.\" признания в обожании славян.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256087/#4904258",
+      "archive": ""
+    },
+    {
+      "date": "2009-07-13",
+      "time": "07:23",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Так вы е***и не только отвечаете вопросом на вопрос, но и ответом на ответ. Сложно у вас все — нет бы как мы — варвары. Любишь — люблю, не любишь — вонючие. Без этих вот экивоков, после которого остается осадочек — а может и не любишь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/256087/#4904260",
+      "archive": ""
+    }
+  ]
+}

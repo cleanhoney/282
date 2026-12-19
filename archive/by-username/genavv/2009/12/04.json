@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-04",
+      "time": "21:49",
+      "account": "genavv",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это к тому, что не надо кататься как вечный ж*д, если не хочется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263531/#5074918",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-04",
+      "time": "21:55",
+      "account": "genavv",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: почему стало модно считать, что только ч***и могут взяться за оружие?\nМожно же сделать акцию: 510 здоровых физически и морально людей любого возраста с гранатами около забора. Потом можно повторить.\n\nПьфу блядь в тырнетах этого не могут",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263531/#5074923",
+      "archive": ""
+    }
+  ]
+}

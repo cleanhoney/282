@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-12",
+      "time": "13:59",
+      "account": "jabax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Коля, почему вы такой вот троль? Может займётесь бизнесом каким — оно помогает в таких случаях. Если раскрутите контору, то постепенно ненависть к х****м и е****м притупится…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263994/#5085047",
+      "archive": ""
+    }
+  ]
+}

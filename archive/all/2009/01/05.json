@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-01-05",
+      "time": "18:55",
+      "account": "Kichigin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Либеральный инбокс\" предатели нашего ж**о–массонского дела! Я Вам, великовозрастному долбоёбу, и пост и реплики Ваши отрицательно просклонял! Забавляться Вам не долго осталось. Грядёт эра нового порядка! Даёшь свинец на дёрти!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/246117/#4723006",
+      "archive": ""
+    },
+    {
+      "date": "2009-01-05",
+      "time": "22:29",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Пока е***и воюют, Ахмед Абуталеб  принял присягу и официально вступил в должность мэра Роттердама. Скоро они придут к власти демократическим путем и отменят демократию. Не долго осталось.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/246194/",
+      "archive": ""
+    },
+    {
+      "date": "2009-01-05",
+      "time": "23:14",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***и не воюют. Пока.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/246194/#4723184",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-10-06",
+      "time": "08:07",
+      "account": "glavryba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Валить надо в Калининград. Он более чем в 9000 раз лучше чем РФ. Только засилье м******й картинку немножко портит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260129/#4995403",
+      "archive": ""
+    },
+    {
+      "date": "2009-10-06",
+      "time": "12:59",
+      "account": "city-rat",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А ты уже купил \"Ж****и\", чтобы поддержать очественного производителя?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260171/#4995654",
+      "archive": ""
+    },
+    {
+      "date": "2009-10-06",
+      "time": "16:23",
+      "account": "dieselspaceship",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Х***ы на вентиле сидят. Им на все похуй.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260182/#4995979",
+      "archive": ""
+    },
+    {
+      "date": "2009-10-06",
+      "time": "18:21",
+      "account": "anti-myx",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х***л Николаю — не брат.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260182/#4996192",
+      "archive": ""
+    }
+  ]
+}

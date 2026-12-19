@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-01-22",
+      "time": "19:44",
+      "account": "na100ika",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Баюн: Тарас Шевченко\nТолмач: City_Shaman\n\nДружытеська, чорнобровы,\nТока не с м*******и,\nМ*****ите – чужы люди,\nСдеют лихо с вами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/247148/#4738925",
+      "archive": ""
+    }
+  ]
+}

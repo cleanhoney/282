@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-10-29",
+      "time": "00:44",
+      "account": "Lamantin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это точно не про Николая. Просто не всем удаётся сделать так, чтобы Коля говорил с ними не как с украинским е****м ультралиберальных взглядов. В этом году один такой был, я помню.)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/261358/#5024265",
+      "archive": ""
+    },
+    {
+      "date": "2009-10-29",
+      "time": "13:40",
+      "account": "jul_jul",
+      "community": "music",
+      "kind": "comment",
+      "quote": "Не дают мне скачать, говорят \"другие ж**ы выпили все слоты, Вам ничего не осталось\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/261093/#5024688",
+      "archive": ""
+    },
+    {
+      "date": "2009-10-29",
+      "time": "17:47",
+      "account": "sol289",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "смешные е***и: даже спорить толком не умеют.\n\nhttp://www.youtube.com/watch?v=D2OBd2qjm…\n\n[user], [user], вы скажите этому вашему гордону, что он таки позорит собой великий е*******й народец.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260986/#5025017",
+      "archive": ""
+    }
+  ]
+}

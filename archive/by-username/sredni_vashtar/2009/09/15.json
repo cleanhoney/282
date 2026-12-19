@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-09-15",
+      "time": "14:11",
+      "account": "sredni_vashtar",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А теперь расскажите нам, [user], как Вы ухитрились во французскую фразу, где и близко не было никаких е****в, вставить немецкое Jude? я догадываюсь, что всё началось с простой опечатки (jude вместо juge \"судья\"), но неужели при переводе тот факт, что во французском нет слова jude, не привлёк Ваше внимание? не говоря уже о том факте, что в Вашей фразе не хватает важнейшей для любого гетеросексуала буквы g? возможно, Ваше внимание было слишком поглощено появлением светловолосого е***я — до такой степени, что пришлось перекрасить его в русый цвет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/259052/#4970766",
+      "archive": ""
+    },
+    {
+      "date": "2009-09-15",
+      "time": "17:28",
+      "account": "sredni_vashtar",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Сам ты ч***а деревянная!\"  ответили призывники.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/259021/#4971002",
+      "archive": ""
+    }
+  ]
+}

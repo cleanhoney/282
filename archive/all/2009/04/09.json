@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-04-09",
+      "time": "08:34",
+      "account": "mastazusta",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: наверное тем, что сибирские это обрусевшие украинцы. Переселенцы то бишь. Мне в детстве объясняли, что х*****и зовут именно переселенцев с Украины, то есть, это такое национальное прозвище, всего на всего.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/251425/#4815483",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-09",
+      "time": "11:31",
+      "account": "alderina",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вам забыли объяснить кто такие к****ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/251425/#4815611",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-09",
+      "time": "12:33",
+      "account": "IrvingWashington",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "у меня на DVD к нему шло чтото вроде творчества фанатов: несколько музыкальных заявок на вступление в злую лигу зла.\nпоющие е*******е злодеи это нечто",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/251467/#4815669",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-04-07",
+      "time": "09:20",
+      "account": "homola",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да, без е****в юмор получается какбе контрафактный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/251367/#4812996",
+      "archive": ""
+    },
+    {
+      "date": "2009-04-07",
+      "time": "14:18",
+      "account": "homola",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Я считаю, что на третий раз — е***и не подготовились!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/251380/#4813332",
+      "archive": ""
+    }
+  ]
+}

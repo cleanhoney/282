@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-27",
+      "time": "19:43",
+      "account": "Qumnica",
+      "community": "music",
+      "kind": "comment",
+      "quote": "Ой, до меня, ч***и, только что дошло, что это на твиттер реминисценция. оййойойо",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264459/#5107864",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-27",
+      "time": "23:35",
+      "account": "Qumnica",
+      "community": "music",
+      "kind": "comment",
+      "quote": "Вот поэтому все такого высокого мнения об умственных достоинствах е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/264585/#5108126",
+      "archive": ""
+    }
+  ]
+}

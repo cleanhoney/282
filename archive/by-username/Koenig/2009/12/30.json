@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-30",
+      "time": "16:07",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ты что, не знаешь? Эльф — это помесь ж**а и либералки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265129/#5112115",
+      "archive": ""
+    },
+    {
+      "date": "2009-12-30",
+      "time": "18:32",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: коля! Хуй с ними с одноклассниками! Не надо в друзья.\nТы мне стрелу забей! Возьмешь русских, я –блять, тоже русских — но тех, кто как бы за ч***к, и разберёмся уже как цивилизованные люди.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265129/#5112423",
+      "archive": ""
+    }
+  ]
+}

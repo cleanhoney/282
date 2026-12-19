@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-08-27",
+      "time": "12:46",
+      "account": "Slameny_Hubert",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Нормы русского языка таковы, что утверждение \"Е***и — сволочи\", подразумевает именно \"Все е***и — сволочи\", а вовсе не \"некоторые е***и — сволочи\". Исключение может быть только в случае, когда в определённым контексте мы говорим о конкретных е****х. Однако в данном случае такого контекста не наблюдается. Извините за то, что взял на себя функции КО.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258132/#4949337",
+      "archive": ""
+    },
+    {
+      "date": "2009-08-27",
+      "time": "21:34",
+      "account": "torai",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Приезжайте к нам в Палестину, я думаю вам движение ХАМАС с удовольствием выдаст АК для уничтожения е****в, и вперед в полный рост доказывать на деле свои взгляды — ЦАХАЛ думаю быстро вам все объяснит :–) А так, в инете, сидя в Химках… Извините за банальность, но \"Пиздеть не мешки ворочать.\" :–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258128/#4950146",
+      "archive": ""
+    },
+    {
+      "date": "2009-08-27",
+      "time": "22:54",
+      "account": "Yosha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: И ж****е мыло, конечно!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258185/#4950271",
+      "archive": ""
+    }
+  ]
+}

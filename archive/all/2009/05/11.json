@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-05-11",
+      "time": "18:40",
+      "account": "verhman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А е***и стреляют пулями из песка  гематома остается, а пуля рассыпается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/253071/#4843634",
+      "archive": ""
+    },
+    {
+      "date": "2009-05-11",
+      "time": "19:38",
+      "account": "just_reader",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Теперь будут из какашек. Знаешь сколько е****в читает этот блог.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/253071/#4843678",
+      "archive": ""
+    }
+  ]
+}

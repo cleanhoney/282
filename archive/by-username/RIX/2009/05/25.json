@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-05-25",
+      "time": "07:57",
+      "account": "RIX",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"Лучший вид на этот город — если сесть в бомбардировщик…\"\n\n\"Над арабской мирной хатой\nгордо реет ж*д пархатый\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/253751/#4857250",
+      "archive": ""
+    }
+  ]
+}

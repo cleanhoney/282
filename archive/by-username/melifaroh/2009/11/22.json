@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-11-22",
+      "time": "22:08",
+      "account": "melifaroh",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "slavka123: хорошо у них еще тачки не под х*****у были расписаны. хотяя\n[image: https://cdn.jpg.wtf/futurico/42/d7/1369442242-42d7e6009484e1684e7daaa31b0d36e9.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262707/#5056035",
+      "archive": ""
+    },
+    {
+      "date": "2009-11-22",
+      "time": "22:34",
+      "account": "melifaroh",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: зато с х******й всем понятно кто едет. а тут может с арабских эмиратов кто–то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/262707/#5056072",
+      "archive": ""
+    }
+  ]
+}

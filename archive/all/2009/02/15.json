@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-02-15",
+      "time": "22:23",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: У нас то понятно — Сталин и Путин виноваты (ну еще Лужков). А у вас то кто виноват  в демократичнейшем Израиле? Неужели е***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/248537/#4762923",
+      "archive": ""
+    },
+    {
+      "date": "2009-02-15",
+      "time": "23:28",
+      "account": "Vad",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ой, как интересно. Стало быть, в Израиле идиоты — без национальности. А оставшиеся не идиоты — е***и.\n:)\n\nА если серьезно, то хорошо, что ты понимаешь, что идиоты и мудаки на местах способны загубить любое дело. Расскажи это своим сопалатникам в инбоксе. А то у них во всем \"Путин\" виноват. Реально, для них это станет откровением с разрывом шаблона. Если они тебе поверят, конечно :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/248537/#4762974",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-02-05",
+      "time": "11:46",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: но–но, попрошу без оскорблений. Я — офицер СБУ, который присматривет за этим м*********м блогом исключительно за очередную \"звёздочку\". Это тут все уже давно знают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/247501/#4752166",
+      "archive": ""
+    },
+    {
+      "date": "2009-02-05",
+      "time": "20:17",
+      "account": "Piplun",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\nЯ бы тоже заулыбался, если бы мне подарили килограмм чистого е********о золота.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/247974/#4752679",
+      "archive": ""
+    }
+  ]
+}

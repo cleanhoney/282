@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-04-30",
+      "time": "14:23",
+      "account": "s-moor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Типа такого?\nЧем е***и лучше нацистов?\n\nПочему весь мир возмущен расистскими законами нацисткой Германии, запрещающими арийцам жениться и выходить замуж за лиц е********о происхождения, если такие же законы и по сей день действуют в Израиле?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/252590/#4835217",
+      "archive": ""
+    }
+  ]
+}

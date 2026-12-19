@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-10-04",
+      "time": "01:48",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Нам нужны трудолюбивые работники по подъёму экономики ЕАО на Дальнем Востоке. Деваться е****м больше некуда, так что –––.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260056/#4993217",
+      "archive": ""
+    },
+    {
+      "date": "2009-10-04",
+      "time": "11:09",
+      "account": "Realmer",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Основные темы на страничке — это ж****е содержимое черепной коробки автора этой странички и ничего более.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260071/#4993348",
+      "archive": ""
+    },
+    {
+      "date": "2009-10-04",
+      "time": "13:56",
+      "account": "sudo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Х***ы заплатили за пост? Они в основном такие песни любят…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/260079/#4993459",
+      "archive": ""
+    }
+  ]
+}

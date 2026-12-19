@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-02-26",
+      "time": "02:53",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Альтернатива есть. Пережили Клинтона, переживем и Оба–факин–му. А пачиму вы там в европах интересуетесь? Как с арабами целоваться, над Бушем изголяться и е****в осуждать так вы тут как тут. А как повоевать пойти в афган и ирак за правое дело, против муслимофашистов — так вас нет нигде. Идите себе своим путем, идите, соц–ц–циалисты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/249115/#4773643",
+      "archive": ""
+    },
+    {
+      "date": "2009-02-26",
+      "time": "03:12",
+      "account": "Mibl",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Мы пахали паравоз\". Я так понимаю, что каждый взрослый американец воюет в Афгане и Ираке.\nА в свободное от работы время целуется с е*****и.\nМне действительно интерсно. Обама у вас там тоже как и Буш не катит? Или он \"гад\" в хорошем смысле этого слова.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/249115/#4773656",
+      "archive": ""
+    }
+  ]
+}

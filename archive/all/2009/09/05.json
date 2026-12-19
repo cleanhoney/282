@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-09-05",
+      "time": "14:23",
+      "account": "MrPitkin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Та то М*****ь самопиариться, какой он типа нужный чел на нужном месте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258614/#4960249",
+      "archive": ""
+    },
+    {
+      "date": "2009-09-05",
+      "time": "14:24",
+      "account": "interaktiv",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "ура! так вам, х***ы!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258614/#4960251",
+      "archive": ""
+    },
+    {
+      "date": "2009-09-05",
+      "time": "15:29",
+      "account": "quiq",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Одни м*****и во власти",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258614/#4960312",
+      "archive": ""
+    },
+    {
+      "date": "2009-09-05",
+      "time": "16:25",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "М*****ь борется с сепаратистами в Крыму. Класс.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/258614/#4960356",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2009-12-04",
+      "time": "13:52",
+      "account": "Rukenau",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user], Вы усложняете, как по мне. Меня попросили о помощи — я и откликнулся. А что до \"ч***к\", то меня в обменнике два раза едва не кинули (один раз на 500 евро, в другой раз на сто долларов) и оба раза, знаете, до такой степени Русские Люди, что аж страшно.\n\nНет, можно было, конечно, встать в патетическую позу и призвать на их головы гнев Перуна и Даждьбога, а потом сразиться с ними с помощью боевого гопака. Но ситуация, как мне показалось, не требовала таких решительных мер.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/263503/#5074065",
+      "archive": ""
+    }
+  ]
+}
