@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-14",
+      "time": "01:02",
+      "account": "kapelan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Кураев признался что желал своему шахматному оппоненту–ж**у смерти от кровавого поноса всю ночь, перед турниром, позже выяснилось, что во всем были виноваты шахматы, сломившие благочестие будущего дьякона.\nРПЦ полюбит шахматы, если все фигурки будут белого цвета на белой доске.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/290989/#5744072",
+      "archive": ""
+    }
+  ]
+}

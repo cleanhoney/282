@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-09-02",
+      "time": "00:41",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "На yahoo пару дней было что–то насчет его высказывания типа \"у всех е****в один и тот же ген\", дескать они все одним миром мазаны.  Не знаю как толерантная Европа, но я, носитель этого самого гена, с чуваком согласен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/287386/#5625400",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-10",
+      "time": "13:07",
+      "account": "ob1",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Дада. Злобные е***и сбивают палестинских школьников. Мы поняли твою сакральную мысль.\n Когда ты проехав между двумя припаркованными машинами окажешься перед сложным поворотом забитым долбоебами разного возраста, несущимися тебе на встречу с камерами и камнями в руках, то  расскажешь нам о своих расчетах по количеству детей в течении 12 секунд. Но в данный момент, как говорили когдато на д3:\n Прислушайся к голосу разума! Слышишь? Слышишь, какую хуйню он порёт? © dl2kq",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/290659/#5731721",
+      "archive": ""
+    }
+  ]
+}

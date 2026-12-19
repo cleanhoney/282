@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-09",
+      "time": "22:30",
+      "account": "ponic",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мы бы может и с радостью, Да только вот \"м*********о\" наше ваши вряд ли примут. Будут бухтеть в лучшем случае — понаехали к****ы. Так что — извините. Не получится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/297773/#5941360",
+      "archive": ""
+    }
+  ]
+}

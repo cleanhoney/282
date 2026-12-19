@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-21",
+      "time": "13:28",
+      "account": "protion",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я по е******и отвечу. У тебя что, всех дочерей изнасиловали нацболы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292736/#5768777",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-21",
+      "time": "15:01",
+      "account": "Indy_J",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Опять е***и профинансировали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292804/#5769143",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-21",
+      "time": "15:35",
+      "account": "sherst",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: кругом эти е***и!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292755/#5769323",
+      "archive": ""
+    }
+  ]
+}

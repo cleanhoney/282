@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-08-29",
+      "time": "00:12",
+      "account": "Green_Parrot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А как же версия с ж**********и–сатанистами?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/287012/#5612569",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-29",
+      "time": "12:11",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "У нас на блоге dirty только два человека имеют по своей личной корове: [user] и nickpo.\nПервый доит тему \"менты сволочи, Россия плохая\", второй не заморачивается: \"е***и хуже х****в, как грузины\". Но расчетливый [user] пожинает положительные оценки, как ученик  подхалим у учительницы, а тупой nickpo мда, вы и сами всё знаете.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/287035/#5613091",
+      "archive": ""
+    }
+  ]
+}

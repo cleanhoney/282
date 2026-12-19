@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-02-26",
+      "time": "12:35",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот е***и, готовы за собственное дерьмовое \"оружие\" критикам глотку порвать. А виноваты, как всегда, русские.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268882/#5194092",
+      "archive": ""
+    },
+    {
+      "date": "2010-02-26",
+      "time": "20:59",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: про беспилотники я не говорю — неплохая основа для изучения и улучшения. Но лезть с е********и артсистемами в калашный ряд — извините. Вы бы ещё \"Меркаву\" кому–нибудь приличному толкнуть попытались. Побьют ведь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268882/#5195180",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-22",
+      "time": "04:42",
+      "account": "Ph0enix",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: канадец… е****ц… младенец!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266507/#5138708",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-22",
+      "time": "11:04",
+      "account": "alarih",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А автору хочется насрать в оригами. Прям заявка на \"х*******ч\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266552/#5138921",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-22",
+      "time": "14:42",
+      "account": "nicklikh",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Зайди в голосование по посту. Х***ы слева, украинцы и русские справа справа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266566/#5139322",
+      "archive": ""
+    }
+  ]
+}

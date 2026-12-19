@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-06",
+      "time": "00:55",
+      "account": "fallout02",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: На табачные компании в суд подают? Подают. Следующими будут шоколадные фабрики. Профессия стоматологов и юристов просто оккупирована е*****и.\nВсе! я больше не читаю на ночь интерн",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/297341/#5923234",
+      "archive": ""
+    }
+  ]
+}

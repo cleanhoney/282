@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-05-05",
+      "time": "16:28",
+      "account": "herder",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тогда как–то так:\n— А это правда, что Маркс считал жителей российской империи недочеловеками?\n— Да, правда, но не Маркс, а Шилькгрубер, но не политический деятель, а посредственный художник, и не  жителей российской империи, а славян, цыган, е****в и негров.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/275146/#5334369",
+      "archive": ""
+    }
+  ]
+}

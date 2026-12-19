@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-28",
+      "time": "00:21",
+      "account": "6apcuK",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: помнится, на соседнем, ёжик с такими же аргументами ж******о обосрался с похожим случаем про е*******ю школу. теперь и до никпы очередь дошла.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280846/#5442440",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-28",
+      "time": "12:09",
+      "account": "dobrWobr",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Оказывается есть и такое \nВ моем детстве быть Металлистом было очень круто а вот е****м не очень, металл для меня никогда уже не будет прежним\nбольше здесь www.metaljew.org",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280952/",
+      "archive": ""
+    }
+  ]
+}

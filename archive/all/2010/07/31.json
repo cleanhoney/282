@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-31",
+      "time": "01:11",
+      "account": "Lila",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Йозеф Шпех наверняка е***й. В таком случае, возможно, Бен Дов = Сын Медведя. Но не Дова, нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/284273/#5531621",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-31",
+      "time": "20:04",
+      "account": "Agraf",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***й? Мусульманин? Дырник?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/284513/#5533314",
+      "archive": ""
+    }
+  ]
+}

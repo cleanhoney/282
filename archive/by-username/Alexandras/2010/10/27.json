@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-27",
+      "time": "09:14",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я е***й. А что с этим есть какие то проблемы? Никпо тебя пытались в детстве украсть на мацу?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/293243/#5788066",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-27",
+      "time": "09:30",
+      "account": "Alexandras",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не поленюсь приложить картинку \" гравюра XV века, изображающая схему ритуального убийства е*****и христианского ребенка Симона Трента\"\n[image: https://cdn.jpg.wtf/futurico/pit/dirty/1/2010/10/27/13522-103036-07b4d0bad544f1f1c3faacc4fac54414.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/293243/#5788109",
+      "archive": ""
+    }
+  ]
+}

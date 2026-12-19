@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-28",
+      "time": "18:14",
+      "account": "verhman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я заинтересовался тем же — это действительно странно, и требует дальнейшего изучения. Е****м это явно не на пользу, а они крайне щепетильно относятся к реноме своего государства в других странах. Тут что–то не чисто.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/284103/#5523469",
+      "archive": ""
+    }
+  ]
+}

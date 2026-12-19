@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-10",
+      "time": "13:15",
+      "account": "spaceviking",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну прямо, конечно нет, но косвенно это приводит к жестокой ненависти в Европе, направленной против мусульман. Народ в Германии уже не испугать клеймом \"ФАШИСТ\"  они совершенно резонно отвечают  мы покаялись и потерпевшим давно всё выплатили, а вот муслимы  те реальные ненавистники е****в и исламофашисты.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/290659/#5731735",
+      "archive": ""
+    }
+  ]
+}

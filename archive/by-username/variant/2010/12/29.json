@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-29",
+      "time": "10:46",
+      "account": "variant",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Что–то вдруг навеялось:\n\nЕ*******е юноши — жмоты,\nЕ*******е девушки — шлюхи.\nДве трети средь них — идиоты,\nИ в общем–то все — развалюхи.\n\n(Люди, оказывается есть сервис подбора слов по окончаниям, если бы не он, то рифму на \"юхи\" я бы сам не придумал. А если вы думаете, что рифма слабая, то вот вам варианты: скалюха, завалюха, северюха.)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300817/#6007227",
+      "archive": ""
+    }
+  ]
+}

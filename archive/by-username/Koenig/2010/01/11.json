@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-11",
+      "time": "11:19",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А, вот оно что. Так пусть так и пишет.\nМы вымираем, но к нам едут узбеки, азербайджанцы и молдаване. А к х****м нет. Бе–бе–бе.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265699/#5123874",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-11",
+      "time": "12:01",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я предлагаю предоставить российское гражданство всем котам, собакам и ишакам, родившимся или забредшим на территорию нашей страны. Х***ы ебанутся от зависти к нашим демографическим успехам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265699/#5123925",
+      "archive": ""
+    }
+  ]
+}

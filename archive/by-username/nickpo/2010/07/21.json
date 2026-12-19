@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-21",
+      "time": "16:23",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А е***и ходят с пейсами, потому что их дома жёны пиздят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/283567/#5504366",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-21",
+      "time": "20:40",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "sim–sim88: Е***й, всё понятно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/283586/#5505268",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-21",
+      "time": "22:53",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Очень содержательные комменты! Цитата:\n\nж******о\n\nmarin4ik68 21 июля в 23:15 # ±\n\nубогонько\n\ncrashthenight 21 июля в 23:25 #",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/283607/#5505526",
+      "archive": ""
+    }
+  ]
+}

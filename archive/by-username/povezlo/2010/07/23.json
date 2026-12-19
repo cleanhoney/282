@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-23",
+      "time": "16:04",
+      "account": "povezlo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Он хороший писатель. Но писатели у нас (и у вас) отчего–то думают, что они при этом еще политики и выразители воли народных масс и т.д.\nВы же, Николай, собираетесь тут раздуть очередной х*******ч, так приятный вашему разуму. Мне это традиционно не нравится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/283755/#5509627",
+      "archive": ""
+    }
+  ]
+}

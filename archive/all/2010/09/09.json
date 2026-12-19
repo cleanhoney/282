@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-09-09",
+      "time": "10:42",
+      "account": "IMA",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nЯ вообще не понимаю, откуда в вас столько ненависти ко мне? Это называется \"быдло\". Такие вот люди называются быдлом — которые завидуют, ненавидят меня… И эта черта, кстати, свойственна именно русским, поэтому я люблю е****в.\n© К.Собчак\nИ да — чем отличается Ксения Собчак от бюста Ленина? Все–таки было бы неправильно посрать на бюст Ленина…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/288002/#5645256",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-09",
+      "time": "17:46",
+      "account": "otaqsun",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а знаешь сколько таких ты, мало того что забрали деньги, не заплатили налоги. Так потом нас еще обвиняют в всемирном е*******м заговори.\nВ общем не хочешь денег, как хочешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/288036/#5646684",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-09",
+      "time": "18:16",
+      "account": "Gil",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: может быть это все же их проблема? они приехали в гости, надо соблюдать правила приличия\nопять же, если бы они так поступали  то может и не было бы \"ч***к\", скинхедов и прочих побочных эффектов",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/288028/#5646804",
+      "archive": ""
+    }
+  ]
+}

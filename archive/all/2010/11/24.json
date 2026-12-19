@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-11-24",
+      "time": "07:59",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: в ж****м эквиваленте это одна капля никотина, я верно понял?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/295963/#5880843",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-24",
+      "time": "09:44",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Русские обучат Украинцев распиздяйству.\nГрузины обучат украинцев воинской доблести.\nЕ***и обучат украинцев торговать.\nИ только украинцы после всего этого останутся в школе на второй год.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/295972/#5880969",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-24",
+      "time": "10:22",
+      "account": "mashaants",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "х**********у такое  в деревню.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/295951/#5881079",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-24",
+      "time": "20:13",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты первый Гитлер — е***й в демократической России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/295971/#5883258",
+      "archive": ""
+    }
+  ]
+}

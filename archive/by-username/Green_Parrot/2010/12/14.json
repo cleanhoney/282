@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-14",
+      "time": "23:21",
+      "account": "Green_Parrot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Кстати, к Вам никаких претензий по сути дела у меня нет. Ну, не любите е****в — Аллах с Вами, дело житейское, с кем не бывает.\n\nА вот пост и статья по ссылкам — провокация.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/299291/#5960854",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-20",
+      "time": "16:58",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это кошерено–жирный пост от х********я",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292203/#5764957",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-20",
+      "time": "17:34",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я понял, бы считаете Николая Попова настолько недостойной личностью, что употребление его имени в одном предложении со словом \"х***л\" покоробило вас. А как простите, мне его еще было назвать? Он же не украинец, скорее даже антиукраинец.\nК тому же вы сразу скатились до того, что назвали меня недалеким быдлом. Я не против, но вы либо тролль, либо… вставьте сами, я воздежусь от оскорблений в вашем стиле.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292203/#5765267",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-20",
+      "time": "17:44",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: знатный лингво/х*******ч в посте про российских чиновников в Израиле получился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292203/#5765373",
+      "archive": ""
+    }
+  ]
+}

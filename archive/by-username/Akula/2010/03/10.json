@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-10",
+      "time": "11:15",
+      "account": "Akula",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Старая у них песня:\nЕ***Й – означает не национальность и не вероисповедание, а принадлежность к Системе Управления. То есть, любой руководитель, чиновник или госслужащий является Е****М по определению. Именно они повинны во всех бедах человечества! Но умело переводят стрелки народного возмущения на \"е****в по национальности\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269644/#5212511",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-10",
+      "time": "11:49",
+      "account": "Akula",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Следствия:\n— Русский быть чиновником не может, он тогда преобразуется в е***я.\n— Стать е****м просто.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269644/#5212586",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-21",
+      "time": "16:06",
+      "account": "shtau",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А смысл? Уподобляться? Или чтоб у их приверженцев потом был повод говорить \"Ах, треклятые м*****и, хотят вот наших девушек <описание изощренной пытки>! Сволочи совковые! Правильно все, что помять их солдат, насиловавших женщин в Европе, яичницей попрали\" (адаптация на русский язык).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300043/#5982226",
+      "archive": ""
+    },
+    {
+      "date": "2010-12-21",
+      "time": "16:13",
+      "account": "shtau",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Опять же, восприятие таких товарищей обобщающим словом \"м*****ь\" объединяет множество людей, которые в таких спорах занимают сторону СССР.\n\nНу, скажут, тем более, сам х***л, а м******м продался и дальше в том же духе. Дело ведь не в этом. Дело в том, что умножение взаимной ненависти трудно чегото добиться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300043/#5982260",
+      "archive": ""
+    }
+  ]
+}

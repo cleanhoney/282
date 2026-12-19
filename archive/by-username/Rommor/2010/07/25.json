@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-25",
+      "time": "21:16",
+      "account": "Rommor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Это там я был ж*******й мордой, а здесь я русская свинья\"\nУкраинец я. В душе — славянин (увы, со всеми вытекающими).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/283893/#5514266",
+      "archive": ""
+    }
+  ]
+}

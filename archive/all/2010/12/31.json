@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-31",
+      "time": "01:18",
+      "account": "Kolbasevich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: он подмазывал е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300487/#6012627",
+      "archive": ""
+    },
+    {
+      "date": "2010-12-31",
+      "time": "15:43",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Отвратительные мерзкие дурно пахнущие носки после непрерывной двухнедельной солдатской носки е*****и с грибком на ногах. Для военнослужащих ЦАХАЛа это в прошлом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/301022/",
+      "archive": ""
+    }
+  ]
+}

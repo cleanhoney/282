@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-04-15",
+      "time": "12:54",
+      "account": "zezd",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а е***и полноценны?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/272382/#5288892",
+      "archive": ""
+    },
+    {
+      "date": "2010-04-15",
+      "time": "17:14",
+      "account": "zezd",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "тут же понабежали ж**ы и насрали как только смогли. отлично! :–)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/272382/#5289850",
+      "archive": ""
+    }
+  ]
+}

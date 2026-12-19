@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-23",
+      "time": "17:30",
+      "account": "adv",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну так может и не надо выдумывать лишние сущности вроде пресловутой \"вертикали\" или ж************в с пулеметами?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280578/#5433108",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-23",
+      "time": "21:03",
+      "account": "Zakus",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Коммунальную?  Вот \"12ый–канал\" (н езнаю — это коммунальный называется?) Львова — оборудование советское 80ых до сих пор. Но при этом чуть что, так орут — \"кляті м*****і та ж***а!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280545/#5433577",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-23",
+      "time": "23:06",
+      "account": "JFH",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это Вам к е****м — они–то точно нарежут. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280595/#5433982",
+      "archive": ""
+    }
+  ]
+}

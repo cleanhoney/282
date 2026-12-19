@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-09-11",
+      "time": "09:08",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е****м хорошо — они любой национальности быть могут…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/288167/#5651163",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-11",
+      "time": "09:10",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну какие проблемы? Опять е****в забижають? Бросте вы этих е****в, пусть комсомолка русских в правительстве посчитает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/288167/#5651165",
+      "archive": ""
+    }
+  ]
+}

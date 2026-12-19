@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-02-09",
+      "time": "10:07",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Когда на виду у всех, менты в метро одного за другим останавливают людей, не похожих на славян, для проверки документов  вокруг злорадно улыбаются (\"так им и надо, х***м).\nА когда \"х**и\" заканчиваются и трясут уже профессоров  это же ужасно, да?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/267713/#5165528",
+      "archive": ""
+    },
+    {
+      "date": "2010-02-09",
+      "time": "20:41",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вы мне открыли глаза!\nЭти шакалы по 31–м числам взялись защищать какую–то Конституцию.\nЯвно богатая е*****а из Вашингтона.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/267748/#5166613",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-05-30",
+      "time": "20:34",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тебе тоже стыдно за эту страну, е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/277859/#5380068",
+      "archive": ""
+    },
+    {
+      "date": "2010-05-30",
+      "time": "22:02",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Было, до нынешних событий. А всё почему? Потому что надо сменить антинародный режим Обамы. А ты и не чешешься, е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/277859/#5380172",
+      "archive": ""
+    },
+    {
+      "date": "2010-05-30",
+      "time": "23:12",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да и е***и совсем обленились и всё больше смахивают на х****в из Жмеринки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/277859/#5380276",
+      "archive": ""
+    }
+  ]
+}

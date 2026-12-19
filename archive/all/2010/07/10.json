@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-10",
+      "time": "13:07",
+      "account": "Gonzzales",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Интересно а мусульмане и е***и будут считать выращенное в лаборатории мясо свиней грязным?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/282449/#5475072",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-10",
+      "time": "22:33",
+      "account": "jopenb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ух помню гусь один в х*******и щипанул меня будь здоров!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/282449/#5476057",
+      "archive": ""
+    }
+  ]
+}

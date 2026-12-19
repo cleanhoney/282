@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-11",
+      "time": "18:10",
+      "account": "Uzbek",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n«Кто здесь е***й — буду решать я» © Геринг\n\nДавайте назначим «кавказца», деловто…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/298010/#5948667",
+      "archive": ""
+    },
+    {
+      "date": "2010-12-11",
+      "time": "23:19",
+      "account": "Uzbek",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: определяю национальность удаленно по тексту, никакого мошенничества, персональный аттестат WM.\n\nИтак (барабанная дробь)… вы украинец (ник), е***й («бже»), эстонец («таак») и русский («Йоханссон мне никогда не даст»).\nВы неординарная личность, у вас все получится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/298037/#5949675",
+      "archive": ""
+    }
+  ]
+}

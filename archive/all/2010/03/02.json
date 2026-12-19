@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-02",
+      "time": "01:51",
+      "account": "malicious",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "«Давно, во  времена Пахана, дворники  в  Москве  почему–то\nбыли  татары,  которые  без  всякой  техники,  одними  скребками  и  метлами\nподдерживали на улицах чистоту. Но татары постепенно исчезли, оставив Москве\nснег, ж****ю грязь и печальные последствия своего татаро–монгольского ига.» — «Евангилие от палача» братьев Вайнеров.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269169/#5200209",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-02",
+      "time": "12:16",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а что поляк и железнодорожник это взаимоисключающие понятия, как е***й–оленевод?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269179/#5200544",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-02",
+      "time": "23:21",
+      "account": "antongranik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Гитлер тоже хотел всех е****в сжечь. Не получилось. А дизайнеры — это те же е***и. :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269207/#5201613",
+      "archive": ""
+    }
+  ]
+}

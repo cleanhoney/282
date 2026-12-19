@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-25",
+      "time": "13:31",
+      "account": "nerebus",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А я солидарен. Жалеть е****в и негров всю жизнь за то что они не смогли противостоять более сильному противнику и были уничтожены или угнетались? Мой народ в гораздо большем количестве понес потери в ходе 2й мировой войны, но что то славян не кто не жалеет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270709/#5241076",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-25",
+      "time": "19:24",
+      "account": "nerebus",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Интересно в карму мне е***и гадят или негры? Я не фашист и не националист, просто вся эта паранойя с холокостом достала и с геноцидом украинцев во время голодомора.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270709/#5242112",
+      "archive": ""
+    }
+  ]
+}

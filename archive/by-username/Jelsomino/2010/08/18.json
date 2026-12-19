@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-08-18",
+      "time": "16:03",
+      "account": "Jelsomino",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Коля, как Вы могли променять такой сочний х*******ч на какой–то худосочный бульбосрач? Я в Вас разочаровываюсь. LOSEV на Вашем фоне уже не кажется таким одноклеточным",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/286132/#5583485",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-18",
+      "time": "18:50",
+      "account": "Jelsomino",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "O, Коля \"back on the saddle again\". х*******ч on.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/286164/#5584091",
+      "archive": ""
+    }
+  ]
+}

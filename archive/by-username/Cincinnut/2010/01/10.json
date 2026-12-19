@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-10",
+      "time": "22:02",
+      "account": "Cincinnut",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Совершенно верно!\nСоветское значит  хуёвое!\nА уж про мораль Сербов бедных и тех кинули, Россия она такая, вообще без морали. Е****в только своих обогащает.\nНемцев действительно просто кинули, хотя они умные, ну наверное потому что они своих хитрых е****в всех замочили.\nА уж по поводу лицемерия! Картошку на микроскопы менять! Это где видано!\nА Каспаров вообще грузин, а все считают что советский великий шахматист",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265658/#5123482",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-19",
+      "time": "00:20",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Питон, ты сам с собой что ли разговариваешь? Где я писал что они лучшие? Лучшие воины — это русские. Казаки, например. А у х****в из заслуг я припоминаю только боевой гопак.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/282945/#5498167",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-19",
+      "time": "18:18",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "то есть, приплюсовывая это к вышесказанному, я теперь темное чувырло м*********е. Питон, заполни–ка форму, а так же не забудь по существу ответить на все мои комментарии здесь, а так же комментарии Ежа по поводу 10 русских слов. И постарайся при этом опять не растечься мыслью по древу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/282945/#5499660",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-22",
+      "time": "07:28",
+      "account": "Umgewandelt",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вывод: роман карцев е***й и украинец а что ещё можно ожидать от [user]?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270440/#5232897",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-22",
+      "time": "10:03",
+      "account": "Umgewandelt",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а может и потому что мои шмотки постираны именно не этим порошком я не знаю, вы е***и такие странные",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270440/#5233073",
+      "archive": ""
+    }
+  ]
+}

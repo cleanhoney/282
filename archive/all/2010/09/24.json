@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-09-24",
+      "time": "19:02",
+      "account": "Zhoporazry",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: так в чем проблема то? Как говорится: \"е*******й погром начни с себя!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/289297/#5689214",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-24",
+      "time": "22:17",
+      "account": "redfield",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Летящих х***й???\n[image: https://cdn.jpg.wtf/futurico/pit/dirty/1/2010/09/24/1255-231755-4810a2763e65e43ac374dc9b30d8445f.jpg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/289221/#5689732",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-24",
+      "time": "23:00",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну как же так, Коля? Наша с тобой родина страдает, а ты злорадно констатируешь неприглядные факты…Я б на твоём месте хоть бы е****м прикинулся, что ли…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/289303/#5689857",
+      "archive": ""
+    }
+  ]
+}

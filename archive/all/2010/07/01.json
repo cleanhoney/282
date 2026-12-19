@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-01",
+      "time": "01:20",
+      "account": "niker",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***и такие е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/281145/#5449053",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-01",
+      "time": "16:35",
+      "account": "Slameny_Hubert",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Едете вы сейчас в шляпах и кепках, а назад вернетесь в тюбетейках. Самый глупый из вас купит полный доспех бухарского  е***я:  бархатную шапку,  отороченную  шакалом, и толстое ватное одеяло, сшитое в виде халата.©",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/281230/#5450490",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-01",
+      "time": "16:42",
+      "account": "majakovskij",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n— Алло.. Издательство?.. Это ви писали недавно что евгеи пгодали Годину?.\n— Да, да, е*******я морда!\n— Ви не подскажете — где я могу получить свою долю?..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/281187/#5450509",
+      "archive": ""
+    }
+  ]
+}

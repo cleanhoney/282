@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-02-18",
+      "time": "00:23",
+      "account": "Gamberro",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Глупые е***и называются арабы. И они с ними воюют.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268325/#5179169",
+      "archive": ""
+    },
+    {
+      "date": "2010-02-18",
+      "time": "00:26",
+      "account": "Gamberro",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: «Что, х***ы, прищурились?»",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268325/#5179174",
+      "archive": ""
+    },
+    {
+      "date": "2010-02-18",
+      "time": "00:44",
+      "account": "maxbrunn",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: правильно писать ж********н",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268296/#5179202",
+      "archive": ""
+    },
+    {
+      "date": "2010-02-18",
+      "time": "13:02",
+      "account": "ArritE",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ж****а$$он тогда уж",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268296/#5179873",
+      "archive": ""
+    },
+    {
+      "date": "2010-02-18",
+      "time": "13:24",
+      "account": "aygee",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user]: Или вот так…ну как вариант: ж****а⚡⚡он. С нацистским уклоном, конечно же.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268296/#5179930",
+      "archive": ""
+    }
+  ]
+}

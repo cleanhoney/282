@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-11-15",
+      "time": "00:13",
+      "account": "Tandi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: за линк спасибо, но текст  поста от этого глупее не становится.\nТекст и картинка для привлечения внимания должны выглядеть так:\nНищие е***и насильно кормят детей жуками! Ммм, вкусни, кошерни!\n\n[image: https://cdn.jpg.wtf/futurico/b4/01/1369444723-b4018a03ea0fe6f5c4265f970752dd59.jpeg]",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/294989/#5847671",
+      "archive": ""
+    }
+  ]
+}

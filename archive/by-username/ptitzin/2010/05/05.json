@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-05-05",
+      "time": "18:23",
+      "account": "ptitzin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А вы часом не антисемит? А то вот машину нашли Ж********й. Мало ли какой национальности барин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/275159/#5334585",
+      "archive": ""
+    }
+  ]
+}

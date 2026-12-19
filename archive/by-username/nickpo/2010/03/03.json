@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-03",
+      "time": "05:41",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А и правда: е***й ты, судя по всему. Е***й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269233/#5201844",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-03",
+      "time": "05:48",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Кто ж виноват, что тебя в Израиловку не тянет? Вот и довели Родину до ручки без тебя. А так ты, извини, конечно, е***й е****м.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269233/#5201852",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-03",
+      "time": "06:02",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Образованные американцы — это и есть е***и. Необразованные — реднеки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269233/#5201865",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-03",
+      "time": "14:15",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***и дураками не бывают. Максимум — придурошными.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269233/#5202394",
+      "archive": ""
+    }
+  ]
+}

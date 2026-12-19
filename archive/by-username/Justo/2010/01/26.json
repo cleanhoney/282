@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-26",
+      "time": "22:22",
+      "account": "Justo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Сведу тему в другое русло. Тебе ни разу не приходила мысль о том, что у каждой национальности своя национальная сфера деятельности?\nНапример, во времена царской России, дворниками в большинстве случаев были татары, сапожниками — армяне, а портными — е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266661/#5144784",
+      "archive": ""
+    }
+  ]
+}

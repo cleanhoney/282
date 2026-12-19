@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-09-03",
+      "time": "11:30",
+      "account": "DarkMinstrel",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Отлично! Цыган  в газенваген, кавказцев  расстрелять к чёртовой матери, да? Кто на очереди? Х***ы, ж**ы? Я не хочу жить по соседству со страной, в которой такое мнение считается нормальным. Или вы забыли красненьким помазать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/287524/#5629734",
+      "archive": ""
+    }
+  ]
+}

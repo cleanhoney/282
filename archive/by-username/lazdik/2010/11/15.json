@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-11-15",
+      "time": "21:31",
+      "account": "lazdik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Как бы печально это ни было, но дело одного часто упоминаемого тут ученого, поэта и музыканта живо по сей век, ведь сколько людей яро презирающих нацизм и Гитлеровщину в России кличат е****в ж****и и приписывают им все беды своей страны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/295109/#5851043",
+      "archive": ""
+    }
+  ]
+}

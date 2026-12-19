@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-27",
+      "time": "23:09",
+      "account": "tacostand",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: В твоем комментариий я увидел лозунги про поцреотизм и патриотизм. В целом называть то, что ты пишешь двойными стандартами — эвфемизм. Я в ответ попытался вместо споров о конях в вакууме, поговорить о чем–то конкретном: например, религии в США, предвыборной компании Обамы и других приземленных, всем известных вещах.\n\nВ ответ ты, помимо всего прочего, назвал американцев пендосами (а е****в, интересно, ты ж****и называешь?).\n\nТо есть вместо предметного разговора надо, видимо, обсуждать \"поцреотизм\". Отлично, отлично.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270887/#5246288",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-27",
+      "time": "23:35",
+      "account": "tacostand",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Задаю вопрос понятней: будешь ли ты назваться е****в ж****и, чтобы не возникло мысли о твоей пристрастности?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270887/#5246333",
+      "archive": ""
+    }
+  ]
+}

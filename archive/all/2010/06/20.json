@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-20",
+      "time": "00:19",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "(озабоченно) Куда–то делся е***й [user]. Неспроста.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280110/#5424954",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-20",
+      "time": "12:01",
+      "account": "albaner",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Поганые недо–ж**ы издеваются над Рейчел.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280150/#5425379",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-20",
+      "time": "13:12",
+      "account": "robinbobin",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Х****м Шалом!\nПравительство Израиля проголосовало за отмену визового режима с Украиной",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280264/",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-20",
+      "time": "21:07",
+      "account": "kykyky",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Никпо, попросите х*******х ментов вытащить воровайку Ресина из правительства Москвы и снять с него коррупционные часы за мульон долларов? Или, это анти–гуманизм?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280290/#5426393",
+      "archive": ""
+    }
+  ]
+}

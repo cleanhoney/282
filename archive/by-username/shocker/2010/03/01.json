@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-01",
+      "time": "23:18",
+      "account": "shocker",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n1) Проверьте, может быть вы в х*******и?\n2) Проверьте паспорт, сумочку, кошелёк, документы на квартиру, прописку\n3) Про шампанское, клофелин, диксаметиназол, параметликс, этимабурат и страпон вы уже знаете?\n4) Если всё в порядке, то расслабьтесь и попытайтесь (хоть раз) получить удовольствие",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269137/#5200036",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-01",
+      "time": "23:45",
+      "account": "shocker",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я обожаю полукровок. мой идеал девушки  папа русский, а мать х******а. бывает влюбляюсь, то да сё, а потом гляжу  чёрт, опять эта комбинация!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269137/#5200092",
+      "archive": ""
+    }
+  ]
+}

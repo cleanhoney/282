@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-06",
+      "time": "11:59",
+      "account": "dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Короче, пиздили е*******й спецназ, получили пулю в глаз. Я не стал бы пиздить спецназ, я бы поднял ручки и сказал бы им \"Шалом, православные\". Но ято книжки читал, и кины смотрел, а покойные, видать, не смотрели и не знали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278648/#5396101",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-06",
+      "time": "21:48",
+      "account": "dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: тут тоже на суть надо смотреть Хочу ли я, что бы на месте Израиля было очередное Независимое \"Алахуакбар\"палистинское государство? Нет. Так что мочите их е***и, мочите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278698/#5397195",
+      "archive": ""
+    }
+  ]
+}

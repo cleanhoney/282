@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-07",
+      "time": "10:42",
+      "account": "Cyrios",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: похожую вещь говорил Горовиц: пианист либо е***й, либой голубой, либо это плохой пианист.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/281570/#5460845",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-07",
+      "time": "17:27",
+      "account": "Kotok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "стал бы е***й продавать комод, если бы дерти был торт",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/281648/#5462405",
+      "archive": ""
+    }
+  ]
+}

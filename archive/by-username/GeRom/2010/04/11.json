@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-04-11",
+      "time": "10:41",
+      "account": "GeRom",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А вы тоже в реальной жизни людей ж****и проклятыми и гнидами почём зря величаете?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271991/#5278970",
+      "archive": ""
+    },
+    {
+      "date": "2010-04-11",
+      "time": "14:18",
+      "account": "GeRom",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Можно ещё короче: перед е*****и мира паскудница!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271991/#5279228",
+      "archive": ""
+    }
+  ]
+}

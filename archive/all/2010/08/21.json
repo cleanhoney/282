@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-08-21",
+      "time": "11:52",
+      "account": "ivr11",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: если цвета будем разбирать, начнем говорить о оранжевом и голубом, а это закончится х*********м!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/286386/#5592170",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-22",
+      "time": "07:28",
+      "account": "Umgewandelt",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вывод: роман карцев е***й и украинец а что ещё можно ожидать от [user]?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270440/#5232897",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-22",
+      "time": "10:03",
+      "account": "Umgewandelt",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а может и потому что мои шмотки постираны именно не этим порошком я не знаю, вы е***и такие странные",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270440/#5233073",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-22",
+      "time": "14:09",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:  чтото подчерк разобрать не могу. \"У х****в есть глаза\" написано?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270430/#5233565",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-22",
+      "time": "19:44",
+      "account": "ChrisGriffin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Анекдот напомнило:\nПрилетает НЛО в Шереметьево. Как положено — ковровая дорожка, трибуна, графин с водой, корреспонденты, хлеб–соль… Выходят инопланетяне, улыбаются, у всех золотые зубы, все в серебряных костюмах, сверкают все! Подлетает корреспондент с микрофоном и начинает тараторить:\n— Скажите, а на вашей планете у всех такие летающие тарелки?\n— Да, у всех — отвечает инопланетянин.\n— Скажите, а на вашей планете у всех такие блестящие костюмы?\n— Да, у всех — отвечает инопланетянин.\n— Скажите, а на вашей планете у всех золотые зубы?\n— Нет, только у е****в, — отвечает инопланетянин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270348/#5234120",
+      "archive": ""
+    }
+  ]
+}

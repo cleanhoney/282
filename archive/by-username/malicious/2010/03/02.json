@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-02",
+      "time": "01:51",
+      "account": "malicious",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "«Давно, во  времена Пахана, дворники  в  Москве  почему–то\nбыли  татары,  которые  без  всякой  техники,  одними  скребками  и  метлами\nподдерживали на улицах чистоту. Но татары постепенно исчезли, оставив Москве\nснег, ж****ю грязь и печальные последствия своего татаро–монгольского ига.» — «Евангилие от палача» братьев Вайнеров.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269169/#5200209",
+      "archive": ""
+    }
+  ]
+}

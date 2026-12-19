@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-04-29",
+      "time": "07:39",
+      "account": "Vanilla_Sky",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Написано ж \"Рекламний центр на московській\".\nто все м*****і!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/274141/#5322159",
+      "archive": ""
+    },
+    {
+      "date": "2010-04-29",
+      "time": "08:31",
+      "account": "Vanilla_Sky",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:  у тебе і не там де треба стоїть, палишся м*******у!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/274141/#5322209",
+      "archive": ""
+    }
+  ]
+}

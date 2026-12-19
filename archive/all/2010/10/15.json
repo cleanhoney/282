@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-15",
+      "time": "15:16",
+      "account": "ModusVivendi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: предлагаю темы: е***и, х***ы, либерасты, полиция, демократия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/291179/#5750054",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-15",
+      "time": "15:44",
+      "account": "crea7or",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "slavka123: Практически готовый заголовок новости: \"либерасты е***и косящие под х****в — напали на полицию\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/291179/#5750169",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-15",
+      "time": "20:13",
+      "account": "ptitzin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "slavka123: Что, что. Пиздец м********м. Весь бизнес в Москве будет отжиматься для питерских. Если лужок думал о м********х хоть как–то, потому что они его таки выбирали и поддерживали (он и против медведева попер именно потому что у него в руках был аппарат по генерации нужного процента голосов к выборам), то теперь главным будет, чтобы  друзей вовика и димона не обижали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/291215/#5751147",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-15",
+      "time": "20:57",
+      "account": "BotiSmnu",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:  не люблю ч***к",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/291174/#5751310",
+      "archive": ""
+    }
+  ]
+}

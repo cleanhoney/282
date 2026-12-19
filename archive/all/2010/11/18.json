@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-11-18",
+      "time": "15:36",
+      "account": "BrianGriffin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nАнекдот напомнили (с которым я не согласен!):\n— Инспектор ОВИРа отговаривает е***я эмигрировать в Израиль:\n— Работа у вас хорошая?\n— Хорошая.\n— Квартира большая?\n— Большая.\n— Зарплата устраивает?\n— Устраивает.\n— Так чего же тебе не хватает, ж*******я ты морда!?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/295372/#5861148",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-18",
+      "time": "15:42",
+      "account": "Pavol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Пинять на автолюбителей в Москве — все равно, что пинять на е****в в Израиле.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/295378/#5861202",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-18",
+      "time": "16:36",
+      "account": "Yosha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну слава Богу, я уж боялся что х********а не будет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/295392/#5861585",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-18",
+      "time": "20:03",
+      "account": "mrPresley",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это шутка над сюжетом текста. Ноправданная, потому что неграм были важны только страдания Ветхозаветных е****в. А музыку они и сами будь здоров придумывали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/295298/#5862744",
+      "archive": ""
+    }
+  ]
+}

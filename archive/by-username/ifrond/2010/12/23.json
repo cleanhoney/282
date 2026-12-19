@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-23",
+      "time": "06:53",
+      "account": "ifrond",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "русское разгильдяйство спасает е****в\nКак рассказал Ашкенази, ракета была выпущена по израильскому танку 6 декабря, она пробила броню, но не взорвалась. Пострадавших в результате этого инцидента не было.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300234/#5988555",
+      "archive": ""
+    },
+    {
+      "date": "2010-12-23",
+      "time": "07:07",
+      "account": "ifrond",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: конечно, ведь это и есть основная цель российских ракет — огорчать е****в на пару часов, а не взрываться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300234/#5988573",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-09-27",
+      "time": "11:06",
+      "account": "father_gorry",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мы, сибиряки, против развала России. Особенно нам больно, когда в Сибири м*****и плохо и бездарно управляют производством и ресурсами. Они ведь далеко, им плевать по большому счету… А шахты взрываются — у нас, и СШГЭС трескается — у нас. Но нам никто не давал пока взять управление в свои руки и не допустить подобного безобразия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/289493/#5694690",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-27",
+      "time": "12:24",
+      "account": "father_gorry",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Если вопрос — риторический и обобщенный, то ответ — х****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/289493/#5694969",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-27",
+      "time": "15:48",
+      "account": "father_gorry",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А с м*******и, в отличие от русских, мы не дружим — у вас рога растут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/289493/#5695811",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-12",
+      "time": "01:04",
+      "account": "Luayan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну да, десять тысяч лет назад собирались простые русские парни на московской площади, кричали исконно русское \"ура\", бросали исконно русскую зигу и обсуждали, как мол х**и оборзели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/298037/#5950083",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-12",
+      "time": "00:33",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Они подстраховались: импортировали русских идиотов по е*******й квоте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/279257/#5409480",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-12",
+      "time": "23:16",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Двойные стандарты Израиля — это не \"что думают его правители\", а что они делают или не делают. Израиль — к стыду всех е****в мира — не признаёт геноцид армя н геноцидом. Поскольку привык лизать задницу туркам.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/279326/#5410637",
+      "archive": ""
+    }
+  ]
+}

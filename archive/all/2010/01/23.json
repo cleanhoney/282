@@ -1,0 +1,82 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-23",
+      "time": "18:22",
+      "account": "chukofskei",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я даже не буду спрашивать кому и зачем это нужно. Наверняка опять е***и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266631/#5140757",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-23",
+      "time": "18:26",
+      "account": "ifrond",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я бы взял все–таки шире — ж*********ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266631/#5140761",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-23",
+      "time": "19:06",
+      "account": "glavryba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ж*********ы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266631/#5140792",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-23",
+      "time": "22:20",
+      "account": "ripcord",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не перевелись еще на Руси аферисты! В Киеве раскрыли \"мазутную\" аферу на 70 миллионов гривен.\n\nСлавно. Аферисты не перевелись \"на Руси\", а афера на Украине \"в государственном предприятии\" :) Опять м*****и виноваты",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266645/#5140927",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-23",
+      "time": "22:44",
+      "account": "ripcord",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не думаю, что ты меня не понял. А х********ъ разводить не хочется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266645/#5140956",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-23",
+      "time": "22:45",
+      "account": "S69",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не думаю, что ты меня не понял. А к********ч разводіть не хочется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266645/#5140959",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-23",
+      "time": "23:53",
+      "account": "ripcord",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да Вам с таким подходом ни один \"м*****ь\" слова поперек не скажет! Забирайте!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266645/#5141022",
+      "archive": ""
+    }
+  ]
+}

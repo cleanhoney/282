@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-04-09",
+      "time": "19:33",
+      "account": "Koneko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n— не останiвка, а зупинка. А ти, м******к, вже прийихав. ©",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271894/#5276104",
+      "archive": ""
+    },
+    {
+      "date": "2010-04-09",
+      "time": "21:58",
+      "account": "nickk1",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***и не умеют воровать. Вот наши разбавляют бензин и никто не замечает, смекалка не та",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271962/#5276603",
+      "archive": ""
+    }
+  ]
+}

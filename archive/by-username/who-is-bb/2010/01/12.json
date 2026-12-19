@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-12",
+      "time": "22:04",
+      "account": "who-is-bb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n— Алле, это штаб–квартира общества «Память»?\n— Да.\n— И что, серьёзно, е***и всю Россию продали?\n— Да!\n— А где можно получить свою долю?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265805/#5125821",
+      "archive": ""
+    }
+  ]
+}

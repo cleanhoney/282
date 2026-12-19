@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-05-21",
+      "time": "07:13",
+      "account": "Medvedev",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Как х****в от русских отличать будут?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/277044/#5362260",
+      "archive": ""
+    },
+    {
+      "date": "2010-05-21",
+      "time": "07:32",
+      "account": "Medvedev",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Львов. Едет негр в трамвае. С оселедцем, ест сало.\nДедусь его спрашивает — Хлопец, а ты хто?\n— Слава Богу не м*****ь — отвечает тот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/277044/#5362263",
+      "archive": ""
+    }
+  ]
+}

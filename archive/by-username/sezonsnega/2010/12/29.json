@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-29",
+      "time": "14:14",
+      "account": "sezonsnega",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Возможно арабские юноши бедны и, следовательно, романтичны. Е*******е юноши побогаче и, следовательно, прагматичны.\nА женщине нужна, при всей важности денег, все–таки нужна звезда, которую ей обещают, пусть даже мечтая о ней она чистит котелок (если помните мультфильм).",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300817/#6007962",
+      "archive": ""
+    }
+  ]
+}

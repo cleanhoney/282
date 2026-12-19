@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-05-17",
+      "time": "21:08",
+      "account": "Kolbasevich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не Дмитрий Медведев он совсем,а Менахим Мендель и он е***й и гражданин Израиля,и мать его зовут не Юлия Шапошникова,а Циля Кипабергманщтейнзондорф ©",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/276705/#5357226",
+      "archive": ""
+    },
+    {
+      "date": "2010-05-17",
+      "time": "21:09",
+      "account": "Kolbasevich",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "на что только люди не идут, чтобы е*****и не называться. Даже х*****и себя называют! Николай, а ведь это вариант.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/276705/#5357229",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-02-02",
+      "time": "20:36",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ребе е******к вопрос замутил:\n\"В старости–таки мы будем все голы?\"\nУхо срезая, ингуш пошутил:\n\"Об этом лишь знают тупые монголы!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/267319/#5155959",
+      "archive": ""
+    }
+  ]
+}

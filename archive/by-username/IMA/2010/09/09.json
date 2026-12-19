@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-09-09",
+      "time": "10:42",
+      "account": "IMA",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nЯ вообще не понимаю, откуда в вас столько ненависти ко мне? Это называется \"быдло\". Такие вот люди называются быдлом — которые завидуют, ненавидят меня… И эта черта, кстати, свойственна именно русским, поэтому я люблю е****в.\n© К.Собчак\nИ да — чем отличается Ксения Собчак от бюста Ленина? Все–таки было бы неправильно посрать на бюст Ленина…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/288002/#5645256",
+      "archive": ""
+    }
+  ]
+}

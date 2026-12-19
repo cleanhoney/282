@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-01",
+      "time": "02:58",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ну что, е*******и? Допрыгались?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278004/#5383484",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-01",
+      "time": "12:59",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***и заврались, причём давно уже. Остальное не настолько принципиально. За врунишек никто не подпишется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278004/#5384235",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-01",
+      "time": "20:56",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е*******и задёргались и принялись отмазываться от факта оккупации Палестины, прикрываясь трупами и памятниками. Милое зрелище.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278004/#5385287",
+      "archive": ""
+    }
+  ]
+}

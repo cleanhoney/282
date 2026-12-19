@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-24",
+      "time": "06:44",
+      "account": "Anchorite",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user]: Дык е***й это национальность, а \"украинец\" — это диагноз.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292932/#5777082",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-24",
+      "time": "07:02",
+      "account": "Anchorite",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Судя по коментам, больше всего ты походишь на е***я, однако где х***л прошёл, там е***ю делать нечего  :)))",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292932/#5777088",
+      "archive": ""
+    }
+  ]
+}

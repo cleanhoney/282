@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-06",
+      "time": "23:44",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "После трагедии у берегов Египта с комментариями выступил Саид Мохамед Абдель–Фадил Шуша, губернатор Южного Синая.\nВ частности он сказал:\nИзраильская, — говорю, — военщина\nИзвестна всему свету!\nВ смысле того, что на купающихся туристов нападала не просто акула, а акула МОССАДа.\nВ статье обсуждается, было ли это генетически запрограммированное на убийство туристов и арабов чудовище, израильтянин в костюме рыбы, гибрид е***я и акулы или моссадоуправляемый механический монстр.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/297446/",
+      "archive": ""
+    }
+  ]
+}

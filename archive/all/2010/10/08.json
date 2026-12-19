@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-08",
+      "time": "03:39",
+      "account": "maksut",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "т.е е****в как всегда уделяли, угнетали и гнобили, а все другие жили счастливо назло супротивным е****м",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/290496/#5726438",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-08",
+      "time": "10:28",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: если бы это был французский е***й, то официант бы в окно выбросился.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/290506/#5726857",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-11-19",
+      "time": "13:39",
+      "account": "DrAlex",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это тоже е***и написали? Лучше вот скажи этому арабскому имаму, он тебе расскажет и о непринуждении в вере.\n\nТы никогда не задумывался, почему вокруг одной книги настолько много противоречий и разночтений, что даже мусульмане между собой не могут договориться (интересно, как они сделают ислам мировой религией, если каждый трактует, как хочет)?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/295250/#5865187",
+      "archive": ""
+    }
+  ]
+}

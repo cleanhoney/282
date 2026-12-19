@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-27",
+      "time": "02:48",
+      "account": "bbars",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Прэкрасно, прЭкрасно!\n\nГуедяев и голубой, и ж*д, и сатана…, и господин наш…, и первосвященник…, и директор кооператива… как–то надо определиться…\n\nВот как это возможно соединить искреннею любовь к Йешуа Йосефовичу с не менее искренней  ненавистью к Ж***М? Ну как–то же такие священники, хотя бы себе, это объясняют…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300610/#5999584",
+      "archive": ""
+    },
+    {
+      "date": "2010-12-27",
+      "time": "03:07",
+      "account": "bbars",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я бы мог отшутиться, в стиле: сами сами породили — сами распяли…, но не буду. Т.к. мне правда интересно. Ведь там есть и Мария, и Иоанн Креститель и апостолы… — совершенно ординарные ж**ы, как минимум с е*******й точки зрения…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300610/#5999612",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-01",
+      "time": "18:55",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: не следите Вы за постом.\n\nНу что, е*******и? Допрыгались?\n  Написал [user], 01.06.2010 в 03.58 | ответить что он написал?.\n\nИ не только. Поищите, поищите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278004/#5385038",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-01",
+      "time": "19:04",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да просто вывели меня из обычного равновесия, a то бы я и не выступал так, аж пальцы болят печатать. Ну сколько можно ж? Приходишь почитать новости про Россию, про синие ведерки  а тут на тебе. Одни е*******е темы. Мне этого хватает и без dirty.ru.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278004/#5385062",
+      "archive": ""
+    }
+  ]
+}

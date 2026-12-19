@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-02-20",
+      "time": "19:05",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Что ты всё на мусульман скатываешься в каждом пятом комменте, ты что, е***й?\n\nАх, да. Ты ж е***й. Всё понятно. Расист и нацик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268447/#5184759",
+      "archive": ""
+    },
+    {
+      "date": "2010-02-20",
+      "time": "19:39",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: …а ещё е***и обожают переводить стрелки. Израиль на карте только с лупой найти можно — но это не нанотехнология. Сам двинут на мусульманах — но когда ему это замечаешь, в ответ благородное негодование. Израиль в космос е***я запустить никак не может — но проблемы оказываются вовсе не у него.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268447/#5184796",
+      "archive": ""
+    }
+  ]
+}

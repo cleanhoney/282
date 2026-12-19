@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-29",
+      "time": "00:59",
+      "account": "sredni_vashtar",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: окей, я был неправ, украинский народ не ест сала, но ввозит его на прокорм понаехавшим м******м. чтобы те, когда их будут жарить на Майдане, не прилипали к сковородке.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266987/#5148917",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-29",
+      "time": "12:00",
+      "account": "k0nst",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Укры уже давно едят польскую контробанду, в виде мылоподобной субстанции, которая теперь салом зовётся\n… тому, що все наше справжнє сало з'їли кляті м*****і.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266987/#5149398",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-29",
+      "time": "20:38",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Коля, тебе не кажется, что х***ы нас с тобой все–таки наебали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/267063/#5150381",
+      "archive": ""
+    }
+  ]
+}

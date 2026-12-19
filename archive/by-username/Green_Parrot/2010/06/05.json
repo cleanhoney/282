@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-05",
+      "time": "23:15",
+      "account": "Green_Parrot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Т.е. его русскоязычие я должен воспринимать как оправдание его тупости или желанию выдавать белое за черное?\n\nЛадно, аллах ему судья, но как ты думаешь, как в друзской деревне на Голанах вдруг завелась одинокая е*******я девушка 24 лет?\n\nЭто примерно как в дремучем чеченском селе вдруг появилась 24–летняя блондинка–москвичка и озадачила всех жителей тейпа своей проблемой замужества.\n\nСамому не смешно?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278610/#5395310",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-05",
+      "time": "23:38",
+      "account": "Green_Parrot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Хмм.. Может тебе сегодня отдохнуть? Давай внимательно :\n\nе*******я девушка –––> русская девушка\nдрузы –––>  чеченцы",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278610/#5395381",
+      "archive": ""
+    }
+  ]
+}

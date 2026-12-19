@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-09-13",
+      "time": "16:44",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: пройдет сколькото лет, и в России будут уже свои Стивы и Джобсы, а ж**ы из Израиля все так же будут недовольно вякать в сторону северной родины, все так же воюя с соседями за кусок земли.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/288321/#5656848",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-13",
+      "time": "16:51",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: недовольно недовольно :) Разве е***и когданибудь бывают довольны?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/288321/#5656873",
+      "archive": ""
+    }
+  ]
+}

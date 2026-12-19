@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-05",
+      "time": "00:12",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это конечно так. Исторически, правда, такая линия поведения приводит к серьезным проблемам для таких  неевреев. Мы, сионисты–народники, готовы проводить ликбез по е*******й традиции для гоев. Чтобы они, ну гои тоесть, могли правильно инициировать провокационные дискуссии на е*******ю",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278423/#5393789",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-05",
+      "time": "21:29",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а что, он хочет пригласить меня в свою лабораторию для опытов на настоящих е****х?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278610/#5395007",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-05",
+      "time": "22:21",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А, в этом смысле! Ты что, сторонник е********о заговора на dirty?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278610/#5395135",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-09-02",
+      "time": "01:34",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: к зоопарку в Бердичиве где содержится недостающие звено эволюции е****в — Арон Гутан",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/287386/#5625531",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-02",
+      "time": "09:08",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: судя по пословице: \"Где х***л прошел там е***ю делать нечего\" процесс эволюции еще далек от завершения :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/287386/#5625893",
+      "archive": ""
+    }
+  ]
+}

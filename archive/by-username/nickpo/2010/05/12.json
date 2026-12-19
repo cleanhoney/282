@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-05-12",
+      "time": "00:07",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: (зевая) Ты вот мне лучше скажи, е***й: ты породистый? Всё ли обеспечил по канонам выведения вашей е*******й породы? Брак под хупой? Живёшь ли по Галахе? Отвечай, принцполукровка!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/275703/#5346511",
+      "archive": ""
+    },
+    {
+      "date": "2010-05-12",
+      "time": "01:42",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Проблема в том, что палестинские е***и так не считают  и в гробу видали самозваных \"потомков\". С вами даже в брак вступить  позор для настоящего е***я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/275703/#5346640",
+      "archive": ""
+    }
+  ]
+}

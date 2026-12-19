@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-11",
+      "time": "11:34",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Именно! И вот тогда всех е****в туда пинками, пинками отовсюду из галута!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265695/#5123891",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-11",
+      "time": "12:02",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х***ы бы и рады — да вот не едут к ним. Ни кошки, ни собаки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265699/#5123928",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-11",
+      "time": "14:59",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ч***а ты нерусская. Не тебе рубаху рвать за русских, мы сами разберёмся. :о)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265699/#5124145",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-11",
+      "time": "17:58",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Может, тебе стоит успокоиться и признать, что в России 160 народов и народностей — и все имеют равное право быть россиянами и равное право определять будущее России.\n\nЧ***а ты нерусская националистическая, а ну–ка проникайся интернационализмом!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265699/#5124374",
+      "archive": ""
+    }
+  ]
+}

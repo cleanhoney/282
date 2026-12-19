@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-11-14",
+      "time": "10:05",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Наглый кореец не вписывается в е*******й стеб.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/294944/#5845466",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-14",
+      "time": "16:30",
+      "account": "morkkis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Перевод, как вы говорите, не перевод, а пересказ. И с точки зрения логики, это похоже на песню битлов напетую рабиновичем из известного анекдота.\nЯ смотрю вы в душе, таки, е***й — прощаитесь, но не уходите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/294651/#5846370",
+      "archive": ""
+    }
+  ]
+}

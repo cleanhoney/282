@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-05-14",
+      "time": "21:44",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "О Райкине, в пасквили свои постоянно дух антисоветчины вносившего, у которого и таланта–то особенного не было.\nО борьбе с антисоветскими проявлениями совместно с Пятым управлением Комитета госбезопасности.\nО своей правоте в отношении препятствования деятельности е****в, так как они стояли на антисоветских позициях.\nБывший Первый, многократный делегат, депутат и даже преемник.\nНынешние питерские власти решили почтить его память мемориальной доской.\nНе все довольны.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/276496/",
+      "archive": ""
+    },
+    {
+      "date": "2010-05-14",
+      "time": "22:07",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Правильно, так их, интеллигентов–е****в!\nУж коли зло пресечь,\nЗабрать все книги бы да сжечь",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/276496/#5352540",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-09",
+      "time": "00:46",
+      "account": "Ightorn",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не про Ленона, но почему–то вспомнилось.\nМаккартни сидел и думал в одном кафе над текстом \"Хей Джуд\". Пальцем на стекле написал \"Jude\". Тут пришёл хозяин кафе и выпинал его ногами с криками: ты, сука нацистская, пшёл вон, подлец.\n\nОказывается хозяином был е***й из Германии, а Маккартни — да я ни в жизнь не знал, что \"Jude\" — это е***й по–фрицовски.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/290513/#5729238",
+      "archive": ""
+    }
+  ]
+}

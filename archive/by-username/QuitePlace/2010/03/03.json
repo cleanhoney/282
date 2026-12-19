@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-03",
+      "time": "05:38",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я? Похож на е***я? Какой монгол выискался, понимаете!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269233/#5201842",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-03",
+      "time": "05:46",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "От е***я слышу! И монгол твой тоже е***й. Сами е***и, а других обзываете. Довели страну до ручки!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269233/#5201850",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-03",
+      "time": "05:55",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Так! Все! Не буду больше забесплатно никому ничего рассказывать! Рассказал легальный способ пораваления, а тут развели канитель, понимаешь! И то им не так и это. И е****м обозвали, и говорят что рыгаю после обеда. Хрена вам! Завтра открываю сайт и всю информацию выдаю только после уплаты денюшек. И немалых.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269233/#5201855",
+      "archive": ""
+    }
+  ]
+}

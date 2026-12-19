@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-02-17",
+      "time": "00:48",
+      "account": "Kalinin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Почему на слово \"е***и\", написанное в ЛЮБОМ контексте, всегда собираются самые убогие представители любого сообщества, в частности — Дёрти?\nОтстаньте от е****в. А лучше и от Дёрти.\nКлубитесь отдельно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268261/#5177262",
+      "archive": ""
+    },
+    {
+      "date": "2010-02-17",
+      "time": "15:18",
+      "account": "Kalinin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Мне жалко сбитую тётку, мне омерзительны все метны, упомянутые в этом посте, но ненависть испытываю только к  людям, пишущим простое русское слово \"ж*******н\" с двумя \"с\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268296/#5178252",
+      "archive": ""
+    }
+  ]
+}

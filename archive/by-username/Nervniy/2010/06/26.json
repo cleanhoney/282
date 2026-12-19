@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-26",
+      "time": "22:32",
+      "account": "Nervniy",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "прорубили бляди.\nТак вот: \"Адольф, проснись! Ж**ы хуеют!!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280846/#5440488",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-26",
+      "time": "22:40",
+      "account": "Nervniy",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: менты, ж**ы? я серых не различаю",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280846/#5440511",
+      "archive": ""
+    }
+  ]
+}

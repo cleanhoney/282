@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-12",
+      "time": "12:23",
+      "account": "iw",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: прежде чем говорить об антисемитской пропаганде надо бы разобраться, а кто же такие семиты?\n\nсемиты — те кто успел до семи в магазин, затоварились и всем довольны.\n\nантисемиты это те кто к семи не успели, к девяти опоздали, ходят трезвые, злые и во всем винят е****в",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/298079/#5950765",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-02",
+      "time": "03:04",
+      "account": "st_yourself",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Что странно: первые комменты у человека были если и не перлы мудрости, но хоть осмысленные. А потом как–то раз минусов наловил — и пошло ж****м по белому. Или, может, он просто в интернет–кафе разлогиниться забыл?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/296826/#5909515",
+      "archive": ""
+    }
+  ]
+}

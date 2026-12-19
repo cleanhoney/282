@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-08-11",
+      "time": "21:04",
+      "account": "otmenych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это е***и его из Египта захватили во время памятного бегства. Теперь вот у нас катается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285467/#5565569",
+      "archive": ""
+    }
+  ]
+}

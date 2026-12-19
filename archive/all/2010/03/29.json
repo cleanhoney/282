@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-29",
+      "time": "03:22",
+      "account": "SergKz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: потому что москвичи привыкли и им ничего уже глаз не режет.\nТочно так же в Томске местные настолько привыкли к тому, что без \"звоночка откуда надо\" там не делается ВООБЩЕ НИЧЕГО, что рассказ только что понаехавших об оформлении квартиры или ребенка в школу без \"звоночка\" и без взятки воспринимается только как  свидетельство, что \"у них где–то выше есть рука\". Е*******е гнездо, что вы хотите.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270947/#5248492",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-29",
+      "time": "23:31",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты решил все говна сюда понатаскать, е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271001/#5250172",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-29",
+      "time": "23:54",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я в Москве — это Центр мира. Отсюда проистечёт справедливость и на твою долю, е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271004/#5250226",
+      "archive": ""
+    }
+  ]
+}

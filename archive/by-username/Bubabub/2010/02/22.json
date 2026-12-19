@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-02-22",
+      "time": "08:42",
+      "account": "Bubabub",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nНу наконец–то мы с тобой остались одни. Отвечай на тест!\n\nУ е***я две лавки, на одной он сидит.\n\nВопрос: Что будет, если своровать у е***я одну лавку?\n\nа: е***й продолжит сидеть на лавке.\nб: е***й возмутится и сядет на другую лавку.\nв: е***й упадёт.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268622/#5186958",
+      "archive": ""
+    }
+  ]
+}

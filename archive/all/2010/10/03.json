@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-03",
+      "time": "00:21",
+      "account": "smartov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да вам маасковским просто завидно на наши х********е сиськи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/290066/#5713666",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-03",
+      "time": "10:48",
+      "account": "awfulnoise",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "сколько можно пиарить один и тот же тупой е*******й сайт?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/290076/#5714068",
+      "archive": ""
+    }
+  ]
+}

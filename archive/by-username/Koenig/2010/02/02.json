@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-02-02",
+      "time": "18:57",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nУ меня хуже получилось, но хотелось бы завести конкурс поэитческий, больше из этой новости ничего не вытащишь.\nОтрежут ли нам уши ингуши?\nЗадумайся, смеяться не спеши.\nПредставь, что в год из каждой сотни новых душ\nВсего на девяносто русских — аж один ингуш!\n\nТвердят ж**ы про толерантность пусть,\nТы — русский, этих тварей ты не слушай!\nОт ч***к лишь проблемы все и грусть.\nДай дворнику пизды, спасая сына уши!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/267319/#5155792",
+      "archive": ""
+    }
+  ]
+}

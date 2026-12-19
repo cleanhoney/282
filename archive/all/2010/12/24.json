@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-24",
+      "time": "00:17",
+      "account": "MyxomopbI4",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: так вот и давайте про Суворова поговорим, который знал, как сказать важное солдату без переводчика. Зачем нам пример ч***и–нерусского Линкольна, лидера тогдашнего захолустья, прости–Господи, Северной Америки?…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300312/#5991759",
+      "archive": ""
+    },
+    {
+      "date": "2010-12-24",
+      "time": "21:20",
+      "account": "funtig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Судя по новостям и по крайней мере одному случаю с моим знакомым, пользуются травматами агрессивные х**и и прочая гопота. А травоядные они и с пистолетом травоядные, и с автоматом, и с пулеметом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300367/#5993839",
+      "archive": ""
+    }
+  ]
+}

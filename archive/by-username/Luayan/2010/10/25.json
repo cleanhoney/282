@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-25",
+      "time": "15:37",
+      "account": "Luayan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я тоже не большой любитель \"черных\".\nНо это не повод радоваться любой новости в духе \"избили х***й\", \"расстреляли ч***к\" и тем более не повод одобрять тех, кто их избивает и расстреливает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/293088/#5780900",
+      "archive": ""
+    }
+  ]
+}

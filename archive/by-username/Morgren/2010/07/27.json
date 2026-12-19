@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-27",
+      "time": "14:58",
+      "account": "Morgren",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Вот эти Update, Stone apology below убили все интервью. Слаб оказался Оливер перед е*******м медийным лобби в Штатах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/284103/#5519496",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-27",
+      "time": "15:29",
+      "account": "Morgren",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я имел в виду эту фразу Стоуна в интервью:\n\"The Jewish domination of the media\"\nИ ничего более.\nХотя сдется мне, что Израиль все же интересы е****в защищает. Или оно (государство это) почти как штаты, все на благо человечности и мира, демократии и прав?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/284103/#5519588",
+      "archive": ""
+    }
+  ]
+}

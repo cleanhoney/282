@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-02",
+      "time": "15:33",
+      "account": "nevem",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А ты за кого? Ну не может быть что за х****в…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278177/#5387022",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-02",
+      "time": "16:53",
+      "account": "nevem",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну, е***и же не в африке воюют. Европа по старой доброй традиции обращауют свой взор на е****в, это не антисеметизм, это традиция. Арабы никому не интересны, как не интересны курды, хуй(китайцы–мусульмане) и другие. А вот е***и гораздо интерснее.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278177/#5387260",
+      "archive": ""
+    }
+  ]
+}

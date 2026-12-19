@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-25",
+      "time": "19:57",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х****в дофига. А у них же суржик.\n\nНадо почестному давать украинские субтитры, а не корёжить свою незалежную сущность под язык оккупантов  сразу всё понятно станет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266708/#5143054",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-25",
+      "time": "20:17",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: сибирские этнические х***ы? Хуяссе. Это кросс–программинг!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266681/#5143074",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-25",
+      "time": "22:19",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Равнодушие к судьбе рыбы. Чёрствость. Особенно у х****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266708/#5143206",
+      "archive": ""
+    }
+  ]
+}

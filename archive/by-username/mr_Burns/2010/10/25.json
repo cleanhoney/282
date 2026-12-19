@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-25",
+      "time": "11:35",
+      "account": "mr_Burns",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: в данном случае мы не знаем как оно там все было. Но стояли они не под окнами домов.\n\nДа и вообще не о том речь, а о том, что \"ч***к подстрелили — вот радость то\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/293088/#5780007",
+      "archive": ""
+    }
+  ]
+}

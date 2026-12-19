@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-22",
+      "time": "17:54",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "sim–sim88: Ты отползаешь от темы ну прямо как е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/283586/#5507433",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-22",
+      "time": "20:19",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "sim–sim88:\n\nПо многим ездил я местам\nИ понял я, не без печали:\nЕ****в любят только там,\nГде их ни разу не встречали.\n\n© Игорь Губерман",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/283586/#5507745",
+      "archive": ""
+    }
+  ]
+}

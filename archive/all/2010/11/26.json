@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-11-26",
+      "time": "08:50",
+      "account": "glashenka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: рукоплескание довольно ж*******е на ютубе проступало, что по лицам в зале и понятно — первые лица федеральных наших заседали…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/296172/#5888569",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-26",
+      "time": "12:51",
+      "account": "bazker",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Всем е****м по Кресту… на на гору",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/296082/#5889244",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-26",
+      "time": "14:02",
+      "account": "homola",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Два е***я и черномазый обижают Истинно Русского Котэ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/296215/#5889587",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-26",
+      "time": "21:35",
+      "account": "Meerkatov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Но вы же не станете отрицать, что сплотила е****в Израиля одна чёткая национальная идея?\n так ли?Чтобы ни одна арабская морда не посмела посягнуть. Не так ли?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/296125/#5891313",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-05-03",
+      "time": "22:52",
+      "account": "parser",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не знаю, смогут ли заменить эти книги бесплатные курсы кавказской самобытной хореографии на улицах Москвы (а также зарождение новой славянской традиции ягапития и ч********я), но очень на это надеюсь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/274937/#5330953",
+      "archive": ""
+    }
+  ]
+}

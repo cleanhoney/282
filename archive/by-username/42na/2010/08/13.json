@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-08-13",
+      "time": "12:02",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Хорошая песня, но привинциальный х*******й акцент присутствует. По моему убеждению акцент приемлем, если певец позиционирует себя как гастербайтер (Бумбокс). Время группы Звери подходит к концу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285639/#5570039",
+      "archive": ""
+    }
+  ]
+}

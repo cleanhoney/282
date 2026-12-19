@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-08-12",
+      "time": "18:24",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "При психическом заболевании больного нельзя убедить. Разумная аргументация ничего не дает. Сколько бы не убеждал себя \"тревожный\" человек (читай: е***й), что ему нечего страшиться, он не сможет уберечь себя от фобий.\nЭтот комментарий не имеет никакого отношения к данному посту и его автору, и написан по указанию свыше.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285580/#5568022",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-12",
+      "time": "18:27",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Пост написал махровый е***й. Фу на тебя, непонятливый!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285580/#5568030",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-12",
+      "time": "18:48",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Пидорасы не любят е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285580/#5568086",
+      "archive": ""
+    }
+  ]
+}

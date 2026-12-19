@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-04",
+      "time": "07:48",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: это что? Е***и — педофилы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265350/#5116032",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-04",
+      "time": "11:58",
+      "account": "O0",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "но как тут виноваты — правительство, американцы, х***ы, е***и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265355/#5116137",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-04",
+      "time": "16:58",
+      "account": "Koenig",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: знаю, я на нём в 93–ем гильзы собирал. Правда, не за РРоссию ни хуя, а за ч***к.\nА твой тут что ли? Повезло с распределением, поздравляю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265368/#5116468",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-04",
+      "time": "23:17",
+      "account": "Gapon",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "я, как не владеющий английским языком ч***а, тем не менее хотел бы знать — получили ли полицейские удовольствие?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265384/#5116754",
+      "archive": ""
+    }
+  ]
+}

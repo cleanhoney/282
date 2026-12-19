@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-04-29",
+      "time": "15:15",
+      "account": "bobochka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да нельзя мерить чья жизнь дешевле  цыгана или е***я, менее трагична или более\n насчет  меньше ресурсов  весь мир знает о том, какие пройдохи цыгане, значит ресурсы могут быть не только материальные\n а вообще, ну не та эта тема, чтобы мериться размером горя",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/274163/#5323250",
+      "archive": ""
+    },
+    {
+      "date": "2010-04-29",
+      "time": "20:43",
+      "account": "bobochka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вы не там усмотрели логику.  трагедия е********о народа получила большой резонанс из–за упертости этого народа, изза того, что им не надоело напоминать о этой трагедии.\nдавайте закончим препираться. спасибо. пожалуйста.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/274163/#5324147",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-19",
+      "time": "00:23",
+      "account": "Paang",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: спасибо за отмашку, сер.\n\nВСЕХ Ч***К ОТПРАВИТЬ В Ч*******Н ОНИ ЗАЕБАЛИ!!!!!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280152/#5423458",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-19",
+      "time": "00:33",
+      "account": "Buddah_Gautama",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: меня на Дёти больше заебали те, кто хотят отправить \"ч***к в ч*******н\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280152/#5423472",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-19",
+      "time": "11:54",
+      "account": "harlam",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280170/#5423809",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-19",
+      "time": "19:42",
+      "account": "rrr37",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***й, е***й и е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280196/#5424526",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-19",
+      "time": "23:17",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты предвзят уже даже вот тут. О каких фактах ты тогда вообще рассуждаешь, \"в больших чинах е***й\"?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280110/#5424834",
+      "archive": ""
+    }
+  ]
+}

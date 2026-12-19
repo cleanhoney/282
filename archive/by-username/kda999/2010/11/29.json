@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-11-29",
+      "time": "11:21",
+      "account": "kda999",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Good news, %username%!\nТы чего такой умный, %username%?\nИзвините, вы случайно не е***й, %username%?\nЗачем усы сбрил, %username%?\nЛюби Россию, %username%!\nТрудиться и поститься, %username%. Трудиться и поститься.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/296512/#5897853",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-29",
+      "time": "11:25",
+      "account": "kda999",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Извините, вы случайно не е***й, %username%?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/296512/#5897882",
+      "archive": ""
+    }
+  ]
+}

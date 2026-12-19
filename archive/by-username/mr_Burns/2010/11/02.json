@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-11-02",
+      "time": "14:31",
+      "account": "mr_Burns",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ааа…ты из Ираиля! Ну ешкин кот! А я с тобой спорю.\nЗакрой варежку и сиди там в своем Израиле и к нас со своей херней не лезь. Обсуждай с Колей проблемы е****в.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/293821/#5810322",
+      "archive": ""
+    }
+  ]
+}

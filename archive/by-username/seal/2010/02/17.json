@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-02-17",
+      "time": "12:56",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это ж*******е масоны, им можно.\nКак включить дёрти во френдленту СКП, может они ещё чего не знают?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268296/#5177851",
+      "archive": ""
+    },
+    {
+      "date": "2010-02-17",
+      "time": "14:17",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Опять проклятые вашингтонские ж*********ы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268301/#5178057",
+      "archive": ""
+    }
+  ]
+}

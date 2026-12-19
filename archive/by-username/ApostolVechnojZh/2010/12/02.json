@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-02",
+      "time": "16:49",
+      "account": "ApostolVechnojZh",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да, я видел, что ты пишешь не вполне по–русски, но ты хотя бы не учишь остальных, да и сам х***л, тебе можно.)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/296922/#5911621",
+      "archive": ""
+    },
+    {
+      "date": "2010-12-02",
+      "time": "21:30",
+      "account": "ApostolVechnojZh",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну да. Если им хочется, можем говорить \"в Х*******ю\", например.)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/296922/#5913316",
+      "archive": ""
+    }
+  ]
+}

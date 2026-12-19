@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-13",
+      "time": "13:57",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты видел какие котлы у него? Откуда деньги у бедного е***я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/299083/#5953786",
+      "archive": ""
+    },
+    {
+      "date": "2010-12-13",
+      "time": "19:45",
+      "account": "ati_ff",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: наш добрее, и похож на украинского е***я, а не на мексиканского бандита.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/299150/#5955434",
+      "archive": ""
+    }
+  ]
+}

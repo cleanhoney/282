@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-02-14",
+      "time": "19:31",
+      "account": "vshuba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: М*****ь мені не брат. ©",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268062/#5174067",
+      "archive": ""
+    },
+    {
+      "date": "2010-02-14",
+      "time": "22:06",
+      "account": "vshuba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:   От би були к****и всєгда такі понятливі…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268062/#5174185",
+      "archive": ""
+    }
+  ]
+}

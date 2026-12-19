@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-02",
+      "time": "18:32",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Вы на источник креатива посмотрели? Какой–то левый х*******й блог.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265308/#5115021",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-02",
+      "time": "21:02",
+      "account": "jabax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: чтобы меня не обвинили в очередном разжигании х********а добавлю — самый гнусный в плане рекламы минский метрополтен. Если в киеве или москве ты закрыл глаза и рекламе до тебя не добраться, то в минском метро, мать его, реклама со звуком!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265308/#5115101",
+      "archive": ""
+    }
+  ]
+}

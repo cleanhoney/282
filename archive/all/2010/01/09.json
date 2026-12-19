@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-09",
+      "time": "01:13",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да ты е***й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265534/#5121367",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-09",
+      "time": "02:08",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Сейчас е*****а Марьян тебе всё объяснит.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265575/#5121459",
+      "archive": ""
+    }
+  ]
+}

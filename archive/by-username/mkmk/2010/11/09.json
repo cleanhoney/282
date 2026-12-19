@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-11-09",
+      "time": "20:43",
+      "account": "mkmk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Здесь. Присоединяйся. Вот для тебя\n\nДва х***а дерутся. В чем причина?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/294504/#5831178",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-09",
+      "time": "20:59",
+      "account": "mkmk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х******и давно в Москву переехали. Нет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/294504/#5831244",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-09",
+      "time": "21:19",
+      "account": "mkmk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну так обе же х***ы, чего им спорить то?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/294504/#5831333",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-09",
+      "time": "21:23",
+      "account": "mkmk",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Но ведь х***ы же явные, оба это понимают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/294504/#5831350",
+      "archive": ""
+    }
+  ]
+}

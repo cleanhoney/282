@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-31",
+      "time": "12:48",
+      "account": "Dizza",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "В 1912 г. не было украинцев! Х*******ч!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/293701/#5803400",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-31",
+      "time": "14:32",
+      "account": "Luayan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: както странно получается  пишите, что ругать нельзя и получаете плюсы за дежурное ругательство. Если вам верить, то комментарий должен быть в глубоком минусе.\n\nНа самом деле дежурный антисемитизм тут в почете. Не нацистский, в духе \"давить ж*******х гадов\", а бытовой, простонародный, дескать ж**ыгниды нас давят и не дают себя ругать (на этом месте все поддерживают ругающего). Собственно, именно поэтому в посте про одну конфессию \"внезапно\" вспомнили другую, которую вообще никто не упоминал.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/293704/#5803651",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-31",
+      "time": "18:46",
+      "account": "pperch",
+      "community": "music",
+      "kind": "comment",
+      "quote": "Кусок десткого и ж*****о шмякнулся прямо в центр флага Конго. Кстати, звездочки должны быть слева.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292977/#5804326",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-17",
+      "time": "18:17",
+      "account": "djims",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот и хорошо. Спи теперь спокойно, дорогой е***й. Пусть тебе приснится песня группы \"Коловрат\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/291317/#5755334",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-17",
+      "time": "19:09",
+      "account": "djims",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Хитрый е***й. Судя по решению суда — \"17 мгновений весны\" и \"Обыкновенный фашизм\" — пропаганда и демонстрация, а ты хочешь, чтоб я тут \"пропагандировал и демонстрировал\" творчество наци–группы? Как сказал один из ваших — \"не дождетесь\" ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/291317/#5755408",
+      "archive": ""
+    }
+  ]
+}

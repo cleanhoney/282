@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-04-03",
+      "time": "23:15",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: То есть их правильно в США казнили в 1953 году, ура. Больше плохих е****в не осталось, всех зачистили.\n\nА как же пилотируемая космонавтика и мирный атом? Неужели это делали русские засранцы, а не кошерный избранный народ?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271455/#5261379",
+      "archive": ""
+    },
+    {
+      "date": "2010-04-03",
+      "time": "23:18",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Сын раввина — вот что главное в этой истории. Е***и — вот правильные люди. Остальные хуже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271460/#5261385",
+      "archive": ""
+    }
+  ]
+}

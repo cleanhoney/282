@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-11-05",
+      "time": "19:12",
+      "account": "Ayrat",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Представляете какой бы был скандал, если бы он вместо русских упомянул е****в? Его бы после увольнения и показа по CNN, фельдшером коров лечить не пустили. А так похоже кончится пшиком.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/294132/#5819489",
+      "archive": ""
+    },
+    {
+      "date": "2010-11-05",
+      "time": "22:19",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Казах хуже грузина, как х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/294157/#5819923",
+      "archive": ""
+    }
+  ]
+}

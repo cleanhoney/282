@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-08-18",
+      "time": "22:19",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Е***и тушат песком, а не водой. У них песка много, а воды мало  как известно выпили всю, прямо изпод крана.\"\n\nНормально получилось?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/286147/#5584934",
+      "archive": ""
+    }
+  ]
+}

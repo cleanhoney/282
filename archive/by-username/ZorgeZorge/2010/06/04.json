@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-04",
+      "time": "13:24",
+      "account": "ZorgeZorge",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "пацаны, это очень тонкий пост: в нем Коля с е*******м инбоксом хочет водки за \"мировую\" дернуть. стоит поддержать мирные инициативы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278459/#5391890",
+      "archive": ""
+    },
+    {
+      "date": "2010-06-04",
+      "time": "13:45",
+      "account": "ZorgeZorge",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: беда в том, что минусуя инбоксом, е***и дерти утрачивают ту черту, за которую их больше всего уважают — умение рассуждать. минусовать каждый гой и шлимазл может..",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278423/#5391938",
+      "archive": ""
+    }
+  ]
+}

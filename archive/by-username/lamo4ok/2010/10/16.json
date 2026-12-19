@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-16",
+      "time": "01:44",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Бог на самом деле — Волшебник Изумрудного города, Египет — штат Канзас, а е****в оттуда — сдуло. Со скоростью 100 км/ч.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/291235/",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-16",
+      "time": "02:03",
+      "account": "lamo4ok",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: не–не, ты древних укров с е*****и не путай, не надо мне тут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/291235/#5752025",
+      "archive": ""
+    }
+  ]
+}

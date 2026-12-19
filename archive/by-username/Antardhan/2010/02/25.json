@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-02-25",
+      "time": "12:51",
+      "account": "Antardhan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: нету солдата храбрей,\nчем испуганный е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268823/#5191938",
+      "archive": ""
+    },
+    {
+      "date": "2010-02-25",
+      "time": "17:21",
+      "account": "Antardhan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Нету воина храбрей, чем испуганный е***й. 1967–му году посвящается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/268823/#5192459",
+      "archive": ""
+    }
+  ]
+}

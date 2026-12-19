@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-14",
+      "time": "13:36",
+      "account": "Ayrat",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: С каких пор е***и стали в UK цветными? Гордон Браун был бы очень удивлен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265902/#5128276",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-14",
+      "time": "17:43",
+      "account": "gansta",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "В России нет человека хорошо владеющего русским языком для такой должности? Обязательно нужно ч***у туда ставить?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265924/#5128696",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-14",
+      "time": "20:16",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: …а х***ы в белом.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265797/#5128916",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-14",
+      "time": "23:47",
+      "account": "NekiyD",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "х*******ч на dirty.\nзато по количеству ответов видно, сколько тут юзернеймов с Украины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265871/#5129124",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-17",
+      "time": "20:26",
+      "account": "povezlo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я вас даже не буду спрашивать, почем вы употребили слово \"х*********й\",  это понятно.\nИ про разжигание тоже не буду.\nФлаг вам в руки, барабан на тот самый орган!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/299530/#5971231",
+      "archive": ""
+    }
+  ]
+}

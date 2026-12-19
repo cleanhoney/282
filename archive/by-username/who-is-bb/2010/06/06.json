@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-06",
+      "time": "15:46",
+      "account": "who-is-bb",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ого, хоккейный жаргон! Конечно правильно: не суется в эту гнилую рану, ничего живого не впускает и не выпускает.\nЛично мое мнение: е****м жесткости не хватает. Пытаются быть гуманными и вежливыми, поэтому на них все и бухтят  где это видано, у вас на войне люди гибнут!\nИ да: я не израилетянин и не масон.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/278648/#5396654",
+      "archive": ""
+    }
+  ]
+}

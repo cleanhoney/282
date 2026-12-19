@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-01",
+      "time": "15:38",
+      "account": "vex",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вам больше 15 лет?\n \"Почему же они не поймут — что реально виноваты в этом будут их соплеменники\"\nПо той же причине что когда тебя будут бить ч***и, ты не будешь размышлять, а ведь это я в этом виноват, не приструнил милицонеров, вот они и распоясались., а будешь думать что ч***и совсем охуели.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/296638/#5906651",
+      "archive": ""
+    }
+  ]
+}

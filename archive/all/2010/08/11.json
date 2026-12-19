@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-08-11",
+      "time": "13:56",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е*******й юноша с перспективами  вот кто такой гурвинек.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285439/#5564029",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-11",
+      "time": "15:03",
+      "account": "CTAKAH",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:  А \"русский, полуукраинец, на четверть е*******й юноша без перспектив\"  это Пачкуля Пёстренький?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285439/#5564318",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-11",
+      "time": "16:43",
+      "account": "Ayrat",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Нет–нет. Грязное животное не собака, а хрюшка, в том числе кстати и у е****в. Рекомендовано, все чтобы домашние животные жили во дворе, и не загрязняли пол в том числе и место молитвы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285464/#5564841",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-11",
+      "time": "19:57",
+      "account": "Zhoporazry",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Если бы я там работал, то не удержался бы — точно пришел бы со свездой Давида на пол пуза и в кипе, демонстративно отращивал бы пейсы, требовал выходные в е*******й новый год!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285467/#5565367",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-11",
+      "time": "21:04",
+      "account": "otmenych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это е***и его из Египта захватили во время памятного бегства. Теперь вот у нас катается.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285467/#5565569",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-22",
+      "time": "11:46",
+      "account": "vitnick",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: у нас в одной маршрутке один кавказец есть, очень вежливый, приятно ехать с ним, ездит аккуратно.\nА вот другой водила — русский, так у него постоянно какое–то говно изо рта льётся и ездит, как полный мудак.\nКто из них ч***а?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280416/#5429919",
+      "archive": ""
+    }
+  ]
+}

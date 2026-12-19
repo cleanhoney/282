@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-25",
+      "time": "19:36",
+      "account": "Tinkertoy",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это субъективное мнение. Вполне возможно, что вы просто использовали тех людей, кто ближе вам по духу. Вот и всё.\n1. Других мнений не бывает. Они всегда субъективные.\n2. Нет. Я не использовал людей ближе мне по духу. Е***и там не очень любят русских. Я не говорю ненавидят. Но не обожают.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300493/#5995901",
+      "archive": ""
+    }
+  ]
+}

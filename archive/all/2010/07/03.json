@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-03",
+      "time": "09:57",
+      "account": "Xorge",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не хитрых е****в не бывает.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/281318/#5454009",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-03",
+      "time": "15:07",
+      "account": "LOSEV",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Бабеле — ж********й  писака.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/281338/#5454189",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-03",
+      "time": "16:38",
+      "account": "Maxxis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Жизнь справедлива только к е****м, юзернейм",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/281354/#5454235",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-03",
+      "time": "21:38",
+      "account": "Strange_Dan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: 9 мая — пиздопатриотический праздник?! Уебал бы, честное слово.\n\nА одинокий е***й спасённой жизни мог бы радоваться своему счастью в других местах, где не умерли в страданиях тысячи других, менее счастливых, людей.\n\nИ уж тем более на это не имеют права неудавшиеся внуки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/281354/#5454472",
+      "archive": ""
+    }
+  ]
+}

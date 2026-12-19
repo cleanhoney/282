@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-08",
+      "time": "01:44",
+      "account": "gazgolder",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Да спецом подобрали упырей, чтобы запланированная победа Налича не выглядела подозрительной.\nТолько Бабки были круче всех. Вот уж у них естественный загар и нормальное поведение, без пафоса и грима.\nУнылый Налич не поднимется выше 10 места, а Бабки могли бы, реально могли бы  разорить Москву на очередной концерт.\nВ общем, требую отменить подтасованные результаты нечестного голосования. И верните мне мои 35 рублей, ч****ы чертовы!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269525/#5209462",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-08",
+      "time": "19:56",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Да здравствует великий Израиль, где течет полноводная река Иордан, где цветут сады и рощи, и все е***и, кроме Коли, счастливы (ну а арабов скоро изведем)\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/269547/#5210221",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-04-10",
+      "time": "18:00",
+      "account": "Dolph",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: и это говорит человек, который позволил себе написать \" ж*д несчастный, гнида\"  и т.п.?\nКроме как олололо я больше ничего не могу возразить на такую логику.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271991/#5278091",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-19",
+      "time": "22:03",
+      "account": "Leiradna",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Еще замечательны порывы \"выгнать ч***к с земли славянской!\" Живо себе это представляю — приходят такие умные наши сограждане в Польшу, в Литву и начинают оттуда выгонять всех, кто им не нравится.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/299843/#5976069",
+      "archive": ""
+    }
+  ]
+}

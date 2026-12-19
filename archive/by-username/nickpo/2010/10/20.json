@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-20",
+      "time": "17:02",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты что, х***л?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292203/#5764989",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-20",
+      "time": "17:04",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А он х***л.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292203/#5765002",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-20",
+      "time": "17:20",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не.\nДёрти — это такой двач, где не любят двач. Тут собрались фарисеи–зазнайки.\n\nИ х***ы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292203/#5765131",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-20",
+      "time": "17:25",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Х***ы они и есть х***ы. Привыкай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/292203/#5765177",
+      "archive": ""
+    }
+  ]
+}

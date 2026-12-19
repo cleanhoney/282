@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-09-22",
+      "time": "01:30",
+      "account": "mcgregor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: москвич или м*****ь?\nХорошо, копните глубже, прямо комментом ниже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/289044/#5679250",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-22",
+      "time": "13:16",
+      "account": "DVGlov",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "В любом случае как сыну х***а, мне приятно видеть все эти демонстрации.\n Россия и Украина не государства, это один народ с давних времен.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/289073/#5680351",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-22",
+      "time": "14:07",
+      "account": "42na",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: green grey, 4kings  х********х нет вообще.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/289068/#5680640",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-22",
+      "time": "20:28",
+      "account": "Nabu",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "ж******о… папка круче!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/289126/#5682135",
+      "archive": ""
+    }
+  ]
+}

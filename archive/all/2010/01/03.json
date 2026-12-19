@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-03",
+      "time": "02:51",
+      "account": "ctg2pi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Очень странно что в посте нет nicpo. Видимо он еще не заметил что питохуй то х******й!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265307/#5115279",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-03",
+      "time": "11:17",
+      "account": "efa",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А в каком месте он х******й? Автор, Вы что думали, никто не заметит?!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/265307/#5115391",
+      "archive": ""
+    }
+  ]
+}

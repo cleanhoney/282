@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-29",
+      "time": "10:02",
+      "account": "Redf",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "> Они, как оказалось, имеют общего предка со всеми тремя группами е****в.\n> Более того, палестинцы генетически ближе…\nЕсли продолжать копать, окажется, что притязать на земли Израиля могут только неандертальцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/284285/#5525280",
+      "archive": ""
+    }
+  ]
+}

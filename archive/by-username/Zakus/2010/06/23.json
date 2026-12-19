@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-06-23",
+      "time": "21:03",
+      "account": "Zakus",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Коммунальную?  Вот \"12ый–канал\" (н езнаю — это коммунальный называется?) Львова — оборудование советское 80ых до сих пор. Но при этом чуть что, так орут — \"кляті м*****і та ж***а!\".",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/280545/#5433577",
+      "archive": ""
+    }
+  ]
+}

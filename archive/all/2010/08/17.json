@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-08-17",
+      "time": "11:49",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ну да, три с половиной м*****я было.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285748/#5578509",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-17",
+      "time": "12:59",
+      "account": "as_is",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: х*******е границы дырявые, от $10  \"переезд через границу без документов\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/285961/#5578766",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-17",
+      "time": "17:26",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n<режим Коли включен>\nну а что с вас х****в взять то :)\n<режим Коли выключен>",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/286020/#5579951",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-10",
+      "time": "12:04",
+      "account": "GeRom",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Е*******й Carmageddon\nЕ***и распоясались и играют в Carmageddon на палестинских улицах.\n\nИскренне ваш, nickpo.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/290659/",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-10",
+      "time": "13:25",
+      "account": "GeRom",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вы мне про ПДД РФ сейчас говорите? Так это в РФ е***и давят палестинских детей??? :)\n\nИ откуда вы уверены, что он не тормозил и АБС не трещала??? Мне просто интересно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/290659/#5731759",
+      "archive": ""
+    }
+  ]
+}

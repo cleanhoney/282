@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-05-08",
+      "time": "01:22",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это немцам подарок. Окончательно решив е*******й вопрос они тем самым окончательно решили также и свой. Да здравствует великая Турция, от Мейна до Китая, оплот плюрализма и демократии!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/275429/#5339822",
+      "archive": ""
+    }
+  ]
+}

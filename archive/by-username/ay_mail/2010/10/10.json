@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-10",
+      "time": "22:41",
+      "account": "ay_mail",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это тебе ктото рассказал, что они против е****в? Я вот тебе это пытался еще в первом моём комментарии объяснить. На предприятии, где я работал  главный инженер был араб  один из самых вменяемых людей кстати там был. Зубной врач, к которому я обращаюсь  араб. Кстати говорит и на русском тоже дай бог мне так на иврите.\nДрузам так вообще пофиг  какая власть. Бедуины по жизни караваны грабят. Так они и с египтянами перестреливаются постоянно, тут е***йне е***й совершенно не важно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/290659/#5732749",
+      "archive": ""
+    }
+  ]
+}

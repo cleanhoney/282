@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-05-10",
+      "time": "17:29",
+      "account": "povezlo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Понимаете, \"даже самый безобидный\",  это на ваш взгляд. Я очень долго была уверена, что в СССР все в порядке было, что никакой национальной розни нет. До тех пор пока (20 лет назад это было) 3летний сын моей подруги вернулся со двора и спросил: \"А что такое ж*****к?\" Оказывается, прохожая тетя сказала о нем подруге: \"Ой,смотри, какой хороший ж*****к!\" Ее высказывание было самое безобидное, ведь так?  Но все же обидное.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/275703/#5343447",
+      "archive": ""
+    }
+  ]
+}

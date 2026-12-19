@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-04-01",
+      "time": "03:16",
+      "account": "dimdimych",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ж********ы на службе ФСБ.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271206/#5255336",
+      "archive": ""
+    },
+    {
+      "date": "2010-04-01",
+      "time": "19:13",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты вообще в специфических местах стабильно оказываешься, е***й… Не замечал?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271289/#5257186",
+      "archive": ""
+    },
+    {
+      "date": "2010-04-01",
+      "time": "20:04",
+      "account": "Frun",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Да зачем эта математика.  Вон в башнях–близнецах 11 сентября три тыщи е****в на работу не вышли! Знали,итить его! Откуда информация? А мамина сотрудница на кухне рассказывала!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271304/#5257278",
+      "archive": ""
+    }
+  ]
+}

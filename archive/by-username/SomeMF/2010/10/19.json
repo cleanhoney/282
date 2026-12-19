@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-10-19",
+      "time": "14:18",
+      "account": "SomeMF",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Перестаньте хотя бы х*ч–такси пользоваться. Совсем, вообще, даже за 50 рублей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/291496/#5760766",
+      "archive": ""
+    },
+    {
+      "date": "2010-10-19",
+      "time": "14:57",
+      "account": "SomeMF",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: от лица х***й–таксистов минусует отдельно взятый юзернейм?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/291496/#5760960",
+      "archive": ""
+    }
+  ]
+}

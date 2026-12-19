@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-04-06",
+      "time": "16:02",
+      "account": "agloz",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Н. В. Гоголь. Тарас Бульба. Спокойно. Толерантность.\n   А вы, ж**ы, на то уже и созданы. Вы хоть черта проведете; вы знаете все штуки; вот для чего я пришел к тебе!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271588/#5267018",
+      "archive": ""
+    }
+  ]
+}

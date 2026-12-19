@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-05-11",
+      "time": "18:48",
+      "account": "Kalinin",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Да, не видать мне звёздочек под этим постом, ибо это реклама, мало того — реклама насквозь е*******я и даже, не побоюсь сказать — иудейская.\nСуть: ищете места захоронения дальних родственников–е****в, живших в Петербурге–Ленинграде? Сотрудники Преображенского е********о кладбища взяли на себя труд сфотографировать все ВОСЕМЬДЕСЯТ ТЫСЯЧ могил, выложить на сайт и сделать поиск по фамилиям. Я нашёл шестерых, спасибо тем кто над всем этим работал.\nСуть–2: есть такие сайты православных кладбищ? То–то…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/275816/",
+      "archive": ""
+    },
+    {
+      "date": "2010-05-11",
+      "time": "19:00",
+      "account": "Kalinin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а в чём — в е****х?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/275816/#5346005",
+      "archive": ""
+    }
+  ]
+}

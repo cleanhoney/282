@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-30",
+      "time": "11:10",
+      "account": "Hermesis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: с нетерпением ждём когда е***и помогут антихристу захватить мир",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/284372/#5529293",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-30",
+      "time": "14:33",
+      "account": "lynkos",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "— Микола, ты слышал — м*****и в космос полетели!\n— Что, все?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/284414/#5530072",
+      "archive": ""
+    },
+    {
+      "date": "2010-07-30",
+      "time": "22:20",
+      "account": "yabloko_moloko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Исламской ядерной державе е***и поставляют сигареты с свиной кровью и ядерными частицами. Интересно, индусам е***и тоже в продукцию коров подмешивают? Готовый сюжет для фильма, я считаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/284440/#5531140",
+      "archive": ""
+    }
+  ]
+}

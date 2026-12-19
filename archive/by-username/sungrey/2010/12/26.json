@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-26",
+      "time": "12:29",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: мы не выеживаемся, просто не хотим своей деревенской х*********й портить великую древнюю культуру русского народа.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300554/#5997493",
+      "archive": ""
+    },
+    {
+      "date": "2010-12-26",
+      "time": "12:37",
+      "account": "sungrey",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ума–разума нужно набраться тем, кто хочет союза Украины с Россией. Называя украинцев бандеровцами, х*****и, провинциалами и относясь к ним, как к неразумным младшим братьям, вы добиваетесь противоположного эффекта.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/300554/#5997503",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-07-16",
+      "time": "22:43",
+      "account": "nimmy",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: /х*******ч бегин/ Вот жеж могут же говорить на украинском так, чтобы всем было понятно. А, блин, могут и так, как выше в клипе. Нихрена же не понять. ;) /х*******ч оувер/.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/283097/#5494791",
+      "archive": ""
+    }
+  ]
+}

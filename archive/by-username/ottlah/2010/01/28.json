@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-28",
+      "time": "08:07",
+      "account": "ottlah",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Две цитаты:\n\n\"Но все же во дворе нашего дома я построил (несмотря на категорические возражения жены) наверно единственную баню в Челси.\"\n\n\"А самый глупый из вас купит полный доспех бухарского е***я — ватное одеяло, сшитое в виде халата и шапку, отороченную шакалом.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266899/#5147138",
+      "archive": ""
+    }
+  ]
+}

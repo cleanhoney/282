@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-04-10",
+      "time": "01:14",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Что тыто про это знаешь, е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271978/#5277065",
+      "archive": ""
+    },
+    {
+      "date": "2010-04-10",
+      "time": "01:19",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: У тебя на лбу бегущей строкой написано: эмигрировал в Бундес по е*******й квоте  и с тех пор срёт оттуда на рашку в три жопы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/271978/#5277084",
+      "archive": ""
+    },
+    {
+      "date": "2010-04-10",
+      "time": "15:10",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ч***а нерусская, вот почему.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/272023/#5277897",
+      "archive": ""
+    }
+  ]
+}

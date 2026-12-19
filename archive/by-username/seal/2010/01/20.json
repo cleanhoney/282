@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-01-20",
+      "time": "12:00",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: …и даже е***и, всосавшие мудрость русских предков?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266393/#5135828",
+      "archive": ""
+    },
+    {
+      "date": "2010-01-20",
+      "time": "12:20",
+      "account": "seal",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Боже, к образованию СССР русские креативщики убили всех е*******х и грузинских?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/266393/#5135872",
+      "archive": ""
+    }
+  ]
+}

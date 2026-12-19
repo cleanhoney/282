@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-09-20",
+      "time": "13:30",
+      "account": "glavryba",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да–да–да!!! Даёшь Бооса клятым м******м!!!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/288865/#5674284",
+      "archive": ""
+    },
+    {
+      "date": "2010-09-20",
+      "time": "15:15",
+      "account": "vkl-vikl",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Надо было закапывать е***я, это точно помогло бы.\n\n(извините, не удержался от шутки, интернационалист по взглядам, к е****м отношусь хорошо)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/288892/#5674616",
+      "archive": ""
+    }
+  ]
+}

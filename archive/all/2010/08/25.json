@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-08-25",
+      "time": "15:51",
+      "account": "TalesMan",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:–Микола, слыхав, м*****и у космос полетели!\n— Шо, уси?\n— Не, один\n— Тюююю..\nПрошу прощения за суржик.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/286721/#5602502",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-25",
+      "time": "19:30",
+      "account": "lassi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: судя по опыту ОАЭ еще не скоро. Линзы и сосудорасширяющие средства не помогают, е***и в беспокойстве.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/286730/#5603274",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-25",
+      "time": "21:24",
+      "account": "Yosha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: С е*******м акцентом? Это многое объясняет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/286709/#5603557",
+      "archive": ""
+    }
+  ]
+}

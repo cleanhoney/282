@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-03-23",
+      "time": "17:03",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Пост о вреде конопли яростно плюсуется.\nПост о пользе конопли плюсуется с удовольствием.\nКурящие плюсуют по привычке, от которой не могут избавиться.\nОстальные плюсуют, потому что не про Украину.\nОставшиеся плюсуют из протеста против вертикали власти.\nЕ***и сначала выжидают, но потом тоже плюсуют, потому что здесь ни купить, ни продать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270549/#5235919",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-23",
+      "time": "17:17",
+      "account": "boucle",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А вы тонкач! Где та грань между остальными, оставшимися и е*****и…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270549/#5235951",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-23",
+      "time": "17:20",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е***и — это как нанофильтры. Никто не знает, как они работают, но всё оседает у них в карманах.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270549/#5235959",
+      "archive": ""
+    },
+    {
+      "date": "2010-03-23",
+      "time": "18:50",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n1. Ты — неправильная е*****а.\n2. Конопля — не наркотик.\n3. dirty — канава для илиты.\n4. [user] — абитуриент института легалайза [user],и.\n5. [user] — зануда.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/270549/#5236202",
+      "archive": ""
+    }
+  ]
+}

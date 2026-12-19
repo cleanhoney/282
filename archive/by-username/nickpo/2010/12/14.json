@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-12-14",
+      "time": "21:53",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Ужасы от пианиста Николая Петрова:\n\n«Ребята мне звонят, плачут. Представьте, что будет с субтильными, робкими юношами, а уж тем более е*****и, в современной российской армии. После неё они станут профнепригодны».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/299335/",
+      "archive": ""
+    }
+  ]
+}

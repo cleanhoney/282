@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-04-25",
+      "time": "02:18",
+      "account": "asis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тебе бы понравилось если бы на iPad было написано \"бей ж***в\"? Причем за твои же деньги?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/273427/#5312141",
+      "archive": ""
+    },
+    {
+      "date": "2010-04-25",
+      "time": "22:37",
+      "account": "IkKa",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ж******о они как–то стоят. Если бы стояли также плотно, как в конце 80–х за мясом, у них бы во всей Германии народу не хватило на эти 120 км.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/273755/#5313369",
+      "archive": ""
+    }
+  ]
+}

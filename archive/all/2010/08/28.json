@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2010-08-28",
+      "time": "00:44",
+      "account": "Prudgin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "ебаные х****и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/286687/#5611099",
+      "archive": ""
+    },
+    {
+      "date": "2010-08-28",
+      "time": "18:29",
+      "account": "Goodwin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: а покажи тебе картину Марка Шагала — удивишься, как Хрущев? — \"Е***й, а летает\". :) Кончай придираться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/286993/#5612001",
+      "archive": ""
+    }
+  ]
+}
