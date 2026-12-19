@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-02",
+      "time": "12:42",
+      "account": "Bart_",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ты меня спрашиваешь? :–) Я уже написал в самом верху.\n\n[user]: ну если ты на черкизовском рынке будешь орать, что ч***и пидорасы, то зачем удивляться, что тебе пизды дали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/219796/#4235274",
+      "archive": ""
+    }
+  ]
+}

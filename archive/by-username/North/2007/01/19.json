@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-19",
+      "time": "17:15",
+      "account": "North",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "— Сидели в кафе, никого не трогали, говорили о Пушкине.\n— А что вы говорили о Пушкине?\n— Ну, что обезьяна черножопая, ч***а африканская, понаехало выблядков в Царское село…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/170095/#3242617",
+      "archive": ""
+    }
+  ]
+}

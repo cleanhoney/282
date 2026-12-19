@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-11",
+      "time": "03:37",
+      "account": "gilmour",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Хаха, ч***и голосовать плюс, ч***и думать, что они человеки, ха–ха–ха!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/166570/#3162591",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-11",
+      "time": "04:10",
+      "account": "gilmour",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "YARRR: \"Ваши\" в смысле – ч***к?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/166570/#3162642",
+      "archive": ""
+    }
+  ]
+}

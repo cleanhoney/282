@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-05",
+      "time": "00:40",
+      "account": "PocketElephant",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: У меня сегодня е***и в лифте нассали.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/219959/#4237747",
+      "archive": ""
+    },
+    {
+      "date": "2007-08-05",
+      "time": "01:12",
+      "account": "Rwanda11",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Недавно в кабак вхожу, а тут какой–то ужратый ж*д — с пейсами, в шляпе — меня прямо всего заблевал!\n\nА горничная на следующий день сказала, что он мне еще и в штаны насрал.\n\nПора спасать Расию. Зик хай.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/219959/#4237756",
+      "archive": ""
+    },
+    {
+      "date": "2007-08-05",
+      "time": "11:06",
+      "account": "jeka_boo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Минусование — такая мелочь, по сравнению с мыслью о том, что однажды какой нибудь [user], будет насиловать и убивать мою семью, оправдывая это тем, что \"х***ы у нас, суки, газ пиздили\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/219973/#4237886",
+      "archive": ""
+    },
+    {
+      "date": "2007-08-05",
+      "time": "13:29",
+      "account": "deus_ex_machine",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: автор поста — ж*д. лучше б картинку запостил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/219959/#4237978",
+      "archive": ""
+    }
+  ]
+}

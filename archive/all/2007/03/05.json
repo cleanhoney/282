@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-03-05",
+      "time": "01:06",
+      "account": "soyaman",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я тоже считаю, что геи это плохо, а дать иному \"х**у\" в морду совсем неплохо и что? толерантности хочешь? ну–ну…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/188276/#3618790",
+      "archive": ""
+    },
+    {
+      "date": "2007-03-05",
+      "time": "19:54",
+      "account": "Fisc",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Я  со всем согласен, мне живется хорошо. У нас замечательная страна, замечательный Президент.\nА этой толпе, спонсированной е****м и вором, убийцей Невзлиным, просто заняться не чем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/188470/#3625963",
+      "archive": ""
+    },
+    {
+      "date": "2007-03-05",
+      "time": "23:21",
+      "account": "PocketElephant",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ж******о. Но не мудак.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/188564/#3627552",
+      "archive": ""
+    }
+  ]
+}

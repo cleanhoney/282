@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-13",
+      "time": "04:09",
+      "account": "rxvm",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не особо нравится, но в отличии от \"Россия для русских\" и прочая \"Бей ж***в…\" не цепляет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224247/#4310260",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-13",
+      "time": "04:09",
+      "account": "rxvm",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не особо нравится, но в отличии от \"Россия для русских\" и прочая \"Бей ж***в…\" не цепляет.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224247/#4310261",
+      "archive": ""
+    }
+  ]
+}

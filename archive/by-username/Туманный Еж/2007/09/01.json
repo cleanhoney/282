@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-09-01",
+      "time": "10:39",
+      "account": "Туманный Еж",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вопросом на вопрос предпочитают отвечать, согласно распространенному убеждению, нелюбимые Вами е***иакадемики. Потрудитесь ответить на мой и я, в свою очередь, дам ответ на Ваш.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/221183/#4259671",
+      "archive": ""
+    }
+  ]
+}

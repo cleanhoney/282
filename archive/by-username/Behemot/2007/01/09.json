@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-09",
+      "time": "12:20",
+      "account": "Behemot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Между подрочил и сказал он еще дал это всем съесть. Не типично е*******й мальчик :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/164500/#3145249",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-09",
+      "time": "13:05",
+      "account": "Behemot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я тоже подумал, что либо Воронеж хотят отдать х****м, либо х****в присоединить к Воронежу. Вот почву и зондируют :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/164530/#3145796",
+      "archive": ""
+    }
+  ]
+}

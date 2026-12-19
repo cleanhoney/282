@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-05-22",
+      "time": "18:51",
+      "account": "faustmax",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "На Украине изданы комиксы про «м*********х душегубов». Автором комиксов, состоящих из 155 рисунков, стал бывший эсэсовец Леонид Перфецкий. Солдаты красной армии освободившие нашую великую Родину и мир от нацизма, изображены в издании максимально негативно. «Везде, где проходили, они оставляли за собой сгоревшие дома и трупы невинных людей» — заявляют авторы сборника.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/214260/",
+      "archive": ""
+    }
+  ]
+}

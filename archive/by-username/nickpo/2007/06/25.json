@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-06-25",
+      "time": "11:47",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Проблема вашей е*******й птички в том, что мы–то останемся живы. А птичку скушают люди без фантазии — по национальности типа Гроула, только наоборот.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/216602/#4199854",
+      "archive": ""
+    },
+    {
+      "date": "2007-06-25",
+      "time": "15:17",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тов. Жуков переломил ход Войны и расфигачил лучшую в мире армию в Берлине. Если у тебя имеется лучшая кандидатура на его место — назови её, можно будет сравнивать. Покамест сравнивать не с кем: остальные армии мира ж***о обосрались.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/216740/#4200153",
+      "archive": ""
+    },
+    {
+      "date": "2007-06-25",
+      "time": "17:04",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: [user] е***й, сука. –)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/216740/#4200293",
+      "archive": ""
+    }
+  ]
+}

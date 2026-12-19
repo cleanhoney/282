@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-22",
+      "time": "01:11",
+      "account": "cyka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Самое забавное, что этот пост я добавил в избранное, а вот на Евро, я буду щеголять вашим квасным патриотизмом. Где все визжать, на вроде тебя, ч***и нерусской.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224662/#4318081",
+      "archive": ""
+    }
+  ]
+}

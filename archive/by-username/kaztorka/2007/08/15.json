@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-15",
+      "time": "19:33",
+      "account": "kaztorka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: республика Нигер есть только в русском языке, в остальном мире звучит как Найджер\n\nсказать чёрному — негр, оскорбление хуже некуда\nи украинцы, слово \"х***л\" тоже плохо переносят\n\nполиткорректность здесь не причем, это проявление взаимоуважения",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220445/#4246911",
+      "archive": ""
+    }
+  ]
+}

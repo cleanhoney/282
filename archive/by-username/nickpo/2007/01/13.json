@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-13",
+      "time": "15:16",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Крупная двуногая птица — это е***и… Так что ислам — он за любовь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/167757/#3184272",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-13",
+      "time": "17:18",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я лишь логически продолжил тему про совокупление правоверных мусульман со зверями. А что ты имеешь против совокуплений с е*****и?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/167757/#3185020",
+      "archive": ""
+    }
+  ]
+}

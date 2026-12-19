@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-06-29",
+      "time": "10:33",
+      "account": "Bellooha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "хм… Интересно, почему это так всегда происходит? С обсуждения позиции России в мозгах иноверцев скатились до е********о вопроса? И чего же вам спокойно без е****в не живется никак?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/217094/#4204339",
+      "archive": ""
+    },
+    {
+      "date": "2007-06-29",
+      "time": "12:12",
+      "account": "Bellooha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: правильно значит — е***и существуют для гоев :",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/217094/#4204490",
+      "archive": ""
+    }
+  ]
+}

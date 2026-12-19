@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-05-20",
+      "time": "00:07",
+      "account": "serfar",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: обана!!!!а шо тут и е***и есть? живые? %",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/214054/#4163166",
+      "archive": ""
+    },
+    {
+      "date": "2007-05-20",
+      "time": "01:28",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Если сложить меня и Эмдина  получится поле***я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/214054/#4163265",
+      "archive": ""
+    },
+    {
+      "date": "2007-05-20",
+      "time": "01:43",
+      "account": "Amoibeon",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Сложить любых двух русских — получится поле***я.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/214054/#4163284",
+      "archive": ""
+    },
+    {
+      "date": "2007-05-20",
+      "time": "02:13",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Сударыня, мы конструируем Вечного Ж**а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/214054/#4163305",
+      "archive": ""
+    }
+  ]
+}

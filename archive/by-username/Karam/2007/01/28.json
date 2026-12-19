@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-28",
+      "time": "17:56",
+      "account": "Karam",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Кстати, а ведь наш герой — не настоящий е***й! У них в еде ни капли крови быть не может, а тут… А уж кусать немцев за грязные националистические пальцы — это уже ни в какие ворота не лезет!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/173578/#3312124",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-28",
+      "time": "18:20",
+      "account": "Karam",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е*******й зуб сломался бы о кольцо арийского золота. Но вроде тихо всё.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/173578/#3312191",
+      "archive": ""
+    }
+  ]
+}

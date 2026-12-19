@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-09-05",
+      "time": "16:37",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты хочешь сказать, что Газпром нас обманывает? Говорите прямо, украинцы! Ты это хочешь сказать? А вы всё закоулочками норовите… Как е***и какие прям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/221337/#4261661",
+      "archive": ""
+    }
+  ]
+}

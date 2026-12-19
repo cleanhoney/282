@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-02-26",
+      "time": "01:42",
+      "account": "joshi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Самый антисемитизм как раз в том, что е***й Смоленский делает бизнес по–русски, вот в чём трагедия. Позорит нацию.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/185286/#3553221",
+      "archive": ""
+    },
+    {
+      "date": "2007-02-26",
+      "time": "09:41",
+      "account": "joshi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n— А почему в Коминтерне нет депутатов из африканских стран?\n— А какой уважающий себя е***й покажется на людях с кольцом в носу и рожей,\nвымазанной в чёрный цвет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/185411/#3554159",
+      "archive": ""
+    }
+  ]
+}

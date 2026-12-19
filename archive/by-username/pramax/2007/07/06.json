@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-07-06",
+      "time": "12:00",
+      "account": "pramax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Лицензия на \"мочить х****в\" на этом блоге принадлежит Никпо. Впрочем, как и стиль текста поста. Вы ведь сослуживцы, правда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/217695/#4211054",
+      "archive": ""
+    },
+    {
+      "date": "2007-07-06",
+      "time": "13:54",
+      "account": "pramax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"Снизошли до к****а\" — о чем Вы? Мы — русичи, где мы ни жили. Киев это Русь, и Вам это известно должно быть из курса очень средней школы.\nИменно там, Вам должны были привить понятие чести. Однако, судя по всему, учили Вас иному, например копанию в чужом белье в не своем ватерклозете. Должно быть, увлекательное занятие, правда?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/217695/#4211206",
+      "archive": ""
+    }
+  ]
+}

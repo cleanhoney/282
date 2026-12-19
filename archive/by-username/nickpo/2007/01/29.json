@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-29",
+      "time": "14:36",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "…А потом ведь снова будут говорить, что я е****в приплетаю к каждому посту. А это вовсе и не я.\n\nНу как вы не понимаете?! Они от этого тащутся как удавы по стекловате! Сесть на хвоста — основная идея Торы, йоу!\n\nПоскольку генетические лузеры по жизни. См. историю мирового е*******а.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/173779/#3317448",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-29",
+      "time": "16:18",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "У меня е***и увезли с собой русский язык! Ничего не понимаю.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/173779/#3318505",
+      "archive": ""
+    }
+  ]
+}

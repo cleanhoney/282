@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-05-05",
+      "time": "13:31",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Замечательный Порстос говаривал: Я дерусь, потому что дерусь!  Что за говнозадумка убрать минус и заменить его «тупой фигней» и др. говном. И 500ста слов бывает не хватает, для мотивации своей оценки посту.  Ну, или добавьте к лопате: Пост размещен е****м, читать я его не буду, но голосую против.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/212688/#4135268",
+      "archive": ""
+    },
+    {
+      "date": "2007-05-05",
+      "time": "19:19",
+      "account": "ninjatuner",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Года три назад кто–то пошутил, что ч***и, наверное, тренируются в каэс на карте нашего гуу, а потом всё на хрен захватят.\nБуквально через неделю зашёл в местный компьютерный клуб и да, да, да — de_guu, крики на нерусском, the bomb has been planted.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/212767/#4135658",
+      "archive": ""
+    }
+  ]
+}

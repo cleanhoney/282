@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-14",
+      "time": "21:34",
+      "account": "Alex71",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "\"М*******и пьяные карасевидные\"\nДобро пожаловать в бандеровский ресторан \"Криiвка\" (\"Землянка\"). Кушайте \"Будни вермахта\" (гарнир из гречки), \"М*******и пьяные карасевидные\" (жареные караси) и \"Улыбка нахтигаля\" (запеченный карп).\nДа, я ем хлеб Никпо, но что–то он пропал на БД.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224329/",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-14",
+      "time": "21:43",
+      "account": "glazo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ещё м*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224329/#4311507",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-14",
+      "time": "22:26",
+      "account": "vince_vega",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "М******й замариновали… Коля пропал… Неужели?.. О боже!!\n*хватается за голову*",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224329/#4311524",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-14",
+      "time": "23:43",
+      "account": "glazo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да, но м******к, думаю, просто ответвление этого достойного жанра.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224329/#4311562",
+      "archive": ""
+    }
+  ]
+}

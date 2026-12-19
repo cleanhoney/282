@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-22",
+      "time": "17:59",
+      "account": "13dead",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nКак только перестали платить за восхваления\nЕдинственного верного марксова ученья,\nЕ*******е поэты взялись писать стихи,\nХозяевам припомнив их прежние грехи.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224646/#4318873",
+      "archive": ""
+    }
+  ]
+}

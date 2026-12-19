@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-09-26",
+      "time": "16:26",
+      "account": "taake",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Все это е*******е штучки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/222240/#4275011",
+      "archive": ""
+    },
+    {
+      "date": "2007-09-26",
+      "time": "23:10",
+      "account": "North",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"Что–то люди на фото слишком веселые для 44 года — думали, все еще получится!?\"\n  Написал [user], 26.09.2007 в 22.31\n\nЖечь ж***в в неиллюзорных топках холокоста — что может быть веселее для белого человека?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/222250/#4275275",
+      "archive": ""
+    }
+  ]
+}

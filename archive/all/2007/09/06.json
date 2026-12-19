@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-09-06",
+      "time": "22:23",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я передаю опыт молодым, вот. И потом — он же на самом деле жалкий эмигрантишко!! Это ж хуже е***я!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/221435/#4262743",
+      "archive": ""
+    }
+  ]
+}

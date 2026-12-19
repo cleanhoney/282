@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-23",
+      "time": "12:14",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Израиль? Украли?… Да не смешите нас! Е***и просто продали канаты на бельевую веревку.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220798/#4252968",
+      "archive": ""
+    },
+    {
+      "date": "2007-08-23",
+      "time": "17:33",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***и никогда не были пожарными.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220812/#4253305",
+      "archive": ""
+    },
+    {
+      "date": "2007-08-23",
+      "time": "20:51",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Мало! Вы, как е***и, должны и в Россию присылать два комплекта!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220809/#4253565",
+      "archive": ""
+    }
+  ]
+}

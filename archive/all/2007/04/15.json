@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-04-15",
+      "time": "10:00",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Питерцы и х***ы — братья по числу извилин.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/205250/#3984778",
+      "archive": ""
+    },
+    {
+      "date": "2007-04-15",
+      "time": "10:51",
+      "account": "Rwanda11",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Николай, создается чувство, что у тебя в армии был старшина — ленинградский е***й Коноваленко. Причем по уровню твоей ненависти я предполагаю, что он был содомитом :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/205250/#3984876",
+      "archive": ""
+    }
+  ]
+}

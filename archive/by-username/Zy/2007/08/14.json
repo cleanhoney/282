@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-14",
+      "time": "22:50",
+      "account": "Zy",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ага, как сказал некий [user]  это реклама. Вспомнил анекдот про е***я, который звонил в общество \"Память\" и хотел получить свою долю от продажи России",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220439/#4246012",
+      "archive": ""
+    }
+  ]
+}

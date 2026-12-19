@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-02-26",
+      "time": "00:50",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Бабы вообще существа несчастные. А уж бабы–е*****и… Это ж бабы–бабарихи!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/185379/#3552850",
+      "archive": ""
+    },
+    {
+      "date": "2007-02-26",
+      "time": "01:02",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Я?! Гноблю е****к?! Да ты только посмотри на них! Зачем им моё гнобление вдобавок к Господнему?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/185379/#3552935",
+      "archive": ""
+    },
+    {
+      "date": "2007-02-26",
+      "time": "01:26",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Прекрасные русские лица. А теперь покажи е****к!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/185379/#3553091",
+      "archive": ""
+    }
+  ]
+}

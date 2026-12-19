@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-15",
+      "time": "14:40",
+      "account": "ogion",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Все русские должны стыдится в том, что они русские. Вы этого не знали? Посыпать голову пеплом перед нацменами. При виде е****в русские должны впадать в транс и говорить \"Ку!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224340/#4311884",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-15",
+      "time": "17:24",
+      "account": "glazo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: как в старинной пародии \"Борис Годунов\" в е*******м театре: \"Кто говорит? ––Царь. Царь говорит. Диктую по буквам — Циля, Абрам, Ребекка с мягким концом.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224324/#4312005",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-15",
+      "time": "17:49",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: ж***у хочется попиздеть?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224340/#4312033",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-15",
+      "time": "20:59",
+      "account": "dimadio",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: меня это почему–то не трогает.\n\nИнтересно, \"настоящий е***й\" в данном контексте это комплимент?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/223627/#4312158",
+      "archive": ""
+    }
+  ]
+}

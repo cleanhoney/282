@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-12",
+      "time": "18:06",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n\nНу наконец–то. Теперь дискуссия должна повернуть в русло старого советского анекдота про то что такое интернациональная дружба — \"это когда русский, украинец, татарин, казах и т.д собираются вместе и идут бить е****в.\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/167168/#3178853",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-09-20",
+      "time": "14:20",
+      "account": "racoonbear",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Господа, это какие–то хитрые х*******е уловки )",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/221983/#4271223",
+      "archive": ""
+    },
+    {
+      "date": "2007-09-20",
+      "time": "15:16",
+      "account": "yoyomode",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nЭто в них 1/15 х***а заговорила :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/221983/#4271259",
+      "archive": ""
+    },
+    {
+      "date": "2007-09-20",
+      "time": "15:40",
+      "account": "pramax",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Коля, и ты – х***л?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/221983/#4271282",
+      "archive": ""
+    }
+  ]
+}

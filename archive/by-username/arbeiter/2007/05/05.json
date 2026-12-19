@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-05-05",
+      "time": "13:31",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Замечательный Порстос говаривал: Я дерусь, потому что дерусь!  Что за говнозадумка убрать минус и заменить его «тупой фигней» и др. говном. И 500ста слов бывает не хватает, для мотивации своей оценки посту.  Ну, или добавьте к лопате: Пост размещен е****м, читать я его не буду, но голосую против.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/212688/#4135268",
+      "archive": ""
+    }
+  ]
+}

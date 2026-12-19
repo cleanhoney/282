@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-13",
+      "time": "09:50",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я ни на что не намекаю, мне просто  жаль е****в. Они так любят ратовать повсюду за светские идеалы государства, но при этом слепы к себе и  живут под страшным гнетом дремучего фашистского института, который стал причиной истребления стольких невинных людей.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220363/#4244600",
+      "archive": ""
+    },
+    {
+      "date": "2007-08-13",
+      "time": "10:39",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Все–таки это естественно, что советские е***и в Израиле так унижены. Им ортодоксы запрещают праздновать День Победы, а им все нипочем только виляют хвостом и гавкают по указанному пальцем хозяина направлению. Да, и неадекватный при этом я. Э–эх СССР–Израиль–Канада, думаете можно убежать от собственного ничтожества?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220363/#4244634",
+      "archive": ""
+    }
+  ]
+}

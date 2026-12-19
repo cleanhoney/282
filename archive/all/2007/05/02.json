@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-05-02",
+      "time": "14:46",
+      "account": "emdin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не Мамлеев, не Платонов, но симпатично. В типичном таком припадочном стиле русско–е********о провинциального интеллигента.\nКорректор бы им не помешал, конечно. Сильный привкус кустарщины.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/212336/#4128713",
+      "archive": ""
+    },
+    {
+      "date": "2007-05-02",
+      "time": "22:20",
+      "account": "hemmelighet",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Мальчик — настоящий е***й. Уже в шесть лет научился хорошо прятать вещи, и мастерски врет родителям.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/212583/#4132892",
+      "archive": ""
+    }
+  ]
+}

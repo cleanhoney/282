@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-27",
+      "time": "12:07",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nВойна была не между Сталиным и Гитлером. Это была война между западом и востоком если хотите, священная война цивилизаций! Началась она еще при Александре Невском, и даже раньше. О каких бедных немецких солдатах, которых загнали в армию вы говорите?\n\nО холокосте.\nЕ***и, погибшие в концлагерях – жертва, которую необходимо было принести ж***м за обретение своего государства. Все, кто мог принести пользу Израилю, в концлагерь не попал. И еще, цифра 6млн. преувеличена.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/173175/#3305453",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-27",
+      "time": "21:53",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: лукаво сказано: комиссары, коммунисты и ж**ы. Уж вы–то должны знать разницу между ж***м и е****м. Это во–первых, а во–вторых как вы думаете кого было больше в Киеве?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/173175/#3307995",
+      "archive": ""
+    }
+  ]
+}

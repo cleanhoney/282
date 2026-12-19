@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-19",
+      "time": "00:41",
+      "account": "piroJOKE",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Учитывая, что статья явно написана украинскими \"нацыками\" (не способными сделать в принципе ничего вообще, кроме как сотрясать ветер проклятиями м******й), я бы ей не особо верил.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224110/#4314659",
+      "archive": ""
+    }
+  ]
+}

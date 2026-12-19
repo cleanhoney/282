@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-07-18",
+      "time": "22:45",
+      "account": "North",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не вижу яростных комментариев от ж********************в и културмултурного х***я.\nКакое–то непривычное затишье, в отличии от тем, где обсуждаются  русские скинхеды и слезинки таджикских девочек и армянских мальчиков.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/218686/#4222368",
+      "archive": ""
+    },
+    {
+      "date": "2007-07-18",
+      "time": "22:56",
+      "account": "North",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "И да, когда убивают русских — это не геноцид и не фашизм и не холокост.\nЭто простая бытовуха, а упоминание национальности убийцы является разжиганием межнациональной вражды.\nЯ ничего не перепутал, господа толерантные ж*******************ы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/218686/#4222374",
+      "archive": ""
+    }
+  ]
+}

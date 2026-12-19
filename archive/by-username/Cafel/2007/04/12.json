@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-04-12",
+      "time": "14:41",
+      "account": "Cafel",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: вот я, например, яркий представитель ж************о ига. что будем делать?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/204335/#3961570",
+      "archive": ""
+    },
+    {
+      "date": "2007-04-12",
+      "time": "14:42",
+      "account": "Cafel",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nцарь–колокол безгласен, поломатый…\nцарь–пушка не стреляет, мать ети…\nи ясно, что е***и виноваты\nосталось только летопись найти\n©иг",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/204335/#3961590",
+      "archive": ""
+    }
+  ]
+}

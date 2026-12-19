@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-09-19",
+      "time": "16:24",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***и — изобретение ленивых, слабоумных, и прочих простодырых остальных наций.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/221956/#4270477",
+      "archive": ""
+    },
+    {
+      "date": "2007-09-19",
+      "time": "19:27",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Если бы в этот пост вплести План Путина, е****в и Украину с Эстонией — [user] бы улетел обратно на Сириус.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/221955/#4270600",
+      "archive": ""
+    }
+  ]
+}

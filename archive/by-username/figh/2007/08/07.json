@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-07",
+      "time": "12:16",
+      "account": "figh",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Толчком к созданию этого фильма послужило самое значительное открытие с тех пор как Моисей изобрёл бублик — добавьте ортодоксальных е****в в любую ситуацию и она станет в миллион раз смешнее.\nNight of the Living Jews — история про хасидов, превратившихся в зомби после отравления мацой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220085/",
+      "archive": ""
+    }
+  ]
+}

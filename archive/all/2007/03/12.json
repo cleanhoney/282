@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-03-12",
+      "time": "10:28",
+      "account": "alex394053",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я как–то раз видел даже е*******й автомобиль, прикинь. Он деревянный\nи прибит к полу",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/190595/#3675910",
+      "archive": ""
+    },
+    {
+      "date": "2007-03-12",
+      "time": "15:03",
+      "account": "hellfreezer",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Достоевский бессмертен и ж********д, а Безруков преходящ и умеет гримироваться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/191046/#3679135",
+      "archive": ""
+    }
+  ]
+}

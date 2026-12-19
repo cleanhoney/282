@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-05-25",
+      "time": "22:28",
+      "account": "Kovrov1979",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну как, все ж просто объясняется без украинофобии то: не лезьте, россияне, в дела суверенного государства. Все, что сейчас тама происходит — это натурально укрепление демократических институтов (уже ведь установили их, да?). У вас и такой демократии нету. А лезть не надо, без вас разберемся. А может быть вообще, если задуматься то.. м*****и виноваты. Да, точно, они. Чувствуется рука ФСБ то.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/214527/#4170041",
+      "archive": ""
+    },
+    {
+      "date": "2007-05-25",
+      "time": "23:50",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А куда все х***ы подевались? Эй, голодранци свих крайив! Если вы не явитесь и не объясните — сейчас тут начнётся украинофобия! Собственно, уже!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/214527/#4170082",
+      "archive": ""
+    }
+  ]
+}

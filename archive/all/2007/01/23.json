@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-23",
+      "time": "00:35",
+      "account": "Bron-yr-aur",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да, есть за что  человечище!! А посмотри как он золото захапал  ну прямо истинный е***й!)\n\nПС Не волнуйся, Коля, у меня тоже есть, я люблю делиться. Надо же и нищим подавать в конце концов!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/171131/#3268012",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-23",
+      "time": "11:56",
+      "account": "PocketElephant",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: 10 миллионов? Ерунда какая–то, мы так ж***о не воюем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/171471/#3270500",
+      "archive": ""
+    }
+  ]
+}

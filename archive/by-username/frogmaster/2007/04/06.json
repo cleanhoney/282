@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-04-06",
+      "time": "19:55",
+      "account": "frogmaster",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Что там регистрироваться, ж****й робот в России продаётся в любом продуктовом магазине и каждый день убивает кучу народу.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/201429/#3910535",
+      "archive": ""
+    }
+  ]
+}

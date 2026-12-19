@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-02-02",
+      "time": "00:55",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Что он спросил?\n\nЧто, вообще, эти двое х****в до сих пор делают на Дерти?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/172271/#3348492",
+      "archive": ""
+    },
+    {
+      "date": "2007-02-02",
+      "time": "16:29",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А х***ы сосут. Настой из буряка.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/175574/#3353611",
+      "archive": ""
+    }
+  ]
+}

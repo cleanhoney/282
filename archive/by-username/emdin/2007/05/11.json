@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-05-11",
+      "time": "12:08",
+      "account": "emdin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "два деда, е***и, войну прошли. Шамир чмо — поэтому он теперь православный москвич. ещё вопросы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/213276/#4152430",
+      "archive": ""
+    },
+    {
+      "date": "2007-05-11",
+      "time": "12:37",
+      "account": "emdin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "оно и понятно — великорусской фофудье крещёные е*******и при дворе чрезвычайно благоугодны. на скрыпочке там поиграть, покривляться. сапог, опять же, хорошо лижут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/213276/#4152483",
+      "archive": ""
+    }
+  ]
+}

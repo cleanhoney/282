@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-22",
+      "time": "10:11",
+      "account": "MihailKukuruza",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "…Хвост огромный в кабинет\nИз людей, пожалуй, ста.\nМишке там сказали \"нет\",\nНу а мне — \"пожалуйста\".\nОн кричал: \"Ошибка тут, —\nЭто я — е***й!..\"\nА ему: \"Не шибко тут!\nВыйди, вон, из дверей!\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/171062/#3259798",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-22",
+      "time": "12:41",
+      "account": "DoubleUAle",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Саш Барон Коен — е******о–британский дебил. Ни разу ни американский.\n[user], вы таки антисемит?…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/168275/#3261118",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-22",
+      "time": "16:05",
+      "account": "Helly",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Словарь все–таки подразумевает некоторую беспристрастность автора в отношении описываемого вопроса. А тут у нас и ж**********и, и тоска по несбывшемуся, и ксенофобия.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/171223/#3263665",
+      "archive": ""
+    }
+  ]
+}

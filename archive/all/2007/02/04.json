@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-02-04",
+      "time": "15:56",
+      "account": "DeFactor",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Одновременно ж****я и твердая фигня, своим существованием нарушающаяя третий закон Ньютона. В домашних условиях. Видео.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/176114/",
+      "archive": ""
+    },
+    {
+      "date": "2007-02-04",
+      "time": "16:28",
+      "account": "конь-в-пальто",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Насколько я понимаю это неньютонова ж******ь :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/176114/#3364813",
+      "archive": ""
+    },
+    {
+      "date": "2007-02-04",
+      "time": "23:46",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Дремучее (3000 лет!). Племенное. Е*******е.\nСоздавшее Израиль, где ты — без сомнения, случайно – живёшь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/176122/#3366634",
+      "archive": ""
+    }
+  ]
+}

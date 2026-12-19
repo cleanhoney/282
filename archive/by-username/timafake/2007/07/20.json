@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-07-20",
+      "time": "09:26",
+      "account": "timafake",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: знаете, когда я жил \"там\" мне говорили \"русс–русс\", когда жил здесь употребляли \"х*ч\" — вы хоть все попереубивайте друг друга. мне не интересно.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/218686/#4223448",
+      "archive": ""
+    }
+  ]
+}

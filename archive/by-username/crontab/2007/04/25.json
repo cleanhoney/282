@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-04-25",
+      "time": "16:22",
+      "account": "crontab",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Е*******е слово специфично. Израильские отцы сами сказали, что между е****м и нееврем столько же общего, как между человеком и животным.\n\nНапример. И кстати мне не хочется копаться в этом дерьме.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/209334/#4074964",
+      "archive": ""
+    }
+  ]
+}

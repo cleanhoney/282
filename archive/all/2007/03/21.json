@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-03-21",
+      "time": "00:34",
+      "account": "North",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"скажите, почему на этом сайте в основном воспоминания е****в? почему так?\"\nНаписал  [user], 20.03.2007 в 23.38\n\nА почему Вы спрашиваете? Вы антисемит?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/194608/#3761249",
+      "archive": ""
+    },
+    {
+      "date": "2007-03-21",
+      "time": "16:43",
+      "account": "Warsteiner",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Дед Путина — е***й?\nИли все и так это знали?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/194972/#3767675",
+      "archive": ""
+    },
+    {
+      "date": "2007-03-21",
+      "time": "19:32",
+      "account": "Karam",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"программа покрывает расстояние в 100 метров\"\nВы представляете, что будет, если все е***и соберуться в кругу диаметром 100 метров?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/195038/#3769749",
+      "archive": ""
+    },
+    {
+      "date": "2007-03-21",
+      "time": "21:00",
+      "account": "Neva",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну, вообще–то, рассказывает тут [user]! Хотя, если он е***й…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/195038/#3770423",
+      "archive": ""
+    }
+  ]
+}

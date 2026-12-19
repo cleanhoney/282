@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-07-13",
+      "time": "17:35",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: По–твоему тут нужен комент?\nЭто бисер для свиней. Перед кем оправдываться? Да собственно  и за кого. За русских? Так ведь их нет в стране. Россияне есть, а русских нет.\nУебищно и нелепо это выглядит. Мы не бьем ч***к, это ч***и нас бьют. Это по великоросски!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/218270/#4217633",
+      "archive": ""
+    },
+    {
+      "date": "2007-07-13",
+      "time": "17:44",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты про этот ж*******й комент к книге? Меня это давно перестало трогать. Я его взял, чтобы показать тщетность наших попыток оправдаться. Глупее ничего нет отмываться от ярлыков которые ж*****я на русских вешает. Назвали фашистом, так нужно им стать, чтобы не даром им слыть. Причем если Россия годочек побудет фашистской будет только польза.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/218270/#4217641",
+      "archive": ""
+    }
+  ]
+}

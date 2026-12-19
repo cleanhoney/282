@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-18",
+      "time": "06:34",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот, кстати, да. Византия мало того, что сама по себе вполне толковая империя, так она ещё и умудрилась простоять столько, сколько разным либералам и не снилось. Не вижу ничего плохого в византийском наследстве. Чай, у е***я Быкова такого нет…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224453/#4314158",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-18",
+      "time": "09:18",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: …и е***и самозванцы?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224431/#4314184",
+      "archive": ""
+    }
+  ]
+}

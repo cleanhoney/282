@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-02",
+      "time": "18:59",
+      "account": "ogion",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это не диагноз, это другое мировозрение. Вам его не понять, тем кто говорит гордо  \"Я крещен!\"  Вы подсвечники все. А веру придумали люди. И крестят всех в детстве, не спрашивая — надо ли русским верить в обрезанного е********о божка, в слабоумного биоробота? Вера — не культура, это удобное заблуждение. Не путайте хер с пальцем.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/223812/#4303220",
+      "archive": ""
+    }
+  ]
+}

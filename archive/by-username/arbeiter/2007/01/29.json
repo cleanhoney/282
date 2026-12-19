@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-29",
+      "time": "12:20",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: По–хорошему будет так: хороший антисемит – арестованный антисемит. (Правда не заню до сих пор, что значит – антисемит. Это тот, кто говорит слово е***й вслух?)\n\nЛучше скажите, думать можно, что жертв было меньше 6 млн. Или это тоже преступление?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/173175/#3315898",
+      "archive": ""
+    }
+  ]
+}

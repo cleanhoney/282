@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-06-21",
+      "time": "05:02",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Это уже фантазии какие–то несусветные. Е***й чтобы жаловался в прокуратуру? Е****в Вы не знаете. Е***й просто пойдет и зарежет обидчика без лишних проволочек. Делов–то!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/216389/#4195794",
+      "archive": ""
+    },
+    {
+      "date": "2007-06-21",
+      "time": "19:13",
+      "account": "QuitePlace",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да уж, это может таки стать последним днем Израиля. Израиль, как это обычно случается у е****в, начнет кормить эту банду \"беженцев\"! И иногда даже оружием снабжать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/216443/#4196680",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-02-14",
+      "time": "13:24",
+      "account": "North",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"По идее, нам надо запретить слова \"ч***а\" и \"чурбан\". Исконно русские слова кстати.\"\nНаписал  roman–y, 14.02.2007 в 12.40\n\nВаш комментарий таки напомнил мне  давно запрещенное исконно русское слово: Ж*д.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/180078/#3448293",
+      "archive": ""
+    },
+    {
+      "date": "2007-02-14",
+      "time": "13:32",
+      "account": "North",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"пойду постреляю ж***в\"\n\nАаа..!  Это шедевр! В каком полку служили? :",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/180078/#3448400",
+      "archive": ""
+    },
+    {
+      "date": "2007-02-14",
+      "time": "13:38",
+      "account": "roman-y",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: тебе смешно, а я ходил \"ж***в стрелять\" с Мишей Вайсманом :)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/180078/#3448467",
+      "archive": ""
+    },
+    {
+      "date": "2007-02-14",
+      "time": "13:39",
+      "account": "arbeiter",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "*С ружьем наперевес* Я пойду, выйду ж***в постреляю, а вы самовар пока ставьте.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/180078/#3448491",
+      "archive": ""
+    },
+    {
+      "date": "2007-02-14",
+      "time": "13:40",
+      "account": "Кот Ученый",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Санкт–Петербургская прокуратура реабилитировала слово «ж*д».",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/180078/#3448500",
+      "archive": ""
+    }
+  ]
+}

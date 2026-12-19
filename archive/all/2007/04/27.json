@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-04-27",
+      "time": "13:50",
+      "account": "Nabu",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "я не читал статью по ссылке, чувство брезгливости мне видите ли не дает читать статьи с такими (см ссылки) иллюстрациями. а что там утверждается что ж*********ы их выкрали для тайных обрядов?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/210604/#4093431",
+      "archive": ""
+    },
+    {
+      "date": "2007-04-27",
+      "time": "20:28",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Нет, с этими крепостными русскими нельзя водиться. Видишь, как они отвечают на нашу традиционную е*******ю теплоту и участие. Пойдём отсюда, мой кровный братик, пойдём уже. Сволочи эти русские. Юдофобы латентные все до одного.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/210336/#4098170",
+      "archive": ""
+    },
+    {
+      "date": "2007-04-27",
+      "time": "22:09",
+      "account": "godmode",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: как–то ж******о, у меня при счёте выше 2000 там вообще было всё завалено бомбами землян и инопланетян, живые существа на поверхности редко более 10 секунд проживали",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/210683/#4098914",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-07-05",
+      "time": "18:47",
+      "account": "emdin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: я уж молчу о том, что рунет, в основном — это е*******й креатив и есть. –)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/217482/#4210220",
+      "archive": ""
+    },
+    {
+      "date": "2007-07-05",
+      "time": "18:51",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Всё у вас, е****в, через жопу. Даже Сеть себе построить не можете — обязательно для кого–то надо было её строить. Я как человек русский очень признателен вам за любовь и креатив, а теперь уматывайте к себе, дорогие е*******е строители! Пора. Пора. Пора и честь знать, гастарбайтеры фиговы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/217482/#4210224",
+      "archive": ""
+    },
+    {
+      "date": "2007-07-05",
+      "time": "19:06",
+      "account": "emdin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: какой ты там русский — ДПНИ разберётся. Знаем вы таких русских, с е*******й бабушкой. Лишь бы великий многотерпеливый русский народ–броненосец с толку сбивать.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/217482/#4210243",
+      "archive": ""
+    },
+    {
+      "date": "2007-07-05",
+      "time": "19:12",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты фашист? Ты забыл про печи? Тебе должно быть стыдно за свои слова, е***й.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/217482/#4210255",
+      "archive": ""
+    }
+  ]
+}

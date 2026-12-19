@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-03-22",
+      "time": "00:02",
+      "account": "vince_vega",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не дают тебе покою Е***и, правда, [user]?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/195154/#3771960",
+      "archive": ""
+    },
+    {
+      "date": "2007-03-22",
+      "time": "00:09",
+      "account": "Fisc",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А зачем ты спрашиваешь? Ты что е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/195154/#3772061",
+      "archive": ""
+    }
+  ]
+}

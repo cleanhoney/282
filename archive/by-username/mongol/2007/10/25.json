@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-10-25",
+      "time": "13:20",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "И нахуя надо было откровенничать с е****м?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/223480/#4296661",
+      "archive": ""
+    },
+    {
+      "date": "2007-10-25",
+      "time": "13:25",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "*ни к кому не обращаясь:\nНу что за люди?! То называют себя потомками древних укров, то злобно минусуют, как подлые м*****и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/223474/#4296669",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-10-10",
+      "time": "15:44",
+      "account": "Cracker_Jack",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Грядёт е*******й вариант крестового похода, е***и из Израиля управляют США, Россия  защитник православных во всём мире. Путину промыли мозги в Мюнхене. Интриги, скандалы, расследования.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/222823/#4284710",
+      "archive": ""
+    },
+    {
+      "date": "2007-10-10",
+      "time": "23:21",
+      "account": "Perdedor",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"А за всю жизнь меня раз назвали ж***м (не в России, а в Кении), и правду говоря, по заслугам. \"\nВот и проговорился Изя.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/222823/#4285154",
+      "archive": ""
+    }
+  ]
+}

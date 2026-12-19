@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-22",
+      "time": "16:07",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Глобальных увольнений\nЕ****к из аптек.\nТэрэм–тэм тэм–тэм тени —\nИ дворником узбек…",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224646/#4318728",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-22",
+      "time": "19:26",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А е****м всё пофиг, я смотрю. Они как рабы готовы оправдать любую хуйню своего руководства. Завтра им прикажут прыгать из окон – прыгнут.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224646/#4318954",
+      "archive": ""
+    }
+  ]
+}

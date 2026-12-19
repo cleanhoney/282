@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-26",
+      "time": "07:51",
+      "account": "rxvm",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не беспокойся, большинство ж***в давно уже свалило. А у вас своих плечах слишком многие несут головы без мозгов, от этого слабы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224800/#4321468",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-26",
+      "time": "16:52",
+      "account": "Impresa",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ну вот, сам и отмазал. Теперь Коля скажет, что он своим поведением демонстрирует низкий морально–этический уровень х****в, которые с Полтавы, чтоб на их фоне подчеркнуть высокий идейно–нравственный уровень пользователей интернета из России.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224856/#4321822",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-26",
+      "time": "19:42",
+      "account": "Maximko",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\nНа java–script инициально он был написан. Английская версия это позднейшая подделка ж*******х морд. ;)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224810/#4322023",
+      "archive": ""
+    }
+  ]
+}

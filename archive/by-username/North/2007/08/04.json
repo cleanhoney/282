@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-04",
+      "time": "13:38",
+      "account": "North",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Как кто? Е***и, разумеется.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/219925/#4237466",
+      "archive": ""
+    },
+    {
+      "date": "2007-08-04",
+      "time": "22:24",
+      "account": "North",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:На мой взгляд ж*****и умышленно сгущают краски и нагнетают ажиотаж вокруг мелких бытовых недоразумений.\nА автор поста целенаправленно разжигает межнациональную рознь упоминая некоего \"условного врага\". Что еще за \"условный враг\" такой?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/219959/#4237678",
+      "archive": ""
+    }
+  ]
+}

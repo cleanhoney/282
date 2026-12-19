@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-12-03",
+      "time": "00:56",
+      "account": "dealer",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: А тебе наверно хотелось,чтобы явился Горбачёв под ручку с Хакамадой, а на поводке Немцов,держащий в зубах х******й,старый,заплёванный плакатик:\"Прощай немытая Россия\".Многим,наверно бы, хотелась.Только хренушки вам,хлопци.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/225141/#4326713",
+      "archive": ""
+    }
+  ]
+}

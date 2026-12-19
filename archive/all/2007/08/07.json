@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-07",
+      "time": "12:16",
+      "account": "figh",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "Толчком к созданию этого фильма послужило самое значительное открытие с тех пор как Моисей изобрёл бублик — добавьте ортодоксальных е****в в любую ситуацию и она станет в миллион раз смешнее.\nNight of the Living Jews — история про хасидов, превратившихся в зомби после отравления мацой.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220085/",
+      "archive": ""
+    },
+    {
+      "date": "2007-08-07",
+      "time": "17:40",
+      "account": "dines",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: \"ж*д\" по английски: \"kike\" или \"heeb\".\n\nНо мы теперь с удовольствием сами используем \"heeb\", примерно как крутые ниггас. См. журнал е********о гламура под этим названием: http://www.heebmagazine.com/",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220078/#4240171",
+      "archive": ""
+    },
+    {
+      "date": "2007-08-07",
+      "time": "18:20",
+      "account": "crontab",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е*******й аплоуд должен быть обрезан!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220078/#4240217",
+      "archive": ""
+    }
+  ]
+}

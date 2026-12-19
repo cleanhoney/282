@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-10-29",
+      "time": "17:45",
+      "account": "Green_Parrot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: дружок, у нас тут Ципи Ливни, Иран, Хизбалла–Хамас и Коля в сапогах. Материи серьезные, не для убогих.\n\nПредлагаю создать отдельный пост — \"Великие о е****х\" и там развлекаться.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/223627/#4299305",
+      "archive": ""
+    },
+    {
+      "date": "2007-10-29",
+      "time": "17:46",
+      "account": "Green_Parrot",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: По последним уверениям Бацьки, меня там уже нет. Так что смелее. Зажги своим примером других. Там более, он ожидает зажиточных е****в. Ты вполне подойдешь.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/223627/#4299311",
+      "archive": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-10-22",
+      "time": "02:26",
+      "account": "TetyaKaa",
+      "community": "music",
+      "kind": "post",
+      "quote": "А тем временем, 12 ноября намечается концерт Марка Рибо в клубе \"Дом\". Мучительно завидую клятым м******м!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/223319/",
+      "archive": ""
+    },
+    {
+      "date": "2007-10-22",
+      "time": "11:47",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Тогда принимай Карла XII, верного защитника украинского народа от диких м*********х орд. Главное, умелого.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/223295/#4293768",
+      "archive": ""
+    }
+  ]
+}

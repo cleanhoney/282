@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-28",
+      "time": "01:07",
+      "account": "shoko_asahara",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Да нет, просто смешно читать в выше указанном журнале про пойманного х**а, с 3–мя граммами.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224932/#4323031",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-28",
+      "time": "12:09",
+      "account": "OlegSis",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"Для кадрового отбора в НКВД важно отсекать, в основном, лиц, у которых присутствует е*******я кровь.\"\nВо как!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224953/#4323284",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-28",
+      "time": "23:53",
+      "account": "lebowski",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Брат пронизан подростковой.. ментальностью. Вот я, хожу в   среди серости, слушаю Наутилус, я крут, вокруг одни ч***и, они не понимают моей музыки. Если человеку (зрителю) нравится эта музыка, это плюс к восприятию фильма.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224994/#4324005",
+      "archive": ""
+    }
+  ]
+}

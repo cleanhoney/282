@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-06-21",
+      "time": "13:36",
+      "account": "Hans",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "\"Когда е***и были разбросаны по миру, они выполняли роль интеллектуального удобрения для стран в которых проживали. Но когда они собрались в одном месте, в Израиле, это удобрение превратилось в обычное говно.\"\n\nВеликий е*******й писатель Эфраим Севела.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/216420/#4196174",
+      "archive": ""
+    }
+  ]
+}

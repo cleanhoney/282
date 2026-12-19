@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-02-27",
+      "time": "12:45",
+      "account": "dieselspaceship",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Вот правильно. Я, прожив всю жизнь в Москве, и последние 2 года за городом так и не смог найти ответа на вопрос — чего люди забыли в Москве? Ну, т.е ч***и и х****и — понятно что забыли и зачем едут: надо кому–то торговать на рынках и подметать улицы. Но, уважающий себя челвовек не будет ютится в келье 30кв м на 15  этаже.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/185540/#3567538",
+      "archive": ""
+    }
+  ]
+}

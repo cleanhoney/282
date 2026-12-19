@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-05-01",
+      "time": "23:40",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Негодяй. Перестань плевать им в лицо немедленно!\n\n[user]: А как же миссия белого человека? Научить мусульманских ч***к правильной демократии — мечта любого грузина, разве нет?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/212093/#4123498",
+      "archive": ""
+    }
+  ]
+}

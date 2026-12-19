@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-04",
+      "time": "09:15",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Вам, е****м, до своих родственников одно дело: выжить.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/163265/#3118178",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-04",
+      "time": "11:42",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Не позорься, е***й. Слушай, что нормальные люди говорят.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/163260/#3118424",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-04",
+      "time": "14:02",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Е***и отчаянно пытаются оправдаться. Но мы им не дадим!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/163260/#3118807",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-04",
+      "time": "22:53",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Что, х***ы снова отмазываются?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/163371/#3121352",
+      "archive": ""
+    }
+  ]
+}

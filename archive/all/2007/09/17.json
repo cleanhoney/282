@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-09-17",
+      "time": "14:17",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Х***ы вечно что–нибудь невпопад учудят. Одно слово: бандеровцы.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/221845/#4268775",
+      "archive": ""
+    },
+    {
+      "date": "2007-09-17",
+      "time": "15:15",
+      "account": "durilka",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "— …бластер. А он ей и говорит: \"Мне по марсу — я на светодаве\".\n— Ха–ха–ха–ха–ха.\n— Что ты как гнуздянин? Давно б перешел на ж****й табак.\n— Иди ты к марсу.\n— Хорош базарить. Давай нашу!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/221850/#4268815",
+      "archive": ""
+    },
+    {
+      "date": "2007-09-17",
+      "time": "18:47",
+      "account": "mongol",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Прочитал:\"…а на его члене была подвешена е*******я молитвенная шаль\". Представил его с тюбетейкой на голове и наколкой \"Спартак — Чемпион\". Вот он, настоящий интернационализм!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/221860/#4268970",
+      "archive": ""
+    }
+  ]
+}

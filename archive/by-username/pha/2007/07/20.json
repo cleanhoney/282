@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-07-20",
+      "time": "08:40",
+      "account": "pha",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: и поскольку устраивает концерт Эшколь, вход будет бесплатным. Можно сходить, единственное чего я опасаюсь, это пьяных е****в, которые на звуки клезмера реагируют как бычьё на \"Монгол Шуудан\" — пускаются в прекрасные хасидские пляски.\n\nСаша, я знаю, что Вы бы тут конечно бы сейчас же процитировали прекрасного русского поэта Шиша Брянского, поэтому я сделаю это за Вас:\n\nЛинор Горалик — е*****а, блядь.\nЕ****в надо всех расстрелять.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/218766/#4223424",
+      "archive": ""
+    }
+  ]
+}

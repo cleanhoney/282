@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-10-16",
+      "time": "11:19",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Зашёл в комменты, посмотрел на плакаты. Сразу понял, зачем х***ы старательно отвлекают внимание от этого великолепия с помощью ложечки Януковича.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/223059/#4288993",
+      "archive": ""
+    },
+    {
+      "date": "2007-10-16",
+      "time": "19:43",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "А я горжусь Кадыровым. И Сталиным горжусь. Они верные сыны моего народа. А вот у х****в иуда на иуде. Позорище какое.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/223059/#4289614",
+      "archive": ""
+    }
+  ]
+}

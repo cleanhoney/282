@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-04-14",
+      "time": "16:43",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Да, мы, е*******е расовые х***ы, такие.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/205207/#3981338",
+      "archive": ""
+    },
+    {
+      "date": "2007-04-14",
+      "time": "19:38",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Der–Fai_Ceron: Девушку следует натренировать на маленьком и глупом — потом она станет губернатором освобождённой Украины. Мы долго искали самых–самых глупых россиян, чтоб они в максимальной степени были похожи на х****в… Вот, еле нашли. Это питерцы!\n\nТак что не гони волну, человече. Всё идёт по плану.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/205250/#3982116",
+      "archive": ""
+    }
+  ]
+}

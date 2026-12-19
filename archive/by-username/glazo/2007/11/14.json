@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-11-14",
+      "time": "21:43",
+      "account": "glazo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ещё м*******и.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224329/#4311507",
+      "archive": ""
+    },
+    {
+      "date": "2007-11-14",
+      "time": "23:43",
+      "account": "glazo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: да, но м******к, думаю, просто ответвление этого достойного жанра.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/224329/#4311562",
+      "archive": ""
+    }
+  ]
+}

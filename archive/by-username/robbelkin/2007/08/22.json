@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-22",
+      "time": "20:17",
+      "account": "robbelkin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]:\n>> start_DDOS_attack_on_SORM();\n>> writeln('Ребзя, нужен Лэпроэффект! Заходим на www.sorm.ru внизу пишем «путин, взорвать, кремлядь, ч***и» Всем плюсе в карму!! Я идиот! Убейте меня ктонибудь!!');",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220785/#4252578",
+      "archive": ""
+    }
+  ]
+}

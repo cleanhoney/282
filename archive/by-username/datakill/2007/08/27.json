@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-27",
+      "time": "23:06",
+      "account": "datakill",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Насчет мячиков не согласен. А мячики с фотографиями футболистов — это для чего? Пинать своих кумиров? Или с брендом производителя?\n\nНасчет первой темы поста, в оригинале статьи текст следующий: «Е***и… ж**ы и цыганы – они нечеловеки, поэтому их нет в нашей организации». Интересно знать, кто скрывается под многоточием.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220974/#4256377",
+      "archive": ""
+    }
+  ]
+}

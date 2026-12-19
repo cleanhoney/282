@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-05-22",
+      "time": "12:20",
+      "account": "joshi",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "13hero (–1, это же реклама!)\n\nХа–ха–ха!!!\n— Скажите, это таки общество \"Память\"?\n— ДА! морда ж*******я…\n — Скажите, это таки пг'авда, что евг'еи пг'одали Г'оссию?\n— А то ты не знаешь, сволочь пархатая?!\n— Скажите, а таки где я могу получить свою долю?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/214217/#4165639",
+      "archive": ""
+    },
+    {
+      "date": "2007-05-22",
+      "time": "18:51",
+      "account": "faustmax",
+      "community": "d3.ru",
+      "kind": "post",
+      "quote": "На Украине изданы комиксы про «м*********х душегубов». Автором комиксов, состоящих из 155 рисунков, стал бывший эсэсовец Леонид Перфецкий. Солдаты красной армии освободившие нашую великую Родину и мир от нацизма, изображены в издании максимально негативно. «Везде, где проходили, они оставляли за собой сгоревшие дома и трупы невинных людей» — заявляют авторы сборника.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/214260/",
+      "archive": ""
+    }
+  ]
+}

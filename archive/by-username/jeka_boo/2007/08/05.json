@@ -1,0 +1,16 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-05",
+      "time": "11:06",
+      "account": "jeka_boo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Минусование — такая мелочь, по сравнению с мыслью о том, что однажды какой нибудь [user], будет насиловать и убивать мою семью, оправдывая это тем, что \"х***ы у нас, суки, газ пиздили\"",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/219973/#4237886",
+      "archive": ""
+    }
+  ]
+}

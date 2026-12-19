@@ -1,0 +1,49 @@
+{
+  "_comment": "Records of the violations journal for one author and day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-11",
+      "time": "15:40",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я давно подозревал, что х***л по определению неспособен признать, что хуйню спорол.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/166701/#3167174",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-11",
+      "time": "16:47",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Не взлетит. Но в процессе согреется.\n\nХ***л  он такой. Тупой, но тёплый.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/166701/#3168131",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-11",
+      "time": "17:27",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Ура! Украинский майдан на Дерти. Кроме как тупой толпенью х***ы ничего доказать не в состоянии.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/166701/#3168659",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-11",
+      "time": "23:18",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Ты х***л? Мыслишь както пох******и",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/166701/#3171406",
+      "archive": ""
+    }
+  ]
+}

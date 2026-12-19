@@ -1,0 +1,27 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-01-06",
+      "time": "14:58",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Сношальные комнаты для любителей нетрадиционных половых сношений уже открыты: это е*******е банки.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/163687/#3127789",
+      "archive": ""
+    },
+    {
+      "date": "2007-01-06",
+      "time": "16:22",
+      "account": "misnik",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Почему как \"е***и\" — так сразу \"ругаешься\"?\n\nКстати, обычно как раз е***и отвечают вопросом на вопрос…\n\n[user], вы латентный е***й?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/163711/#3128246",
+      "archive": ""
+    }
+  ]
+}

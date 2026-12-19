@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-03-11",
+      "time": "01:41",
+      "account": "drunky",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Опять, судя по всему, во всем виноваты е***и. Герберы там всякие.\n\nА те, кто молча минусует, они рулят, ага. Против президентов, но молча.\n\nА вообще, я на самом деле не понял нахрена китайцам так просто отдали острова напротив Хабаровска. Т.е. я знаю, что там граница по середине Амура, а где Амур, а где протоки нихрена не определено. Но почему нельзя сказать, что вот Амур тут, и если что, то мы можем прокопать лишка, мне немного непонятно. Ну все–таки стратегическая территория, ага",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/190369/#3669560",
+      "archive": ""
+    },
+    {
+      "date": "2007-03-11",
+      "time": "03:45",
+      "account": "ncbc",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "когда же перейдем к сути — а е*******я сантехника бывает?",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/190595/#3670177",
+      "archive": ""
+    },
+    {
+      "date": "2007-03-11",
+      "time": "13:18",
+      "account": "nickpo",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: Я как–то раз видел даже е*******й автомобиль, прикинь. Он деревянный.",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/190595/#3671058",
+      "archive": ""
+    }
+  ]
+}

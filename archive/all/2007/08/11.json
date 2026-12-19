@@ -1,0 +1,38 @@
+{
+  "_comment": "Records of the violations journal for one day. One entry per post or comment. 'date' is YYYY-MM-DD, 'original' is the d3.ru URL, 'archive' is a permanent snapshot URL.",
+  "records": [
+    {
+      "date": "2007-08-11",
+      "time": "11:06",
+      "account": "emdin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "Еще полчаса прослушивания радио Рэка и я тоже соглашусь с гнусной сущностью государства Израиль.\n\nФашизм не пройдет! Е***й, покайся! Свободу хомячкам!",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220266/#4243546",
+      "archive": ""
+    },
+    {
+      "date": "2007-08-11",
+      "time": "11:08",
+      "account": "emdin",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "[user]: редкое кокетство. Какие нафиг минусы, за любой ж********й пост местные хомячки автора на руках носить будут. –)",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220266/#4243547",
+      "archive": ""
+    },
+    {
+      "date": "2007-08-11",
+      "time": "18:28",
+      "account": "skipa",
+      "community": "d3.ru",
+      "kind": "comment",
+      "quote": "есть идея таким способом проводить инвентаризацию малых народов и открытые интегрированные уроки труд  география  информатика для младших классов\n\nа бритоголовые могут вырезать себе е****в, китайцев и даже негров и киргизов",
+      "note": "ethnic_slurs",
+      "original": "https://d3.ru/comments/220280/#4243657",
+      "archive": ""
+    }
+  ]
+}
