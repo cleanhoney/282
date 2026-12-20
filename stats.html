@@ -257,9 +257,11 @@ function renderSummary(){
   const peak = shown.reduce((best, b)=>b.n[0] > (best ? best.n[0] : 0) ? b : best, null);
   // the quietest bucket, the first of equals; none when nothing was recorded at all
   const low = peak ? shown.reduce((least, b)=>b.n[0] < least.n[0] ? b : least) : null;
+  // each date opens the records of its bucket: its month, week or day, as the chart groups them
+  const dated = b => `<a href="${esc(offencesPageLink({user: SHOWN[0].user, from: b.start, to: b.end}))}">${esc(bucketLabel(b))}</a>`;
   const extremes = [
-    peak ? `больше всего: ${esc(bucketLabel(peak))} — ${bold(peak.n[0])}` : "",
-    low && low !== peak ? `меньше всего: ${esc(bucketLabel(low))} — ${bold(low.n[0])}` : "",
+    peak ? `больше всего: ${dated(peak)} — ${bold(peak.n[0])}` : "",
+    low && low !== peak ? `меньше всего: ${dated(low)} — ${bold(low.n[0])}` : "",
   ].filter(Boolean).join(" · ");
   summary.innerHTML = lead + `${bold(total)} ${pluralForm(total, ["нарушение","нарушения","нарушений"])}`
     + (extremes ? ` · ${extremes}` : "");
