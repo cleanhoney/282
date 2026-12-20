@@ -99,22 +99,20 @@ const isDate = k => typeof k === "string" && DATE_RE.test(k) && keyOf(toTime(k))
 // The last day of a month "YYYY-MM"
 const monthEnd = ym => { const [y, m] = ym.split("-").map(Number); return keyOf(Date.UTC(y, m, 0)); };
 
-// The records live in one file per day, YYYY/MM/DD.json, with YYYY/MM/index.json listing the month's days,
-// both for the full journal and for every author
+// The records live in one file per day, YYYY/MM/DD.json, with days.json next to the year folders giving the record
+// count of every day, both for the full journal and for every author
 const ALL_BASE = "archive/all";
 const userBase = name => `archive/by-username/${encodeURIComponent(name)}`;
-
-// The index of the day files for a month "YYYY-MM"
-function monthIndexPath(base, ym){
-  const [y,m] = ym.split("-");
-  return `${base}/${y}/${m}/index.json`;
-}
 
 // The records file of a day "YYYY-MM-DD"
 function dayPath(base, date){
   const [y,m,d] = date.split("-");
   return `${base}/${y}/${m}/${d}.json`;
 }
+
+// The day counts of a journal: {"months": {"YYYY-MM": [count of the 1st, of the 2nd, …]}}, months without records
+// left out
+const daysSummaryPath = base => `${base}/days.json`;
 
 // Fetch JSON, treating a missing file as the given empty value
 const fetchJsonOr = (url, empty) => fetch(url, {cache: "no-cache"}).then(r=>{
@@ -123,27 +121,47 @@ const fetchJsonOr = (url, empty) => fetch(url, {cache: "no-cache"}).then(r=>{
   return r.json();
 });
 
-// The month's days that have records, as [{file, date, count}] in date order; none when there is no index
-const loadMonthIndex = (base, ym) =>
-  fetchJsonOr(monthIndexPath(base, ym), {days:[]}).then(d=>Array.isArray(d.days) ? d.days : []);
+const YM_RE = /^\d{4}-(0[1-9]|1[0-2])$/;
+const DAY_COUNTS = new Map();  // base -> the journal's day counts, once they have arrived
+const daysLoads = new Map();   // base -> Promise of them, so every days.json is fetched once per page
+
+// The day counts of a journal, fetched once: {months, byMonth, counts} with the months "YYYY-MM" that have records,
+// oldest first, each month's days with records as [{date, count}] in date order, and a Map "YYYY-MM-DD" -> count;
+// all empty when there is no file
+function loadDays(base){
+  if(!daysLoads.has(base)) daysLoads.set(base, fetchJsonOr(daysSummaryPath(base), {months: {}}).then(d=>{
+    const raw = d && d.months && typeof d.months === "object" ? d.months : {};
+    const byMonth = new Map(), counts = new Map();
+    for(const ym of Object.keys(raw).filter(ym=>YM_RE.test(ym) && Array.isArray(raw[ym])).sort()){
+      const days = [];
+      raw[ym].forEach((value, i)=>{
+        const count = Number(value) || 0;
+        if(count <= 0) return;
+        const date = `${ym}-${String(i+1).padStart(2, "0")}`;
+        days.push({date, count});
+        counts.set(date, count);
+      });
+      if(days.length) byMonth.set(ym, days);
+    }
+    const summary = {months: [...byMonth.keys()], byMonth, counts};
+    DAY_COUNTS.set(base, summary);
+    return summary;
+  }).catch(err=>{ daysLoads.delete(base); throw err; }));
+  return daysLoads.get(base);
+}
+
+// The months "YYYY-MM" with records of a journal whose day counts have arrived, oldest first; none until then
+const knownMonths = base => DAY_COUNTS.has(base) ? DAY_COUNTS.get(base).months : [];
+
+// The month's days that have records, as [{date, count}] in date order
+const loadMonthIndex = (base, ym) => loadDays(base).then(summary=>summary.byMonth.get(ym) || []);
 
 // The records of one day; none when there is no file
 const loadDay = (base, date) =>
   fetchJsonOr(dayPath(base, date), {records:[]}).then(d=>Array.isArray(d.records) ? d.records : []);
 
-// All the records of a month: its index, then every day file it lists
-const loadMonthRecords = (base, ym) =>
-  loadMonthIndex(base, ym)
-    .then(days=>Promise.all(days.filter(d=>d && d.date).map(d=>loadDay(base, d.date))))
-    .then(parts=>parts.flat());
-
-// The day counts of the given months "YYYY-MM", as a Map "YYYY-MM-DD" -> count; a month without an index adds nothing
-const loadDailyCounts = (base, months) =>
-  Promise.all(months.map(ym=>loadMonthIndex(base, ym))).then(parts=>{
-    const counts = new Map();
-    for(const days of parts) for(const d of days) if(d && d.date) counts.set(d.date, Number(d.count)||0);
-    return counts;
-  });
+// The journal's day counts, as a Map "YYYY-MM-DD" -> count
+const loadDailyCounts = base => loadDays(base).then(summary=>summary.counts);
 
 // Every month "YYYY-MM" from the first to the last, both included
 function monthsBetween(fromYm, toYm){
@@ -157,16 +175,13 @@ function monthsBetween(fromYm, toYm){
   return months;
 }
 
-// The first and last record dates of the archive, as {from, to}: the first and last months come from the authors'
-// months, the days from those two month indexes of the full journal; null when unknown
-function loadPeriod(usernames){
-  const months = [...new Set(Object.values(usernames || {}).flatMap(u=>u && Array.isArray(u.months) ? u.months : []))].sort();
-  if(!months.length) return Promise.resolve(null);
-  const datesOf = ym => loadMonthIndex(ALL_BASE, ym).then(days=>days.map(d=>d && d.date).filter(Boolean).sort());
-  return Promise.all([datesOf(months[0]), datesOf(months[months.length-1])])
-    .then(([first, last])=> first.length && last.length ? {from: first[0], to: last[last.length-1]} : null)
-    .catch(()=>null);
-}
+// The first and last record dates of the archive, as {from, to}, from the full journal's day counts; null when
+// unknown
+const loadPeriod = () => loadDays(ALL_BASE).then(({months, byMonth})=>{
+  if(!months.length) return null;
+  const first = byMonth.get(months[0]), last = byMonth.get(months[months.length-1]);
+  return {from: first[0].date, to: last[last.length-1].date};
+}).catch(()=>null);
 
 const MONTHS_GEN = ["января","февраля","марта","апреля","мая","июня","июля",
   "августа","сентября","октября","ноября","декабря"];   // for a day: "9 декабря 2026"
@@ -250,8 +265,8 @@ const LOADER_CYCLE = 7;
 function loaderHtml(){
   const delay = `animation-delay:-${(performance.now() / 1000 % LOADER_CYCLE).toFixed(2)}s`;
   return `<div class="loader" role="status"><span class="loader-bird" style="${delay}">`
-    + `<img class="to-right" src="logo-loader.svg?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e" alt="" width="57" height="49" style="${delay}">`
-    + `<img class="to-left" src="logo-loader-left.svg?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-right" src="logo-loader.svg?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-left" src="logo-loader-left.svg?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91" alt="" width="57" height="49" style="${delay}">`
     + `</span><span class="visually-hidden">Загрузка…</span></div>`;
 }
 
@@ -259,7 +274,7 @@ function loaderHtml(){
 // flaps in place with a message, any other error is named as it is
 function errorHtml(err){
   if(err instanceof TypeError)
-    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e" alt="" width="57" height="49">`
+    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91" alt="" width="57" height="49">`
       + `<p>Твой интернет пропал username!<br />Не пора ли протереть модемчик спиртиком?</p></div>`;
   return `<div class="empty-msg">Ошибка: ${esc(String(err))}.</div>`;
 }
@@ -285,7 +300,6 @@ const MONTHS_PREP = ["январе","феврале","марте","апреле"
   "августе","сентябре","октябре","ноябре","декабре"];   // for "в январе 2026-го"
 // The preview of an author's month: one bar per day, the record's day marked, a tick at the start of every week
 const STATS_PREVIEW = {width: 240, height: 64, left: 24, top: 6};   // left: room for the values, top: for the highest one
-const statsPreviewLoads = new Map();   // "user|YYYY-MM" -> Promise of the month's {date, count} days
 
 // The author in the preview's header
 const statsPreviewName = name => `<b>${esc(name)}</b>`;
@@ -336,7 +350,7 @@ function statsPreviewHtml(name, date, days){
     + `<span><i class="week"></i>начало недели</span></div>`;
 }
 
-// One preview box for the page, placed under the hovered icon and filled once the author's month index arrives
+// One preview box for the page, placed under the hovered icon and filled once the author's day counts arrive
 (()=>{
   let pop = null, current = null;
   const box = () => pop || (pop = Object.assign(document.body.appendChild(document.createElement("div")),
@@ -355,10 +369,7 @@ function statsPreviewHtml(name, date, days){
     el.innerHTML = `<div class="stats-pop-head">${statsPreviewName(name)}</div><div class="stats-pop-wait">${loaderHtml()}</div>`;
     el.hidden = false;
     place(link);
-    const id = `${name}|${date.slice(0, 7)}`;
-    if(!statsPreviewLoads.has(id)) statsPreviewLoads.set(id, loadMonthIndex(userBase(name), date.slice(0, 7))
-      .catch(err=>{ statsPreviewLoads.delete(id); throw err; }));
-    statsPreviewLoads.get(id)
+    loadMonthIndex(userBase(name), date.slice(0, 7))
       .then(days=>{ if(current === link){ el.innerHTML = statsPreviewHtml(name, date, days); place(link); } })
       .catch(()=>{ if(current === link) el.innerHTML = `<div class="stats-pop-sum">не удалось загрузить</div>`; });
   }

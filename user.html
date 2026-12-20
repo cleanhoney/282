@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e">
+<link rel="stylesheet" href="style.css?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91">
 </head>
 <body>
 <header>
@@ -46,7 +46,7 @@
   </div>
   <nav class="pager" id="pagerTop" aria-label="Страницы"></nav>
   <div id="list"></div>
-  <div id="listLoader"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+  <div id="listLoader"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
   <nav class="pager" id="pagerBottom" aria-label="Страницы"></nav>
   <div class="list-panel">
     <img class="page-pic" src="proofs.jpg" alt="«Где пруфы, Билли? Нам нужны пруфы!»" width="600" height="452" loading="lazy">
@@ -60,7 +60,7 @@
   <p>Независимый архив, не связан с администрацией d3.ru.</p>
 </footer>
 
-<script src="common.js?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e"></script>
+<script src="common.js?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91"></script>
 <script>
 const DEFAULT_PER_PAGE = 20;
 let PER_PAGE = DEFAULT_PER_PAGE;
@@ -74,7 +74,7 @@ let GEN = 0;             // bumped on every view switch, so late loads of the pr
 let PAGE = 1;            // the page asked for in the URL
 let BOUNDS = null;       // {min, max}: the first and last day of the months with records, for the date fields
 let MONTHS = [];         // the months "YYYY-MM" with records between FROM and TO, newest first
-let INDEX = new Map();   // month -> its days [{date, count}], newest first, as the month indexes arrive
+let INDEX = new Map();   // month -> its days between the dates [{date, count}], newest first
 let DAYS = new Map();    // date -> that day's records, newest first, as the day files arrive
 let DAY_LOADS = new Map();  // date -> Promise of the day's load, so every day file is fetched once
 
@@ -101,7 +101,10 @@ function go(state){
   location.hash = link.includes("#") ? link.slice(link.indexOf("#")) : "";
 }
 
-const base = () => USER === null ? ALL_BASE : userBase(USER);
+// The folder of the records of an author, or of everyone (null)
+const baseOf = user => user === null ? ALL_BASE : userBase(user);
+
+const base = () => baseOf(USER);
 const inRange = date => (!FROM || date >= FROM) && (!TO || date <= TO);
 
 // "с 1 июля 2021 по 31 июля 2021", "с 1 июля 2021", "по 31 июля 2021"; nothing without dates
@@ -305,35 +308,31 @@ document.getElementById("reset").addEventListener("click", e=>{
   go({user: stateFromHash().user});
 });
 
-// The months with records, oldest first: the author's, or for everyone every month from the first to the last
+// The months with records, oldest first, from the day counts already loaded: the author's, or for everyone every
+// month from the first to the last
 function monthsOf(user){
-  if(user !== null) return [...new Set(Array.isArray(USERS[user].months) ? USERS[user].months : [])].sort();
-  const all = [...new Set(Object.values(USERS).flatMap(u=>u && Array.isArray(u.months) ? u.months : []))].sort();
+  if(user !== null) return knownMonths(baseOf(user));
+  const all = knownMonths(ALL_BASE);
   return all.length ? monthsBetween(all[0], all[all.length-1]) : [];
 }
 
-// Fetch all the month indexes at once (small files), keeping the days between the dates, and show the page again
-// as each one arrives; a month without an index counts as empty
-function loadIndexes(){
-  const gen = GEN, b = base();
-  for(const ym of MONTHS){
-    loadMonthIndex(b, ym)
-      .then(days=>{
-        if(gen !== GEN) return;
-        INDEX.set(ym, days.filter(d=>d && d.date && Number(d.count) > 0 && inRange(d.date))
-          .map(d=>({date: d.date, count: Number(d.count)}))
-          .sort((a,b)=>b.date.localeCompare(a.date)));
-        renderPage();
-      })
-      .catch(err=>{ if(gen === GEN) showError(err); });
-  }
+// The days of every month shown, between the dates and newest first, from the day counts already loaded
+function fillIndexes(){
+  const summary = DAY_COUNTS.get(base());
+  for(const ym of MONTHS)
+    INDEX.set(ym, (summary.byMonth.get(ym) || []).filter(d=>inRange(d.date)).slice().reverse());
 }
 
-// Show the view in the URL, loading its records only when the author or the dates change
+// Show the view in the URL, loading its records only when the author or the dates change; the author's day counts
+// (everyone's without an author) are fetched first
 function openView(){
   const state = stateFromHash();
   renderUserFilter();
   const known = state.user === null || Object.prototype.hasOwnProperty.call(USERS, state.user);
+  if(known && !DAY_COUNTS.has(baseOf(state.user))){
+    loadDays(baseOf(state.user)).then(openView, err=>{ if(stateFromHash().user === state.user) showError(err); });
+    return;
+  }
   const months = known ? monthsOf(state.user) : [];
   BOUNDS = months.length ? {min: `${months[0]}-01`, max: monthEnd(months[months.length-1])} : null;
   renderDates();
@@ -357,8 +356,8 @@ function openView(){
   TO = state.to;
   VIEW = view;
   MONTHS = months.filter(ym=>(!FROM || monthEnd(ym) >= FROM) && (!TO || `${ym}-01` <= TO)).reverse();
+  fillIndexes();
   renderPage();
-  loadIndexes();
 }
 
 window.addEventListener("hashchange", openView);

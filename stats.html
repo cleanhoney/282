@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e">
+<link rel="stylesheet" href="style.css?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91">
 </head>
 <body>
 <header>
@@ -52,7 +52,7 @@
   </div>
   <div class="chart-panel">
     <div class="chart" id="chart"></div>
-    <div class="chart-msg" id="chartMsg"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+    <div class="chart-msg" id="chartMsg"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
   </div>
 </main>
 
@@ -67,7 +67,7 @@
         integrity="sha384-pPi0zxBAoDu6+JXW/C68UZLvBUUtU+7zonhif43rqj7pxsGyqyqzcian2Rj37Rss" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/i18n/langRU.js"
         integrity="sha384-H+rdOIyJ92TRxybEf87RK5EeRDIQEhr4c9gtpjf8v8usn4PelCXeDFrVBnkBTFfA" crossorigin="anonymous"></script>
-<script src="common.js?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e"></script>
+<script src="common.js?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91"></script>
 <script>
 const MONTHS = ["январь","февраль","март","апрель","май","июнь","июль",
   "август","сентябрь","октябрь","ноябрь","декабрь"];
@@ -179,10 +179,7 @@ const offences = n => `${n.toLocaleString("ru-RU")} ${pluralForm(n, ["наруш
 function loadSeries(user){
   const id = user ?? "";
   if(!SERIES.has(id)){
-    const load = user === null
-      ? loadDailyCounts(ALL_BASE, monthsBetween(PERIOD.from.slice(0, 7), PERIOD.to.slice(0, 7)))
-      : loadDailyCounts(userBase(user), (USERS[user].months || []).slice().sort());
-    SERIES.set(id, load.catch(err=>{ SERIES.delete(id); throw err; }));
+    SERIES.set(id, loadDailyCounts(user === null ? ALL_BASE : userBase(user)).catch(err=>{ SERIES.delete(id); throw err; }));
   }
   return SERIES.get(id);
 }
@@ -499,7 +496,7 @@ Promise.all([
     LISTED = enlisted(rankOffenders(USERS), MIN);
     document.getElementById("userOptions").innerHTML = offenderOptions(LISTED);
     document.getElementById("userFilter").disabled = !LISTED.length;
-    return loadPeriod(USERS);
+    return loadPeriod();
   })
   .then(period=>{
     if(!period){ showMsg(`<div class="empty-msg">Записей пока нет.</div>`); return; }

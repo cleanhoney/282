@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e">
+<link rel="stylesheet" href="style.css?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91">
 </head>
 <body>
 <header>
@@ -71,7 +71,7 @@
   </aside>
   <div class="side-art">
     <img class="side-pic" src="bender.webp" alt="" loading="lazy">
-    <a class="logo side-logo" href="https://base.garant.ru/10108000/34cf1a95f263311c1d1e79d6d700631d/" title="Статья 282 УК РФ" aria-label="Статья 282 УК РФ"><img src="logo-animated.svg?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e" alt="" width="66" height="56"><span aria-hidden="true">282</span></a>
+    <a class="logo side-logo" href="https://base.garant.ru/10108000/34cf1a95f263311c1d1e79d6d700631d/" title="Статья 282 УК РФ" aria-label="Статья 282 УК РФ"><img src="logo-animated.svg?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91" alt="" width="66" height="56"><span aria-hidden="true">282</span></a>
   </div>
   </div>
 
@@ -88,7 +88,7 @@
         <datalist id="userOptions"></datalist>
       </div>
     </div>
-    <div id="recList"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+    <div id="recList"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
   </section>
 </div>
 
@@ -99,7 +99,7 @@
   <p>Независимый архив, не связан с администрацией d3.ru.</p>
 </footer>
 
-<script src="common.js?v=35117f86-a3a5-4ee4-a8c6-e020ae9a496e"></script>
+<script src="common.js?v=6c5e2f3d-2fd6-4b2a-852f-69bc9fb10d91"></script>
 <script>
 const MONTHS = ["январь","февраль","март","апрель","май","июнь","июль",
   "август","сентябрь","октябрь","ноябрь","декабрь"];
@@ -203,12 +203,8 @@ document.getElementById("days").addEventListener("keydown", e=>{
 // The months "YYYY-MM" with records, oldest first: the focused author's, or for the full journal every month from
 // the first to the last
 function recordMonths(){
-  if(USERS === null) return [];
-  if(FOCUS_USER !== null){
-    const u = USERS[FOCUS_USER];
-    return u && Array.isArray(u.months) ? [...new Set(u.months)].sort() : [];
-  }
-  const all = [...new Set(Object.values(USERS).flatMap(u=>u && Array.isArray(u.months) ? u.months : []))].sort();
+  if(FOCUS_USER !== null) return knownMonths(userBase(FOCUS_USER));
+  const all = knownMonths(ALL_BASE);
   return all.length ? monthsBetween(all[0], all[all.length-1]) : [];
 }
 
@@ -223,7 +219,7 @@ function renderMonthArrows(){
 
 // The first and last years to offer in the year picker: from the first month with records to this year
 function yearRange(){
-  const years = Object.values(USERS || {}).flatMap(u=>u && Array.isArray(u.months) ? u.months : []).map(ym=>Number(ym.slice(0, 4)));
+  const years = knownMonths(ALL_BASE).map(ym=>Number(ym.slice(0, 4)));
   const now = new Date().getFullYear();
   return years.length ? [Math.min(...years), Math.max(now, ...years)] : [now, now];
 }
@@ -354,7 +350,7 @@ function loadMonth(ym){
         for(const d of days) if(d && d.date) COUNTS[d.date] = Number(d.count)||0;
         ready.add(ym);
       })
-      .catch(err=>{ if(gen===GEN){ loaded.delete(ym); showError(monthIndexPath(b, ym), err); } }));
+      .catch(err=>{ if(gen===GEN){ loaded.delete(ym); showError(daysSummaryPath(b), err); } }));
   }
   return loaded.get(ym);
 }
@@ -512,8 +508,7 @@ function applyUserFilter(value){
 // The month a mode opens on: the user's latest month with records, or the current month for the full journal
 function startMonth(){
   if(FOCUS_USER !== null){
-    const u = USERS && USERS[FOCUS_USER];
-    const months = u && Array.isArray(u.months) ? u.months.slice().sort() : [];
+    const months = knownMonths(userBase(FOCUS_USER));
     if(months.length) return months[months.length-1];
   }
   return ymOf(new Date());
@@ -544,7 +539,8 @@ function openMonth(ym, preselect){
   });
 }
 
-// Switch to the view in the URL (full journal or one user, and the selected day) and open its month
+// Switch to the view in the URL (full journal or one user, and the selected day) and open its month once the day
+// counts of the full journal and of the user have arrived; a failed load is shown by the month's own load
 function openMode(){
   GEN++;
   const state = stateFromHash();
@@ -558,7 +554,12 @@ function openMode(){
   renderFocus();
   renderTop();
   renderUserFilter();
-  openMonth(state.date ? state.date.slice(0, 7) : startMonth(), state.date);
+  renderCalendar();
+  renderRecords();
+  const gen = GEN;
+  Promise.all([loadDays(ALL_BASE), loadDays(base())]).catch(()=>{}).then(()=>{
+    if(gen === GEN) openMonth(state.date ? state.date.slice(0, 7) : startMonth(), state.date);
+  });
 }
 
 view = new Date(view.getFullYear(), view.getMonth(), 1);
@@ -578,7 +579,7 @@ Promise.all([
   renderTopCommunities();
   USERS = users && users.usernames && typeof users.usernames === "object" ? users.usernames : null;
   openMode();
-  loadPeriod(USERS).then(period=>{ PERIOD = period; renderPeriod(); });
+  loadPeriod().then(period=>{ PERIOD = period; renderPeriod(); });
 });
 </script>
 </body>
