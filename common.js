@@ -265,8 +265,8 @@ const LOADER_CYCLE = 7;
 function loaderHtml(){
   const delay = `animation-delay:-${(performance.now() / 1000 % LOADER_CYCLE).toFixed(2)}s`;
   return `<div class="loader" role="status"><span class="loader-bird" style="${delay}">`
-    + `<img class="to-right" src="logo-loader.svg?v=4f06fb08-3790-4e31-94d1-1574701a2201" alt="" width="57" height="49" style="${delay}">`
-    + `<img class="to-left" src="logo-loader-left.svg?v=4f06fb08-3790-4e31-94d1-1574701a2201" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-right" src="logo-loader.svg?v=ea69bfbe-6584-4783-9465-1060d3e272d1" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-left" src="logo-loader-left.svg?v=ea69bfbe-6584-4783-9465-1060d3e272d1" alt="" width="57" height="49" style="${delay}">`
     + `</span><span class="visually-hidden">Загрузка…</span></div>`;
 }
 
@@ -274,7 +274,7 @@ function loaderHtml(){
 // flaps in place with a message, any other error is named as it is
 function errorHtml(err){
   if(err instanceof TypeError)
-    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=4f06fb08-3790-4e31-94d1-1574701a2201" alt="" width="57" height="49">`
+    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=ea69bfbe-6584-4783-9465-1060d3e272d1" alt="" width="57" height="49">`
       + `<p>Твой интернет пропал username!<br />Не пора ли протереть модемчик спиртиком?</p></div>`;
   return `<div class="empty-msg">Ошибка: ${esc(String(err))}.</div>`;
 }
@@ -283,6 +283,7 @@ const STATS_ICON = `<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden=
 
 // The author's chart on stats.html, as a small icon that previews the author's offences in the record's month on
 // hover; nothing for an unknown author
+// date: the record's day "YYYY-MM-DD", marked in the preview, or a whole month "YYYY-MM" with no day marked
 const statsLinkHtml = (name, date) => !name || name === "[unknown]" ? ""
   : `<a class="stats-link" href="stats.html#user=${esc(encodeURIComponent(name))}" data-user="${esc(name)}"`
     + ` data-date="${esc(date || "")}" aria-label="Бесполезная статистика автора">`
@@ -310,6 +311,7 @@ function statsPreviewStep(max){
     for(const base of [1, 2, 5]) if(base * scale * 3 >= max) return base * scale;
 }
 
+// date: a day "YYYY-MM-DD", marked among the bars, or a month "YYYY-MM", with no day marked
 function statsPreviewHtml(name, date, days){
   const [y, m, d] = date.split("-").map(Number);
   const dim = new Date(y, m, 0).getDate();
@@ -346,7 +348,7 @@ function statsPreviewHtml(name, date, days){
     + `<div class="stats-pop-axis" style="padding-left:${left}px"><span>1</span><span>${dim}</span></div>`
     + `<div class="stats-pop-sum">${fmt(total)} ${pluralForm(total, ["нарушение","нарушения","нарушений"])}`
     + ` в ${MONTHS_PREP[m-1]} ${y}-го</div>`
-    + `<div class="stats-pop-legend"><span><i class="day"></i>по дням</span><span><i class="cur"></i>день нарушения</span>`
+    + `<div class="stats-pop-legend"><span><i class="day"></i>по дням</span>${d ? `<span><i class="cur"></i>день нарушения</span>` : ""}`
     + `<span><i class="week"></i>начало недели</span></div>`;
 }
 
@@ -363,7 +365,7 @@ function statsPreviewHtml(name, date, days){
   }
   function show(link){
     const name = link.dataset.user, date = link.dataset.date;
-    if(!name || !DATE_RE.test(date || "")) return;
+    if(!name || !(DATE_RE.test(date || "") || /^\d{4}-(0[1-9]|1[0-2])$/.test(date || ""))) return;
     current = link;
     const el = box();
     el.innerHTML = `<div class="stats-pop-head">${statsPreviewName(name)}</div><div class="stats-pop-wait">${loaderHtml()}</div>`;
