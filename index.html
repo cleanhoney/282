@@ -507,7 +507,18 @@ function applyUserFilter(value){
   });
 })();
 
-// The month a mode opens on: the user's latest month with records, or the current month for the full journal
+// The day a mode opens on when the URL gives none. For the full journal: yesterday, the last complete day, or when it
+// has no records the nearest earlier day that has some; yesterday again when there is none. Null for a focused author,
+// whose latest day with records is opened instead
+function startDate(){
+  if(FOCUS_USER !== null) return null;
+  const yesterday = addDays(todayKey, -1);
+  const summary = DAY_COUNTS.get(ALL_BASE);
+  const days = summary ? [...summary.counts.keys()].filter(d=>d <= yesterday) : [];
+  return days.length ? days[days.length-1] : yesterday;
+}
+
+// The month a mode opens on without a day: the author's latest month with records, or else the current month
 function startMonth(){
   if(FOCUS_USER !== null){
     const months = knownMonths(userBase(FOCUS_USER));
@@ -560,7 +571,9 @@ function openMode(){
   renderRecords();
   const gen = GEN;
   Promise.all([loadDays(ALL_BASE), loadDays(base())]).catch(()=>{}).then(()=>{
-    if(gen === GEN) openMonth(state.date ? state.date.slice(0, 7) : startMonth(), state.date);
+    if(gen !== GEN) return;
+    const date = state.date || startDate();
+    openMonth(date ? date.slice(0, 7) : startMonth(), date);
   });
 }
 
