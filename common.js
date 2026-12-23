@@ -60,6 +60,15 @@ const MEDAL_RANK = 282;
 // Communities with at least one record as [name, count], most records first, then by name
 const rankCommunities = rankOffenders;
 
+// Communities are listed only with more offences than this, from config.json; 0 (every community) when it is not set
+function communityThreshold(config){
+  const n = Number(config && config.communities_with_more_offences_than);
+  return Number.isInteger(n) && n > 0 ? n : 0;
+}
+
+// The ranked communities with more than threshold records; the others still count in the totals
+const listedCommunities = (ranked, threshold) => ranked.filter(([, n])=>n > threshold);
+
 // The community's d3.ru page: communities live on their own subdomain, the main one is d3.ru itself
 const MAIN_COMMUNITY = "d3.ru";
 const communityUrl = name => name === MAIN_COMMUNITY ? "https://d3.ru/" : `https://${encodeURIComponent(name)}.d3.ru/`;
@@ -265,8 +274,8 @@ const LOADER_CYCLE = 7;
 function loaderHtml(){
   const delay = `animation-delay:-${(performance.now() / 1000 % LOADER_CYCLE).toFixed(2)}s`;
   return `<div class="loader" role="status"><span class="loader-bird" style="${delay}">`
-    + `<img class="to-right" src="logo-loader.svg?v=ea69bfbe-6584-4783-9465-1060d3e272d1" alt="" width="57" height="49" style="${delay}">`
-    + `<img class="to-left" src="logo-loader-left.svg?v=ea69bfbe-6584-4783-9465-1060d3e272d1" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-right" src="logo-loader.svg?v=bf345466-bfe9-47ab-91f1-111e3cc543fa" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-left" src="logo-loader-left.svg?v=bf345466-bfe9-47ab-91f1-111e3cc543fa" alt="" width="57" height="49" style="${delay}">`
     + `</span><span class="visually-hidden">Загрузка…</span></div>`;
 }
 
@@ -274,7 +283,7 @@ function loaderHtml(){
 // flaps in place with a message, any other error is named as it is
 function errorHtml(err){
   if(err instanceof TypeError)
-    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=ea69bfbe-6584-4783-9465-1060d3e272d1" alt="" width="57" height="49">`
+    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=bf345466-bfe9-47ab-91f1-111e3cc543fa" alt="" width="57" height="49">`
       + `<p>Твой интернет пропал username!<br />Не пора ли протереть модемчик спиртиком?</p></div>`;
   return `<div class="empty-msg">Ошибка: ${esc(String(err))}.</div>`;
 }

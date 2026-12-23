@@ -55,6 +55,8 @@ Website: **https://cleanhoney.github.io/282/**
   `min_number_of_offences_to_enlist` — how many violations an author needs to appear on `offenders.html`
   and in search suggestions (default 1, i.e. everyone); other authors are still counted in the totals,
   and their records are still shown in the log and on `user.html`;
+  `communities_with_more_offences_than` — only communities with more violations than this number are listed
+  on `communities.html` and in the `index.html` sidebar (default 0, i.e. all); the others are still counted in the totals;
   `max_users_on_chart` — how many authors can be compared on the `stats.html` chart (default 5, at most the number of colors in `chart_colors`);
   `chart_colors` — the line colors on the `stats.html` chart, in the order the authors are added, any CSS colors;
   the first one is also the bar color when one author or everyone is shown; invalid colors are skipped,

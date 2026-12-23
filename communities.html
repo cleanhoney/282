@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=ea69bfbe-6584-4783-9465-1060d3e272d1">
+<link rel="stylesheet" href="style.css?v=bf345466-bfe9-47ab-91f1-111e3cc543fa">
 </head>
 <body>
 <header>
@@ -32,7 +32,8 @@
   <p class="summary" id="summary">&nbsp;</p>
   <div class="list-panel">
     <p class="panel-intro">У каждого сообщества есть модератор, а у большинства — и не один.<br>Авгиевы конюшни, однако, так и стоят нечищеными — видимо, модератор уже не торт.</p>
-    <ol class="offenders" id="communities"><li class="loading"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=ea69bfbe-6584-4783-9465-1060d3e272d1" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=ea69bfbe-6584-4783-9465-1060d3e272d1" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></li></ol>
+    <ol class="offenders" id="communities"><li class="loading"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=bf345466-bfe9-47ab-91f1-111e3cc543fa" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=bf345466-bfe9-47ab-91f1-111e3cc543fa" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></li></ol>
+    <p class="list-note" id="listNote" hidden></p>
     <img class="page-pic wide" src="answer.jpg" alt="" width="1000" height="420" loading="lazy">
   </div>
 </main>
@@ -44,15 +45,22 @@
   <p>Независимый архив, не связан с администрацией d3.ru.</p>
 </footer>
 
-<script src="common.js?v=ea69bfbe-6584-4783-9465-1060d3e272d1"></script>
+<script src="common.js?v=bf345466-bfe9-47ab-91f1-111e3cc543fa"></script>
 <script>
-function renderCommunities(communities){
+function renderCommunities(communities, threshold){
   const ranked = rankCommunities(communities);
+  const listed = listedCommunities(ranked, threshold);
+  const note = document.getElementById("listNote");
+  note.innerHTML = `Тихие сообщества, где набралось не больше ${fmt(threshold)} ${pluralForm(threshold, ["нарушения","нарушений","нарушений"])}, в список не попали.<br>`
+    + `Показаны ${fmt(listed.length)} из ${fmt(ranked.length)} ${pluralForm(ranked.length, ["сообщества","сообществ","сообществ"])}, остальные просим не расслабляться.`;
+  note.hidden = threshold <= 0;
   const total = ranked.reduce((sum, [, n])=>sum+n, 0);
   document.getElementById("summary").textContent =
-    `Всего сообществ: ${fmt(ranked.length)} · выявленных нарушений: ${fmt(total)}`;
-  document.getElementById("communities").innerHTML = ranked.length
-    ? ranked.map(([name, n], i)=>
+    `Всего сообществ: ${fmt(ranked.length)}`
+    + (threshold > 0 ? `, в списке — ${fmt(listed.length)} (больше ${fmt(threshold)} ${pluralForm(threshold, ["нарушения","нарушений","нарушений"])})` : "")
+    + ` · выявленных нарушений: ${fmt(total)}`;
+  document.getElementById("communities").innerHTML = listed.length
+    ? listed.map(([name, n], i)=>
         `<li${i + 1 === MEDAL_RANK ? ` class="medal-row"` : ""}>${communityListLink(name)}`
         + `<span class="n">${fmt(n)}</span></li>`).join("")
     : `<li class="empty-msg">Сообществ пока нет.</li>`;
@@ -63,10 +71,13 @@ function showError(err){
   document.getElementById("communities").outerHTML = errorHtml(err);
 }
 
-fetchJson(COMMUNITIES_URL)
-  .then(data=>{
+Promise.all([
+  fetchJson("config.json").catch(()=>({})),
+  fetchJson(COMMUNITIES_URL),
+])
+  .then(([config, data])=>{
     if(!data || typeof data.communities !== "object" || data.communities === null) throw new Error("неверный формат");
-    renderCommunities(data.communities);
+    renderCommunities(data.communities, communityThreshold(config));
   })
   .catch(showError);
 </script>
