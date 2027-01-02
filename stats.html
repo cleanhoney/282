@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital@1&display=swap">
-<link rel="stylesheet" href="style.css?v=bf345466-bfe9-47ab-91f1-111e3cc543fa">
+<link rel="stylesheet" href="style.css?v=05012e8d-12c0-49e8-aefb-2dbd783f92a9">
 </head>
 <body>
 <header>
@@ -52,7 +52,7 @@
   </div>
   <div class="chart-panel">
     <div class="chart" id="chart"></div>
-    <div class="chart-msg" id="chartMsg"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=bf345466-bfe9-47ab-91f1-111e3cc543fa" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=bf345466-bfe9-47ab-91f1-111e3cc543fa" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
+    <div class="chart-msg" id="chartMsg"><div class="loader" role="status"><span class="loader-bird"><img class="to-right" src="logo-loader.svg?v=05012e8d-12c0-49e8-aefb-2dbd783f92a9" alt="" width="57" height="49"><img class="to-left" src="logo-loader-left.svg?v=05012e8d-12c0-49e8-aefb-2dbd783f92a9" alt="" width="57" height="49"></span><span class="visually-hidden">Загрузка…</span></div></div>
   </div>
 </main>
 
@@ -67,7 +67,7 @@
         integrity="sha384-pPi0zxBAoDu6+JXW/C68UZLvBUUtU+7zonhif43rqj7pxsGyqyqzcian2Rj37Rss" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/i18n/langRU.js"
         integrity="sha384-H+rdOIyJ92TRxybEf87RK5EeRDIQEhr4c9gtpjf8v8usn4PelCXeDFrVBnkBTFfA" crossorigin="anonymous"></script>
-<script src="common.js?v=bf345466-bfe9-47ab-91f1-111e3cc543fa"></script>
+<script src="common.js?v=05012e8d-12c0-49e8-aefb-2dbd783f92a9"></script>
 <script>
 const MONTHS = ["январь","февраль","март","апрель","май","июнь","июль",
   "август","сентябрь","октябрь","ноябрь","декабрь"];
@@ -228,7 +228,7 @@ function renderTitle(){
   title.innerHTML = !users.length
     ? "Бесполезная статистика"
     : "Абсолютно бесполезная статистика по " + users.map(user=>
-      `<a href="${esc(offencesLink(user))}" title="Все нарушения автора">${esc(user)}</a>`).join(", ");
+      `<a href="${esc(offencesLink(user))}" title="Все нарушения автора">${esc(user)}</a>${karmaHtml(user, USERS)}`).join(", ");
 }
 
 // The total of a series over the dates shown
@@ -277,7 +277,7 @@ function renderChips(totals = new Map()){
     const count = totals.has(user)
       ? `<b class="num" title="${esc(offences(totals.get(user)))} за выбранные даты">${totals.get(user).toLocaleString("ru-RU")}</b>` : "";
     return `<span class="user-chip${known ? "" : " invalid"}"${known ? "" : ` title="Нарушитель не найден"`}>`
-      + `${dot}${esc(user)}${count}<button type="button" data-user="${esc(user)}" aria-label="Убрать ${esc(user)}" title="Убрать">✕</button></span>`;
+      + `${dot}${esc(user)}${karmaHtml(user, USERS)}${count}<button type="button" data-user="${esc(user)}" aria-label="Убрать ${esc(user)}" title="Убрать">✕</button></span>`;
   }).join("");
 }
 

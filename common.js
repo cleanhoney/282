@@ -199,12 +199,14 @@ const KIND = {post:"пост", comment:"комментарий"};
 // "3 января 2026"
 function longDate(key){ const [y,m,d] = key.split("-"); return `${+d} ${MONTHS_GEN[+m-1]} ${y}`; }
 
-// The author's d3.ru profile, marked as an external link; unknown authors stay plain text
-function authorLink(name){
+// The author's d3.ru profile, marked as an external link, with their karma as a superscript "(42)" right after the
+// name when usernames is given and their karma is known; unknown authors stay plain text
+function authorLink(name, usernames){
   if(!name || name === "[unknown]") return `<span class="acct">${esc(name || "[unknown]")}</span>`;
   const url = `https://d3.ru/user/${encodeURIComponent(name)}/`;
   return `<a class="acct" href="${esc(url)}" title="Профиль на d3.ru">`
-    + `<img class="d3-icon" src="d3-ru.ico" alt="" width="16" height="16">${esc(name)}<span class="ext" aria-label="внешняя ссылка">↗</span></a>`;
+    + `<img class="d3-icon" src="d3-ru.ico" alt="" width="16" height="16">${esc(name)}${karmaHtml(name, usernames)}`
+    + `<span class="ext" aria-label="внешняя ссылка">↗</span></a>`;
 }
 
 // The community's d3.ru page, marked as an external link
@@ -274,8 +276,8 @@ const LOADER_CYCLE = 7;
 function loaderHtml(){
   const delay = `animation-delay:-${(performance.now() / 1000 % LOADER_CYCLE).toFixed(2)}s`;
   return `<div class="loader" role="status"><span class="loader-bird" style="${delay}">`
-    + `<img class="to-right" src="logo-loader.svg?v=bf345466-bfe9-47ab-91f1-111e3cc543fa" alt="" width="57" height="49" style="${delay}">`
-    + `<img class="to-left" src="logo-loader-left.svg?v=bf345466-bfe9-47ab-91f1-111e3cc543fa" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-right" src="logo-loader.svg?v=05012e8d-12c0-49e8-aefb-2dbd783f92a9" alt="" width="57" height="49" style="${delay}">`
+    + `<img class="to-left" src="logo-loader-left.svg?v=05012e8d-12c0-49e8-aefb-2dbd783f92a9" alt="" width="57" height="49" style="${delay}">`
     + `</span><span class="visually-hidden">Загрузка…</span></div>`;
 }
 
@@ -283,7 +285,7 @@ function loaderHtml(){
 // flaps in place with a message, any other error is named as it is
 function errorHtml(err){
   if(err instanceof TypeError)
-    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=bf345466-bfe9-47ab-91f1-111e3cc543fa" alt="" width="57" height="49">`
+    return `<div class="offline" role="alert"><img src="logo-loader.svg?v=05012e8d-12c0-49e8-aefb-2dbd783f92a9" alt="" width="57" height="49">`
       + `<p>Твой интернет пропал username!<br />Не пора ли протереть модемчик спиртиком?</p></div>`;
   return `<div class="empty-msg">Ошибка: ${esc(String(err))}.</div>`;
 }
@@ -304,6 +306,16 @@ function offenceTotalHtml(name, usernames){
   if(!name || !usernames || !Object.prototype.hasOwnProperty.call(usernames, name)) return "";
   const total = Number(usernames[name] && usernames[name].count) || 0;
   return total ? `<a class="n rec-total" href="${esc(offencesLink(name))}" title="Все нарушения ${esc(name)}">${fmt(total)}</a>` : "";
+}
+
+// The author's karma on d3.ru, as a superscript, red when negative and green when positive; nothing when the author
+// is unknown or their karma has not been fetched yet
+function karmaHtml(name, usernames){
+  if(!name || !usernames || !Object.prototype.hasOwnProperty.call(usernames, name)) return "";
+  const karma = usernames[name].karma;
+  if(karma === undefined || karma === null) return "";
+  const sign = karma < 0 ? " neg" : karma > 0 ? " pos" : "";
+  return `<sup class="karma${sign}">${esc(String(karma))}</sup>`;
 }
 
 const MONTHS_PREP = ["январе","феврале","марте","апреле","мае","июне","июле",
@@ -401,7 +413,7 @@ function recordHtml(r, usernames, withTotal = true){
   return `
     <article class="rec">
       <div class="rec-head">
-        ${authorLink(r.account)}
+        ${authorLink(r.account, usernames)}
         <span class="tag kind">${KIND[r.kind]||esc(r.kind)}</span>
         ${r.community?communityLink(r.community):""}
         ${withTotal ? offenceTotalHtml(r.account, usernames) : ""}

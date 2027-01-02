@@ -5,6 +5,7 @@
   --text:#1e2430; --muted:#5a6578; --faint:#999;
   --link:#5081c4; --accent:#5081c4; --accent-soft:#eef4fb;
   --mark:#c0392b;
+  --karma-neg:#c0392b; --karma-pos:#2e8b57;
   --font:"PT Sans Caption","PT Sans",Verdana,sans-serif;
 }
 *{box-sizing:border-box}
@@ -141,6 +142,16 @@ footer p{margin:0}
 .rec-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;margin-bottom:6px}
 .tag{font-size:11px;color:var(--faint);text-transform:uppercase;letter-spacing:.3px}
 .tag.kind{color:var(--muted)}
+.karma{flex:none;color:var(--faint);font-size:.62em;margin-left:4px}
+.karma.neg{color:var(--karma-neg)}
+.karma.pos{color:var(--karma-pos)}
+/* in these three, the karma sits as a flex item of its own rather than inside the name's link, so flex alignment
+   overrides its vertical-align:super (from the sup tag) and the gap gets added already; position it and adjust
+   the margin so it lines up raised next to the name exactly as it does everywhere else */
+.offenders li .karma,.top li .karma,.user-chip .karma{position:relative;top:-.4em}
+.offenders li .karma{margin-left:-8px}
+.top li .karma{margin-left:-4px}
+.user-chip .karma{margin-left:-2px}
 a.tag.comm{text-decoration:none}
 a.tag.comm:hover{color:var(--link)}
 .tag.comm .ext{margin-left:2px}
